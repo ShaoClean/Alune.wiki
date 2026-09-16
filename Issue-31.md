@@ -1,13 +1,23 @@
 # Issue #31：参考 Codex App 的 UI 重构设计稿
 
 - 类型：优化
-- 状态：设计稿 v1 已完成；应用重构待实施
+- 状态：设计稿 v1 已完成；应用重构已实现，草稿 PR 待审阅及真实 SSH / 跨平台回归
 - Issue：https://github.com/ShaoClean/remote-git/issues/31
-- PR：待应用重构时创建
+- PR：https://github.com/ShaoClean/remote-git/pull/33
 - 最近更新：2026-09-16
-- 代码基线：`codex/issue-25-wiki-docs` / [`993bcc6`](https://github.com/ShaoClean/remote-git/tree/993bcc640742e36861cb1492ce3e780fc96b5135)
+- 设计稿代码基线：`codex/issue-25-wiki-docs` / [`993bcc6`](https://github.com/ShaoClean/remote-git/tree/993bcc640742e36861cb1492ce3e780fc96b5135)
 
-## 交付内容
+## 应用实现（2026-09-16）
+
+已按本页设计稿实现中央 Diff、右侧改动与提交、两侧独立显隐、集中应用菜单、布局偏好和快捷键，保留原有蓝色主题。原先“仅高保真图片”的交付范围属于设计阶段；用户随后要求开始应用重构。
+
+- 实现 PR：https://github.com/ShaoClean/remote-git/pull/33
+- [重构前后截图、交互验收与未验证场景](Issue-31-Validation)
+- 前端 46 项测试、桌面 41 项单元测试和两阶段 Electron 集成回归通过；真实 SSH 与 Windows / Linux 桌面仍待回归，Issue 不关闭。
+
+下文保留设计稿 v1 的原始规格与制作记录，设计图中的模拟操作不等于真实应用回归；应用验收以独立验收页为准。
+
+## 设计稿交付内容
 
 最终交付为 **7 张 1440 × 900 浅色高保真 PNG 设计图**，保留 RemoteGit 原有蓝色主题。图片中的仓库、代码及 Git 状态均为演示数据。
 
