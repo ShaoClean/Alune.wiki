@@ -11,5 +11,6 @@
 | [#21](https://github.com/ShaoClean/remote-git/issues/21) | [[功能] AI 生成提交信息并重构设置中心](Issue-21) | [验收记录](Issue-21-Validation) | [#26](https://github.com/ShaoClean/remote-git/pull/26) |
 | [#25](https://github.com/ShaoClean/remote-git/issues/25) | [[优化] 启用 GitHub Wiki，集中维护功能与缺陷设计文档](Issue-25) | [迁移清单](Migration-25) | [#30](https://github.com/ShaoClean/remote-git/pull/30) |
 | [#31](https://github.com/ShaoClean/remote-git/issues/31) | [[优化] 参考 Codex App 重构 UI：工作区、设置入口与 Diff 布局](Issue-31) | 应用重构已实现；[验收与截图](Issue-31-Validation)，真实 SSH / 跨平台待回归 | [#33](https://github.com/ShaoClean/remote-git/pull/33)（草稿） |
+| [#36](https://github.com/ShaoClean/remote-git/issues/36) | [所有分支提交图与连续历史浏览](Issue-36) | [验收与前后截图](Issue-36-Validation)；已实现，待合并 | [#37](https://github.com/ShaoClean/remote-git/pull/37) |
 
 无 Issue 的早期规划与 PR #1 验收见[历史规划](Archive)。新页面从[模板](Design-Template)开始，完成后在本表补充入口。
