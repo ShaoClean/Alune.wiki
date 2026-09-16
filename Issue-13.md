@@ -53,4 +53,3 @@
 - PR #16 已合并到 `development`（`83abc30`）；Issue 已关闭，TODO 为 Done，尚未包含于 v0.2.0。
 - [验证记录、截图和复现命令](https://github.com/ShaoClean/remote-git/wiki/Issue-13-Validation)：Web 34 项、Desktop 38 项测试通过，5 个构建任务成功，Electron 两阶段冒烟和浏览器内容/布局/协议检查通过。以上为交付时记录，本次基线同步未重跑 UI 或安装包验收。
 - 浏览器更新操作和 Electron 下载/安装使用替身；Windows/Linux 原生运行与真实 RemoteGit 发布包升级未执行。macOS 一键安装的剩余正式验收见 #12。
-

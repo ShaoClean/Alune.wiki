@@ -163,4 +163,3 @@ AI 服务商   │ 搜索服务商     │ DeepSeek           [启用]
 - [LobeHub：服务商列表与详情布局](https://github.com/lobehub/lobehub/blob/main/src/features/Settings/provider/index.tsx)
 - [LobeHub：自定义服务商配置表单](https://github.com/lobehub/lobehub/blob/main/src/features/Settings/provider/features/CreateNewProvider/Content.tsx)
 - 关联事项：#8（远端 AI 工具）、#15（主题切换）。
-

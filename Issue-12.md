@@ -53,4 +53,3 @@
 - 正式 RemoteGit 安装包从公开 Release 下载后的完整升级，以及 macOS x64、Windows NSIS、Linux AppImage 实机升级验收仍待完成。原生集成测试使用小型测试应用，桌面界面测试使用模拟安装器，不能替代正式安装包验收。
 - 最新发布 tag 仍为 v0.2.0（`9c260f6`），不含本次实现。旧版仍需先手动安装包含此功能的后续版本，再验证后续“重启安装”；不能以当前源码版本字段仍为 0.2.0 推断公开 v0.2.0 安装包已具备此能力。
 - [验证记录、前后截图与已知限制](https://github.com/ShaoClean/remote-git/wiki/Issue-12-Validation)。
-

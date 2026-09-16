@@ -67,4 +67,3 @@ PR #10 已完成这轮布局改造，并随 v0.2.0 发布。当前 development �
 - 实现 PR：#10，合并提交 `d40a219`；已包含于 v0.2.0，当前 Issue 已关闭、TODO 为 Done。
 - [实现说明、同条件前后截图与验证记录](https://github.com/ShaoClean/remote-git/wiki/Issue-6-Validation)：包含 Web 18 项、Desktop 21 项测试，Electron 跨进程恢复及浏览器布局/操作路由验证；测试数字为交付时记录。
 - 后续终端 #7、远端 AI #8 与主题 #15 应复用当前布局；本轮布局任务已完成，不再作为尚未启动的前置重构。
-
