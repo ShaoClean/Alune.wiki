@@ -1,0 +1,14 @@
+# 功能与优化设计
+
+| Issue | 设计 | 实现与验收 | 关联 PR |
+| --- | --- | --- | --- |
+| [#5](https://github.com/ShaoClean/remote-git/issues/5) | [[优化] 优先展示已登记仓库，异步刷新远程状态并区分加载失败与空列表](Issue-5) | [验收记录](Issue-5-Validation) | [#11](https://github.com/ShaoClean/remote-git/pull/11) |
+| [#6](https://github.com/ShaoClean/remote-git/issues/6) | [[优化] 重构工作区布局，突出改动与检查器并提升侧栏灵活性](Issue-6) | [验收记录](Issue-6-Validation) | [#10](https://github.com/ShaoClean/remote-git/pull/10) |
+| [#12](https://github.com/ShaoClean/remote-git/issues/12) | [[功能] 更新下载完成后支持一键重启安装，无需手动重新安装](Issue-12) | [验收记录](Issue-12-Validation) | [#14](https://github.com/ShaoClean/remote-git/pull/14) / [#17](https://github.com/ShaoClean/remote-git/pull/17) |
+| [#13](https://github.com/ShaoClean/remote-git/issues/13) | [[优化] 解析并渲染新版本更新说明中的 Markdown](Issue-13) | [验收记录](Issue-13-Validation) | [#16](https://github.com/ShaoClean/remote-git/pull/16) |
+| [#18](https://github.com/ShaoClean/remote-git/issues/18) | [[功能] 支持新增文件的差异预览](Issue-18) | [验收记录](Issue-18-Validation) | [#23](https://github.com/ShaoClean/remote-git/pull/23) |
+| [#19](https://github.com/ShaoClean/remote-git/issues/19) | [[功能] 为新增文件添加删除操作](Issue-19) | [验收记录](Issue-19-Validation) | [#22](https://github.com/ShaoClean/remote-git/pull/22) |
+| [#21](https://github.com/ShaoClean/remote-git/issues/21) | [[功能] AI 生成提交信息并重构设置中心](Issue-21) | [验收记录](Issue-21-Validation) | [#26](https://github.com/ShaoClean/remote-git/pull/26) |
+| [#25](https://github.com/ShaoClean/remote-git/issues/25) | [[优化] 启用 GitHub Wiki，集中维护功能与缺陷设计文档](Issue-25) | [迁移清单](Migration-25) | 见 [迁移记录](Migration-25) |
+
+无 Issue 的早期规划与 PR #1 验收见[历史规划](Archive)。新页面从[模板](Design-Template)开始，完成后在本表补充入口。

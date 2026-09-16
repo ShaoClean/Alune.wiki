@@ -1,5 +1,16 @@
 # RemoteGit 设计文档
 
-功能与缺陷设计文档的统一入口。设计资料、验收记录和附件将按 Issue 编号整理。
+这里统一维护 RemoteGit 的功能、优化及缺陷修复设计，以及对应的验收记录、截图和附件。运行、配置、开发与发布所需的基础说明保留在代码仓库。
 
-迁移任务：[Issue #25](https://github.com/ShaoClean/remote-git/issues/25)。
+| 入口 | 内容 |
+| --- | --- |
+| [功能与优化设计](Feature-Designs) | 按 Issue 编号查阅背景、目标、方案与验收 |
+| [缺陷修复设计](Bugfix-Designs) | 缺陷根因、修复方案与回归记录 |
+| [历史规划](Archive) | 原开发计划、UI 重构计划和早期桌面更新验收 |
+| [编写与维护约定](Contributing) | 命名、附件、Issue / PR 关联和更新流程 |
+| [设计文档模板](Design-Template) | 新功能或缺陷修复可复用的页面结构 |
+| [Issue #25 迁移清单](Migration-25) | 原路径、新页面、文件校验及保留范围 |
+
+[项目 README](https://github.com/ShaoClean/remote-git#readme) · [贡献指南](https://github.com/ShaoClean/remote-git/blob/development/.github/CONTRIBUTING.md) · [Issues](https://github.com/ShaoClean/remote-git/issues) · [公开 TODO 看板](https://github.com/users/ShaoClean/projects/1)
+
+历史资料保留当时的测试环境和未验证项；过时的规划不作为当前功能承诺。Wiki 有独立的 Git 历史，修改后需在关联 Issue / PR 中记录页面或修订链接。

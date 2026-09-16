@@ -1,0 +1,11 @@
+# 缺陷修复设计
+
+此索引也收录以功能或优化 Issue 交付的缺陷相关方案；不改变原 Issue 的类型或标签。
+
+| 关联 Issue | 缺陷相关设计与实现 | 回归证据 |
+| --- | --- | --- |
+| [#13](https://github.com/ShaoClean/remote-git/issues/13) | [更新说明未解析 Markdown、安全渲染及布局](Issue-13) | [解析、危险链接和窗口回归](Issue-13-Validation) |
+| [#18](https://github.com/ShaoClean/remote-git/issues/18) | [新增文件预览、混合状态与异步过期响应](Issue-18) | [SSH/Git、开发模式启动与界面回归](Issue-18-Validation) |
+| [#19](https://github.com/ShaoClean/remote-git/issues/19) | [新增文件删除的状态核验与 Windows 输出问题](Issue-19) | [删除、并发变化及 Windows 根目录误报修复](Issue-19-Validation) |
+
+[Issue #24：Diff 分栏显示异常](https://github.com/ShaoClean/remote-git/issues/24) 尚未有可迁移的独立设计文档，待方案确认后按 [Design-Template](Design-Template) 建立 `Issue-24` 页面并加入本表。
