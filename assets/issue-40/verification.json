@@ -1,0 +1,163 @@
+{
+  "date": "2026-09-17",
+  "browser": "ego-lite Chromium 152",
+  "scope": "Prototype only; simulated network",
+  "checks": [
+    {
+      "name": "Initial saved state",
+      "passed": true
+    },
+    {
+      "name": "Protocol selection creates draft and blocks tests",
+      "passed": true
+    },
+    {
+      "name": "Discard restores saved protocol",
+      "passed": true
+    },
+    {
+      "name": "Authentication expands",
+      "passed": true
+    },
+    {
+      "name": "New password can be shown",
+      "passed": true
+    },
+    {
+      "name": "Saved password is not echoed",
+      "passed": true
+    },
+    {
+      "name": "Authentication requires password after clear",
+      "passed": true
+    },
+    {
+      "name": "Host and port invalid states",
+      "passed": true
+    },
+    {
+      "name": "Out of range port rejected",
+      "passed": true
+    },
+    {
+      "name": "Noninteger port rejected",
+      "passed": true
+    },
+    {
+      "name": "Unsaved leave opens dialog",
+      "passed": true
+    },
+    {
+      "name": "Dialog keyboard sequence",
+      "passed": true
+    },
+    {
+      "name": "Dialog traps keyboard focus",
+      "passed": true
+    },
+    {
+      "name": "Continue editing keeps draft",
+      "passed": true
+    },
+    {
+      "name": "Discard and leave navigates",
+      "passed": true
+    },
+    {
+      "name": "Save and leave navigates after success",
+      "passed": true
+    },
+    {
+      "name": "Save failure keeps draft and existing configuration",
+      "passed": true
+    },
+    {
+      "name": "Disable preserves address and offers reconnect",
+      "passed": true
+    },
+    {
+      "name": "Disabled proxy reconnect clears pending state",
+      "passed": true
+    },
+    {
+      "name": "Test URL rejects non HTTP(S)",
+      "passed": true
+    },
+    {
+      "name": "HTTP test success",
+      "passed": true
+    },
+    {
+      "name": "Separate SSH and Git results",
+      "passed": true
+    },
+    {
+      "name": "Failed proxy has retry and no direct fallback",
+      "passed": true
+    },
+    {
+      "name": "Authentication error is distinct",
+      "passed": true
+    },
+    {
+      "name": "SSH may work while remote forwarding is denied",
+      "passed": true
+    },
+    {
+      "name": "Running task blocks reconnection",
+      "passed": true
+    },
+    {
+      "name": "Reconnect has preparing state",
+      "passed": true
+    },
+    {
+      "name": "Reconnect applies saved proxy",
+      "passed": true
+    },
+    {
+      "name": "Empty state can add a simulated server",
+      "passed": true
+    },
+    {
+      "name": "Configuration changes invalidate pending results",
+      "passed": true
+    },
+    {
+      "name": "No horizontal overflow at 1440",
+      "passed": true
+    },
+    {
+      "name": "Form controls fit at 1440",
+      "passed": true
+    },
+    {
+      "name": "No horizontal overflow at 1024",
+      "passed": true
+    },
+    {
+      "name": "Form controls fit at 1024",
+      "passed": true
+    },
+    {
+      "name": "No horizontal overflow at 390",
+      "passed": true
+    },
+    {
+      "name": "Form controls fit at 390",
+      "passed": true
+    },
+    {
+      "name": "Mobile category selector is visible",
+      "passed": true
+    },
+    {
+      "name": "Mobile navigation works",
+      "passed": true
+    },
+    {
+      "name": "No external assets or network requests",
+      "passed": true
+    }
+  ]
+}
