@@ -1,6 +1,6 @@
 # Issue #25：迁移清单与验证
 
-源版本：`184210a4ebb0a5c41bab2889bb9528ba42a9ace5`。迁移日期：2026-09-16。关联 [Issue #25](https://github.com/ShaoClean/remote-git/issues/25)、[设计](Issue-25)、[PR #30](https://github.com/ShaoClean/remote-git/pull/30)。
+源版本：`cfc7bf4480d693e32be2ad3769bfecd4e5123fab`。迁移日期：2026-09-16。关联 [Issue #25](https://github.com/ShaoClean/remote-git/issues/25)、[设计](Issue-25)、[PR #30](https://github.com/ShaoClean/remote-git/pull/30)。
 
 迁移 10 份文档（其中 `TODO.md` 仅项目开发计划部分）、40 个图片/JSON 附件，共 4,463,189 字节。逐文件路径、字节数及 SHA-256 见[机器可读清单](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-25/migration-manifest.json)。
 
@@ -8,7 +8,7 @@
 
 | 原路径 | Wiki 页面 | 核对方式 |
 | --- | --- | --- |
-| `TODO.md` | [Archive-Development-Plan](Archive-Development-Plan) | 原文保留，仅调整链接并增加归档说明；非项目部分留在原文件 |
+| `TODO.md` | [Archive-Development-Plan](Archive-Development-Plan) | 项目开发计划保留在 Wiki；根目录原文件已于 2026-09-17 移除 |
 | `ui_refactor_todo.md` | [Archive-UI-Refactor](Archive-UI-Refactor) | 原文保留，仅调整链接并增加归档说明 |
 | `apps/desktop/UPDATE_VALIDATION.md` | [PR-1-Validation](PR-1-Validation) | 原文保留，仅调整链接并增加归档说明 |
 | `docs/issue-19-validation.md` | [Issue-19-Validation](Issue-19-Validation) | 原文保留，仅调整链接并增加归档说明 |
@@ -67,7 +67,7 @@
 ## 保留范围与历史入口
 
 - 主仓库 README、两份贡献指南、各应用 README、`docs/ai-settings.md` 和测试 fixtures 继续随代码维护；产品图标与运行时图片保留。
-- `TODO.md` 中非项目内容不迁入 Wiki；原位置保留项目开发计划的跳转入口。
+- 2026-09-17 更新：根目录 `TODO.md` 已移除，项目开发计划继续通过本页及归档索引访问。
 - 旧文档路径的当前位置由本清单接续；已有的 Git commit 永久链接仍可查阅历史版本。相关 Issue / PR 正文中的活动文档和截图入口改到 Wiki。
 - 初版更新验收提到的 `apps/desktop/release/update-settings.png` 从未受 Git 跟踪，迁移时也不存在，不属于可迁移附件；该历史限制已在目标页注明。
 - 本次不改写主仓库 Git 历史；后续设计资料仅在 Wiki 增长。

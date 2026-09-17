@@ -5,9 +5,9 @@
 - Issue：https://github.com/ShaoClean/remote-git/issues/28
 - PR：https://github.com/ShaoClean/remote-git/pull/44
 - 最近更新：2026-09-17
-- 代码基线：development / `ef3a51026d3803359611d3a75d19b8edb362565f`
-- 实现提交：[a4686e1](https://github.com/ShaoClean/remote-git/commit/a4686e198ad96ef2982ff9989ffee0141b4e1a6c)
-- [查看新版 README](https://github.com/ShaoClean/remote-git/blob/a4686e198ad96ef2982ff9989ffee0141b4e1a6c/README.md)
+- 代码基线：development / `e7c2eb45aa331b913965e0f2a721326bdd5d2b2b`
+- 实现提交：[e076695](https://github.com/ShaoClean/remote-git/commit/e07669589a8e73800a2a6bf9ef3872af3dbf5997)
+- [查看新版 README](https://github.com/ShaoClean/remote-git/blob/e07669589a8e73800a2a6bf9ef3872af3dbf5997/README.md)
 
 ## 背景与目标
 

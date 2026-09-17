@@ -1,10 +1,10 @@
-> 归档于 2026-09-16，来源：`docs/validation/issue-5/README.md`，代码基线：`184210a4ebb0a5c41bab2889bb9528ba42a9ace5`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
+> 归档于 2026-09-16，来源：`docs/validation/issue-5/README.md`，代码基线：`cfc7bf4480d693e32be2ad3769bfecd4e5123fab`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
 >
 > [设计与需求](Issue-5) · [Issue #5](https://github.com/ShaoClean/remote-git/issues/5) · [PR #11](https://github.com/ShaoClean/remote-git/pull/11)
 
 # Issue #5：已登记仓库优先展示
 
-基线：`9c260f6`（development / v0.2.0）。验证日期：2026-09-10 至 2026-09-11。
+基线：`eafe99b`（development / v0.2.0）。验证日期：2026-09-10 至 2026-09-11。
 
 ## 实现与刷新策略
 
@@ -93,7 +93,7 @@ cp -R apps/desktop/dist/app "$smoke_dir/dist/app"
 
 ```sh
 baseline_dir=$(mktemp -d /tmp/remote-git-issue-5-baseline.XXXXXX)
-git archive 9c260f6 apps/web package.json tsconfig.json | tar -x -C "$baseline_dir"
+git archive eafe99b apps/web package.json tsconfig.json | tar -x -C "$baseline_dir"
 ln -s "$PWD/node_modules" "$baseline_dir/node_modules"
 (cd "$baseline_dir/apps/web" && npm run build)
 REMOTE_GIT_FIXTURE_WEB_ROOT="$baseline_dir/apps/web/dist" node apps/web/tests/repository-loading-fixture.cjs --legacy

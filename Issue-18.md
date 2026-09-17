@@ -8,7 +8,7 @@
 
 在远端仓库新建尚未跟踪的文件后，改动列表能够显示该文件，但点击「查看差异」无法展示新增内容，用户需要先暂存或离开应用才能检查文件。
 
-代码核对基线：`development@6c1e6be`。当前单文件预览统一调用普通 `git diff -- <path>`，该命令不包含未跟踪文件；返回空内容时，检查器会显示「请选择改动文件或提交以查看差异」。
+代码核对基线：`development@30d9947`。当前单文件预览统一调用普通 `git diff -- <path>`，该命令不包含未跟踪文件；返回空内容时，检查器会显示「请选择改动文件或提交以查看差异」。
 
 ### 目标
 
@@ -24,7 +24,7 @@
 
 ### 方案建议与代码线索
 
-- 当前入口：[ChangesView.tsx](https://github.com/ShaoClean/remote-git/blob/6c1e6beb98b27218febaef6577585f83ff8477dc/apps/web/src/components/ChangesView.tsx#L122)、[RepositoryDetailPage.tsx](https://github.com/ShaoClean/remote-git/blob/6c1e6beb98b27218febaef6577585f83ff8477dc/apps/web/src/pages/RepositoryDetailPage.tsx#L180)。差异获取：[GitCommands.diff](https://github.com/ShaoClean/remote-git/blob/6c1e6beb98b27218febaef6577585f83ff8477dc/packages/ssh-client/src/git-commands.ts#L99)；展示与空状态：[DiffViewer.tsx](https://github.com/ShaoClean/remote-git/blob/6c1e6beb98b27218febaef6577585f83ff8477dc/apps/web/src/components/DiffViewer.tsx#L166)。
+- 当前入口：[ChangesView.tsx](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/components/ChangesView.tsx#L122)、[RepositoryDetailPage.tsx](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/pages/RepositoryDetailPage.tsx#L180)。差异获取：[GitCommands.diff](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/packages/ssh-client/src/git-commands.ts#L99)；展示与空状态：[DiffViewer.tsx](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/components/DiffViewer.tsx#L166)。
 - GitLens 参考：[diffWith.ts](https://github.com/gitkraken/vscode-gitlens/blob/78be0837d54b1c5d6cca67314909d61cb3172873/src/commands/diffWith.ts#L125) 对缺失的旧版本使用 `deletedOrMissing`，由 [fsProvider.ts](https://github.com/gitkraken/vscode-gitlens/blob/78be0837d54b1c5d6cca67314909d61cb3172873/src/git/fsProvider.ts#L85) 返回空内容，再交给差异编辑器展示新增内容。
 - 候选方案：识别未跟踪状态，读取远端文件并与空内容比较，或生成兼容现有检查器的新增文件补丁。若采用 `git diff --no-index`，需将退出码 `1` 识别为「存在差异」，并处理空文件、二进制及路径参数。具体实现方式在开发时确定。
 

@@ -4,7 +4,7 @@
 - Issue：https://github.com/ShaoClean/remote-git/issues/31
 - PR：https://github.com/ShaoClean/remote-git/pull/33
 - 设计依据：[Issue #31 的 7 张浅色高保真稿](Issue-31)
-- 代码：[206ed7e](https://github.com/ShaoClean/remote-git/tree/206ed7e53af8870b9c6d135afc061919467da6d1)（基于 development c5ad2c0）
+- 代码：[db0b9c9](https://github.com/ShaoClean/remote-git/tree/db0b9c97b836010a1c8f747232c30af55804c276)（基于 development 3fa2ada）
 - 环境：macOS arm64；Node.js 25.5.0；Ego Chromium；Electron 44.2.0。
 
 ## 实现结果

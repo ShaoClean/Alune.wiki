@@ -5,7 +5,7 @@
 - Issue：https://github.com/ShaoClean/remote-git/issues/31
 - PR：https://github.com/ShaoClean/remote-git/pull/33
 - 最近更新：2026-09-16
-- 设计稿代码基线：`codex/issue-25-wiki-docs` / [`993bcc6`](https://github.com/ShaoClean/remote-git/tree/993bcc640742e36861cb1492ce3e780fc96b5135)
+- 设计稿代码基线：`codex/issue-25-wiki-docs` / [`a272835`](https://github.com/ShaoClean/remote-git/tree/a272835dc0fdae52fe5d488c1798929925c3ec48)
 
 ## 应用实现（2026-09-16）
 
@@ -44,7 +44,7 @@
 
 ### 沿用原主题色
 
-配色来源：[现有主题变量](https://github.com/ShaoClean/remote-git/blob/993bcc640742e36861cb1492ce3e780fc96b5135/apps/web/src/index.css)。
+配色来源：[现有主题变量](https://github.com/ShaoClean/remote-git/blob/a272835dc0fdae52fe5d488c1798929925c3ec48/apps/web/src/index.css)。
 
 | 用途 | 颜色 |
 | --- | --- |

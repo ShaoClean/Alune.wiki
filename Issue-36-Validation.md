@@ -4,7 +4,7 @@
 - Issue：https://github.com/ShaoClean/remote-git/issues/36
 - PR：https://github.com/ShaoClean/remote-git/pull/37
 - [设计](Issue-36)
-- 代码提交：[26cb7ad4352fabe0398397b537d09154a88348aa](https://github.com/ShaoClean/remote-git/commit/26cb7ad4352fabe0398397b537d09154a88348aa)
+- 代码提交：[17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61](https://github.com/ShaoClean/remote-git/commit/17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61)
 - 环境：macOS 15.5 arm64、Node.js 25.5.0、Electron 44.2.0；网页通过 ego-browser 验收。
 
 ## 自动测试与构建
@@ -69,7 +69,7 @@ Electron 新增 155 条历史的集成场景，检查文件 Diff、末尾按钮�
 
 ## 基线问题与未验证项
 
-服务端全量测试的 4 个失败来自 ConnectionController、FileController、GitController、FileService 的既有测试未注册所需 provider。已在未修改的 development / 3312132 基线副本执行同一组测试复现，未在本 PR 扩大范围修复。
+服务端全量测试的 4 个失败来自 ConnectionController、FileController、GitController、FileService 的既有测试未注册所需 provider。已在未修改的 development / ed104a8 基线副本执行同一组测试复现，未在本 PR 扩大范围修复。
 
 在隐藏的 .cindy-worktrees 目录直接运行 npm run desktop:test 时，既有静态文件服务对绝对路径中的隐藏目录返回 404。保持构建产物不变，复制到普通临时目录后，通过原 smoke.mjs 完成 write / restore 两阶段。重现方式：
 

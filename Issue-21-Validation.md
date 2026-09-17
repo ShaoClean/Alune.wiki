@@ -1,10 +1,10 @@
-> 归档于 2026-09-16，来源：`docs/validation/issue-21/README.md`，代码基线：`184210a4ebb0a5c41bab2889bb9528ba42a9ace5`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
+> 归档于 2026-09-16，来源：`docs/validation/issue-21/README.md`，代码基线：`cfc7bf4480d693e32be2ad3769bfecd4e5123fab`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
 >
 > [设计与需求](Issue-21) · [Issue #21](https://github.com/ShaoClean/remote-git/issues/21) · [PR #26](https://github.com/ShaoClean/remote-git/pull/26)
 
 # Issue #21 实现与验证
 
-实现基于 `origin/development` 的 `6030c2c`，使用独立 worktree `remote-git-issue-21`、分支 `codex/issue-21-ai-commit-settings`。沿用 [Issue #21](https://github.com/ShaoClean/remote-git/issues/21) 已确认的浅蓝侧栏、独立设置页、服务商三栏结构、提交框内星光按钮和窄窗口逐级导航。
+实现基于 `origin/development` 的 `286b09b`，使用独立 worktree `remote-git-issue-21`、分支 `codex/issue-21-ai-commit-settings`。沿用 [Issue #21](https://github.com/ShaoClean/remote-git/issues/21) 已确认的浅蓝侧栏、独立设置页、服务商三栏结构、提交框内星光按钮和窄窗口逐级导航。
 
 2026-09-15，macOS arm64、Node.js 25.5.0、Electron 44.2.0、Ego Lite / Chromium。功能验收使用隔离的 HTTP 模拟服务；Git 检查使用临时真实仓库或既有 smoke 数据，不操作用户远程仓库，不调用真实商业模型。后续 HTTP 423 排查对用户配置的服务做了最小 HTTP 请求对比，没有发送仓库内容或记录密钥；失败请求不计为真实模型连通性通过。
 

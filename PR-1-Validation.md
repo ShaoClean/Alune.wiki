@@ -1,4 +1,4 @@
-> 归档于 2026-09-16，来源：`apps/desktop/UPDATE_VALIDATION.md`，代码基线：`184210a4ebb0a5c41bab2889bb9528ba42a9ace5`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
+> 归档于 2026-09-16，来源：`apps/desktop/UPDATE_VALIDATION.md`，代码基线：`cfc7bf4480d693e32be2ad3769bfecd4e5123fab`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
 >
 > [PR #1](https://github.com/ShaoClean/remote-git/pull/1) · [后续重启安装设计](Issue-12)
 
@@ -6,7 +6,7 @@
 
 # 更新功能验收记录
 
-日期：2026-09-10。分支：`feature/github-updater`，基线：`d1c2f4a`。
+日期：2026-09-10。分支：`feature/github-updater`，基线：`f421618`。
 
 本地环境：macOS 15.5 / arm64，Node.js 25.5.0，Electron 44.2.0。应用实际版本为 1.0.0，桌面集成测试的模拟更新版本为 1.0.1。
 

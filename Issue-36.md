@@ -5,8 +5,8 @@
 - Issue：https://github.com/ShaoClean/remote-git/issues/36
 - PR：https://github.com/ShaoClean/remote-git/pull/37
 - 更新：2026-09-16
-- 实现提交：[26cb7ad4352fabe0398397b537d09154a88348aa](https://github.com/ShaoClean/remote-git/commit/26cb7ad4352fabe0398397b537d09154a88348aa)
-- 基线：development / 3312132f0622e0706d51d62bf9b8f5655970d82c
+- 实现提交：[17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61](https://github.com/ShaoClean/remote-git/commit/17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61)
+- 基线：development / ed104a84544046effd2aee0762bee9b19bdc306f
 
 ## 背景与目标
 
@@ -58,6 +58,6 @@ GET /repositories/:id/log 由数组调整为分页对象，网页和内置后端
 
 ## 代码入口
 
-- [历史查询](https://github.com/ShaoClean/remote-git/blob/26cb7ad4352fabe0398397b537d09154a88348aa/packages/ssh-client/src/git-log.ts)
-- [拓扑布局](https://github.com/ShaoClean/remote-git/blob/26cb7ad4352fabe0398397b537d09154a88348aa/apps/web/src/components/commit-graph.ts)
-- [历史工作区](https://github.com/ShaoClean/remote-git/blob/26cb7ad4352fabe0398397b537d09154a88348aa/apps/web/src/components/HistoryWorkspace.tsx)
+- [历史查询](https://github.com/ShaoClean/remote-git/blob/17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61/packages/ssh-client/src/git-log.ts)
+- [拓扑布局](https://github.com/ShaoClean/remote-git/blob/17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61/apps/web/src/components/commit-graph.ts)
+- [历史工作区](https://github.com/ShaoClean/remote-git/blob/17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61/apps/web/src/components/HistoryWorkspace.tsx)

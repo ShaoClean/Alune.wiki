@@ -1,10 +1,10 @@
-> 归档于 2026-09-16，来源：`docs/validation/issue-18/README.md`，代码基线：`184210a4ebb0a5c41bab2889bb9528ba42a9ace5`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
+> 归档于 2026-09-16，来源：`docs/validation/issue-18/README.md`，代码基线：`cfc7bf4480d693e32be2ad3769bfecd4e5123fab`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
 >
 > [设计与需求](Issue-18) · [Issue #18](https://github.com/ShaoClean/remote-git/issues/18) · [PR #23](https://github.com/ShaoClean/remote-git/pull/23)
 
 # Issue #18：新增文件差异预览
 
-基线：`development@6c1e6be`。验证环境：macOS 15.5 arm64、Node.js 25.5.0、Git 2.43.1、Electron 44.2.0。所有测试使用隔离数据目录和临时仓库，没有使用已有连接或修改真实远端仓库。
+基线：`development@30d9947`。验证环境：macOS 15.5 arm64、Node.js 25.5.0、Git 2.43.1、Electron 44.2.0。所有测试使用隔离数据目录和临时仓库，没有使用已有连接或修改真实远端仓库。
 
 ## 行为与限制
 
@@ -25,7 +25,7 @@
 | `cd apps/desktop && node scripts/smoke.mjs`                                                                      | 写入和重启恢复两阶段通过 | 实际 Electron UI、统一/分栏/放大、暂存后编辑、取消暂存、异常提示、延迟返回、关闭选择；既有路由/认证/数据库/布局/更新回归                                                                 |
 | `npm run test:hooks`                                                                                             | 22 项通过                | 既有 Git hooks 回归                                                                                                                                                                      |
 | `npm run test:release-notes`                                                                                     | 4 项通过                 | 既有版本说明回归                                                                                                                                                                         |
-| `npm run desktop:test:unit`                                                                                      | 37 项通过，1 项超时      | 既有原生 macOS DMG 升级测试在 60 秒后超时；在未修改的 `development@6c1e6be` 单独复测同样超时                                                                                             |
+| `npm run desktop:test:unit`                                                                                      | 37 项通过，1 项超时      | 既有原生 macOS DMG 升级测试在 60 秒后超时；在未修改的 `development@30d9947` 单独复测同样超时                                                                                             |
 
 Electron 的新增界面用例使用可控 Git 响应来稳定覆盖异步状态，真实 SSH/Git 行为由 SSH 集成测试和下述 Web 验证覆盖。原生 DMG 超时的复测命令是 `node --test --test-name-pattern='macOS native DMG' apps/desktop/test/mac-installer.test.cjs`，未改动安装功能或忽略该测试。
 

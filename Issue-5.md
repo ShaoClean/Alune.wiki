@@ -6,9 +6,9 @@
 
 ### 当前基线（2026-09-11）
 
-- 发布基线：[`v0.2.0`](https://github.com/ShaoClean/remote-git/releases/tag/v0.2.0)，对应提交 [`9c260f6`](https://github.com/ShaoClean/remote-git/commit/9c260f6596ca791c913ce69dfc4530bbf7a7817f)。
-- 开发基线：[`development@83abc30`](https://github.com/ShaoClean/remote-git/tree/83abc309eff531ba61f99be2e4738e181d069b7f)。`dev` 指 `development`；当前分支相对 tag 新增 3 个提交，见[差异](https://github.com/ShaoClean/remote-git/compare/v0.2.0...83abc309eff531ba61f99be2e4738e181d069b7f)。
-- 本项状态：已关闭 / TODO Done；PR #11 已合并（`3709357`）。实现与记录中的验证已完成，已在 development，尚未包含于 v0.2.0。
+- 发布基线：[`v0.2.0`](https://github.com/ShaoClean/remote-git/releases/tag/v0.2.0)，对应提交 [`eafe99b`](https://github.com/ShaoClean/remote-git/commit/eafe99b0c834957a16cfb82d2e9439ab14f8e4df)。
+- 开发基线：[`development@7d9aace`](https://github.com/ShaoClean/remote-git/tree/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b)。`dev` 指 `development`；当前分支相对 tag 新增 3 个提交，见[差异](https://github.com/ShaoClean/remote-git/compare/v0.2.0...7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b)。
+- 本项状态：已关闭 / TODO Done；PR #11 已合并（`a1c4398`）。实现与记录中的验证已完成，已在 development，尚未包含于 v0.2.0。
 
 ### 背景与问题
 
@@ -32,9 +32,9 @@
 
 当前 development 的实现入口：
 
-- [`RepositoryService.list`](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/server/src/repository/repository.service.ts#L103-L120) 只返回 SQLite 登记信息；同文件的 `getStatus` 独立执行有时限的 SSH/Git 状态读取，并合并同仓库的并行请求。
-- [`repositoryStore`](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/web/src/stores/repositoryStore.ts#L255-L303) 分离列表错误与按仓库保存的状态、错误、时间戳；调度器限制并发并优先当前工作区。
-- [`RepositoriesPage`](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/web/src/pages/RepositoriesPage.tsx)、[`RepositoryStatusIndicator`](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/web/src/components/RepositoryStatusIndicator.tsx) 和 [`useRepositoryStatus`](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/web/src/hooks/useRepositoryStatus.ts) 展示首载失败、未知、刷新中、失败及旧缓存；[`API`](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/web/src/api/index.ts) 使用独立状态请求时限。
+- [`RepositoryService.list`](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/server/src/repository/repository.service.ts#L103-L120) 只返回 SQLite 登记信息；同文件的 `getStatus` 独立执行有时限的 SSH/Git 状态读取，并合并同仓库的并行请求。
+- [`repositoryStore`](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/stores/repositoryStore.ts#L255-L303) 分离列表错误与按仓库保存的状态、错误、时间戳；调度器限制并发并优先当前工作区。
+- [`RepositoriesPage`](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/pages/RepositoriesPage.tsx)、[`RepositoryStatusIndicator`](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/components/RepositoryStatusIndicator.tsx) 和 [`useRepositoryStatus`](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/hooks/useRepositoryStatus.ts) 展示首载失败、未知、刷新中、失败及旧缓存；[`API`](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/api/index.ts) 使用独立状态请求时限。
 
 ### 验收标准
 
@@ -54,15 +54,15 @@
 
 当前策略已落地：缓存 60 秒，总并发最多 3 个、后台最多 2 个；服务端超时 10 秒、客户端 12 秒，失败后手动重试。状态异步化存在短暂滞后，界面保留旧状态并显示时间或过期提示。后续仍需按真实网络与仓库规模复核体验，不能把模拟性能结果当作通用承诺。
 
-[`workspaceStore`](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/web/src/stores/workspaceStore.ts#L73-L95) 仍仅在成功取得完整、未筛选的注册表后对齐偏好，局部状态响应不得清理排序或折叠数据。
+[`workspaceStore`](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/stores/workspaceStore.ts#L73-L95) 仍仅在成功取得完整、未筛选的注册表后对齐偏好，局部状态响应不得清理排序或折叠数据。
 
 ### 补充资料
 
-关联历史排查标题：查找 0.1.2 重装数据丢失原因。当前代码链接统一固定到 `development@83abc30`；原验证记录中的基线 `9c260f6`、截图和测量数据保留其实际测试时间与环境，不改写为本次复测结果。
+关联历史排查标题：查找 0.1.2 重装数据丢失原因。当前代码链接统一固定到 `development@7d9aace`；原验证记录中的基线 `eafe99b`、截图和测量数据保留其实际测试时间与环境，不改写为本次复测结果。
 
 ### 实现进展（2026-09-11）
 
-- 实现 PR：#11，已合并到 `development`（`3709357`）；Issue 已关闭，TODO 为 Done。改动晚于 v0.2.0，当前公开安装包尚未包含此优化。
+- 实现 PR：#11，已合并到 `development`（`a1c4398`）；Issue 已关闭，TODO 为 Done。改动晚于 v0.2.0，当前公开安装包尚未包含此优化。
 - 验收标准 7 项已验证完成；相关自动测试共 61 项通过，另完成浏览器验收与桌面两阶段冒烟。远程故障及性能使用隔离数据库和模拟 SSH/Git，桌面运行验证为 macOS arm64，未执行 Windows/Linux 桌面冒烟。
 - 已确定刷新策略：后台最多 2 个并发、总上限 3 个，当前工作区优先；缓存有效期 60 秒；服务端超时 10 秒、客户端 12 秒；失败不自动重试，保留旧状态并提供手动重试。
 - 24 个虚构仓库、3 次测量中位数：注册列表可见时间 2,004.00 → 211.10 ms，全部远程状态完成时间 1,766.83 → 924.86 ms。结果仅适用于记录中的模拟条件。

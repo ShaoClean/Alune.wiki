@@ -2,7 +2,7 @@
 
 - 日期：2026-09-16
 - [设计](Issue-29) · [Issue #29](https://github.com/ShaoClean/remote-git/issues/29) · [PR #38](https://github.com/ShaoClean/remote-git/pull/38)
-- 代码：[b804ac9](https://github.com/ShaoClean/remote-git/commit/b804ac9f7f018e19b35b9e5131301f2c398a8119)
+- 代码：[bcc9beb](https://github.com/ShaoClean/remote-git/commit/bcc9beb15e8edd2965f30e2473cb77eb5c07529a)
 - 环境：macOS 15.5 arm64、Node.js 25.5.0、Git 2.43.1、Electron 44.2.0。
 - 数据：隔离 SQLite、127.0.0.1 SSH 测试服务和临时 Git 仓库；未使用真实连接、凭证或用户仓库。
 
@@ -17,7 +17,7 @@
 | npm run desktop:test:worktrees | 构建和 Electron 验收通过；独立标签、自动登记、已暂存 Diff、暂存隔离、去重、关闭保留、游离 HEAD、320px 无横向溢出 |
 | git diff --check | 通过 |
 
-全量服务端测试另有 4 个原有初始化测试失败：connection.controller、git.controller、file.controller、file.service 的脚手架测试未提供构造函数依赖。已在未修改的 development@02fee0c 上执行相同 4 个测试并复现。本次相关的 63 项服务端验证通过，这 4 项不标记为通过。
+全量服务端测试另有 4 个原有初始化测试失败：connection.controller、git.controller、file.controller、file.service 的脚手架测试未提供构造函数依赖。已在未修改的 development@f0fddaa 上执行相同 4 个测试并复现。本次相关的 63 项服务端验证通过，这 4 项不标记为通过。
 
 桌面专项命令将构建好的应用复制到临时目录，使用隔离应用数据和真实 loopback SSH，结束时清理。不连接已保存的服务器，也不触发更新安装。
 

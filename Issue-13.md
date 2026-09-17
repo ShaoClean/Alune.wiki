@@ -6,9 +6,9 @@
 
 ### 当前基线（2026-09-11）
 
-- 发布基线：[`v0.2.0`](https://github.com/ShaoClean/remote-git/releases/tag/v0.2.0)，对应提交 [`9c260f6`](https://github.com/ShaoClean/remote-git/commit/9c260f6596ca791c913ce69dfc4530bbf7a7817f)。
-- 开发基线：[`development@83abc30`](https://github.com/ShaoClean/remote-git/tree/83abc309eff531ba61f99be2e4738e181d069b7f)。`dev` 指 `development`；当前分支相对 tag 新增 3 个提交，见[差异](https://github.com/ShaoClean/remote-git/compare/v0.2.0...83abc309eff531ba61f99be2e4738e181d069b7f)。
-- 本项状态：已关闭 / TODO Done；PR #16 已合并（`83abc30`），实现与记录中的验证已完成，尚未包含于 v0.2.0。
+- 发布基线：[`v0.2.0`](https://github.com/ShaoClean/remote-git/releases/tag/v0.2.0)，对应提交 [`eafe99b`](https://github.com/ShaoClean/remote-git/commit/eafe99b0c834957a16cfb82d2e9439ab14f8e4df)。
+- 开发基线：[`development@7d9aace`](https://github.com/ShaoClean/remote-git/tree/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b)。`dev` 指 `development`；当前分支相对 tag 新增 3 个提交，见[差异](https://github.com/ShaoClean/remote-git/compare/v0.2.0...7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b)。
+- 本项状态：已关闭 / TODO Done；PR #16 已合并（`7d9aace`），实现与记录中的验证已完成，尚未包含于 v0.2.0。
 
 ### 背景与问题
 
@@ -27,9 +27,9 @@
 
 ### 方案建议与代码线索
 
-当前 [UpdatePanel.tsx](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/web/src/components/UpdatePanel.tsx) 使用 [ReleaseNotes.tsx](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/web/src/components/ReleaseNotes.tsx)（`react-markdown` + `remark-gfm`）渲染，样式在 [index.css](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/web/src/index.css)。
+当前 [UpdatePanel.tsx](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/components/UpdatePanel.tsx) 使用 [ReleaseNotes.tsx](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/components/ReleaseNotes.tsx)（`react-markdown` + `remark-gfm`）渲染，样式在 [index.css](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/index.css)。
 
-原始 HTML 被忽略，图片保留替代文字而不请求远程资源；仅允许绝对 HTTP/HTTPS 链接。桌面端通过 [external-links.cjs](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/desktop/src/external-links.cjs) 再次过滤链接，并交给系统浏览器，不创建新的应用窗口。
+原始 HTML 被忽略，图片保留替代文字而不请求远程资源；仅允许绝对 HTTP/HTTPS 链接。桌面端通过 [external-links.cjs](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/desktop/src/external-links.cjs) 再次过滤链接，并交给系统浏览器，不创建新的应用窗口。
 
 ### 验收标准
 
@@ -50,6 +50,6 @@
 
 ### 实现进展（2026-09-11）
 
-- PR #16 已合并到 `development`（`83abc30`）；Issue 已关闭，TODO 为 Done，尚未包含于 v0.2.0。
+- PR #16 已合并到 `development`（`7d9aace`）；Issue 已关闭，TODO 为 Done，尚未包含于 v0.2.0。
 - [验证记录、截图和复现命令](https://github.com/ShaoClean/remote-git/wiki/Issue-13-Validation)：Web 34 项、Desktop 38 项测试通过，5 个构建任务成功，Electron 两阶段冒烟和浏览器内容/布局/协议检查通过。以上为交付时记录，本次基线同步未重跑 UI 或安装包验收。
 - 浏览器更新操作和 Electron 下载/安装使用替身；Windows/Linux 原生运行与真实 RemoteGit 发布包升级未执行。macOS 一键安装的剩余正式验收见 #12。

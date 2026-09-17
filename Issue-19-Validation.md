@@ -1,4 +1,4 @@
-> 归档于 2026-09-16，来源：`docs/issue-19-validation.md`，代码基线：`184210a4ebb0a5c41bab2889bb9528ba42a9ace5`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
+> 归档于 2026-09-16，来源：`docs/issue-19-validation.md`，代码基线：`cfc7bf4480d693e32be2ad3769bfecd4e5123fab`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
 >
 > [设计与需求](Issue-19) · [Issue #19](https://github.com/ShaoClean/remote-git/issues/19) · [PR #22](https://github.com/ShaoClean/remote-git/pull/22)
 
@@ -6,7 +6,7 @@
 
 Issue：<https://github.com/ShaoClean/remote-git/issues/19>
 
-基线：`development@6c1e6be`；验证日期：2026-09-15。
+基线：`development@30d9947`；验证日期：2026-09-15。
 
 ## 行为
 

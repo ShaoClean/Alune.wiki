@@ -4,8 +4,8 @@
 - Issue：https://github.com/ShaoClean/remote-git/issues/29
 - PR：https://github.com/ShaoClean/remote-git/pull/38
 - 更新：2026-09-16
-- 基线：development@02fee0c3ce14d6814056634b182b0e5b3e2bd4b8
-- 实现：[b804ac9](https://github.com/ShaoClean/remote-git/commit/b804ac9f7f018e19b35b9e5131301f2c398a8119)
+- 基线：development@f0fddaabdf7f6614c9228ad3998f085494c8b12e
+- 实现：[bcc9beb](https://github.com/ShaoClean/remote-git/commit/bcc9beb15e8edd2965f30e2473cb77eb5c07529a)
 
 ## 背景与范围
 

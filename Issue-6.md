@@ -6,9 +6,9 @@
 
 ### 当前基线（2026-09-11）
 
-- 发布基线：[`v0.2.0`](https://github.com/ShaoClean/remote-git/releases/tag/v0.2.0)，对应提交 [`9c260f6`](https://github.com/ShaoClean/remote-git/commit/9c260f6596ca791c913ce69dfc4530bbf7a7817f)。
-- 开发基线：[`development@83abc30`](https://github.com/ShaoClean/remote-git/tree/83abc309eff531ba61f99be2e4738e181d069b7f)。`dev` 指 `development`；当前分支相对 tag 新增 3 个提交，见[差异](https://github.com/ShaoClean/remote-git/compare/v0.2.0...83abc309eff531ba61f99be2e4738e181d069b7f)。
-- 本项状态：已关闭 / TODO Done；PR #10 已合并（`d40a219`），已包含于 v0.2.0 和当前 development。
+- 发布基线：[`v0.2.0`](https://github.com/ShaoClean/remote-git/releases/tag/v0.2.0)，对应提交 [`eafe99b`](https://github.com/ShaoClean/remote-git/commit/eafe99b0c834957a16cfb82d2e9439ab14f8e4df)。
+- 开发基线：[`development@7d9aace`](https://github.com/ShaoClean/remote-git/tree/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b)。`dev` 指 `development`；当前分支相对 tag 新增 3 个提交，见[差异](https://github.com/ShaoClean/remote-git/compare/v0.2.0...7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b)。
+- 本项状态：已关闭 / TODO Done；PR #10 已合并（`11f1d54`），已包含于 v0.2.0 和当前 development。
 
 ### 背景与问题
 
@@ -35,10 +35,10 @@ PR #10 已完成这轮布局改造，并随 v0.2.0 发布。当前 development �
 
 当前实现已采用双主面板、紧凑横向导航和窄窗口切换：
 
-- [Layout.tsx](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/web/src/components/Layout.tsx) 与 [useWorkspaceLayout.ts](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/web/src/hooks/useWorkspaceLayout.ts)：侧栏收起、调宽、临时窄屏抽屉与布局偏好，不再仅用局部内存保存收起状态。
-- [RepositoryDetailPage.tsx](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/web/src/pages/RepositoryDetailPage.tsx) 与 [ChangesView.tsx](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/web/src/components/ChangesView.tsx)：紧凑工具栏、横向导航、改动与检查器分配、窄窗口返回列表以及按仓库隔离的输入与差异。
-- [workspace-layout.css](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/web/src/workspace-layout.css)：正式工作区布局与响应式规则；[index.css](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/web/src/index.css) 保留全局视觉样式。
-- [workspaceStore.ts](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/web/src/stores/workspaceStore.ts) 与 [workspaceStorage.ts](https://github.com/ShaoClean/remote-git/blob/83abc309eff531ba61f99be2e4738e181d069b7f/apps/web/src/stores/workspaceStorage.ts)：`state.layout` 与原树展开、排序偏好一并保存，兼容版本 1 封装和无效数据回退。
+- [Layout.tsx](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/components/Layout.tsx) 与 [useWorkspaceLayout.ts](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/hooks/useWorkspaceLayout.ts)：侧栏收起、调宽、临时窄屏抽屉与布局偏好，不再仅用局部内存保存收起状态。
+- [RepositoryDetailPage.tsx](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/pages/RepositoryDetailPage.tsx) 与 [ChangesView.tsx](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/components/ChangesView.tsx)：紧凑工具栏、横向导航、改动与检查器分配、窄窗口返回列表以及按仓库隔离的输入与差异。
+- [workspace-layout.css](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/workspace-layout.css)：正式工作区布局与响应式规则；[index.css](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/index.css) 保留全局视觉样式。
+- [workspaceStore.ts](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/stores/workspaceStore.ts) 与 [workspaceStorage.ts](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/stores/workspaceStorage.ts)：`state.layout` 与原树展开、排序偏好一并保存，兼容版本 1 封装和无效数据回退。
 
 ### 验收标准
 
@@ -64,6 +64,6 @@ PR #10 已完成这轮布局改造，并随 v0.2.0 发布。当前 development �
 
 需求来源：用户提出“主要的应该是改动和检查器”，并指出左侧工作区灵活性不足、顶部状态信息占位过多。
 
-- 实现 PR：#10，合并提交 `d40a219`；已包含于 v0.2.0，当前 Issue 已关闭、TODO 为 Done。
+- 实现 PR：#10，合并提交 `11f1d54`；已包含于 v0.2.0，当前 Issue 已关闭、TODO 为 Done。
 - [实现说明、同条件前后截图与验证记录](https://github.com/ShaoClean/remote-git/wiki/Issue-6-Validation)：包含 Web 18 项、Desktop 21 项测试，Electron 跨进程恢复及浏览器布局/操作路由验证；测试数字为交付时记录。
 - 后续终端 #7、远端 AI #8 与主题 #15 应复用当前布局；本轮布局任务已完成，不再作为尚未启动的前置重构。

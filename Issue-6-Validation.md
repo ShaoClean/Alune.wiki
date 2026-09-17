@@ -1,4 +1,4 @@
-> 归档于 2026-09-16，来源：`docs/validation/issue-6/README.md`，代码基线：`184210a4ebb0a5c41bab2889bb9528ba42a9ace5`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
+> 归档于 2026-09-16，来源：`docs/validation/issue-6/README.md`，代码基线：`cfc7bf4480d693e32be2ad3769bfecd4e5123fab`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
 >
 > [设计与需求](Issue-6) · [Issue #6](https://github.com/ShaoClean/remote-git/issues/6) · [PR #10](https://github.com/ShaoClean/remote-git/pull/10)
 
@@ -53,7 +53,7 @@
 
 桌面 smoke 的构建产物复制到临时普通目录执行：本地 worktree 位于 `.worktrees` 隐藏目录，现有 Express `sendFile` 会忽略该路径中的静态文件。测试使用隔离用户数据，不触碰个人连接和配置。
 
-后端现有 Jest 命令受 TypeScript `rootDir` 配置影响。临时指定测试编译配置后，本分支与基线 `ecd17b0` 均为 1 项通过、8 项失败，失败原因均为脚手架测试未注册 controller / service 的依赖。本次没有修改后端实现或这些测试。
+后端现有 Jest 命令受 TypeScript `rootDir` 配置影响。临时指定测试编译配置后，本分支与基线 `774daec` 均为 1 项通过、8 项失败，失败原因均为脚手架测试未注册 controller / service 的依赖。本次没有修改后端实现或这些测试。
 
 未运行 Windows / Linux 原生安装包验收和真实远程 SSH 的写操作。接口回归使用内存测试数据，Electron smoke 验证实际桌面进程和持久化。
 

@@ -5,7 +5,7 @@
 - Issue：https://github.com/ShaoClean/remote-git/issues/40
 - PR：未创建；本次未修改业务代码
 - 最近更新：2026-09-17
-- 代码基线：`development` / `02fee0c3ce14d6814056634b182b0e5b3e2bd4b8`
+- 代码基线：`development` / `f0fddaabdf7f6614c9228ad3998f085494c8b12e`
 - 参考版本：本机安装的 LobeHub Desktop **2.2.17**
 
 ## 设计稿与附件
@@ -87,7 +87,7 @@ RemoteGit 沿用现有品牌图标、浅色左栏、蓝色选中态、13px 正�
 5. 后续业务接口需提供配置读写及版本、HTTP / SSH / Git 独立测试、各服务器转发和待重连状态、运行中任务检测与手动重连能力。本次未新增公共 API 或共享类型，也未锁定端点路径。
 6. 独立服务部署时“本机”指实际发起请求与 SSH 连接的服务进程所在设备。浏览器访问另一台服务器时不能将浏览器电脑的 `127.0.0.1` 当成服务端可用代理；实现和文案需验证此场景。
 
-相关代码：[设置中心](https://github.com/ShaoClean/remote-git/blob/02fee0c3ce14d6814056634b182b0e5b3e2bd4b8/apps/web/src/components/settings/SettingsCenter.tsx)、[AI 请求](https://github.com/ShaoClean/remote-git/blob/02fee0c3ce14d6814056634b182b0e5b3e2bd4b8/apps/server/src/ai/ai-provider.ts)、[SSH 连接管理](https://github.com/ShaoClean/remote-git/blob/02fee0c3ce14d6814056634b182b0e5b3e2bd4b8/packages/ssh-client/src/connection-manager.ts)。
+相关代码：[设置中心](https://github.com/ShaoClean/remote-git/blob/f0fddaabdf7f6614c9228ad3998f085494c8b12e/apps/web/src/components/settings/SettingsCenter.tsx)、[AI 请求](https://github.com/ShaoClean/remote-git/blob/f0fddaabdf7f6614c9228ad3998f085494c8b12e/apps/server/src/ai/ai-provider.ts)、[SSH 连接管理](https://github.com/ShaoClean/remote-git/blob/f0fddaabdf7f6614c9228ad3998f085494c8b12e/packages/ssh-client/src/connection-manager.ts)。
 
 ## 验收标准
 

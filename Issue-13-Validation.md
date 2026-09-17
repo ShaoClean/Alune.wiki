@@ -1,10 +1,10 @@
-> 归档于 2026-09-16，来源：`docs/validation/issue-13/README.md`，代码基线：`184210a4ebb0a5c41bab2889bb9528ba42a9ace5`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
+> 归档于 2026-09-16，来源：`docs/validation/issue-13/README.md`，代码基线：`cfc7bf4480d693e32be2ad3769bfecd4e5123fab`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
 >
 > [设计与需求](Issue-13) · [Issue #13](https://github.com/ShaoClean/remote-git/issues/13) · [PR #16](https://github.com/ShaoClean/remote-git/pull/16)
 
 # Issue #13：Markdown 更新说明验收
 
-基线：`origin/development`，提交 `38d6c42`，已包含 macOS 一键重启安装。远程仓库的开发分支名称为 `development`，没有 `dev` 分支。修改前截图采自原始基线 `3709357`，修改后截图及以下验证结果已同步至当前基线。
+基线：`origin/development`，提交 `fffcdf5`，已包含 macOS 一键重启安装。远程仓库的开发分支名称为 `development`，没有 `dev` 分支。修改前截图采自原始基线 `a1c4398`，修改后截图及以下验证结果已同步至当前基线。
 
 环境：macOS arm64、Node.js 25.5.0、npm 11.8.0、Electron 44.2.0；浏览器验收使用 Ego Lite 和生产构建。
 
@@ -42,7 +42,7 @@ cp -R apps/desktop/dist/app "$SMOKE_ROOT/dist/app"
 
 ## 界面验收
 
-生产构建使用 [更新说明样例](https://github.com/ShaoClean/remote-git/blob/184210a4ebb0a5c41bab2889bb9528ba42a9ace5/apps/web/tests/fixtures/update-notes.md) 和隔离的更新服务替身：
+生产构建使用 [更新说明样例](https://github.com/ShaoClean/remote-git/blob/cfc7bf4480d693e32be2ad3769bfecd4e5123fab/apps/web/tests/fixtures/update-notes.md) 和隔离的更新服务替身：
 
 ```sh
 npm run build -w @remote-git/shared

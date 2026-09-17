@@ -5,8 +5,8 @@
 - Issue：https://github.com/ShaoClean/remote-git/issues/34
 - PR：https://github.com/ShaoClean/remote-git/pull/35
 - 最近更新：2026-09-16
-- 代码基线：development / 60e9652
-- 修复提交：4efa48b26517dbe3f36fa34d528eb09988a46bbd
+- 代码基线：development / 5ee9c7f
+- 修复提交：a5e752b42b7cb114d80c64a0e1663cf90f89690f
 
 ## 背景与复现
 
@@ -71,4 +71,4 @@ UI 重构 #33 后，打开多个仓库并展开工作区，顶部标签栏横跨
 
 - [原 UI 设计与实现](Issue-31)
 - [缺陷修复索引](Bugfix-Designs)
-- [代码变更](https://github.com/ShaoClean/remote-git/commit/4efa48b26517dbe3f36fa34d528eb09988a46bbd)
+- [代码变更](https://github.com/ShaoClean/remote-git/commit/a5e752b42b7cb114d80c64a0e1663cf90f89690f)

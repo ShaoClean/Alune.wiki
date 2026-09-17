@@ -8,7 +8,7 @@
 
 远端仓库中的新增文件目前没有删除按钮，用户无法在 RemoteGit 改动列表中直接移除误建或不再需要的文件。
 
-代码核对基线：`development@6c1e6be`。当前删除图标对应「丢弃改动」，仅在 `!file.staged && file.status !== 'untracked'` 时展示，并调用 `checkout`；未跟踪文件及已暂存的新文件均没有删除入口。
+代码核对基线：`development@30d9947`。当前删除图标对应「丢弃改动」，仅在 `!file.staged && file.status !== 'untracked'` 时展示，并调用 `checkout`；未跟踪文件及已暂存的新文件均没有删除入口。
 
 ### 目标
 
@@ -25,7 +25,7 @@
 
 ### 方案建议与代码线索
 
-- 前端入口：[ChangesView.tsx](https://github.com/ShaoClean/remote-git/blob/6c1e6beb98b27218febaef6577585f83ff8477dc/apps/web/src/components/ChangesView.tsx#L170)，现有丢弃逻辑见 [discardFile](https://github.com/ShaoClean/remote-git/blob/6c1e6beb98b27218febaef6577585f83ff8477dc/apps/web/src/components/ChangesView.tsx#L80)。服务端操作入口：[git.controller.ts](https://github.com/ShaoClean/remote-git/blob/6c1e6beb98b27218febaef6577585f83ff8477dc/apps/server/src/git/git.controller.ts)；远端文件能力：[file.service.ts](https://github.com/ShaoClean/remote-git/blob/6c1e6beb98b27218febaef6577585f83ff8477dc/apps/server/src/file/file.service.ts)、[connection-manager.ts](https://github.com/ShaoClean/remote-git/blob/6c1e6beb98b27218febaef6577585f83ff8477dc/packages/ssh-client/src/connection-manager.ts)。当前文件服务尚无删除接口。
+- 前端入口：[ChangesView.tsx](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/components/ChangesView.tsx#L170)，现有丢弃逻辑见 [discardFile](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/components/ChangesView.tsx#L80)。服务端操作入口：[git.controller.ts](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/server/src/git/git.controller.ts)；远端文件能力：[file.service.ts](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/server/src/file/file.service.ts)、[connection-manager.ts](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/packages/ssh-client/src/connection-manager.ts)。当前文件服务尚无删除接口。
 - GitLens 参考：[discard.utils.ts 的 classifyFilesForDiscard / discardOneWith](https://github.com/gitkraken/vscode-gitlens/blob/78be0837d54b1c5d6cca67314909d61cb3172873/src/webviews/rpc/services/discard.utils.ts#L43)。它根据最新状态区分未跟踪、已暂存及混合改动；对于未跟踪／纯新增文件，移入回收站、按需取消暂存，且不尝试从不存在的 HEAD 版本恢复；混合改动则采用不同逻辑以保留暂存内容。
 - 建议增加针对仓库内单个新增文件的删除能力，服务端重新核验文件状态和目标路径，处理文件已变化、已消失及操作部分失败。远端文件删除不能仅复用 `git checkout`。
 

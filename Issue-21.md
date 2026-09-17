@@ -59,11 +59,11 @@
 
 ### 方案建议与代码线索
 
-代码基线：<code>6c1e6beb98b27218febaef6577585f83ff8477dc</code>。
+代码基线：<code>30d9947fb827c444c0523c64fccec284e18701cd</code>。
 
-- [ChangesView.tsx](https://github.com/ShaoClean/remote-git/blob/6c1e6beb98b27218febaef6577585f83ff8477dc/apps/web/src/components/ChangesView.tsx)：接入提交输入框右侧按钮、生成状态及结果填充。
-- [Layout.tsx](https://github.com/ShaoClean/remote-git/blob/6c1e6beb98b27218febaef6577585f83ff8477dc/apps/web/src/components/Layout.tsx)：将现有设置／布局弹窗入口整合为独立设置导航，复用现有更新状态和操作。
-- [commitDraftStore.ts](https://github.com/ShaoClean/remote-git/blob/6c1e6beb98b27218febaef6577585f83ff8477dc/apps/web/src/stores/commitDraftStore.ts)：复用按仓库隔离的草稿语义，增加生成前快照及过期结果保护；现有草稿仅保留在当前页面会话内。
+- [ChangesView.tsx](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/components/ChangesView.tsx)：接入提交输入框右侧按钮、生成状态及结果填充。
+- [Layout.tsx](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/components/Layout.tsx)：将现有设置／布局弹窗入口整合为独立设置导航，复用现有更新状态和操作。
+- [commitDraftStore.ts](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/stores/commitDraftStore.ts)：复用按仓库隔离的草稿语义，增加生成前快照及过期结果保护；现有草稿仅保留在当前页面会话内。
 
 新增能力包括服务商配置管理、连接测试、模型列表获取以及按仓库生成提交信息。生成接口接收仓库与配置引用，由服务端读取对应暂存差异并调用所选服务，输出 <code>message</code> 和 <code>description</code>；实际提交继续使用现有提交接口。AI 服务调用与密钥处理放在本地服务／桌面受控层，避免直接把已保存的密钥交给页面调用外部 API。
 
