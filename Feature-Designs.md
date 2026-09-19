@@ -15,5 +15,6 @@
 | [#31](https://github.com/ShaoClean/remote-git/issues/31) | [[优化] 参考 Codex App 重构 UI：工作区、设置入口与 Diff 布局](Issue-31) | 应用重构已实现；[验收与截图](Issue-31-Validation)，真实 SSH / 跨平台待回归 | [#33](https://github.com/ShaoClean/remote-git/pull/33)（草稿） |
 | [#36](https://github.com/ShaoClean/remote-git/issues/36) | [所有分支提交图与连续历史浏览](Issue-36) | [验收与前后截图](Issue-36-Validation)；已实现，待合并 | [#37](https://github.com/ShaoClean/remote-git/pull/37) |
 | [#40](https://github.com/ShaoClean/remote-git/issues/40) | [网络代理设置与统一请求代理 UI](Issue-40) | UI 原型与 39 项检查已完成；真实代理功能待实现（Todo） | 待创建 |
+| [#50](https://github.com/ShaoClean/remote-git/issues/50) | [[功能] 支持 Diff 中的图片预览](Issue-50) | 已实现；测试与构建通过，真机视觉验收待补充 | [#57](https://github.com/ShaoClean/remote-git/pull/57) |
 
 无 Issue 的早期规划与 PR #1 验收见[历史规划](Archive)。新页面从[模板](Design-Template)开始，完成后在本表补充入口。
