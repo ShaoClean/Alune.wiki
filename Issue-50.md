@@ -1,11 +1,11 @@
 # Issue #50：[功能] 支持 Diff 中的图片预览
 
-[Issue #50](https://github.com/ShaoClean/remote-git/issues/50) · [PR #57](https://github.com/ShaoClean/remote-git/pull/57) · 实现方案与验收记录
+[Issue #50](https://github.com/ShaoClean/Alune/issues/50) · [PR #57](https://github.com/ShaoClean/Alune/pull/57) · 实现方案与验收记录
 
 - **类型**：功能
 - **状态**：已实现，待真机视觉验收
-- **Issue**：https://github.com/ShaoClean/remote-git/issues/50
-- **PR**：https://github.com/ShaoClean/remote-git/pull/57
+- **Issue**：https://github.com/ShaoClean/Alune/issues/50
+- **PR**：https://github.com/ShaoClean/Alune/pull/57
 - **最近更新**：2026-09-20
 - **代码基线**：`fix/issue-50-image-diff-preview@7ab4eff`，基于 `development@6eaf6f0`
 
@@ -110,14 +110,14 @@
 - **未验证交互**：真机 UI 视觉效果、GIF 自动播放行为、窄屏（≤820px）单列布局均未实际观察。
 - **内存与传输**：单张上限 5 MiB 且传输前校验；base64 带来约 1.33 倍膨胀，最坏约 6.7 MiB 单次响应。大量图片同时打开的压力未做专门测量。
 - **SSH 生命周期**：新增读取复用既有连接与 `withSftp` 超时约定；超限时仅关闭当前命令通道，不影响同一连接上的其他工作。
-- **既有环境问题（非本次引入）**：`packages/shared` 下嵌套的 `typescript@5.9.3` 无法识别 `ignoreDeprecations: "6.0"`，导致 `npm run build -w @remote-git/shared` 失败。该问题在未改动的主工作树上同样复现，本次改用仓库根部的 TypeScript 6.0.3 编译通过。建议另开 Issue 清理该嵌套依赖。
+- **既有环境问题（非本次引入）**：`packages/shared` 下嵌套的 `typescript@5.9.3` 无法识别 `ignoreDeprecations: "6.0"`，导致 `npm run build -w @alune/shared` 失败。该问题在未改动的主工作树上同样复现，本次改用仓库根部的 TypeScript 6.0.3 编译通过。建议另开 Issue 清理该嵌套依赖。
 - **CI 覆盖不足**：当前工作流仅运行 commitlint，不执行单元测试或构建。PR 的绿标只代表提交信息合规，功能证据来自上表的本地执行记录。
 - **回退方式**：改动集中在新增模块（`diff-images.ts`、`ImageDiffView.tsx`）与判定函数 `getImageDiffKind`，`git revert` 本次提交即可恢复原有二进制提示，无持久化状态残留。
 
 ## 关联资料
 
-- Issue：https://github.com/ShaoClean/remote-git/issues/50
-- PR：https://github.com/ShaoClean/remote-git/pull/57
+- Issue：https://github.com/ShaoClean/Alune/issues/50
+- PR：https://github.com/ShaoClean/Alune/pull/57
 - 相关设计：[Issue-18](Issue-18)（新增文件的差异预览，共用 `DiffViewer` 与 `diff-lines` 判定链路）
 - 索引：[功能与优化设计](Feature-Designs)
 - 代码入口（基线 `7ab4eff`）：

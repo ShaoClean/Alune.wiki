@@ -1,10 +1,8 @@
 # Issue #25：迁移清单与验证
 
-> 品牌补充（2026-09-21）：本页记录的是 RemoteGit 时期完成的 Wiki 迁移，原文件名、校验值、测试结论和旧链接按当时事实保留。当前产品名称、仓库入口及新旧链接使用规则见 [Alune 品牌与命名背景](Alune-Brand)。经复查，旧 Wiki 页面会重定向到 Alune Wiki，新旧两种 Wiki 原始附件路径均仍可访问。
+源版本：`cfc7bf4480d693e32be2ad3769bfecd4e5123fab`。迁移日期：2026-09-16。关联 [Issue #25](https://github.com/ShaoClean/Alune/issues/25)、[设计](Issue-25)、[PR #30](https://github.com/ShaoClean/Alune/pull/30)。
 
-源版本：`cfc7bf4480d693e32be2ad3769bfecd4e5123fab`。迁移日期：2026-09-16。关联 [Issue #25](https://github.com/ShaoClean/remote-git/issues/25)、[设计](Issue-25)、[PR #30](https://github.com/ShaoClean/remote-git/pull/30)。
-
-迁移 10 份文档（其中 `TODO.md` 仅项目开发计划部分）、40 个图片/JSON 附件，共 4,463,189 字节。逐文件路径、字节数及 SHA-256 见[机器可读清单](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-25/migration-manifest.json)。
+迁移 10 份文档（其中 `TODO.md` 仅项目开发计划部分）、40 个图片/JSON 附件，共 4,463,189 字节。逐文件路径、字节数及 SHA-256 见[机器可读清单](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-25/migration-manifest.json)。
 
 ## 文档清单
 
@@ -25,46 +23,46 @@
 
 | 原路径 | Wiki 附件 | 校验 |
 | --- | --- | --- |
-| `docs/validation/issue-13/after-code.png` | [assets/issue-13/after-code.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-13/after-code.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-13/after-minimum-window.png` | [assets/issue-13/after-minimum-window.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-13/after-minimum-window.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-13/after-restart-install.png` | [assets/issue-13/after-restart-install.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-13/after-restart-install.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-13/after-table.png` | [assets/issue-13/after-table.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-13/after-table.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-13/after.png` | [assets/issue-13/after.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-13/after.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-13/before.png` | [assets/issue-13/before.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-13/before.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-13/browser-checks.json` | [assets/issue-13/browser-checks.json](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-13/browser-checks.json) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-18/desktop-split.png` | [assets/issue-18/desktop-split.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-18/desktop-split.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-21/commit-settings-320.png` | [assets/issue-21/commit-settings-320.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/commit-settings-320.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-21/commit-settings-wide.png` | [assets/issue-21/commit-settings-wide.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/commit-settings-wide.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-21/custom-provider-wide.png` | [assets/issue-21/custom-provider-wide.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/custom-provider-wide.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-21/desktop-native-narrow.png` | [assets/issue-21/desktop-native-narrow.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/desktop-native-narrow.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-21/manual-api-key.png` | [assets/issue-21/manual-api-key.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/manual-api-key.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-21/model-delete-320.png` | [assets/issue-21/model-delete-320.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/model-delete-320.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-21/model-delete-wide.png` | [assets/issue-21/model-delete-wide.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/model-delete-wide.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-21/model-edit-320.png` | [assets/issue-21/model-edit-320.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/model-edit-320.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-21/model-edit-wide.png` | [assets/issue-21/model-edit-wide.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/model-edit-wide.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-21/model-list-320.png` | [assets/issue-21/model-list-320.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/model-list-320.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-21/provider-list-narrow.png` | [assets/issue-21/provider-list-narrow.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/provider-list-narrow.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-21/provider-narrow.png` | [assets/issue-21/provider-narrow.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/provider-narrow.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-21/providers-normal.png` | [assets/issue-21/providers-normal.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/providers-normal.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-21/providers-wide.png` | [assets/issue-21/providers-wide.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/providers-wide.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-21/test-model-narrow.png` | [assets/issue-21/test-model-narrow.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/test-model-narrow.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-21/test-model-wide.png` | [assets/issue-21/test-model-wide.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/test-model-wide.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-21/workspace-wide.png` | [assets/issue-21/workspace-wide.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/workspace-wide.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-5/benchmark.json` | [assets/issue-5/benchmark.json](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-5/benchmark.json) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-5/browser-benchmark.json` | [assets/issue-5/browser-benchmark.json](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-5/browser-benchmark.json) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-5/desktop-smoke.json` | [assets/issue-5/desktop-smoke.json](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-5/desktop-smoke.json) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-5/first-load-error.png` | [assets/issue-5/first-load-error.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-5/first-load-error.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-5/loaded.png` | [assets/issue-5/loaded.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-5/loaded.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-5/offline-registry.png` | [assets/issue-5/offline-registry.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-5/offline-registry.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-5/stale-cache.png` | [assets/issue-5/stale-cache.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-5/stale-cache.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-5/workspace-timeout.png` | [assets/issue-5/workspace-timeout.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-5/workspace-timeout.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-6/after-desktop.png` | [assets/issue-6/after-desktop.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-6/after-desktop.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-6/after-focus.png` | [assets/issue-6/after-focus.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-6/after-focus.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-6/after-narrow-inspector.png` | [assets/issue-6/after-narrow-inspector.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-6/after-narrow-inspector.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-6/after-small-list.png` | [assets/issue-6/after-small-list.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-6/after-small-list.png) | 字节及 SHA-256 一致 |
-| `docs/validation/issue-6/before-desktop.png` | [assets/issue-6/before-desktop.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-6/before-desktop.png) | 字节及 SHA-256 一致 |
-| `docs/validation/restart-update/after.png` | [assets/issue-12/after.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-12/after.png) | 字节及 SHA-256 一致 |
-| `docs/validation/restart-update/before.png` | [assets/issue-12/before.png](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-12/before.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-13/after-code.png` | [assets/issue-13/after-code.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-13/after-code.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-13/after-minimum-window.png` | [assets/issue-13/after-minimum-window.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-13/after-minimum-window.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-13/after-restart-install.png` | [assets/issue-13/after-restart-install.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-13/after-restart-install.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-13/after-table.png` | [assets/issue-13/after-table.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-13/after-table.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-13/after.png` | [assets/issue-13/after.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-13/after.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-13/before.png` | [assets/issue-13/before.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-13/before.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-13/browser-checks.json` | [assets/issue-13/browser-checks.json](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-13/browser-checks.json) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-18/desktop-split.png` | [assets/issue-18/desktop-split.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-18/desktop-split.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-21/commit-settings-320.png` | [assets/issue-21/commit-settings-320.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/commit-settings-320.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-21/commit-settings-wide.png` | [assets/issue-21/commit-settings-wide.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/commit-settings-wide.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-21/custom-provider-wide.png` | [assets/issue-21/custom-provider-wide.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/custom-provider-wide.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-21/desktop-native-narrow.png` | [assets/issue-21/desktop-native-narrow.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/desktop-native-narrow.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-21/manual-api-key.png` | [assets/issue-21/manual-api-key.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/manual-api-key.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-21/model-delete-320.png` | [assets/issue-21/model-delete-320.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/model-delete-320.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-21/model-delete-wide.png` | [assets/issue-21/model-delete-wide.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/model-delete-wide.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-21/model-edit-320.png` | [assets/issue-21/model-edit-320.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/model-edit-320.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-21/model-edit-wide.png` | [assets/issue-21/model-edit-wide.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/model-edit-wide.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-21/model-list-320.png` | [assets/issue-21/model-list-320.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/model-list-320.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-21/provider-list-narrow.png` | [assets/issue-21/provider-list-narrow.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/provider-list-narrow.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-21/provider-narrow.png` | [assets/issue-21/provider-narrow.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/provider-narrow.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-21/providers-normal.png` | [assets/issue-21/providers-normal.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/providers-normal.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-21/providers-wide.png` | [assets/issue-21/providers-wide.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/providers-wide.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-21/test-model-narrow.png` | [assets/issue-21/test-model-narrow.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/test-model-narrow.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-21/test-model-wide.png` | [assets/issue-21/test-model-wide.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/test-model-wide.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-21/workspace-wide.png` | [assets/issue-21/workspace-wide.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/workspace-wide.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-5/benchmark.json` | [assets/issue-5/benchmark.json](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-5/benchmark.json) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-5/browser-benchmark.json` | [assets/issue-5/browser-benchmark.json](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-5/browser-benchmark.json) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-5/desktop-smoke.json` | [assets/issue-5/desktop-smoke.json](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-5/desktop-smoke.json) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-5/first-load-error.png` | [assets/issue-5/first-load-error.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-5/first-load-error.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-5/loaded.png` | [assets/issue-5/loaded.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-5/loaded.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-5/offline-registry.png` | [assets/issue-5/offline-registry.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-5/offline-registry.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-5/stale-cache.png` | [assets/issue-5/stale-cache.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-5/stale-cache.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-5/workspace-timeout.png` | [assets/issue-5/workspace-timeout.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-5/workspace-timeout.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-6/after-desktop.png` | [assets/issue-6/after-desktop.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-6/after-desktop.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-6/after-focus.png` | [assets/issue-6/after-focus.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-6/after-focus.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-6/after-narrow-inspector.png` | [assets/issue-6/after-narrow-inspector.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-6/after-narrow-inspector.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-6/after-small-list.png` | [assets/issue-6/after-small-list.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-6/after-small-list.png) | 字节及 SHA-256 一致 |
+| `docs/validation/issue-6/before-desktop.png` | [assets/issue-6/before-desktop.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-6/before-desktop.png) | 字节及 SHA-256 一致 |
+| `docs/validation/restart-update/after.png` | [assets/issue-12/after.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-12/after.png) | 字节及 SHA-256 一致 |
+| `docs/validation/restart-update/before.png` | [assets/issue-12/before.png](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-12/before.png) | 字节及 SHA-256 一致 |
 
 ## 保留范围与历史入口
 
@@ -90,6 +88,6 @@
 | 格式 | `git diff --check` 通过；新增文档入口、Issue Forms 和 PR 模板的 Prettier 检查通过 |
 | 应用构建 / 功能测试 | 未运行；本次仅调整文档及 GitHub 模板，没有修改应用代码或测试 fixtures |
 
-逐 URL 状态与附件哈希见 [线上检查结果](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-25/link-checks.json)。线上附件从 Wiki 重新下载核对，不能仅以本地复制成功代替。
+逐 URL 状态与附件哈希见 [线上检查结果](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-25/link-checks.json)。线上附件从 Wiki 重新下载核对，不能仅以本地复制成功代替。
 
-主仓库清理和入口变更提交于 [PR #30](https://github.com/ShaoClean/remote-git/pull/30)，待合并后生效；Wiki 内容已单独发布。相关 Issue #5、#6、#12、#13、#18、#19、#21，以及 PR #1、#10、#11、#14、#17、#16、#23、#22、#26 的正文文档/图片链接同步迁移到 Wiki，并补充反向关联。
+主仓库清理和入口变更提交于 [PR #30](https://github.com/ShaoClean/Alune/pull/30)，待合并后生效；Wiki 内容已单独发布。相关 Issue #5、#6、#12、#13、#18、#19、#21，以及 PR #1、#10、#11、#14、#17、#16、#23、#22、#26 的正文文档/图片链接同步迁移到 Wiki，并补充反向关联。

@@ -4,7 +4,7 @@
 
 > 仅迁移项目开发计划；原文件中非项目内容未纳入 Wiki。
 
-# Remote Git Manager - 开发计划
+# Alune - 开发计划
 
 ## 项目概述
 
@@ -57,7 +57,7 @@
 
 - [ ] 初始化 monorepo 结构（nx 或 turborepo）
   ```
-  remote-git/
+  alune/
   ├── apps/
   │   ├── web/          # React 前端
   │   └── server/       # NestJS 后端

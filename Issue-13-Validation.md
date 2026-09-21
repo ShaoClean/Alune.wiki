@@ -1,10 +1,8 @@
 > 归档于 2026-09-16，来源：`docs/validation/issue-13/README.md`，代码基线：`cfc7bf4480d693e32be2ad3769bfecd4e5123fab`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
 >
-> [设计与需求](Issue-13) · [Issue #13](https://github.com/ShaoClean/remote-git/issues/13) · [PR #16](https://github.com/ShaoClean/remote-git/pull/16)
+> [设计与需求](Issue-13) · [Issue #13](https://github.com/ShaoClean/Alune/issues/13) · [PR #16](https://github.com/ShaoClean/Alune/pull/16)
 
 # Issue #13：Markdown 更新说明验收
-
-> 品牌说明（2026-09-21）：本页及截图记录的是产品仍名为 **RemoteGit** 的历史基线；界面文案、安装包名、路径和旧链接按验收当时事实保留。当前名称和迁移规则见 [Alune 品牌与命名背景](Alune-Brand)。
 
 基线：`origin/development`，提交 `fffcdf5`，已包含 macOS 一键重启安装。远程仓库的开发分支名称为 `development`，没有 `dev` 分支。修改前截图采自原始基线 `a1c4398`，修改后截图及以下验证结果已同步至当前基线。
 
@@ -36,7 +34,7 @@
 ```sh
 npm run desktop:build
 TASK_WORKTREE="$PWD"
-SMOKE_ROOT="$(mktemp -d /tmp/remote-git-update-smoke.XXXXXX)"
+SMOKE_ROOT="$(mktemp -d /tmp/alune-update-smoke.XXXXXX)"
 mkdir -p "$SMOKE_ROOT/dist"
 cp -R apps/desktop/dist/app "$SMOKE_ROOT/dist/app"
 (cd "$SMOKE_ROOT" && node "$TASK_WORKTREE/apps/desktop/scripts/smoke.mjs")
@@ -44,17 +42,17 @@ cp -R apps/desktop/dist/app "$SMOKE_ROOT/dist/app"
 
 ## 界面验收
 
-生产构建使用 [更新说明样例](https://github.com/ShaoClean/remote-git/blob/cfc7bf4480d693e32be2ad3769bfecd4e5123fab/apps/web/tests/fixtures/update-notes.md) 和隔离的更新服务替身：
+生产构建使用 [更新说明样例](https://github.com/ShaoClean/Alune/blob/cfc7bf4480d693e32be2ad3769bfecd4e5123fab/apps/web/tests/fixtures/update-notes.md) 和隔离的更新服务替身：
 
 ```sh
-npm run build -w @remote-git/shared
+npm run build -w @alune/shared
 npm run build -w web
 node apps/web/tests/update-fixture.mjs
 ```
 
 打开命令输出的地址，进入“设置 → 检查更新”。控制台中的 `window.__updateFixture.set(...)` 可模拟说明内容及下载完成状态，`window.__updateFixture.calls` 可核对按钮调用。默认 macOS 快照使用与当前桌面端一致的 `restart` 安装模式。
 
-[浏览器断言记录](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-13/browser-checks.json) 包含以下结果：
+[浏览器断言记录](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-13/browser-checks.json) 包含以下结果：
 
 - 说明区域宽度与 `scrollWidth` 均为 427 px；外层面板宽度与 `scrollWidth` 均为 472 px，没有横向溢出。
 - 代码内容宽 1018 px、容器宽 425 px；宽表格内容宽 577 px、容器宽 427 px；均可独立横向滚动 100 px。
@@ -64,18 +62,18 @@ node apps/web/tests/update-fixture.mjs
 
 | 原界面                       | Markdown 渲染后        |
 | ---------------------------- | ---------------------- |
-| ![原始 Markdown](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-13/before.png) | ![渲染结果](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-13/after.png) |
+| ![原始 Markdown](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-13/before.png) | ![渲染结果](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-13/after.png) |
 
 | 代码块                            | 宽表格                           |
 | --------------------------------- | -------------------------------- |
-| ![代码块横向滚动](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-13/after-code.png) | ![表格横向滚动](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-13/after-table.png) |
+| ![代码块横向滚动](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-13/after-code.png) | ![表格横向滚动](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-13/after-table.png) |
 
-![应用最小窗口](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-13/after-minimum-window.png)
+![应用最小窗口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-13/after-minimum-window.png)
 
-![macOS 重启安装与 Markdown 更新说明](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-13/after-restart-install.png)
+![macOS 重启安装与 Markdown 更新说明](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-13/after-restart-install.png)
 
 ## 验证边界
 
-浏览器更新操作使用替身；Electron smoke 拦截系统浏览器调用并使用模拟安装包，不执行真实下载或安装。桌面测试已运行隔离 macOS 应用的原生 DMG 挂载、替换及重新打开流程。Windows/Linux 原生运行及真实 RemoteGit 发布包升级未执行。
+浏览器更新操作使用替身；Electron smoke 拦截系统浏览器调用并使用模拟安装包，不执行真实下载或安装。桌面测试已运行隔离 macOS 应用的原生 DMG 挂载、替换及重新打开流程。Windows/Linux 原生运行及真实 Alune 发布包升级未执行。
 
 新增解析依赖使前端主包 gzip 从约 381 kB 增至 428 kB；现有依赖版本没有变更。构建保留原有的大 chunk 提示。

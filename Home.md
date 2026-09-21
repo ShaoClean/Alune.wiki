@@ -1,10 +1,10 @@
 # Alune 设计文档
 
-这里统一维护 Alune（原 RemoteGit）的功能、优化及缺陷修复设计，以及对应的验收记录、截图和附件。Alune 的目标定位同时覆盖本地 Git 与 SSH 远程 Git 工作区；当前能力与规划边界见[品牌与命名背景](Alune-Brand)。运行、配置、开发与发布所需的基础说明保留在代码仓库。
+这里统一维护 Alune 的功能、优化及缺陷修复设计，以及对应的验收记录、截图和附件。Alune 的目标定位同时覆盖本地 Git 与 SSH 远程 Git 工作区；当前能力与规划边界见[品牌说明](Alune-Brand)。运行、配置、开发与发布所需的基础说明保留在代码仓库。
 
 | 入口 | 内容 |
 | --- | --- |
-| [Alune 品牌与命名背景](Alune-Brand) | 名称来源、产品定位、视觉方向与 RemoteGit 迁移规则 |
+| [Alune 品牌说明](Alune-Brand) | 名称意象、产品定位、视觉方向与使用规范 |
 | [功能与优化设计](Feature-Designs) | 按 Issue 编号查阅背景、目标、方案与验收 |
 | [缺陷修复设计](Bugfix-Designs) | 缺陷根因、修复方案与回归记录 |
 | [历史规划](Archive) | 原开发计划、UI 重构计划和早期桌面更新验收 |
@@ -14,4 +14,4 @@
 
 [项目 README](https://github.com/ShaoClean/Alune#readme) · [贡献指南](https://github.com/ShaoClean/Alune/blob/development/.github/CONTRIBUTING.md) · [Issues](https://github.com/ShaoClean/Alune/issues) · [公开 TODO 看板](https://github.com/users/ShaoClean/projects/1)
 
-历史资料保留 RemoteGit 时期的名称、截图、测试环境和未验证项；这些内容不代表当前品牌，也不因迁移而改写事实。过时的规划不作为当前功能承诺。Wiki 有独立的 Git 历史，修改后需在关联 Issue / PR 中记录页面或修订链接。
+历史资料中的测试环境和未验证项仅代表对应版本；过时的规划不作为当前功能承诺。Wiki 有独立的 Git 历史，修改后需在关联 Issue / PR 中记录页面或修订链接。

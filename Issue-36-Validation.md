@@ -1,19 +1,17 @@
 # Issue #36 验收记录
 
-> 品牌说明（2026-09-21）：本页及截图记录的是产品仍名为 **RemoteGit** 的历史基线；界面文案、安装包名、路径和旧链接按验收当时事实保留。当前名称和迁移规则见 [Alune 品牌与命名背景](Alune-Brand)。
-
 - 日期：2026-09-16
-- Issue：https://github.com/ShaoClean/remote-git/issues/36
-- PR：https://github.com/ShaoClean/remote-git/pull/37
+- Issue：https://github.com/ShaoClean/Alune/issues/36
+- PR：https://github.com/ShaoClean/Alune/pull/37
 - [设计](Issue-36)
-- 代码提交：[17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61](https://github.com/ShaoClean/remote-git/commit/17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61)
+- 代码提交：[17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61](https://github.com/ShaoClean/Alune/commit/17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61)
 - 环境：macOS 15.5 arm64、Node.js 25.5.0、Electron 44.2.0；网页通过 ego-browser 验收。
 
 ## 自动测试与构建
 
 | 命令 / 场景 | 结果 |
 | --- | --- |
-| npm run test -w @remote-git/ssh-client | 61 项：59 通过，2 个 Windows 专属测试跳过 |
+| npm run test -w @alune/ssh-client | 61 项：59 通过，2 个 Windows 专属测试跳过 |
 | npm run test -w web | 55 项通过 |
 | npm run test -w server -- --runInBand repository git.service new-file-deletion | 4 个套件、13 项通过 |
 | npm run desktop:build | 5 个构建任务成功，含图标检查、类型检查、前端、后端及 Electron 暂存 |
@@ -47,27 +45,27 @@ Electron 新增 155 条历史的集成场景，检查文件 Diff、末尾按钮�
 
 改造前，历史位于窄栏，单列装饰线无法表达分叉：
 
-![改造前](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-36/history-before.png)
+![改造前](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-36/history-before.png)
 
 改造后，多列拓扑与完整宽度：
 
-![提交图](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-36/history-graph.png)
+![提交图](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-36/history-graph.png)
 
 选中合并提交后，下方查看文件和 Diff：
 
-![提交详情](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-36/history-detail.png)
+![提交详情](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-36/history-detail.png)
 
 600px 下的文件详情与分栏 Diff：
 
-![窄窗口详情](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-36/history-compact.png)
+![窄窗口详情](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-36/history-compact.png)
 
 320px 下保留可横向浏览的提交表：
 
-![320px 提交图](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-36/history-narrow.png)
+![320px 提交图](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-36/history-narrow.png)
 
 浏览期间历史变化时保留现有列表：
 
-![历史变化提示](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-36/history-changed.png)
+![历史变化提示](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-36/history-changed.png)
 
 ## 基线问题与未验证项
 
@@ -75,9 +73,9 @@ Electron 新增 155 条历史的集成场景，检查文件 Diff、末尾按钮�
 
 在隐藏的 .cindy-worktrees 目录直接运行 npm run desktop:test 时，既有静态文件服务对绝对路径中的隐藏目录返回 404。保持构建产物不变，复制到普通临时目录后，通过原 smoke.mjs 完成 write / restore 两阶段。重现方式：
 
-    mkdir -p /tmp/remote-git-36-run/dist
-    cp -R apps/desktop/dist/app /tmp/remote-git-36-run/dist/
-    # 在 /tmp/remote-git-36-run 中运行本仓库 apps/desktop/scripts/smoke.mjs 的绝对路径
+    mkdir -p /tmp/alune-36-run/dist
+    cp -R apps/desktop/dist/app /tmp/alune-36-run/dist/
+    # 在 /tmp/alune-36-run 中运行本仓库 apps/desktop/scripts/smoke.mjs 的绝对路径
     node <checkout>/apps/desktop/scripts/smoke.mjs
 
 前端构建仍有既有大 chunk 提示。Windows / Linux 原生环境及真实远程 Windows SSH 主机本次未验证；不得将 macOS 上的测试结果视为这些平台已完成验收。

@@ -1,11 +1,11 @@
 # 设计文档编写与维护
 
-## 品牌与历史表述
+## 品牌表述
 
-- 新增的用户可见内容、导航、标题和截图替代文字优先使用 **Alune**。需要帮助现有用户识别时，首次可写“Alune（原 RemoteGit）”。
-- 历史 Issue、PR、Release、安装包、技术标识、验收记录和截图保留当时的 RemoteGit 名称及事实；只补充品牌上下文，不把旧界面改写成 Alune。
-- 新增仓库链接使用 `https://github.com/ShaoClean/Alune`。已有 `ShaoClean/remote-git` 永久链接可保留为历史入口，但当前导航应给出 Alune 路径。
-- 本地 Git、图标、主题和品牌迁移的进度必须区分已确认、已实现与待验收。统一口径见 [Alune 品牌与命名背景](Alune-Brand)。
+- 用户可见内容、导航、标题和截图替代文字统一使用 **Alune**。
+- 仓库、Issue、PR、Wiki 和附件链接统一使用 `https://github.com/ShaoClean/Alune`。
+- 本地 Git、图标和主题的进度必须区分已确认、已实现与待验收。统一口径见 [Alune 品牌说明](Alune-Brand)。
+- 发布前搜索页面、附件说明和可下载原型，确保产品名称与链接一致。
 
 ## 存放范围
 

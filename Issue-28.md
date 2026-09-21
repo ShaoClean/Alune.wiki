@@ -2,12 +2,12 @@
 
 - 类型：文档优化
 - 状态：已实现，草稿 PR 待审阅
-- Issue：https://github.com/ShaoClean/remote-git/issues/28
-- PR：https://github.com/ShaoClean/remote-git/pull/44
+- Issue：https://github.com/ShaoClean/Alune/issues/28
+- PR：https://github.com/ShaoClean/Alune/pull/44
 - 最近更新：2026-09-17
 - 代码基线：development / `e7c2eb45aa331b913965e0f2a721326bdd5d2b2b`
-- 实现提交：[e076695](https://github.com/ShaoClean/remote-git/commit/e07669589a8e73800a2a6bf9ef3872af3dbf5997)
-- [查看新版 README](https://github.com/ShaoClean/remote-git/blob/e07669589a8e73800a2a6bf9ef3872af3dbf5997/README.md)
+- 实现提交：[e076695](https://github.com/ShaoClean/Alune/commit/e07669589a8e73800a2a6bf9ef3872af3dbf5997)
+- [查看新版 README](https://github.com/ShaoClean/Alune/blob/e07669589a8e73800a2a6bf9ef3872af3dbf5997/README.md)
 
 ## 背景与目标
 
@@ -31,8 +31,8 @@
 
 直接复用既有 Wiki 实机验收素材，不重新生成演示界面或在代码仓库复制附件：
 
-- [提交图与文件详情](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-36/history-detail.png)
-- [Worktree 独立标签与暂存区](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-29/worktree-tab.png)
+- [提交图与文件详情](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-36/history-detail.png)
+- [Worktree 独立标签与暂存区](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-29/worktree-tab.png)
 
 两张图均使用隔离测试数据，README 明确说明截图版本与实际安装版本可能不同。
 
@@ -51,7 +51,7 @@
 | 命令或场景 | 实际结果 |
 | --- | --- |
 | `npm ci --no-audit --no-fund` | 通过；使用锁定依赖，保留原有 hooks 配置 |
-| `npm run build -w @remote-git/shared`、`npm run build -w @remote-git/ssh-client`、`npm run build -w server` | 通过 |
+| `npm run build -w @alune/shared`、`npm run build -w @alune/ssh-client`、`npm run build -w server` | 通过 |
 | GitHub `POST /markdown`，`mode=gfm` | 返回 HTML；品牌图标、6 个二级章节、3 个表格、2 张截图、折叠区和 4 个上手步骤保留 |
 | 检查 7 个改动文档中的相对链接与锚点 | 40 处引用通过 |
 | HTTP 检查文档链接、截图、TODO、Issue 模板与下载入口 | 19 个唯一外部 URL 均返回 HTTP 200 |

@@ -1,12 +1,10 @@
 > 归档于 2026-09-16，来源：`docs/validation/issue-21/README.md`，代码基线：`cfc7bf4480d693e32be2ad3769bfecd4e5123fab`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
 >
-> [设计与需求](Issue-21) · [Issue #21](https://github.com/ShaoClean/remote-git/issues/21) · [PR #26](https://github.com/ShaoClean/remote-git/pull/26)
+> [设计与需求](Issue-21) · [Issue #21](https://github.com/ShaoClean/Alune/issues/21) · [PR #26](https://github.com/ShaoClean/Alune/pull/26)
 
 # Issue #21 实现与验证
 
-> 品牌说明（2026-09-21）：本页及截图记录的是产品仍名为 **RemoteGit** 的历史基线；界面文案、安装包名、路径和旧链接按验收当时事实保留。当前名称和迁移规则见 [Alune 品牌与命名背景](Alune-Brand)。
-
-实现基于 `origin/development` 的 `286b09b`，使用独立 worktree `remote-git-issue-21`、分支 `codex/issue-21-ai-commit-settings`。沿用 [Issue #21](https://github.com/ShaoClean/remote-git/issues/21) 已确认的浅蓝侧栏、独立设置页、服务商三栏结构、提交框内星光按钮和窄窗口逐级导航。
+实现基于 `origin/development` 的 `286b09b`，使用独立 worktree `alune-issue-21`、分支 `codex/issue-21-ai-commit-settings`。沿用 [Issue #21](https://github.com/ShaoClean/Alune/issues/21) 已确认的浅蓝侧栏、独立设置页、服务商三栏结构、提交框内星光按钮和窄窗口逐级导航。
 
 2026-09-15，macOS arm64、Node.js 25.5.0、Electron 44.2.0、Ego Lite / Chromium。功能验收使用隔离的 HTTP 模拟服务；Git 检查使用临时真实仓库或既有 smoke 数据，不操作用户远程仓库，不调用真实商业模型。后续 HTTP 423 排查对用户配置的服务做了最小 HTTP 请求对比，没有发送仓库内容或记录密钥；失败请求不计为真实模型连通性通过。
 
@@ -16,21 +14,21 @@
 
 | 场景                                          | 截图                                      |
 | --------------------------------------------- | ----------------------------------------- |
-| 已生成提交信息，保留撤销入口（1440 × 960）    | ![提交生成](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/workspace-wide.png)           |
-| AI 服务商列表、配置与模型（1440 × 960）       | ![服务商设置](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/providers-wide.png)         |
-| 默认模型与生成偏好（1440 × 960）              | ![提交生成设置](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/commit-settings-wide.png) |
-| 自定义 Anthropic 服务商与手动模型             | ![自定义服务商](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/custom-provider-wide.png) |
-| 普通窗口（1000 × 760）                        | ![普通窗口](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/providers-normal.png)         |
-| 窄窗口服务商列表（390 × 844）                 | ![窄窗口列表](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/provider-list-narrow.png)   |
-| 窄窗口服务商详情（390 × 844）                 | ![窄窗口详情](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/provider-narrow.png)        |
-| 最小宽度提交生成设置（320 × 740，正文可滚动） | ![最小宽度](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/commit-settings-320.png)      |
-| 独立服务手动输入 API Key 后连接成功（1200 × 860，无密钥环境变量） | ![手动配置密钥](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/manual-api-key.png) |
-| 选择未启用模型进行连接测试（1502 × 724） | ![选择测试模型](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/test-model-wide.png) |
-| 窄窗口选择测试模型并连接成功（390 × 844） | ![窄窗口测试模型](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/test-model-narrow.png) |
+| 已生成提交信息，保留撤销入口（1440 × 960）    | ![提交生成](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/workspace-wide.png)           |
+| AI 服务商列表、配置与模型（1440 × 960）       | ![服务商设置](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/providers-wide.png)         |
+| 默认模型与生成偏好（1440 × 960）              | ![提交生成设置](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/commit-settings-wide.png) |
+| 自定义 Anthropic 服务商与手动模型             | ![自定义服务商](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/custom-provider-wide.png) |
+| 普通窗口（1000 × 760）                        | ![普通窗口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/providers-normal.png)         |
+| 窄窗口服务商列表（390 × 844）                 | ![窄窗口列表](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/provider-list-narrow.png)   |
+| 窄窗口服务商详情（390 × 844）                 | ![窄窗口详情](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/provider-narrow.png)        |
+| 最小宽度提交生成设置（320 × 740，正文可滚动） | ![最小宽度](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/commit-settings-320.png)      |
+| 独立服务手动输入 API Key 后连接成功（1200 × 860，无密钥环境变量） | ![手动配置密钥](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/manual-api-key.png) |
+| 选择未启用模型进行连接测试（1502 × 724） | ![选择测试模型](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/test-model-wide.png) |
+| 窄窗口选择测试模型并连接成功（390 × 844） | ![窄窗口测试模型](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/test-model-narrow.png) |
 
 真实 Electron 窄窗口（390 px，Retina 2×）：
 
-![原生桌面窄窗口](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/desktop-native-narrow.png)
+![原生桌面窄窗口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/desktop-native-narrow.png)
 
 ## 自动验证
 
@@ -84,9 +82,9 @@ npm test -w server -- --runInBand --testPathPatterns='ai|git.service|new-file-de
 
 | 场景 | 截图 |
 | --- | --- |
-| 编辑模型 | [宽窗口](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/model-edit-wide.png) · [320 px](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/model-edit-320.png) |
-| 删除确认 | [默认模型](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/model-delete-wide.png) · [320 px](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/model-delete-320.png) |
-| 行内编辑、删除及启停 | [320 px 模型列表](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/model-list-320.png) |
+| 编辑模型 | [宽窗口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/model-edit-wide.png) · [320 px](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/model-edit-320.png) |
+| 删除确认 | [默认模型](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/model-delete-wide.png) · [320 px](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/model-delete-320.png) |
+| 行内编辑、删除及启停 | [320 px 模型列表](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/model-list-320.png) |
 
 `npm run build -w web`、`npm run build -w server` 均通过；`npm test -w web` 为 44 项通过，`npm test -w server -- --runInBand --testPathPatterns=ai` 为 46 项通过。新增 3 项服务端回归覆盖删除、更改模型 ID 后清除默认选择并跨重启持久化，以及仅改名称或删除其他模型时保留默认选择。Vite 仍有既有的大 chunk 提示。本次未重新执行 Electron 或 Windows/Linux 原生界面验收。
 
@@ -99,7 +97,7 @@ npm test -w server -- --runInBand --testPathPatterns='ai|git.service|new-file-de
 | `npm run desktop:build` | 5 个构建任务全部通过；Vite 保留既有大 chunk 提示 |
 | `npm test -w web` | 44 项通过 |
 | 上述相关服务端 Jest 命令 | 9 个测试套件、61 项通过 |
-| `npm test -w @remote-git/ssh-client` | 49 项通过；Windows 真实差异预览及 PowerShell 字节保真 2 项平台专用测试跳过 |
+| `npm test -w @alune/ssh-client` | 49 项通过；Windows 真实差异预览及 PowerShell 字节保真 2 项平台专用测试跳过 |
 | AI 密钥、更新器、外链、工作区偏好桌面单元测试 | 28 项通过 |
 | 在 `apps/desktop` 运行 `node scripts/smoke.mjs` | 两次独立启动通过，系统密钥存储可用，AI 配置及密钥跨进程恢复；窄窗口设置、差异预览、布局、更新下载及重启安装按钮回归通过 |
 
@@ -114,8 +112,8 @@ node --test apps/desktop/test/ai-secret-storage.test.cjs apps/desktop/test/updat
 ## 复现
 
 ```sh
-npm run build -w @remote-git/shared
-npm run build -w @remote-git/ssh-client
+npm run build -w @alune/shared
+npm run build -w @alune/ssh-client
 npm run build -w server
 npm run build -w web
 node apps/server/test/ai-ui-fixture.cjs
@@ -125,6 +123,6 @@ node apps/server/test/ai-ui-fixture.cjs
 
 验证手动密钥时可向控制接口发送 `{"expectedApiKey":"测试值"}`，模拟服务会校验后续请求的认证头，控制响应只返回 `authenticated` 布尔状态。独立服务使用生产环境的自动本机密钥存储，无需设置密钥环境变量。
 
-桌面完整 staging 后在 `apps/desktop` 运行 `node scripts/smoke.mjs`，由脚本创建两个隔离桌面进程。可设置 `REMOTE_GIT_AI_SMOKE_SCREENSHOT` 保存真实窄窗口截图。本机复用了原工作区中相同版本的 Electron 可执行文件；生产构建仍来自本 worktree。
+桌面完整 staging 后在 `apps/desktop` 运行 `node scripts/smoke.mjs`，由脚本创建两个隔离桌面进程。可设置 `ALUNE_AI_SMOKE_SCREENSHOT` 保存真实窄窗口截图。本机复用了原工作区中相同版本的 Electron 可执行文件；生产构建仍来自本 worktree。
 
 未执行真实 OpenAI/Anthropic/Gemini/DeepSeek 账号调用、Windows/Linux 原生密钥存储与安装包验收、Windows 远程 shell 的实际提交，或用户远程仓库写操作。协议、分页、错误和 Windows 参数编码由模拟服务/单元测试覆盖；实际兼容性仍需对应服务账号与平台验证。

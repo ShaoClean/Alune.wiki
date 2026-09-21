@@ -1,19 +1,17 @@
 # Issue #31：参考 Codex App 的 UI 重构设计稿
 
-> 品牌说明（2026-09-21）：本页设计稿和截图记录的是产品仍名为 **RemoteGit** 的历史基线；界面文案、主题色和旧链接按当时已确认的方案保留，不代表最终 Alune 视觉方向。当前品牌和视觉迁移规则见 [Alune 品牌与命名背景](Alune-Brand)。
-
 - 类型：优化
 - 状态：设计稿 v1 已完成；应用重构已实现，草稿 PR 待审阅及真实 SSH / 跨平台回归
-- Issue：https://github.com/ShaoClean/remote-git/issues/31
-- PR：https://github.com/ShaoClean/remote-git/pull/33
+- Issue：https://github.com/ShaoClean/Alune/issues/31
+- PR：https://github.com/ShaoClean/Alune/pull/33
 - 最近更新：2026-09-16
-- 设计稿代码基线：`codex/issue-25-wiki-docs` / [`a272835`](https://github.com/ShaoClean/remote-git/tree/a272835dc0fdae52fe5d488c1798929925c3ec48)
+- 设计稿代码基线：`codex/issue-25-wiki-docs` / [`a272835`](https://github.com/ShaoClean/Alune/tree/a272835dc0fdae52fe5d488c1798929925c3ec48)
 
 ## 应用实现（2026-09-16）
 
 已按本页设计稿实现中央 Diff、右侧改动与提交、两侧独立显隐、集中应用菜单、布局偏好和快捷键，保留原有蓝色主题。原先“仅高保真图片”的交付范围属于设计阶段；用户随后要求开始应用重构。
 
-- 实现 PR：https://github.com/ShaoClean/remote-git/pull/33
+- 实现 PR：https://github.com/ShaoClean/Alune/pull/33
 - [重构前后截图、交互验收与未验证场景](Issue-31-Validation)
 - 前端 46 项测试、桌面 41 项单元测试和两阶段 Electron 集成回归通过；真实 SSH 与 Windows / Linux 桌面仍待回归，Issue 不关闭。
 
@@ -21,15 +19,15 @@
 
 ## 设计稿交付内容
 
-最终交付为 **7 张 1440 × 900 浅色高保真 PNG 设计图**，保留 RemoteGit 原有蓝色主题。图片中的仓库、代码及 Git 状态均为演示数据。
+最终交付为 **7 张 1440 × 900 浅色高保真 PNG 设计图**，保留 Alune 原有蓝色主题。图片中的仓库、代码及 Git 状态均为演示数据。
 
-[下载高保真图片包（7 张 PNG＋使用说明）](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/remote-git-ui-design.zip)
+[下载高保真图片包（7 张 PNG＋使用说明）](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/alune-ui-design.zip)
 
 下载 ZIP 后解压，在 screens/ 中查看原尺寸图片。交付形式按用户于 2026-09-16 的选择确定为“仅高保真图片”，主题为“浅色主稿”。
 
 ## 背景与目标
 
-合并重复的仓库总览入口，集中设置与帮助，为差异阅读分配更充分的空间。布局、菜单组织、面板控制及线性图标参考 Codex App。按照用户于 2026-09-16 补充的要求，主题色沿用 RemoteGit 现有配色。
+合并重复的仓库总览入口，集中设置与帮助，为差异阅读分配更充分的空间。布局、菜单组织、面板控制及线性图标参考 Codex App。按照用户于 2026-09-16 补充的要求，主题色沿用 Alune 现有配色。
 
 ## 布局与视觉规格
 
@@ -46,7 +44,7 @@
 
 ### 沿用原主题色
 
-配色来源：[现有主题变量](https://github.com/ShaoClean/remote-git/blob/a272835dc0fdae52fe5d488c1798929925c3ec48/apps/web/src/index.css)。
+配色来源：[现有主题变量](https://github.com/ShaoClean/Alune/blob/a272835dc0fdae52fe5d488c1798929925c3ec48/apps/web/src/index.css)。
 
 | 用途 | 颜色 |
 | --- | --- |
@@ -71,31 +69,31 @@
 
 ### 1. 主界面：工作区、中央 Diff、改动与提交
 
-![主界面：工作区、中央 Diff、改动与提交](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/01-workspace.png)
+![主界面：工作区、中央 Diff、改动与提交](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/01-workspace.png)
 
 ### 2. 隐藏左侧工作区
 
-![隐藏左侧工作区](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/02-left-hidden.png)
+![隐藏左侧工作区](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/02-left-hidden.png)
 
 ### 3. 隐藏右侧改动与提交
 
-![隐藏右侧改动与提交](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/03-right-hidden.png)
+![隐藏右侧改动与提交](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/03-right-hidden.png)
 
 ### 4. 隐藏两侧：专注阅读 Diff
 
-![隐藏两侧：专注阅读 Diff](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/04-focus.png)
+![隐藏两侧：专注阅读 Diff](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/04-focus.png)
 
 ### 5. 集中设置与帮助菜单
 
-![集中设置与帮助菜单](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/05-settings-menu.png)
+![集中设置与帮助菜单](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/05-settings-menu.png)
 
 ### 6. 布局设置页
 
-![布局设置页](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/06-layout-settings.png)
+![布局设置页](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/06-layout-settings.png)
 
 ### 7. Diff 分栏视图
 
-![Diff 分栏视图](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/07-split-diff.png)
+![Diff 分栏视图](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/07-split-diff.png)
 
 ## 制作与校验记录
 
@@ -126,7 +124,7 @@
 
 ## 关联资料
 
-- [Issue #31](https://github.com/ShaoClean/remote-git/issues/31)
+- [Issue #31](https://github.com/ShaoClean/Alune/issues/31)
 - [既有工作区布局设计](Issue-6) · [既有设置中心设计](Issue-21)
 - [Codex App 官方介绍](https://openai.com/index/introducing-the-codex-app/)
 - [功能与优化设计索引](Feature-Designs)

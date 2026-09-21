@@ -1,12 +1,10 @@
 # Issue #31：工作区 UI 重构验收
 
-> 品牌说明（2026-09-21）：本页及截图记录的是产品仍名为 **RemoteGit** 的历史基线；界面文案、安装包名、路径和旧链接按验收当时事实保留。当前名称和迁移规则见 [Alune 品牌与命名背景](Alune-Brand)。
-
 - 日期：2026-09-16
-- Issue：https://github.com/ShaoClean/remote-git/issues/31
-- PR：https://github.com/ShaoClean/remote-git/pull/33
+- Issue：https://github.com/ShaoClean/Alune/issues/31
+- PR：https://github.com/ShaoClean/Alune/pull/33
 - 设计依据：[Issue #31 的 7 张浅色高保真稿](Issue-31)
-- 代码：[db0b9c9](https://github.com/ShaoClean/remote-git/tree/db0b9c97b836010a1c8f747232c30af55804c276)（基于 development 3fa2ada）
+- 代码：[db0b9c9](https://github.com/ShaoClean/Alune/tree/db0b9c97b836010a1c8f747232c30af55804c276)（基于 development 3fa2ada）
 - 环境：macOS arm64；Node.js 25.5.0；Ego Chromium；Electron 44.2.0。
 
 ## 实现结果
@@ -53,38 +51,38 @@
 | 提交历史及单文件历史差异 | 通过；提交信息、3 个文件和选中文件的 Diff 均可读取 |
 | 分支切换、远程端点、储藏空状态 | 通过 fixture；切换 main、显示 origin 及储藏入口 |
 
-[布局尺寸检查 JSON](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/implementation/browser-checks.json) · [分栏长行检查 JSON](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/implementation/split-checks.json)
+[布局尺寸检查 JSON](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/implementation/browser-checks.json) · [分栏长行检查 JSON](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/implementation/split-checks.json)
 
 ## 前后截图与关键状态
 
 ### 重构前
 
-![重构前](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/implementation/before.png)
+![重构前](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/implementation/before.png)
 
 ### 重构后：工作区、中央 Diff、右侧改动与提交
 
-![主界面](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/implementation/01-workspace.png)
+![主界面](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/implementation/01-workspace.png)
 
 ### 左右面板的四种状态
 
 主界面为双侧显示，下列依次为隐藏左侧、隐藏右侧和隐藏双侧。
 
-![隐藏左侧](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/implementation/02-left-hidden.png)
-![隐藏右侧](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/implementation/03-right-hidden.png)
-![专注阅读](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/implementation/04-focus.png)
+![隐藏左侧](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/implementation/02-left-hidden.png)
+![隐藏右侧](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/implementation/03-right-hidden.png)
+![专注阅读](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/implementation/04-focus.png)
 
 ### 集中菜单与布局设置
 
-![集中菜单](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/implementation/05-settings-menu.png)
-![布局设置](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/implementation/06-layout-settings.png)
+![集中菜单](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/implementation/05-settings-menu.png)
+![布局设置](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/implementation/06-layout-settings.png)
 
 ### 分栏与小窗口
 
-![分栏视图](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/implementation/07-split-diff.png)
-![1280px 分栏](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/implementation/08-split-1280.png)
-![900px 工具栏换行](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/implementation/900-fixed.png)
-![320px 差异](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/implementation/mobile-320.png)
-![320px 设置](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-31/implementation/settings-320.png)
+![分栏视图](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/implementation/07-split-diff.png)
+![1280px 分栏](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/implementation/08-split-1280.png)
+![900px 工具栏换行](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/implementation/900-fixed.png)
+![320px 差异](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/implementation/mobile-320.png)
+![320px 设置](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-31/implementation/settings-320.png)
 
 ## 尚未覆盖
 

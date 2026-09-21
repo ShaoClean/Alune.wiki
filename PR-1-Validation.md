@@ -1,6 +1,6 @@
 > 归档于 2026-09-16，来源：`apps/desktop/UPDATE_VALIDATION.md`，代码基线：`cfc7bf4480d693e32be2ad3769bfecd4e5123fab`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
 >
-> [PR #1](https://github.com/ShaoClean/remote-git/pull/1) · [后续重启安装设计](Issue-12)
+> [PR #1](https://github.com/ShaoClean/Alune/pull/1) · [后续重启安装设计](Issue-12)
 
 > 原文提到的 `release/update-settings.png` 未受 Git 跟踪，迁移时本地也不存在，故无可迁移文件；下文保留该历史产物路径，不作为可访问附件。当前发布操作以代码仓库 README 为准。
 

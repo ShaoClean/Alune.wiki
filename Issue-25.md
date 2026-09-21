@@ -1,6 +1,6 @@
 # Issue #25：[优化] 启用 GitHub Wiki，集中维护功能与缺陷设计文档
 
-[Issue #25](https://github.com/ShaoClean/remote-git/issues/25) · [PR #30](https://github.com/ShaoClean/remote-git/pull/30) · [迁移清单与验证](Migration-25)
+[Issue #25](https://github.com/ShaoClean/Alune/issues/25) · [PR #30](https://github.com/ShaoClean/Alune/pull/30) · [迁移清单与验证](Migration-25)
 
 > 2026-09-16 从 Issue 迁入的需求与方案快照，保留原始验收勾选状态；当前进度以关联 Issue / PR 为准。实现细节、验收证据和未验证项见上方记录。
 
@@ -44,7 +44,7 @@
 - 迁移范围为 10 份文档和 40 个附件：项目开发计划、UI 重构计划、早期 GitHub 更新验收，以及 Issue #5、#6、#12、#13、#18、#19、#21 的验收资料。逐文件对应关系和 SHA-256 见[迁移清单](Migration-25)。
 - 原文保留历史环境、测试失败及未验证项；只改链接并补充归档说明。项目外内容不进入 Wiki，运行/配置/发布说明与测试 fixtures 留在主仓库。
 - 先发布 Wiki 并核验线上内容，再清理主仓库重复文件。README、贡献指南及 Issue / PR 模板引导后续资料统一进入 Wiki；既有相关 Issue / PR 的活动链接同步更新。
-- Wiki 已上线，主仓库清理与模板更新提交于 [PR #30](https://github.com/ShaoClean/remote-git/pull/30)，待合并到 `development` 后生效。Issue 的当前验收状态以原 Issue 为准。
+- Wiki 已上线，主仓库清理与模板更新提交于 [PR #30](https://github.com/ShaoClean/Alune/pull/30)，待合并到 `development` 后生效。Issue 的当前验收状态以原 Issue 为准。
 
 ## 验证与回退
 

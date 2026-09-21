@@ -1,11 +1,11 @@
 # Issue #29：关联 Worktree 与独立仓库标签
 
 - 类型：功能；状态：已实现，待 PR 审阅合并
-- Issue：https://github.com/ShaoClean/remote-git/issues/29
-- PR：https://github.com/ShaoClean/remote-git/pull/38
+- Issue：https://github.com/ShaoClean/Alune/issues/29
+- PR：https://github.com/ShaoClean/Alune/pull/38
 - 更新：2026-09-16
 - 基线：development@f0fddaabdf7f6614c9228ad3998f085494c8b12e
-- 实现：[bcc9beb](https://github.com/ShaoClean/remote-git/commit/bcc9beb15e8edd2965f30e2473cb77eb5c07529a)
+- 实现：[bcc9beb](https://github.com/ShaoClean/Alune/commit/bcc9beb15e8edd2965f30e2473cb77eb5c07529a)
 
 ## 背景与范围
 

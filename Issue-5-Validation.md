@@ -1,6 +1,6 @@
 > 归档于 2026-09-16，来源：`docs/validation/issue-5/README.md`，代码基线：`cfc7bf4480d693e32be2ad3769bfecd4e5123fab`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
 >
-> [设计与需求](Issue-5) · [Issue #5](https://github.com/ShaoClean/remote-git/issues/5) · [PR #11](https://github.com/ShaoClean/remote-git/pull/11)
+> [设计与需求](Issue-5) · [Issue #5](https://github.com/ShaoClean/Alune/issues/5) · [PR #11](https://github.com/ShaoClean/Alune/pull/11)
 
 # Issue #5：已登记仓库优先展示
 
@@ -31,7 +31,7 @@ HTTP 对比使用实际基线 RepositoryService（从 Git 读取后临时转译�
 
 浏览器对比使用基线与修改后各自的生产构建，Ego Lite 视口 1512 × 756，禁用该页面的 HTTP 缓存。通过 MutationObserver + requestAnimationFrame 记录注册卡片首次出现及当前视口卡片的状态完成。加入更新时间使卡片略高，改动前首屏可见 12 张卡片，改动后为 9 张；因此“首屏状态完成”不能当作相同数量仓库的吞吐对比。全部仓库的同规模对比见 HTTP 测量。浏览器调度及渲染存在抖动，原始三次记录均已保留。
 
-原始结果：[HTTP 测量](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-5/benchmark.json)、[浏览器测量](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-5/browser-benchmark.json)、[桌面冒烟摘要](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-5/desktop-smoke.json)。这些数值仅描述上述模拟条件，不代表真实网络或大型 Git 仓库的性能承诺。
+原始结果：[HTTP 测量](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-5/benchmark.json)、[浏览器测量](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-5/browser-benchmark.json)、[桌面冒烟摘要](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-5/desktop-smoke.json)。这些数值仅描述上述模拟条件，不代表真实网络或大型 Git 仓库的性能承诺。
 
 桌面端额外验证：使用 Electron 44.2.0、独立临时数据目录，先登记仓库，再冷加载 renderer（内存 store 为空）。禁用 SSH 后列表在 **78.1 ms** 内可见（最终构建复测 **83.7 ms**）；错误、网络恢复重试、再次失败保留分支和时间戳均通过。完整冒烟还覆盖实际进程重启、SQLite CRUD、认证、沙箱、排序、折叠、布局、滚动及后端关闭。
 
@@ -55,11 +55,11 @@ HTTP 对比使用实际基线 RepositoryService（从 Git 读取后临时转译�
 
 界面证据均为虚构数据：
 
-- [正常列表](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-5/loaded.png)
-- [首载失败](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-5/first-load-error.png)
-- [SSH 离线时的完整注册列表](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-5/offline-registry.png)
-- [工作区状态超时](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-5/workspace-timeout.png)
-- [刷新失败保留列表与旧状态](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-5/stale-cache.png)
+- [正常列表](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-5/loaded.png)
+- [首载失败](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-5/first-load-error.png)
+- [SSH 离线时的完整注册列表](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-5/offline-registry.png)
+- [工作区状态超时](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-5/workspace-timeout.png)
+- [刷新失败保留列表与旧状态](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-5/stale-cache.png)
 
 ## 重复验证
 
@@ -67,8 +67,8 @@ HTTP 对比使用实际基线 RepositoryService（从 Git 读取后临时转译�
 
 ```sh
 npm ci
-npm run build --workspace=@remote-git/shared
-npm run test --workspace=@remote-git/ssh-client
+npm run build --workspace=@alune/shared
+npm run test --workspace=@alune/ssh-client
 npm run test --workspace=server -- --runInBand repository.service.spec.ts repository.controller.spec.ts connection.service.spec.ts
 npm run test --workspace=web
 npm run desktop:build
@@ -83,7 +83,7 @@ node apps/web/tests/repository-loading-fixture.cjs
 
 ```sh
 repo_dir="$PWD"
-smoke_dir=$(mktemp -d /tmp/remote-git-issue-5-smoke.XXXXXX)
+smoke_dir=$(mktemp -d /tmp/alune-issue-5-smoke.XXXXXX)
 mkdir -p "$smoke_dir/dist"
 cp -R apps/desktop/dist/app "$smoke_dir/dist/app"
 (cd "$smoke_dir" && node "$repo_dir/apps/desktop/scripts/smoke.mjs")
@@ -92,11 +92,11 @@ cp -R apps/desktop/dist/app "$smoke_dir/dist/app"
 重建基线前端供浏览器对比：
 
 ```sh
-baseline_dir=$(mktemp -d /tmp/remote-git-issue-5-baseline.XXXXXX)
+baseline_dir=$(mktemp -d /tmp/alune-issue-5-baseline.XXXXXX)
 git archive eafe99b apps/web package.json tsconfig.json | tar -x -C "$baseline_dir"
 ln -s "$PWD/node_modules" "$baseline_dir/node_modules"
 (cd "$baseline_dir/apps/web" && npm run build)
-REMOTE_GIT_FIXTURE_WEB_ROOT="$baseline_dir/apps/web/dist" node apps/web/tests/repository-loading-fixture.cjs --legacy
+ALUNE_FIXTURE_WEB_ROOT="$baseline_dir/apps/web/dist" node apps/web/tests/repository-loading-fixture.cjs --legacy
 ```
 
 本次不改数据库结构，不重新登记用户仓库，不保存远程状态到持久化工作区偏好。Vite 构建仍有原有的大 bundle 提示。

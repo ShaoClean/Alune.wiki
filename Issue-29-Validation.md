@@ -1,10 +1,8 @@
 # Issue #29：验证与界面记录
 
-> 品牌说明（2026-09-21）：本页及截图记录的是产品仍名为 **RemoteGit** 的历史基线；界面文案、安装包名、路径和旧链接按验收当时事实保留。当前名称和迁移规则见 [Alune 品牌与命名背景](Alune-Brand)。
-
 - 日期：2026-09-16
-- [设计](Issue-29) · [Issue #29](https://github.com/ShaoClean/remote-git/issues/29) · [PR #38](https://github.com/ShaoClean/remote-git/pull/38)
-- 代码：[bcc9beb](https://github.com/ShaoClean/remote-git/commit/bcc9beb15e8edd2965f30e2473cb77eb5c07529a)
+- [设计](Issue-29) · [Issue #29](https://github.com/ShaoClean/Alune/issues/29) · [PR #38](https://github.com/ShaoClean/Alune/pull/38)
+- 代码：[bcc9beb](https://github.com/ShaoClean/Alune/commit/bcc9beb15e8edd2965f30e2473cb77eb5c07529a)
 - 环境：macOS 15.5 arm64、Node.js 25.5.0、Git 2.43.1、Electron 44.2.0。
 - 数据：隔离 SQLite、127.0.0.1 SSH 测试服务和临时 Git 仓库；未使用真实连接、凭证或用户仓库。
 
@@ -14,7 +12,7 @@
 | --- | --- |
 | npm test -w web | 58 项通过；登记及标签去重、关闭保留、草稿隔离、列表更新竞争及状态／Diff 乱序 |
 | npm test -w server -- --runInBand repository git.service new-file-deletion ai | 63 项通过；跨父仓库并发打开、别名复用、连接隔离、失败不登记、超时及原登记删除后不复活 |
-| npm test -w @remote-git/ssh-client | 63 项通过、2 项 Windows 专用测试跳过；真实 Git／SSH／SFTP、三类 Diff、暂存／提交隔离、locked、目录替换及权限失败 |
+| npm test -w @alune/ssh-client | 63 项通过、2 项 Windows 专用测试跳过；真实 Git／SSH／SFTP、三类 Diff、暂存／提交隔离、locked、目录替换及权限失败 |
 | node --test packages/ssh-client/tests/worktrees.test.cjs | 新增 Windows SFTP 路径规范化后复跑，最终 5 项全部通过 |
 | npm run desktop:test:worktrees | 构建和 Electron 验收通过；独立标签、自动登记、已暂存 Diff、暂存隔离、去重、关闭保留、游离 HEAD、320px 无横向溢出 |
 | git diff --check | 通过 |
@@ -41,25 +39,25 @@
 
 ### 改动前
 
-![改动前无 Worktree 入口](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-29/before.png)
+![改动前无 Worktree 入口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-29/before.png)
 
 ### 关联列表与独立标签
 
-![关联列表](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-29/worktrees.png)
+![关联列表](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-29/worktrees.png)
 
-![独立标签与已暂存 Diff](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-29/worktree-tab.png)
+![独立标签与已暂存 Diff](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-29/worktree-tab.png)
 
 ### 错误与空状态
 
-![失效目录错误](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-29/missing-worktree.png)
+![失效目录错误](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-29/missing-worktree.png)
 
-![没有其他 worktree](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-29/empty.png)
+![没有其他 worktree](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-29/empty.png)
 
 ### 窄窗口
 
-![Web 窄窗口](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-29/narrow.png)
+![Web 窄窗口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-29/narrow.png)
 
-![Electron 窄窗口](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-29/desktop-narrow.png)
+![Electron 窄窗口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-29/desktop-narrow.png)
 
 ## 未验证项
 

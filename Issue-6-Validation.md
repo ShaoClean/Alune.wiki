@@ -1,12 +1,10 @@
 > 归档于 2026-09-16，来源：`docs/validation/issue-6/README.md`，代码基线：`cfc7bf4480d693e32be2ad3769bfecd4e5123fab`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
 >
-> [设计与需求](Issue-6) · [Issue #6](https://github.com/ShaoClean/remote-git/issues/6) · [PR #10](https://github.com/ShaoClean/remote-git/pull/10)
+> [设计与需求](Issue-6) · [Issue #6](https://github.com/ShaoClean/Alune/issues/6) · [PR #10](https://github.com/ShaoClean/Alune/pull/10)
 
 # 工作区布局实现与验收
 
-> 品牌说明（2026-09-21）：本页及截图记录的是产品仍名为 **RemoteGit** 的历史基线；界面文案、安装包名、路径和旧链接按验收当时事实保留。当前名称和迁移规则见 [Alune 品牌与命名背景](Alune-Brand)。
-
-对应 [Issue #6](https://github.com/ShaoClean/remote-git/issues/6)。正式应用采用紧凑仓库工具栏、横向视图导航、可调宽的改动列表和检查器。视觉稿外层的编号、标题、布局演示切换和“重置演示”不进入产品。
+对应 [Issue #6](https://github.com/ShaoClean/Alune/issues/6)。正式应用采用紧凑仓库工具栏、横向视图导航、可调宽的改动列表和检查器。视觉稿外层的编号、标题、布局演示切换和“重置演示”不进入产品。
 
 ## 使用与兼容
 
@@ -14,7 +12,7 @@
 - 工作区可在 184–320 px 调整，收起后为 52 px；改动列表可在 280–520 px 调整，实际可用空间不足时优先保证检查器 360 px。
 - 拖动分隔线，或聚焦后使用左右方向键调整 10 px，Shift 加速为 40 px，Home / End 到达当前边界。布局设置也提供滑块与恢复默认入口。
 - `Cmd/Ctrl + \` 开关工作区。小于 900 px 时使用临时工作区抽屉，选择文件或提交后进入检查器，返回列表时恢复焦点。Escape 关闭抽屉并返回打开按钮。
-- 布局偏好保存到现有 `remote-git-workspace` 的 `state.layout`；保留版本 1 封装，兼容现有 Electron 存储桥及旧树展开、排序数据。缺失或无效字段使用默认值。窗口适配只影响显示，不修改保存的偏好。
+- 布局偏好保存到现有 `alune-workspace` 的 `state.layout`；保留版本 1 封装，兼容现有 Electron 存储桥及旧树展开、排序数据。缺失或无效字段使用默认值。窗口适配只影响显示，不修改保存的偏好。
 - 提交摘要和描述按仓库保留在页面会话内，切换视图、仓库或布局均保留；刷新页面后草稿清空。完成提交只清除对应仓库已提交的草稿。
 - Git 操作沿用原接口；暂存状态改变后重新加载所选文件差异。仓库切换会清除检查器，旧仓库的迟到请求或操作完成回调不能覆盖当前仓库。
 
@@ -30,11 +28,11 @@
 
 | 修改前                        | 修改后                       |
 | ----------------------------- | ---------------------------- |
-| ![修改前](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-6/before-desktop.png) | ![修改后](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-6/after-desktop.png) |
+| ![修改前](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-6/before-desktop.png) | ![修改后](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-6/after-desktop.png) |
 
 | 侧栏收起                     | 窄窗口检查器                                | 短窗口列表与提交区                  |
 | ---------------------------- | ------------------------------------------- | ----------------------------------- |
-| ![侧栏收起](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-6/after-focus.png) | ![窄窗口检查器](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-6/after-narrow-inspector.png) | ![短窗口列表](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-6/after-small-list.png) |
+| ![侧栏收起](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-6/after-focus.png) | ![窄窗口检查器](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-6/after-narrow-inspector.png) | ![短窗口列表](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-6/after-small-list.png) |
 
 ## 验证记录
 

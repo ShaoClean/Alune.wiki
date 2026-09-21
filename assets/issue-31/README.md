@@ -1,10 +1,10 @@
-# RemoteGit UI 高保真图片稿 v1
+# Alune UI 高保真图片稿 v1
 
 2026-09-16 · Issue #31
 
 ## 交付形式
 
-7 张浅色高保真 PNG 设计图，每张 1440 × 900 像素。沿用 RemoteGit 原有蓝色主题：主色 #2563eb，侧栏背景 #eef3f9。
+7 张浅色高保真 PNG 设计图，每张 1440 × 900 像素。沿用 Alune 原有蓝色主题：主色 #2563eb，侧栏背景 #eef3f9。
 
 解压后，在 screens/ 目录中使用图片查看器打开原尺寸图片。
 
@@ -20,5 +20,5 @@
 
 画面中的仓库、代码和 Git 状态均为设计演示数据。完整布局尺寸与交互说明见 Wiki；应用重构仍待实施。
 
-设计说明：https://github.com/ShaoClean/remote-git/wiki/Issue-31
-Issue：https://github.com/ShaoClean/remote-git/issues/31
+设计说明：https://github.com/ShaoClean/Alune/wiki/Issue-31
+Issue：https://github.com/ShaoClean/Alune/issues/31

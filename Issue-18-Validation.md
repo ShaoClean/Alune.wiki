@@ -1,10 +1,8 @@
 > 归档于 2026-09-16，来源：`docs/validation/issue-18/README.md`，代码基线：`cfc7bf4480d693e32be2ad3769bfecd4e5123fab`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
 >
-> [设计与需求](Issue-18) · [Issue #18](https://github.com/ShaoClean/remote-git/issues/18) · [PR #23](https://github.com/ShaoClean/remote-git/pull/23)
+> [设计与需求](Issue-18) · [Issue #18](https://github.com/ShaoClean/Alune/issues/18) · [PR #23](https://github.com/ShaoClean/Alune/pull/23)
 
 # Issue #18：新增文件差异预览
-
-> 品牌说明（2026-09-21）：本页及截图记录的是产品仍名为 **RemoteGit** 的历史基线；界面文案、安装包名、路径和旧链接按验收当时事实保留。当前名称和迁移规则见 [Alune 品牌与命名背景](Alune-Brand)。
 
 基线：`development@30d9947`。验证环境：macOS 15.5 arm64、Node.js 25.5.0、Git 2.43.1、Electron 44.2.0。所有测试使用隔离数据目录和临时仓库，没有使用已有连接或修改真实远端仓库。
 
@@ -20,7 +18,7 @@
 
 | 检查                                                                                                             | 结果                     | 覆盖                                                                                                                                                                                     |
 | ---------------------------------------------------------------------------------------------------------------- | ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `npm test -w @remote-git/ssh-client`                                                                             | 12 项通过                | 回环 SSH 服务执行真实 Git；有/无 HEAD 的状态流、暂存快照、只读索引与文件字节检查、特殊路径、空/二进制/超限/编码/权限/消失、符号链接、普通修改/删除/重命名/历史、SSH UTF-8 分包及输出限额 |
+| `npm test -w @alune/ssh-client`                                                                             | 12 项通过                | 回环 SSH 服务执行真实 Git；有/无 HEAD 的状态流、暂存快照、只读索引与文件字节检查、特殊路径、空/二进制/超限/编码/权限/消失、符号链接、普通修改/删除/重命名/历史、SSH UTF-8 分包及输出限额 |
 | `npm test -w web`                                                                                                | 38 项通过                | 新增行解析、特殊内容不误认文件头、空/二进制提示、乱序成功/失败、关闭选择和仓库切换；既有前端用例                                                                                         |
 | `npm test -w server -- --runInBand repository.controller.spec.ts git.service.spec.ts repository.service.spec.ts` | 8 项通过                 | 比较侧参数、读取失败反馈、暂存/取消暂存调用及仓库状态                                                                                                                                    |
 | `npm run desktop:build`                                                                                          | 通过                     | 共享包、SSH 包、Web、服务端和 Electron 暂存应用                                                                                                                                          |
@@ -45,11 +43,11 @@ Electron 的新增界面用例使用可控 Git 响应来稳定覆盖异步状态
 
 后续在 `npm run dev` 模式复现白屏：浏览器直接加载共享工作区的 CommonJS `dist/index.js`，报错缺少 `REPOSITORY_STATUS_REQUEST_TIMEOUT_MS` 导出。此前构建后的页面验证无法覆盖这个开发服务器差异。
 
-已在 Web 的 Vite 配置中把 `@remote-git/shared` 映射到其 TypeScript 源码，让 Vite 转换为浏览器使用的 ES 模块，也避免前端启动依赖共享包预先构建。使用实际 Vite 开发服务复测连接页、仓库列表和刷新，并检查浏览器运行时异常；Web 构建和 38 项前端测试通过。
+已在 Web 的 Vite 配置中把 `@alune/shared` 映射到其 TypeScript 源码，让 Vite 转换为浏览器使用的 ES 模块，也避免前端启动依赖共享包预先构建。使用实际 Vite 开发服务复测连接页、仓库列表和刷新，并检查浏览器运行时异常；Web 构建和 38 项前端测试通过。
 
 ## 截图与未验证范围
 
-![Electron 中的新增文件分栏预览](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-18/desktop-split.png)
+![Electron 中的新增文件分栏预览](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-18/desktop-split.png)
 
 截图来自隔离的 Electron UI 测试夹具。Web 的 DOM 和实际交互已验证，但本次浏览器截图接口超时，未将其列为截图证据。
 

@@ -1,14 +1,14 @@
 # Issue #12：[功能] 更新下载完成后支持一键重启安装，无需手动重新安装
 
-[Issue #12](https://github.com/ShaoClean/remote-git/issues/12) · [PR #14](https://github.com/ShaoClean/remote-git/pull/14) / [PR #17](https://github.com/ShaoClean/remote-git/pull/17) · [实现方案与验收记录](Issue-12-Validation)
+[Issue #12](https://github.com/ShaoClean/Alune/issues/12) · [PR #14](https://github.com/ShaoClean/Alune/pull/14) / [PR #17](https://github.com/ShaoClean/Alune/pull/17) · [实现方案与验收记录](Issue-12-Validation)
 
 > 2026-09-16 从 Issue 迁入的需求与方案快照，保留原始验收勾选状态；当前进度以关联 Issue / PR 为准。实现细节、验收证据和未验证项见上方记录。
 
 ### 当前基线（2026-09-11）
 
-- 发布基线：[`v0.2.0`](https://github.com/ShaoClean/remote-git/releases/tag/v0.2.0)，对应提交 [`eafe99b`](https://github.com/ShaoClean/remote-git/commit/eafe99b0c834957a16cfb82d2e9439ab14f8e4df)。
-- 开发基线：[`development@7d9aace`](https://github.com/ShaoClean/remote-git/tree/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b)。`dev` 指 `development`；当前分支相对 tag 新增 3 个提交，见[差异](https://github.com/ShaoClean/remote-git/compare/v0.2.0...7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b)。
-- 本项状态：已关闭 / TODO Done；PR #14 已合并（`fffcdf5`），实现已在 development，尚未包含于 v0.2.0。正式 RemoteGit 发布包与跨平台升级验收仍有未完成项，见下文。
+- 发布基线：[`v0.2.0`](https://github.com/ShaoClean/Alune/releases/tag/v0.2.0)，对应提交 [`eafe99b`](https://github.com/ShaoClean/Alune/commit/eafe99b0c834957a16cfb82d2e9439ab14f8e4df)。
+- 开发基线：[`development@7d9aace`](https://github.com/ShaoClean/Alune/tree/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b)。`dev` 指 `development`；当前分支相对 tag 新增 3 个提交，见[差异](https://github.com/ShaoClean/Alune/compare/v0.2.0...7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b)。
+- 本项状态：已关闭 / TODO Done；PR #14 已合并（`fffcdf5`），实现已在 development，尚未包含于 v0.2.0。正式 Alune 发布包与跨平台升级验收仍有未完成项，见下文。
 
 ### 背景与问题
 
@@ -27,7 +27,7 @@
 
 ### 方案建议与代码线索
 
-当前实现位于 [update-service.cjs](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/desktop/src/update-service.cjs)、[mac-updater.cjs](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/desktop/src/mac-updater.cjs)、[mac-installer.cjs](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/desktop/src/mac-installer.cjs)、[main.cjs](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/desktop/src/main.cjs) 与 [UpdatePanel.tsx](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/components/UpdatePanel.tsx)。安装前重新校验、目录权限检查、服务关闭、旧进程退出后的替换/重启及失败恢复已实现；正式发布包验收范围见下文。
+当前实现位于 [update-service.cjs](https://github.com/ShaoClean/Alune/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/desktop/src/update-service.cjs)、[mac-updater.cjs](https://github.com/ShaoClean/Alune/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/desktop/src/mac-updater.cjs)、[mac-installer.cjs](https://github.com/ShaoClean/Alune/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/desktop/src/mac-installer.cjs)、[main.cjs](https://github.com/ShaoClean/Alune/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/desktop/src/main.cjs) 与 [UpdatePanel.tsx](https://github.com/ShaoClean/Alune/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/components/UpdatePanel.tsx)。安装前重新校验、目录权限检查、服务关闭、旧进程退出后的替换/重启及失败恢复已实现；正式发布包验收范围见下文。
 
 ### 验收标准
 
@@ -50,6 +50,6 @@
 - 实现 PR：#14，已合并到 `development`（`fffcdf5`）；Issue 已关闭、TODO 为 Done。此状态表示实现已合并，正式发布包验收仍按上方未勾选项跟踪。
 - 已实现 macOS 下载校验后的“重启安装”入口、安装前重新校验及目录检查、服务关闭、旧进程退出后替换和自动打开，以及替换/启动命令失败时的恢复处理。
 - 已通过 35 项自动化检查、macOS arm64 原生 DMG 集成测试（隔离测试应用 1.0.0 → 1.1.0）和实际 Electron 打包应用的界面、IPC、活跃连接关闭与持久化回归。
-- 正式 RemoteGit 安装包从公开 Release 下载后的完整升级，以及 macOS x64、Windows NSIS、Linux AppImage 实机升级验收仍待完成。原生集成测试使用小型测试应用，桌面界面测试使用模拟安装器，不能替代正式安装包验收。
+- 正式 Alune 安装包从公开 Release 下载后的完整升级，以及 macOS x64、Windows NSIS、Linux AppImage 实机升级验收仍待完成。原生集成测试使用小型测试应用，桌面界面测试使用模拟安装器，不能替代正式安装包验收。
 - 最新发布 tag 仍为 v0.2.0（`eafe99b`），不含本次实现。旧版仍需先手动安装包含此功能的后续版本，再验证后续“重启安装”；不能以当前源码版本字段仍为 0.2.0 推断公开 v0.2.0 安装包已具备此能力。
-- [验证记录、前后截图与已知限制](https://github.com/ShaoClean/remote-git/wiki/Issue-12-Validation)。
+- [验证记录、前后截图与已知限制](https://github.com/ShaoClean/Alune/wiki/Issue-12-Validation)。

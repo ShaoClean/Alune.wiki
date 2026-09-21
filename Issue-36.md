@@ -2,10 +2,10 @@
 
 - 类型：优化
 - 状态：已实现，等待 PR 合并
-- Issue：https://github.com/ShaoClean/remote-git/issues/36
-- PR：https://github.com/ShaoClean/remote-git/pull/37
+- Issue：https://github.com/ShaoClean/Alune/issues/36
+- PR：https://github.com/ShaoClean/Alune/pull/37
 - 更新：2026-09-16
-- 实现提交：[17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61](https://github.com/ShaoClean/remote-git/commit/17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61)
+- 实现提交：[17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61](https://github.com/ShaoClean/Alune/commit/17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61)
 - 基线：development / ed104a84544046effd2aee0762bee9b19bdc306f
 
 ## 背景与目标
@@ -58,6 +58,6 @@ GET /repositories/:id/log 由数组调整为分页对象，网页和内置后端
 
 ## 代码入口
 
-- [历史查询](https://github.com/ShaoClean/remote-git/blob/17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61/packages/ssh-client/src/git-log.ts)
-- [拓扑布局](https://github.com/ShaoClean/remote-git/blob/17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61/apps/web/src/components/commit-graph.ts)
-- [历史工作区](https://github.com/ShaoClean/remote-git/blob/17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61/apps/web/src/components/HistoryWorkspace.tsx)
+- [历史查询](https://github.com/ShaoClean/Alune/blob/17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61/packages/ssh-client/src/git-log.ts)
+- [拓扑布局](https://github.com/ShaoClean/Alune/blob/17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61/apps/web/src/components/commit-graph.ts)
+- [历史工作区](https://github.com/ShaoClean/Alune/blob/17f9d0a21f338de6e5279ecdf1e7dd5ee86d5b61/apps/web/src/components/HistoryWorkspace.tsx)

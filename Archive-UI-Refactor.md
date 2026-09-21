@@ -4,7 +4,7 @@
 
 # GitLens 风格 UI 重构 TODO
 
-> 目标：参考 GitLens 在 VS Code 中的「侧栏导航 + 仓库工作区 + Git 信息密度」设计思路，重构 RemoteGit Web 前端。
+> 目标：参考 GitLens 在 VS Code 中的「侧栏导航 + 仓库工作区 + Git 信息密度」设计思路，重构 Alune Web 前端。
 >
 > 原始重构基线：`086124f`
 >

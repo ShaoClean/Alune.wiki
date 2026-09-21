@@ -1,11 +1,9 @@
 # Issue #34：工作区独立分栏与顶部对齐
 
-> 品牌说明（2026-09-21）：本页及截图记录的是产品仍名为 **RemoteGit** 的历史基线；界面文案和旧链接按设计与验收当时事实保留。当前名称和迁移规则见 [Alune 品牌与命名背景](Alune-Brand)。
-
 - 类型：缺陷修复
 - 状态：已实现，待 PR 合并
-- Issue：https://github.com/ShaoClean/remote-git/issues/34
-- PR：https://github.com/ShaoClean/remote-git/pull/35
+- Issue：https://github.com/ShaoClean/Alune/issues/34
+- PR：https://github.com/ShaoClean/Alune/pull/35
 - 最近更新：2026-09-16
 - 代码基线：development / 5ee9c7f
 - 修复提交：a5e752b42b7cb114d80c64a0e1663cf90f89690f
@@ -14,7 +12,7 @@
 
 UI 重构 #33 后，打开多个仓库并展开工作区，顶部标签栏横跨左侧工作区上方，使工作区标题从第二行开始；加号、面板显隐按钮和 tab 内的名称、关闭图标存在错位。用户要求工作区独占完整左列，并统一顶部对齐。
 
-在隔离的 workspace fixture 中打开 remote-git、design-system、empty-repo，切回 remote-git。1440 × 900 下实测：工作区顶部为 y=48；加号中心比面板按钮高 4px；关闭按钮比同 tab 名称低 5px；激活标签整体比其余标签低 1px。
+在隔离的 workspace fixture 中打开 alune、design-system、empty-repo，切回 alune。1440 × 900 下实测：工作区顶部为 y=48；加号中心比面板按钮高 4px；关闭按钮比同 tab 名称低 5px；激活标签整体比其余标签低 1px。
 
 ## 方案与根因
 
@@ -40,7 +38,7 @@ UI 重构 #33 后，打开多个仓库并展开工作区，顶部标签栏横跨
 | --- | --- |
 | npm ci | 通过 |
 | 首次 npm run test -w web | 未通过：全新 worktree 尚未构建 shared，5 个测试文件无法加载依赖 |
-| npm run build -w @remote-git/shared 后重跑 npm run test -w web | 46/46 通过，解决上述环境准备问题 |
+| npm run build -w @alune/shared 后重跑 npm run test -w web | 46/46 通过，解决上述环境准备问题 |
 | npm run build -w web | 通过；存在与基线相同的 bundle 大于 500kB 提示 |
 | git diff --check、Prettier 检查两个修改文件 | 通过 |
 | 2048、1440、1024、900、820、390px 宽度 | 标签栏/内容左边界一致；无整页横向溢出；加号可见；名称、文件夹及关闭 SVG 与面板按钮中心误差不超过 0.5px |
@@ -49,21 +47,21 @@ UI 重构 #33 后，打开多个仓库并展开工作区，顶部标签栏横跨
 | 调整宽度 | 键盘 End/Home/方向键有效；从标题处拖动分隔线到 236px 后，重新加载仍为 236px |
 | 左右面板与快捷键 | 单独和同时隐藏/显示正常，隐藏后释放空间；展开工作区后焦点回到折叠按钮 |
 | 390px 抽屉 | 打开后焦点进入抽屉，Escape 关闭并回到展开按钮 |
-| 标签操作 | 切换正常；关闭当前 remote-git 后选中相邻 design-system；加号进入仓库列表，可以重新打开仓库 |
+| 标签操作 | 切换正常；关闭当前 alune 后选中相邻 design-system；加号进入仓库列表，可以重新打开仓库 |
 
 ### 修复前
 
-![修复前，工作区被顶部标签栏截断且按钮错位](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-34/before.png)
+![修复前，工作区被顶部标签栏截断且按钮错位](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-34/before.png)
 
 ### 修复后
 
-![修复后，工作区完整左列且顶部内容对齐](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-34/after.png)
+![修复后，工作区完整左列且顶部内容对齐](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-34/after.png)
 
 ### 双侧面板隐藏与窄屏
 
-![双侧面板隐藏](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-34/collapsed.png)
+![双侧面板隐藏](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-34/collapsed.png)
 
-![390px 窄屏，加号保持可见](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-34/mobile.png)
+![390px 窄屏，加号保持可见](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-34/mobile.png)
 
 ## 风险与回退
 
@@ -73,4 +71,4 @@ UI 重构 #33 后，打开多个仓库并展开工作区，顶部标签栏横跨
 
 - [原 UI 设计与实现](Issue-31)
 - [缺陷修复索引](Bugfix-Designs)
-- [代码变更](https://github.com/ShaoClean/remote-git/commit/a5e752b42b7cb114d80c64a0e1663cf90f89690f)
+- [代码变更](https://github.com/ShaoClean/Alune/commit/a5e752b42b7cb114d80c64a0e1663cf90f89690f)

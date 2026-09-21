@@ -1,6 +1,6 @@
 # Issue #18：[功能] 支持新增文件的差异预览
 
-[Issue #18](https://github.com/ShaoClean/remote-git/issues/18) · [PR #23](https://github.com/ShaoClean/remote-git/pull/23) · [实现方案与验收记录](Issue-18-Validation)
+[Issue #18](https://github.com/ShaoClean/Alune/issues/18) · [PR #23](https://github.com/ShaoClean/Alune/pull/23) · [实现方案与验收记录](Issue-18-Validation)
 
 > 2026-09-16 从 Issue 迁入的需求与方案快照，保留原始验收勾选状态；当前进度以关联 Issue / PR 为准。实现细节、验收证据和未验证项见上方记录。
 
@@ -24,7 +24,7 @@
 
 ### 方案建议与代码线索
 
-- 当前入口：[ChangesView.tsx](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/components/ChangesView.tsx#L122)、[RepositoryDetailPage.tsx](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/pages/RepositoryDetailPage.tsx#L180)。差异获取：[GitCommands.diff](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/packages/ssh-client/src/git-commands.ts#L99)；展示与空状态：[DiffViewer.tsx](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/components/DiffViewer.tsx#L166)。
+- 当前入口：[ChangesView.tsx](https://github.com/ShaoClean/Alune/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/components/ChangesView.tsx#L122)、[RepositoryDetailPage.tsx](https://github.com/ShaoClean/Alune/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/pages/RepositoryDetailPage.tsx#L180)。差异获取：[GitCommands.diff](https://github.com/ShaoClean/Alune/blob/30d9947fb827c444c0523c64fccec284e18701cd/packages/ssh-client/src/git-commands.ts#L99)；展示与空状态：[DiffViewer.tsx](https://github.com/ShaoClean/Alune/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/components/DiffViewer.tsx#L166)。
 - GitLens 参考：[diffWith.ts](https://github.com/gitkraken/vscode-gitlens/blob/78be0837d54b1c5d6cca67314909d61cb3172873/src/commands/diffWith.ts#L125) 对缺失的旧版本使用 `deletedOrMissing`，由 [fsProvider.ts](https://github.com/gitkraken/vscode-gitlens/blob/78be0837d54b1c5d6cca67314909d61cb3172873/src/git/fsProvider.ts#L85) 返回空内容，再交给差异编辑器展示新增内容。
 - 候选方案：识别未跟踪状态，读取远端文件并与空内容比较，或生成兼容现有检查器的新增文件补丁。若采用 `git diff --no-index`，需将退出码 `1` 识别为「存在差异」，并处理空文件、二进制及路径参数。具体实现方式在开发时确定。
 

@@ -1,10 +1,10 @@
 > 归档于 2026-09-16，来源：`docs/issue-19-validation.md`，代码基线：`cfc7bf4480d693e32be2ad3769bfecd4e5123fab`。原有日期、计划状态、测试结果及未验证项按原文保留，不代表当前版本已重新验收。
 >
-> [设计与需求](Issue-19) · [Issue #19](https://github.com/ShaoClean/remote-git/issues/19) · [PR #22](https://github.com/ShaoClean/remote-git/pull/22)
+> [设计与需求](Issue-19) · [Issue #19](https://github.com/ShaoClean/Alune/issues/19) · [PR #22](https://github.com/ShaoClean/Alune/pull/22)
 
 # 新增文件删除：实现与验收
 
-Issue：<https://github.com/ShaoClean/remote-git/issues/19>
+Issue：<https://github.com/ShaoClean/Alune/issues/19>
 
 基线：`development@30d9947`；验证日期：2026-09-15。
 
@@ -22,8 +22,8 @@ Issue：<https://github.com/ShaoClean/remote-git/issues/19>
 环境：macOS、Node.js 25.5.0、系统 Git；补充实际 Windows PowerShell SSH/SFTP 验证。所有写操作均在隔离的临时测试仓库中进行。
 
 ```sh
-npm run build -w @remote-git/shared
-npm run test -w @remote-git/ssh-client
+npm run build -w @alune/shared
+npm run test -w @alune/ssh-client
 npm run build -w server
 npm run build -w web
 npm run test -w server -- --runInBand new-file-deletion.spec.ts repository.service.spec.ts
@@ -52,7 +52,7 @@ node apps/web/tests/new-file-deletion-fixture.cjs
 
 ## 开发模式启动回归
 
-同步修复 `npm run dev` 的页面白屏：Vite 开发服务直接加载共享包的 CommonJS `dist/index.js`，导致浏览器提示缺少 `REPOSITORY_STATUS_REQUEST_TIMEOUT_MS` 导出。Web 的 Vite 配置现将 `@remote-git/shared` 映射到 TypeScript 源码，由 Vite 转换为 ES 模块，也避免前端启动依赖共享包预先构建。
+同步修复 `npm run dev` 的页面白屏：Vite 开发服务直接加载共享包的 CommonJS `dist/index.js`，导致浏览器提示缺少 `REPOSITORY_STATUS_REQUEST_TIMEOUT_MS` 导出。Web 的 Vite 配置现将 `@alune/shared` 映射到 TypeScript 源码，由 Vite 转换为 ES 模块，也避免前端启动依赖共享包预先构建。
 
 实际开发服务的连接页、仓库列表与刷新通过，浏览器未捕获运行时异常；修复后 `npm run build -w web` 和 35 项 Web 测试通过。该配置修复与 issue-18 分支保持一致。
 

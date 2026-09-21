@@ -1,13 +1,13 @@
 # Issue #5：[优化] 优先展示已登记仓库，异步刷新远程状态并区分加载失败与空列表
 
-[Issue #5](https://github.com/ShaoClean/remote-git/issues/5) · [PR #11](https://github.com/ShaoClean/remote-git/pull/11) · [实现方案与验收记录](Issue-5-Validation)
+[Issue #5](https://github.com/ShaoClean/Alune/issues/5) · [PR #11](https://github.com/ShaoClean/Alune/pull/11) · [实现方案与验收记录](Issue-5-Validation)
 
 > 2026-09-16 从 Issue 迁入的需求与方案快照，保留原始验收勾选状态；当前进度以关联 Issue / PR 为准。实现细节、验收证据和未验证项见上方记录。
 
 ### 当前基线（2026-09-11）
 
-- 发布基线：[`v0.2.0`](https://github.com/ShaoClean/remote-git/releases/tag/v0.2.0)，对应提交 [`eafe99b`](https://github.com/ShaoClean/remote-git/commit/eafe99b0c834957a16cfb82d2e9439ab14f8e4df)。
-- 开发基线：[`development@7d9aace`](https://github.com/ShaoClean/remote-git/tree/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b)。`dev` 指 `development`；当前分支相对 tag 新增 3 个提交，见[差异](https://github.com/ShaoClean/remote-git/compare/v0.2.0...7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b)。
+- 发布基线：[`v0.2.0`](https://github.com/ShaoClean/Alune/releases/tag/v0.2.0)，对应提交 [`eafe99b`](https://github.com/ShaoClean/Alune/commit/eafe99b0c834957a16cfb82d2e9439ab14f8e4df)。
+- 开发基线：[`development@7d9aace`](https://github.com/ShaoClean/Alune/tree/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b)。`dev` 指 `development`；当前分支相对 tag 新增 3 个提交，见[差异](https://github.com/ShaoClean/Alune/compare/v0.2.0...7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b)。
 - 本项状态：已关闭 / TODO Done；PR #11 已合并（`a1c4398`）。实现与记录中的验证已完成，已在 development，尚未包含于 v0.2.0。
 
 ### 背景与问题
@@ -32,9 +32,9 @@
 
 当前 development 的实现入口：
 
-- [`RepositoryService.list`](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/server/src/repository/repository.service.ts#L103-L120) 只返回 SQLite 登记信息；同文件的 `getStatus` 独立执行有时限的 SSH/Git 状态读取，并合并同仓库的并行请求。
-- [`repositoryStore`](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/stores/repositoryStore.ts#L255-L303) 分离列表错误与按仓库保存的状态、错误、时间戳；调度器限制并发并优先当前工作区。
-- [`RepositoriesPage`](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/pages/RepositoriesPage.tsx)、[`RepositoryStatusIndicator`](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/components/RepositoryStatusIndicator.tsx) 和 [`useRepositoryStatus`](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/hooks/useRepositoryStatus.ts) 展示首载失败、未知、刷新中、失败及旧缓存；[`API`](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/api/index.ts) 使用独立状态请求时限。
+- [`RepositoryService.list`](https://github.com/ShaoClean/Alune/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/server/src/repository/repository.service.ts#L103-L120) 只返回 SQLite 登记信息；同文件的 `getStatus` 独立执行有时限的 SSH/Git 状态读取，并合并同仓库的并行请求。
+- [`repositoryStore`](https://github.com/ShaoClean/Alune/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/stores/repositoryStore.ts#L255-L303) 分离列表错误与按仓库保存的状态、错误、时间戳；调度器限制并发并优先当前工作区。
+- [`RepositoriesPage`](https://github.com/ShaoClean/Alune/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/pages/RepositoriesPage.tsx)、[`RepositoryStatusIndicator`](https://github.com/ShaoClean/Alune/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/components/RepositoryStatusIndicator.tsx) 和 [`useRepositoryStatus`](https://github.com/ShaoClean/Alune/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/hooks/useRepositoryStatus.ts) 展示首载失败、未知、刷新中、失败及旧缓存；[`API`](https://github.com/ShaoClean/Alune/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/api/index.ts) 使用独立状态请求时限。
 
 ### 验收标准
 
@@ -54,7 +54,7 @@
 
 当前策略已落地：缓存 60 秒，总并发最多 3 个、后台最多 2 个；服务端超时 10 秒、客户端 12 秒，失败后手动重试。状态异步化存在短暂滞后，界面保留旧状态并显示时间或过期提示。后续仍需按真实网络与仓库规模复核体验，不能把模拟性能结果当作通用承诺。
 
-[`workspaceStore`](https://github.com/ShaoClean/remote-git/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/stores/workspaceStore.ts#L73-L95) 仍仅在成功取得完整、未筛选的注册表后对齐偏好，局部状态响应不得清理排序或折叠数据。
+[`workspaceStore`](https://github.com/ShaoClean/Alune/blob/7d9aace2ec322d54a132ac4ee42dcc77ea56ca2b/apps/web/src/stores/workspaceStore.ts#L73-L95) 仍仅在成功取得完整、未筛选的注册表后对齐偏好，局部状态响应不得清理排序或折叠数据。
 
 ### 补充资料
 
@@ -66,4 +66,4 @@
 - 验收标准 7 项已验证完成；相关自动测试共 61 项通过，另完成浏览器验收与桌面两阶段冒烟。远程故障及性能使用隔离数据库和模拟 SSH/Git，桌面运行验证为 macOS arm64，未执行 Windows/Linux 桌面冒烟。
 - 已确定刷新策略：后台最多 2 个并发、总上限 3 个，当前工作区优先；缓存有效期 60 秒；服务端超时 10 秒、客户端 12 秒；失败不自动重试，保留旧状态并提供手动重试。
 - 24 个虚构仓库、3 次测量中位数：注册列表可见时间 2,004.00 → 211.10 ms，全部远程状态完成时间 1,766.83 → 924.86 ms。结果仅适用于记录中的模拟条件。
-- [验证记录、脱敏截图、原始数据及复现命令](https://github.com/ShaoClean/remote-git/wiki/Issue-5-Validation)。
+- [验证记录、脱敏截图、原始数据及复现命令](https://github.com/ShaoClean/Alune/wiki/Issue-5-Validation)。

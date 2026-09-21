@@ -1,14 +1,12 @@
 # Issue #21：[功能] AI 生成提交信息并重构设置中心
 
-> 品牌说明（2026-09-21）：本页及截图记录的是产品仍名为 **RemoteGit** 的历史基线；界面文案和旧链接按设计与验收当时事实保留。当前名称和迁移规则见 [Alune 品牌与命名背景](Alune-Brand)。
-
-[Issue #21](https://github.com/ShaoClean/remote-git/issues/21) · [PR #26](https://github.com/ShaoClean/remote-git/pull/26) · [实现方案与验收记录](Issue-21-Validation)
+[Issue #21](https://github.com/ShaoClean/Alune/issues/21) · [PR #26](https://github.com/ShaoClean/Alune/pull/26) · [实现方案与验收记录](Issue-21-Validation)
 
 > 2026-09-16 从 Issue 迁入的需求与方案快照，保留原始验收勾选状态；当前进度以关联 Issue / PR 为准。实现细节、验收证据和未验证项见上方记录。
 
 ### 背景与问题
 
-当前 RemoteGit 提交区提供“提交摘要＋可选描述”，提交信息需要手工填写。全局“设置”入口仅打开版本更新弹窗，布局设置位于另一个入口，尚无统一的 AI 服务商、模型和生成偏好配置。
+当前 Alune 提交区提供“提交摘要＋可选描述”，提交信息需要手工填写。全局“设置”入口仅打开版本更新弹窗，布局设置位于另一个入口，尚无统一的 AI 服务商、模型和生成偏好配置。
 
 希望参考 VS Code 提交输入框内的星光按钮，根据当前仓库的已暂存改动生成 commit message；同时参考 LobeHub 的服务商管理结构，重构设置中心并支持自定义配置。
 
@@ -63,9 +61,9 @@
 
 代码基线：<code>30d9947fb827c444c0523c64fccec284e18701cd</code>。
 
-- [ChangesView.tsx](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/components/ChangesView.tsx)：接入提交输入框右侧按钮、生成状态及结果填充。
-- [Layout.tsx](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/components/Layout.tsx)：将现有设置／布局弹窗入口整合为独立设置导航，复用现有更新状态和操作。
-- [commitDraftStore.ts](https://github.com/ShaoClean/remote-git/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/stores/commitDraftStore.ts)：复用按仓库隔离的草稿语义，增加生成前快照及过期结果保护；现有草稿仅保留在当前页面会话内。
+- [ChangesView.tsx](https://github.com/ShaoClean/Alune/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/components/ChangesView.tsx)：接入提交输入框右侧按钮、生成状态及结果填充。
+- [Layout.tsx](https://github.com/ShaoClean/Alune/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/components/Layout.tsx)：将现有设置／布局弹窗入口整合为独立设置导航，复用现有更新状态和操作。
+- [commitDraftStore.ts](https://github.com/ShaoClean/Alune/blob/30d9947fb827c444c0523c64fccec284e18701cd/apps/web/src/stores/commitDraftStore.ts)：复用按仓库隔离的草稿语义，增加生成前快照及过期结果保护；现有草稿仅保留在当前页面会话内。
 
 新增能力包括服务商配置管理、连接测试、模型列表获取以及按仓库生成提交信息。生成接口接收仓库与配置引用，由服务端读取对应暂存差异并调用所选服务，输出 <code>message</code> 和 <code>description</code>；实际提交继续使用现有提交接口。AI 服务调用与密钥处理放在本地服务／桌面受控层，避免直接把已保存的密钥交给页面调用外部 API。
 
@@ -102,28 +100,28 @@ UI 结构、生成后直接填入并可撤销、服务商范围和三类自定�
 
 **AI 提交区：输入框内生成按钮、摘要／描述填入与撤销**
 
-![AI 提交区设计稿](https://github.com/user-attachments/assets/ac3eee93-0fef-407c-a524-2fc37b5cf0c8)
+![AI 提交区设计稿](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/design-commit.png)
 
 **设置中心：AI 服务商列表与配置详情**
 
-![AI 服务商设置设计稿](https://github.com/user-attachments/assets/4648bc21-e676-493e-b26d-a46b451461a0)
+![AI 服务商设置设计稿](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/design-providers.png)
 
 **提交生成：模型、语言、格式与补充提示词**
 
-![提交生成设置设计稿](https://github.com/user-attachments/assets/a1bc803e-9c56-4745-8399-9778ac373db5)
+![提交生成设置设计稿](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/design-settings.png)
 
 **自定义服务商：名称、三类协议、地址和密钥**
 
-![自定义服务商设计稿](https://github.com/user-attachments/assets/3e18aa81-c3c0-4cb8-a14f-2f5210742892)
+![自定义服务商设计稿](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/design-custom-provider.png)
 
 <details>
 <summary>窄窗口设计</summary>
 
-<img width="320" alt="窄窗口设置设计稿" src="https://github.com/user-attachments/assets/8fa52885-fd8d-4eae-a746-8cfc0d779dbe" />
+<img width="320" alt="窄窗口设置设计稿" src="https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/design-narrow.png" />
 
 </details>
 
-[下载可交互 UI 设计稿及源文件（ZIP）](https://github.com/user-attachments/files/32228092/remote-git-ai-ui-design.zip)
+[下载可交互 UI 设计稿及源文件（ZIP）](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/alune-ai-ui-design.zip)
 
 解压后用浏览器打开 <code>index.html</code>。右上方“返回工作区”可体验生成与撤销，设置导航可切换各分类；附可编辑原始片段。原型仅使用页面内存中的演示数据。
 
