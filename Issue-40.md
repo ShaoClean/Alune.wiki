@@ -1,5 +1,7 @@
 # Issue #40：代理设置与统一请求代理 UI 设计
 
+> 品牌说明（2026-09-21）：本页原型和截图记录的是产品仍名为 **RemoteGit** 的历史基线；界面文案、主题色和旧链接按当时事实保留，不代表最终 Alune 视觉方向。当前品牌和视觉迁移规则见 [Alune 品牌与命名背景](Alune-Brand)。
+
 - 类型：功能
 - 状态：UI 设计与原型验证已完成；真实代理功能待实现（Todo）
 - Issue：https://github.com/ShaoClean/remote-git/issues/40

@@ -1,5 +1,7 @@
 # Issue #31：参考 Codex App 的 UI 重构设计稿
 
+> 品牌说明（2026-09-21）：本页设计稿和截图记录的是产品仍名为 **RemoteGit** 的历史基线；界面文案、主题色和旧链接按当时已确认的方案保留，不代表最终 Alune 视觉方向。当前品牌和视觉迁移规则见 [Alune 品牌与命名背景](Alune-Brand)。
+
 - 类型：优化
 - 状态：设计稿 v1 已完成；应用重构已实现，草稿 PR 待审阅及真实 SSH / 跨平台回归
 - Issue：https://github.com/ShaoClean/remote-git/issues/31

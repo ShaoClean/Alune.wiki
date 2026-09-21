@@ -1,5 +1,12 @@
 # 设计文档编写与维护
 
+## 品牌与历史表述
+
+- 新增的用户可见内容、导航、标题和截图替代文字优先使用 **Alune**。需要帮助现有用户识别时，首次可写“Alune（原 RemoteGit）”。
+- 历史 Issue、PR、Release、安装包、技术标识、验收记录和截图保留当时的 RemoteGit 名称及事实；只补充品牌上下文，不把旧界面改写成 Alune。
+- 新增仓库链接使用 `https://github.com/ShaoClean/Alune`。已有 `ShaoClean/remote-git` 永久链接可保留为历史入口，但当前导航应给出 Alune 路径。
+- 本地 Git、图标、主题和品牌迁移的进度必须区分已确认、已实现与待验收。统一口径见 [Alune 品牌与命名背景](Alune-Brand)。
+
 ## 存放范围
 
 功能、优化、缺陷修复的背景、方案、取舍、验收记录及配套截图/附件统一保存在 Wiki。代码仓库保留 README、贡献与发布指南、现行配置说明、源代码、测试与测试必需的 fixtures。设计文档不再以完整副本回存代码仓库。
@@ -9,7 +16,7 @@
 - 设计主页面使用 `Issue-<编号>`，例如 `Issue-25`；验收记录可拆为 `Issue-25-Validation`。URL 使用稳定的英文名称，页面正文标题写中文。
 - 尚无 Issue 的新设计先创建 Issue；迁移的历史资料可用 `Archive-<主题>`，历史 PR 验收可用 `PR-<编号>-Validation`。
 - 图片及附件放在 Wiki Git 仓库的 `assets/issue-<编号>/` 中，文件名简短且可辨认。只保留有助于理解或复验的脱敏资料，大型安装包和构建产物使用 Release。
-- 页面之间使用 `[设计](Issue-25)`；代码引用使用包含提交 SHA 的 GitHub URL。图片和 JSON 等附件使用 Wiki 原始文件 URL，例如 `https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-21/providers-wide.png`。不得引用本机绝对路径或已删除的主仓库附件路径。
+- 页面之间使用 `[设计](Issue-25)`；代码引用使用包含提交 SHA 的 GitHub URL。图片和 JSON 等附件使用 Wiki 原始文件 URL，例如 `https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-21/providers-wide.png`。不得引用本机绝对路径或已删除的主仓库附件路径。
 
 ## 新建与更新流程
 
@@ -26,8 +33,8 @@
 Wiki 与代码仓库是独立的 Git 仓库。可直接编辑页面；带附件的更新推荐在代码仓库之外克隆 Wiki：
 
 ```sh
-git clone https://github.com/ShaoClean/remote-git.wiki.git remote-git-wiki
-cd remote-git-wiki
+git clone https://github.com/ShaoClean/Alune.wiki.git alune-wiki
+cd alune-wiki
 git pull --ff-only
 # 编辑 Issue-<编号>.md、索引及 assets/issue-<编号>/ 下的文件
 git add Issue-25.md Feature-Designs.md

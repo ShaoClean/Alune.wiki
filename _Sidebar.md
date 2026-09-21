@@ -1,6 +1,7 @@
-## RemoteGit
+## Alune
 
 - [首页](Home)
+- [品牌与命名背景](Alune-Brand)
 - [功能与优化设计](Feature-Designs)
 - [缺陷修复设计](Bugfix-Designs)
 - [历史规划](Archive)

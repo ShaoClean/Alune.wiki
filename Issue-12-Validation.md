@@ -4,6 +4,8 @@
 
 # macOS 重启安装验证
 
+> 品牌说明（2026-09-21）：本页及截图记录的是产品仍名为 **RemoteGit** 的历史基线；界面文案、安装包名、路径和旧链接按验收当时事实保留。当前名称和迁移规则见 [Alune 品牌与命名背景](Alune-Brand)。
+
 日期：2026-09-11。环境：macOS 15.5 / arm64、Node.js 25.5.0、Electron 44.2.0。
 
 关联：[Issue #12 — 更新下载完成后支持一键重启安装，无需手动重新安装](https://github.com/ShaoClean/remote-git/issues/12)，跟踪于[公开 TODO 看板](https://github.com/users/ShaoClean/projects/1)。本记录覆盖实现及本地验证，正式安装包的跨平台升级验收仍待完成。

@@ -1,5 +1,7 @@
 # Issue #36 验收记录
 
+> 品牌说明（2026-09-21）：本页及截图记录的是产品仍名为 **RemoteGit** 的历史基线；界面文案、安装包名、路径和旧链接按验收当时事实保留。当前名称和迁移规则见 [Alune 品牌与命名背景](Alune-Brand)。
+
 - 日期：2026-09-16
 - Issue：https://github.com/ShaoClean/remote-git/issues/36
 - PR：https://github.com/ShaoClean/remote-git/pull/37

@@ -4,6 +4,8 @@
 
 # Issue #13：Markdown 更新说明验收
 
+> 品牌说明（2026-09-21）：本页及截图记录的是产品仍名为 **RemoteGit** 的历史基线；界面文案、安装包名、路径和旧链接按验收当时事实保留。当前名称和迁移规则见 [Alune 品牌与命名背景](Alune-Brand)。
+
 基线：`origin/development`，提交 `fffcdf5`，已包含 macOS 一键重启安装。远程仓库的开发分支名称为 `development`，没有 `dev` 分支。修改前截图采自原始基线 `a1c4398`，修改后截图及以下验证结果已同步至当前基线。
 
 环境：macOS arm64、Node.js 25.5.0、npm 11.8.0、Electron 44.2.0；浏览器验收使用 Ego Lite 和生产构建。

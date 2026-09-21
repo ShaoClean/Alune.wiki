@@ -1,5 +1,7 @@
 # Issue #25：迁移清单与验证
 
+> 品牌补充（2026-09-21）：本页记录的是 RemoteGit 时期完成的 Wiki 迁移，原文件名、校验值、测试结论和旧链接按当时事实保留。当前产品名称、仓库入口及新旧链接使用规则见 [Alune 品牌与命名背景](Alune-Brand)。经复查，旧 Wiki 页面会重定向到 Alune Wiki，新旧两种 Wiki 原始附件路径均仍可访问。
+
 源版本：`cfc7bf4480d693e32be2ad3769bfecd4e5123fab`。迁移日期：2026-09-16。关联 [Issue #25](https://github.com/ShaoClean/remote-git/issues/25)、[设计](Issue-25)、[PR #30](https://github.com/ShaoClean/remote-git/pull/30)。
 
 迁移 10 份文档（其中 `TODO.md` 仅项目开发计划部分）、40 个图片/JSON 附件，共 4,463,189 字节。逐文件路径、字节数及 SHA-256 见[机器可读清单](https://raw.githubusercontent.com/wiki/ShaoClean/remote-git/assets/issue-25/migration-manifest.json)。

@@ -1,5 +1,7 @@
 # Issue #21：[功能] AI 生成提交信息并重构设置中心
 
+> 品牌说明（2026-09-21）：本页及截图记录的是产品仍名为 **RemoteGit** 的历史基线；界面文案和旧链接按设计与验收当时事实保留。当前名称和迁移规则见 [Alune 品牌与命名背景](Alune-Brand)。
+
 [Issue #21](https://github.com/ShaoClean/remote-git/issues/21) · [PR #26](https://github.com/ShaoClean/remote-git/pull/26) · [实现方案与验收记录](Issue-21-Validation)
 
 > 2026-09-16 从 Issue 迁入的需求与方案快照，保留原始验收勾选状态；当前进度以关联 Issue / PR 为准。实现细节、验收证据和未验证项见上方记录。
