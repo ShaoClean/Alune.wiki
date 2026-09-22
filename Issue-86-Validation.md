@@ -13,6 +13,7 @@
 | `npm run build -w web`、`npm run desktop:build` | 通过；保留已有大 bundle 提示 |
 | `npm run test -w web` | 104 项通过（含 6 项外观测试） |
 | `npm run desktop:test:unit` | 42 项通过 |
+| GitHub Actions（Ubuntu 22.04 / Node 22.22.0） | PR #89 的 web、desktop、server、ssh-client 单测与 commitlint 全部通过；[运行记录](https://github.com/ShaoClean/Alune/actions/runs/35711100973) |
 | Electron 集成测试 write + restore 两次独立进程 | 通过；包含新增外观切换、减少动效、刷新、动态 HTTP 端口及原生启动背景验证 |
 | 主题偏好非法/缺失/存储不可用，系统实时变化与应用覆盖 | 单测通过；系统减少动效优先，监听器释放 |
 | 浅/深文字、状态、Diff 对比度 | token 配对文字 ≥4.5:1；焦点和输入边界在主底/面板/侧栏 ≥3:1 |
