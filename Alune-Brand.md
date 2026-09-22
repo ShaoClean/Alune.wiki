@@ -1,7 +1,5 @@
 # Alune 品牌说明
 
-> 状态（2026-09-22）：**Alune** 是产品的唯一名称。Alune 头像已由 [PR #87](https://github.com/ShaoClean/Alune/pull/87) 合并到 `development`，桌面图标、README、favicon 与应用内品牌标识使用同一 PNG 源图；Wiki 素材已同步，见[图标实现与素材](Issue-84)。本地 Git 能力和视觉主题仍由 [Issue #82](https://github.com/ShaoClean/Alune/issues/82) 与 [#86](https://github.com/ShaoClean/Alune/issues/86) 推进。
-
 ## 名称来源
 
 Alune（阿璐恩）的名称意象来自远方观察、协助本地执行的角色关系。这与产品希望连接的两类工作区形成了直观的架构隐喻：
