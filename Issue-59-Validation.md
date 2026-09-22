@@ -70,6 +70,14 @@
 
 ![640 像素底部工作区导航](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-59/navigation-640.png)
 
+## 文档交付检查
+
+文档提交：[`e90d3c6`](https://github.com/ShaoClean/Alune/commit/e90d3c6)，[PR #91（草稿）](https://github.com/ShaoClean/Alune/pull/91)。GitHub Markdown API 渲染通过，README 的 3 张表、6 个图片元素（含产品图标）和工作区说明的 2 张表均生成正常。
+
+21 个本地文件／锚点检查通过，26 个引用 URL 全部可访问；9 个新 PNG 返回 200 且下载内容与本地文件逐字节一致，设计与验收页面可直接访问。v0.3.2 的 macOS arm64/x64、Windows x64、Linux x64 安装包及 `SHA256SUMS` 五项名称均与 README 对应。首次 Wiki 推送发生 HTTP 400，调整本次推送缓冲后成功；发布前的图片 404 已在发布后重新检查为通过。
+
+[PR GitHub Actions](https://github.com/ShaoClean/Alune/actions/runs/35722497697) 的 web、server、desktop、ssh-client 单元测试及 [commitlint](https://github.com/ShaoClean/Alune/actions/runs/35722497391) 全部通过。此处 CI 结果不替代下面列出的真机验收。
+
 ## 尚未覆盖
 
 本次不是跨平台发布验收。未重新执行 Windows／Linux、macOS x64 真机交互、真实远程网络、真实 AI 厂商服务、屏幕阅读器、200% 系统缩放、真实 OS 减少动态效果切换及大 Diff 性能测试。既有 [Issue #86 验收](Issue-86-Validation) 中的未验证项保持其状态；系统减少动态效果优先级与支持格式等保留说明另以当前代码及原验收记录核对。
