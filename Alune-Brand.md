@@ -29,7 +29,7 @@ Alune 以统一工作区承载本地与远程仓库能力，并保留对 SSH 远
 | --- | --- | --- |
 | 产品名称 | 已确定使用 **Alune** | [#82](https://github.com/ShaoClean/Alune/issues/82) |
 | 应用图标 | 已采用 Alune 头像并完成产品接入；原两套概念稿的完整比较记录未随 PR 交付 | [#84](https://github.com/ShaoClean/Alune/issues/84) |
-| 主题与动效 | 探索月光、夜空、月相渐变、轨道和微光；需支持浅色/深色、无障碍对比度与减少动态效果 | [#86](https://github.com/ShaoClean/Alune/issues/86) |
+| 主题与动效 | [月光浅/深主题与减少动态效果已实现](Issue-86)，待合并及跨平台真机验收；[验证记录](Issue-86-Validation) | [#86](https://github.com/ShaoClean/Alune/issues/86) |
 | 当前图标 | 原 Git 工作区图标已替换为 Alune 头像；源图、1024px 桌面图标与 64px favicon 见[素材页](Issue-84) | [#84](https://github.com/ShaoClean/Alune/issues/84) |
 
 视觉设计应在小尺寸 Dock、任务栏、标题栏和安装包场景保持清晰，不依赖文字；月亮意象可以与 Git 工作区、连接或同步产生适度联想，但装饰不能替代加载、同步、失败等状态反馈。图标实现、验证依据及发布前待核验项见 [Issue #84 记录](Issue-84)；主题与动效继续由 #86 跟踪。

@@ -19,6 +19,6 @@
 | [#82](https://github.com/ShaoClean/Alune/issues/82) | [产品名称、本地 Git 与远程 Git 定位](Alune-Brand#产品定位本地-git-与远程-git-工作区) | Alune 名称已确认；本地 Git 能力仍待实现与验收 | 待创建 |
 | [#84](https://github.com/ShaoClean/Alune/issues/84) | [Alune 头像图标与素材](Issue-84) | 头像接入已合并，Wiki 素材已同步；[验证记录与发布前待核验项](Issue-84#验证记录) | [#87](https://github.com/ShaoClean/Alune/pull/87) |
 | [#85](https://github.com/ShaoClean/Alune/issues/85) | [Alune 品牌说明](Alune-Brand) | 名称意象、产品定位、视觉方向与维护规则已记录 | 不适用（Wiki） |
-| [#86](https://github.com/ShaoClean/Alune/issues/86) | [月亮意象主题与交互动效](Alune-Brand#视觉方向头像与月亮方案) | 主题规范、实现及无障碍/跨平台验收待完成 | 待创建 |
+| [#86](https://github.com/ShaoClean/Alune/issues/86) | [月光主题与交互动效](Issue-86) | 已实现；[macOS 验收及前后截图](Issue-86-Validation)，跨平台真机待验收 | [#89](https://github.com/ShaoClean/Alune/pull/89)（草稿） |
 
 无 Issue 的早期规划与 PR #1 验收见[历史规划](Archive)。新页面从[模板](Design-Template)开始，完成后在本表补充入口。
