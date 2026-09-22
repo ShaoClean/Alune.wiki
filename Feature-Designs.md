@@ -17,7 +17,7 @@
 | [#40](https://github.com/ShaoClean/Alune/issues/40) | [网络代理设置与统一请求代理 UI](Issue-40) | UI 原型与 39 项检查已完成；真实代理功能待实现（Todo） | 待创建 |
 | [#50](https://github.com/ShaoClean/Alune/issues/50) | [[功能] 支持 Diff 中的图片预览](Issue-50) | 已实现；测试与构建通过，真机视觉验收待补充 | [#57](https://github.com/ShaoClean/Alune/pull/57) |
 | [#82](https://github.com/ShaoClean/Alune/issues/82) | [产品名称、本地 Git 与远程 Git 定位](Alune-Brand#产品定位本地-git-与远程-git-工作区) | Alune 名称已确认；本地 Git 能力仍待实现与验收 | 待创建 |
-| [#84](https://github.com/ShaoClean/Alune/issues/84) | [头像与月亮图标方向](Alune-Brand#视觉方向头像与月亮方案) | 概念比较、最终图标与跨平台验收待完成 | 待创建 |
+| [#84](https://github.com/ShaoClean/Alune/issues/84) | [Alune 头像图标与素材](Issue-84) | 头像接入已合并，Wiki 素材已同步；[验证记录与发布前待核验项](Issue-84#验证记录) | [#87](https://github.com/ShaoClean/Alune/pull/87) |
 | [#85](https://github.com/ShaoClean/Alune/issues/85) | [Alune 品牌说明](Alune-Brand) | 名称意象、产品定位、视觉方向与维护规则已记录 | 不适用（Wiki） |
 | [#86](https://github.com/ShaoClean/Alune/issues/86) | [月亮意象主题与交互动效](Alune-Brand#视觉方向头像与月亮方案) | 主题规范、实现及无障碍/跨平台验收待完成 | 待创建 |
 

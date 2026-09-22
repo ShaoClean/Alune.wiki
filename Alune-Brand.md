@@ -1,6 +1,6 @@
 # Alune 品牌说明
 
-> 状态（2026-09-21）：**Alune** 是产品的唯一名称。本地 Git 能力、最终图标和视觉主题仍分别由 [Issue #82](https://github.com/ShaoClean/Alune/issues/82)、[#84](https://github.com/ShaoClean/Alune/issues/84) 和 [#86](https://github.com/ShaoClean/Alune/issues/86) 推进。本文区分已经确认的品牌结论与尚未完成的设计或实现，避免把规划写成现有能力。
+> 状态（2026-09-22）：**Alune** 是产品的唯一名称。Alune 头像已由 [PR #87](https://github.com/ShaoClean/Alune/pull/87) 合并到 `development`，桌面图标、README、favicon 与应用内品牌标识使用同一 PNG 源图；Wiki 素材已同步，见[图标实现与素材](Issue-84)。本地 Git 能力和视觉主题仍由 [Issue #82](https://github.com/ShaoClean/Alune/issues/82) 与 [#86](https://github.com/ShaoClean/Alune/issues/86) 推进。
 
 ## 名称来源
 
@@ -25,16 +25,22 @@ Alune 以统一工作区承载本地与远程仓库能力，并保留对 SSH 远
 
 ## 视觉方向：头像与月亮方案
 
-名称带来的视觉关键词包括月亮、月相、月光、夜空、轨道和安静专注的工作氛围。目前确认的是探索方向，而非最终成品：
+名称带来的视觉关键词包括月亮、月相、月光、夜空、轨道和安静专注的工作氛围。应用图标已采用 Alune 头像；月亮意象继续用于主题与动效的探索：
 
 | 项目 | 当前结论 | 跟踪入口 |
 | --- | --- | --- |
 | 产品名称 | 已确定使用 **Alune** | [#82](https://github.com/ShaoClean/Alune/issues/82) |
-| 应用图标 | Alune 头像方案与月亮图标方案均需产出概念稿并比较，最终方向尚未确定 | [#84](https://github.com/ShaoClean/Alune/issues/84) |
+| 应用图标 | 已采用 Alune 头像并完成产品接入；原两套概念稿的完整比较记录未随 PR 交付 | [#84](https://github.com/ShaoClean/Alune/issues/84) |
 | 主题与动效 | 探索月光、夜空、月相渐变、轨道和微光；需支持浅色/深色、无障碍对比度与减少动态效果 | [#86](https://github.com/ShaoClean/Alune/issues/86) |
-| 当前图标 | 现有 Git 工作区图标是临时方案，不将其描述为最终 Alune 图标 | [#84](https://github.com/ShaoClean/Alune/issues/84) |
+| 当前图标 | 原 Git 工作区图标已替换为 Alune 头像；源图、1024px 桌面图标与 64px favicon 见[素材页](Issue-84) | [#84](https://github.com/ShaoClean/Alune/issues/84) |
 
-视觉设计应在小尺寸 Dock、任务栏、标题栏和安装包场景保持清晰，不依赖文字；月亮意象可以与 Git 工作区、连接或同步产生适度联想，但装饰不能替代加载、同步、失败等状态反馈。最终方案以 #84、#86 的验收结论为准。
+视觉设计应在小尺寸 Dock、任务栏、标题栏和安装包场景保持清晰，不依赖文字；月亮意象可以与 Git 工作区、连接或同步产生适度联想，但装饰不能替代加载、同步、失败等状态反馈。图标实现、验证依据及发布前待核验项见 [Issue #84 记录](Issue-84)；主题与动效继续由 #86 跟踪。
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-84/icon.png" width="128" height="128" alt="Alune 当前头像图标（PR #87）" />
+</p>
+
+图标由 `apps/desktop/assets/alune.png` 生成，Wiki 保存 PR #87 合并版本的素材快照。修改源图后需重新生成产品资源，并同步本页和[素材页](Issue-84)。
 
 ## 使用规范
 
