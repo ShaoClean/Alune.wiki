@@ -18,7 +18,7 @@
 | [#50](https://github.com/ShaoClean/Alune/issues/50) | [[功能] 支持 Diff 中的图片预览](Issue-50) | 已实现；测试与构建通过，真机视觉验收待补充 | [#57](https://github.com/ShaoClean/Alune/pull/57) |
 | [#59](https://github.com/ShaoClean/Alune/issues/59) | [按新版 UI 更新 README 与工作区说明](Issue-59) | [基线、截图与隔离验证](Issue-59-Validation)；文档待审阅 | [PR #91（草稿）](https://github.com/ShaoClean/Alune/pull/91) |
 | [#66](https://github.com/ShaoClean/Alune/issues/66) | [仓库与连接的卡片 / 列表视图与 UI 设计稿](Issue-66) | [验收与前后截图](Issue-66-Validation)；已实现，待合并 | [#104](https://github.com/ShaoClean/Alune/pull/104)（草稿） |
-| [#82](https://github.com/ShaoClean/Alune/issues/82) | [本地 Git 与 SSH 统一工作区 UI 设计](Issue-82) | 12 场景原型、功能实现与[验收记录](Issue-82-Validation) | 待创建 |
+| [#82](https://github.com/ShaoClean/Alune/issues/82) | [本地 Git 与 SSH 统一工作区 UI 设计](Issue-82) | 12 场景原型与功能已实现；三平台 CI 通过，[验收记录](Issue-82-Validation)；待合并 | [#106](https://github.com/ShaoClean/Alune/pull/106) |
 | [#84](https://github.com/ShaoClean/Alune/issues/84) | [Alune 头像图标与素材](Issue-84) | 头像接入已合并，Wiki 素材已同步；[验证记录与发布前待核验项](Issue-84#验证记录) | [#87](https://github.com/ShaoClean/Alune/pull/87) |
 | [#85](https://github.com/ShaoClean/Alune/issues/85) | [Alune 品牌说明](Alune-Brand) | 名称意象、产品定位、视觉方向与维护规则已记录 | 不适用（Wiki） |
 | [#86](https://github.com/ShaoClean/Alune/issues/86) | [月光主题与交互动效](Issue-86) | 已实现；[macOS 验收及前后截图](Issue-86-Validation)，跨平台真机待验收 | [#89](https://github.com/ShaoClean/Alune/pull/89)（草稿） |

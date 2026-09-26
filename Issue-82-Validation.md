@@ -1,6 +1,7 @@
 # Issue #82：UI 设计与本地 Git 验收记录
 
 - Issue：https://github.com/ShaoClean/Alune/issues/82
+- PR：https://github.com/ShaoClean/Alune/pull/106
 - 设计：[本地 Git 与 SSH 统一工作区](Issue-82)
 - 日期：2026-09-26
 - 代码基线：`f6ce4aca3d82a5a4133f5d6d5326531baa0cfca6`
@@ -70,7 +71,7 @@
 
 ## 2026-09-26：真实产品实现验证
 
-实现提交：[69ce79e](https://github.com/ShaoClean/Alune/commit/69ce79e)。本机环境：macOS 15.5 / arm64，Git 2.43.1，Node 25.5.0，Electron 44.2.0。CI 使用 Node 22.22.0。测试均使用隔离的临时仓库、SQLite 数据库和本地 bare 远程，不操作用户项目。
+主体实现：[69ce79e](https://github.com/ShaoClean/Alune/commit/69ce79e)；最终验证提交：[e4b4f23](https://github.com/ShaoClean/Alune/commit/e4b4f23f3eadd8070f6b845e57753c19d367740c)。本机环境：macOS 15.5 / arm64，Git 2.43.1，Node 25.5.0，Electron 44.2.0。CI 使用 Node 22.22.0。测试均使用隔离的临时仓库、SQLite 数据库和本地 bare 远程，不操作用户项目。
 
 | 检查 | 命令 / 方法 | 实际结果 |
 | --- | --- | --- |
@@ -79,8 +80,9 @@
 | 前端状态与交互逻辑 | `npm test -w web` | 141 项通过 |
 | 桌面单元测试 | `npm run desktop:test:unit` | 42 项通过；一次并发验证中 hdiutil 返回资源暂不可用，单独重跑通过 |
 | 构建 | `npm run desktop:build` | shared、ssh-client、server、web、desktop 共 5 项通过 |
-| Electron 完整烟测 | 在 apps/desktop 执行 `node scripts/smoke.mjs` | write / restore 两个进程均退出 0；本地真实首次提交、分支切换、目录选择 IPC、重启布局 / 来源持久化通过 |
+| Electron 完整烟测 | 在 apps/desktop 执行 `node scripts/smoke.mjs` | write / restore 两个进程均退出 0；本地真实首次提交、分支切换、目录选择 IPC、重启布局 / 排序持久化通过；本地来源另经实际页面重载与状态序列化验证 |
 | 真实 SSH Worktree 回归 | 在 apps/desktop 执行 `node scripts/test-worktrees.mjs` | 退出 0；独立标签、已暂存 Diff、暂存隔离、重复打开、关闭保留、游离 HEAD、320 px 布局通过 |
+| 最终提交构建与桌面烟测 | `npm run desktop:build` + `node scripts/smoke.mjs` | `e4b4f23` 生产代码构建及 write / restore 均通过；包含最终 MSYS 取消修复 |
 | 差异检查 | `git diff --check` | 通过 |
 
 ### 真实 Git 自动化覆盖
@@ -122,7 +124,33 @@
 
 ## 三平台 CI
 
-待本分支 GitHub Actions 完成后补充运行链接及逐平台结果。
+最终代码：`e4b4f23f3eadd8070f6b845e57753c19d367740c`。移除临时诊断后的 PR 检查 [36223278350](https://github.com/ShaoClean/Alune/actions/runs/36223278350) 与 push 检查 [36223275586](https://github.com/ShaoClean/Alune/actions/runs/36223275586) 均全部通过；四工作区单元测试与提交规范检查也通过。各平台执行相同的 4 项 transport 测试与 10 项真实 Git / SQLite / HTTP 集成测试，Node 固定 22.22.0。
+
+| 平台 / 架构 | Git | Runner 镜像 | 4 项 transport | 10 项真实集成 | Hook 取消用例耗时 |
+| --- | --- | --- | --- | --- | --- |
+| macOS 14.8.9 / arm64 | 2.55.0 | macos-14-arm64 / 20260831.0302.1 | 全部通过 | 全部通过 | 72 ms |
+| Ubuntu 22.04.5 / x64 | 2.55.0 | ubuntu-22.04 / 20260920.303.1 | 全部通过 | 全部通过 | 53 ms |
+| Windows Server 2025 10.0.26100 / x64 | 2.55.0.windows.5 | windows-2025-vs2026 / 20260922.246.2 | 全部通过 | 全部通过 | 1,031 ms |
+
+上表耗时取最终 PR 检查日志，包含该测试的断言与清理。Windows 使用 Git for Windows；CI 原生系统进程与 Git 测试通过，不代表安装包和操作系统交互已人工验收。
+
+### 排查与复验记录
+
+历史失败保留如下，不能将早期部分通过等同于最终版本通过。
+
+| 运行 / 提交 | 实际结果与后续修正 |
+| --- | --- |
+| [36220675236](https://github.com/ShaoClean/Alune/actions/runs/36220675236) / `69ce79e` | macOS、Linux 和四工作区单元测试通过。Windows 初始化失败：Git 不接受 Node `os.devNull` 设备路径作为配置文件。`ccc76b6` 改用临时空配置文件。 |
+| [36221170637](https://github.com/ShaoClean/Alune/actions/runs/36221170637) / `9e5d9c3` | Windows 参数、字节与真实 Hook 取消通过；目录环境隔离测试因 8.3 短路径与完整路径比较失败。`532d86c` 统一用 `realpathSync.native`。 |
+| [36221465462](https://github.com/ShaoClean/Alune/actions/runs/36221465462) / `532d86c` | 路径别名回归通过；Windows 取消 Hook 出现间歇性 30 秒残留子进程。 |
+| [36221921417](https://github.com/ShaoClean/Alune/actions/runs/36221921417) / `8401618` | 尝试先捕获 Windows 后代再终止、重扫，仍取消超时；同轮 Windows 10 项服务端集成测试全部通过。 |
+| `5e6ed4c` / `6a52ea9` 诊断 | 首次诊断字符串替换的转义错误已修正。[36222696766](https://github.com/ShaoClean/Alune/actions/runs/36222696766) 确认 `sleep.exe` 的 Windows 父 PID 已不存在；Git 在约 454 ms 退出，输出管道到约 30,111 ms 才关闭。 |
+| [36223066272](https://github.com/ShaoClean/Alune/actions/runs/36223066272) / `3e80ef6` | 合并 MSYS 逻辑父子关系后 Windows 4 + 10 项通过；取消用例共约 1.26 秒，Git 输出管道约 678 ms 关闭。暂存内容、工作区文件和无遗留 index.lock 的断言通过。 |
+| `e4b4f23` | 移除临时进程诊断，兼容 MSYS 停止 / 等待输入输出标记，并固定进程列表宽度；最终 PR / push 两轮三平台 CI 全部通过，Windows 取消用例约 1.03 秒。 |
+
+Windows 根因：MSYS 的 `exec` 会保留逻辑 PID，却创建新的 Windows PID；新进程的原生父进程可能已经退出，因此单靠 CIM / `taskkill /T` 会漏掉 Hook 后代。取消时读取当前 Git 安装自带的 `usr/bin/ps.exe -W`，把逻辑 PID / PPID 映射到实际 Windows PID，再合并原生树终止后代。正常 Git 调用仍通过结构化 argv 执行。缺少 MSYS 工具时保留原生树与 `taskkill` 回退；其他 Git 发行版及受限 PowerShell 环境尚未单独验收。取消测试始终保留 12 秒上限，没有放宽断言。
+
+复查另外修正远程引用切换与名称保留（`e1fb314`）：远程引用继续以游离 HEAD 打开，名为 `origin/...` 的本地分支保持字面名称；分支列表排除游离状态描述和符号 HEAD。新增测试最初按 Git 原始输出断言 `(detached)`，后按共享 API 的空分支约定修正并验证真实 Git `HEAD`（`9e5d9c3`）。
 
 ## 尚未执行的原生平台验收
 

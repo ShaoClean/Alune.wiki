@@ -1,9 +1,9 @@
 # Issue #82：本地 Git 与 SSH 统一工作区
 
 - 类型：功能
-- 状态：UI 设计稿与产品实现已完成；跨平台 CI 验证中
+- 状态：UI 设计稿与产品实现已完成；三平台 CI 通过，待合并
 - Issue：https://github.com/ShaoClean/Alune/issues/82
-- PR：待创建
+- PR：[#106](https://github.com/ShaoClean/Alune/pull/106)
 - 最近更新：2026-09-26
 - 代码基线：`development@f6ce4aca3d82a5a4133f5d6d5326531baa0cfca6`（v0.3.4）
 - 交付：12 个关键场景的可点击原型、浅深主题截图、本地 Git 实现、自动化与桌面验收记录
@@ -160,7 +160,7 @@ Git 未安装、目录不存在、无权限、非 Git 仓库、不受信任的�
 
 ## 正式实现与设计取舍
 
-代码提交：[69ce79e](https://github.com/ShaoClean/Alune/commit/69ce79e)。本地仓库通过独立 transport 执行结构化 Git 参数；既有 SSH 仓库继续使用原连接与认证。共享解析器、Diff、历史、AI 暂存快照和工作区交互。
+主体实现：[69ce79e](https://github.com/ShaoClean/Alune/commit/69ce79e)；最终验证提交：[e4b4f23](https://github.com/ShaoClean/Alune/commit/e4b4f23f3eadd8070f6b845e57753c19d367740c)。本地仓库通过独立 transport 执行结构化 Git 参数；既有 SSH 仓库继续使用原连接与认证。共享解析器、Diff、历史、AI 暂存快照和工作区交互。
 
 ![正式实现：本地 Git 工作区](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-82/implemented-workspace.png)
 
@@ -184,7 +184,7 @@ Git 未安装、目录不存在、无权限、非 Git 仓库、不受信任的�
 - [x] 分支、Stash 和本地 Worktree 的操作与保护规则通过真实仓库验证。
 - [x] 长操作显示状态、可取消、有清晰错误；危险操作需要确认。
 - [x] 持久化迁移兼容现有 SSH 记录，认证和路径边界不退化。
-- [ ] macOS / Windows / Linux 自动化测试与验收记录完备；未验证真机项明确列出。
+- [x] macOS / Windows / Linux 自动化测试与验收记录完备；未验证真机项明确列出。
 
 ## 验证记录与风险
 
