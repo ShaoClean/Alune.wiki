@@ -22,7 +22,6 @@
 | [#84](https://github.com/ShaoClean/Alune/issues/84) | [Alune 头像图标与素材](Issue-84) | 头像接入已合并，Wiki 素材已同步；[验证记录与发布前待核验项](Issue-84#验证记录) | [#87](https://github.com/ShaoClean/Alune/pull/87) |
 | [#85](https://github.com/ShaoClean/Alune/issues/85) | [Alune 品牌说明](Alune-Brand) | 名称意象、产品定位、视觉方向与维护规则已记录 | 不适用（Wiki） |
 | [#86](https://github.com/ShaoClean/Alune/issues/86) | [月光主题与交互动效](Issue-86) | 已实现；[macOS 验收及前后截图](Issue-86-Validation)，跨平台真机待验收 | [#89](https://github.com/ShaoClean/Alune/pull/89)（草稿） |
-
 | [#98](https://github.com/ShaoClean/Alune/issues/98) | [仓库关联的 GitHub PR / GitLab MR](Issue-98) | 已实现；[验收与前后截图](Issue-98#验证记录)，待合并 | [#105](https://github.com/ShaoClean/Alune/pull/105)（草稿） |
 
 无 Issue 的早期规划与 PR #1 验收见[历史规划](Archive)。新页面从[模板](Design-Template)开始，完成后在本表补充入口。

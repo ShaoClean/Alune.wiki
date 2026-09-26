@@ -63,6 +63,7 @@
 | `npm test -w @alune/ssh-client` | 76 项通过；2 项 Windows 原生环境测试在 macOS 跳过 |
 | `npm run desktop:test:unit` | 42 项通过 |
 | `node --test apps/web/tests/pull-requests.integration.cjs` | 真实 Nest HTTP、SQLite、SSH 和 Git 通过；仅托管平台响应模拟；验证无缓存、分页、认证、远端变更拦截、无远端及工作区未被修改 |
+| GitHub CI | Ubuntu 22.04 / Node 22.22.0：PR 与分支 push 的 server、web、ssh-client、desktop 及 commitlint 检查全部通过（[运行记录](https://github.com/ShaoClean/Alune/actions/runs/36217754472)） |
 | `npm run build` | 5 个工作区构建成功，包含桌面应用暂存与原生模块；保留原有前端大包提示 |
 | GitHub 公开 API | 使用生产服务读取 ShaoClean/Alune，返回 30 条，分页和状态映射正常 |
 | GitLab 公开 API | 使用生产服务读取 gitlab-org/cli，返回 30 条，开放/关闭/合并状态与分页正常 |
