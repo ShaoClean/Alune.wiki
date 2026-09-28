@@ -25,5 +25,6 @@
 | [#98](https://github.com/ShaoClean/Alune/issues/98) | [仓库关联的 GitHub PR / GitLab MR](Issue-98) | 已实现；[验收与前后截图](Issue-98#验证记录)，待合并 | [#105](https://github.com/ShaoClean/Alune/pull/105)（草稿） |
 | [#107](https://github.com/ShaoClean/Alune/issues/107) | [设置页管理命名令牌，仓库按名称选择](Issue-107) | 已实现；[验证与前后截图](Issue-107-Validation)，真实私有平台及 Windows/Linux 原生桌面待验收 | [#110](https://github.com/ShaoClean/Alune/pull/110) |
 | [#109](https://github.com/ShaoClean/Alune/issues/109) | [放弃所有更改，保留暂存区并明确删除范围](Issue-109) | 已实现；[验收与前后截图](Issue-109-Validation)，原生跨平台桌面待验收 | [#115](https://github.com/ShaoClean/Alune/pull/115)（草稿） |
+| [#114](https://github.com/ShaoClean/Alune/issues/114) | [代码主题、字体与自定义主题导入](Issue-114) | [macOS 本地/SSH 验证与前后截图](Issue-114-Validation)；已实现，Windows/Linux 原生桌面待验收 | [#116](https://github.com/ShaoClean/Alune/pull/116)（草稿） |
 
 无 Issue 的早期规划与 PR #1 验收见[历史规划](Archive)。新页面从[模板](Design-Template)开始，完成后在本表补充入口。
