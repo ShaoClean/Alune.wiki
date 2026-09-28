@@ -14,7 +14,7 @@
 | [#29](https://github.com/ShaoClean/Alune/issues/29) | [关联 Worktree 与独立仓库标签](Issue-29) | [验证与前后截图](Issue-29-Validation)；已实现，待合并 | [#38](https://github.com/ShaoClean/Alune/pull/38) |
 | [#31](https://github.com/ShaoClean/Alune/issues/31) | [[优化] 参考 Codex App 重构 UI：工作区、设置入口与 Diff 布局](Issue-31) | 应用重构已实现；[验收与截图](Issue-31-Validation)，真实 SSH / 跨平台待回归 | [#33](https://github.com/ShaoClean/Alune/pull/33)（草稿） |
 | [#36](https://github.com/ShaoClean/Alune/issues/36) | [所有分支提交图与连续历史浏览](Issue-36) | [验收与前后截图](Issue-36-Validation)；已实现，待合并 | [#37](https://github.com/ShaoClean/Alune/pull/37) |
-| [#40](https://github.com/ShaoClean/Alune/issues/40) | [网络代理设置与统一请求代理 UI](Issue-40) | UI 原型与 39 项检查已完成；真实代理功能待实现（Todo） | 待创建 |
+| [#40](https://github.com/ShaoClean/Alune/issues/40) | [网络代理与远端 Git 转发](Issue-40) · [验收](Issue-40-Validation) | 实现与三平台 CI 通过、PR 待审阅；实际部署验收待完成 | [#117](https://github.com/ShaoClean/Alune/pull/117) |
 | [#50](https://github.com/ShaoClean/Alune/issues/50) | [[功能] 支持 Diff 中的图片预览](Issue-50) | 已实现；测试与构建通过，真机视觉验收待补充 | [#57](https://github.com/ShaoClean/Alune/pull/57) |
 | [#59](https://github.com/ShaoClean/Alune/issues/59) | [按新版 UI 更新 README 与工作区说明](Issue-59) | [基线、截图与隔离验证](Issue-59-Validation)；文档待审阅 | [PR #91（草稿）](https://github.com/ShaoClean/Alune/pull/91) |
 | [#66](https://github.com/ShaoClean/Alune/issues/66) | [仓库与连接的卡片 / 列表视图与 UI 设计稿](Issue-66) | [验收与前后截图](Issue-66-Validation)；已实现，待合并 | [#104](https://github.com/ShaoClean/Alune/pull/104)（草稿） |
