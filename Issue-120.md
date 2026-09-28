@@ -5,7 +5,7 @@
 - Issue：https://github.com/ShaoClean/Alune/issues/120
 - PR：https://github.com/ShaoClean/Alune/pull/121
 - 最近更新：2026-09-29
-- 代码提交：`0d48d20cff85ac0f4ddb3efee799e172e99f1212`
+- 代码提交：`6e10a450dc65c2cf6139912e994ddbd46ebc970d`
 - 基线：`development`，包含 `7c5b9ee` 的说明文档更新
 
 ## 背景与复现
@@ -18,7 +18,7 @@
 
 - 在状态模型中补充目录、嵌套仓库、Worktree、子模块类型和可打开的仓库路径。保留 Porcelain v2 子模块的提交变化、内部修改及未跟踪状态。
 - 普通目录继续显示内部文件；特殊条目使用目录/仓库图标、真实名称和类型标识。子模块仍可查看和暂存提交指针变化，仅有内部改动时不显示无效暂存按钮。
-- 嵌套仓库及 Worktree 提供说明、打开仓库和本地忽略入口，不提供单文件暂存/删除。Worktree 打开复用已有验证流程，移除仍使用专用管理入口。
+- 嵌套仓库及 Worktree 提供说明、打开仓库和本地忽略入口，不提供单文件暂存/删除。Worktree 打开复用已有验证流程，移除仍使用专用管理入口。重复打开同一连接与路径的嵌套仓库时复用已登记仓库，避免重复登记。
 - 全部暂存先列出跳过项。批量放弃的预览返回跳过路径与原因，并把跳过范围纳入确认 token；保留现有 HEAD、索引、内容和路径变化校验。文件被目录替换时跳过整个目录及其子项。
 - 暂存和单文件丢弃接口重新核验实际磁盘路径，禁止把嵌套仓库或目录当作单文件处理；支持安全的目录到文件暂存替换。
 - 本地忽略仅接受仍处于未跟踪状态的目录。向公共 Git 元数据目录下的 `info/exclude` 追加经过转义的精确目录规则，兼容关联 Worktree；保留原内容，不修改 `.gitignore`。换行路径与符号链接形式的忽略文件会被拒绝。
@@ -40,7 +40,7 @@
 | 检查 | 结果 |
 | --- | --- |
 | `npm test -w @alune/ssh-client` | 133 通过，2 个原有平台用例跳过；包含真实 SSH/SFTP、子模块、Worktree、目录替换、特殊路径、忽略规则与符号链接保护 |
-| `npm test -w web` | 161 通过 |
+| `npm test -w web` | 161 通过；补充仓库登记复用后已重跑，并重新构建 web |
 | `npm test -w server -- --ci --runInBand` | 20 suites、201 测试通过；包含 HTTP 直接调用目录暂存/丢弃/忽略与跳过预览 |
 | shared、ssh-client、web、server 构建 | 通过；Vite 保留已有的大 chunk 提示 |
 | `git diff --check`、相关文件 Prettier、commitlint | 通过 |
