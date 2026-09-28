@@ -22,6 +22,7 @@
 | `npm test -w @alune/ssh-client` | 115 tests 通过，2 项 Windows 专用测试在 macOS 跳过 |
 | `node --test packages/ssh-client/tests/discard-changes.test.cjs` | 新增 25 项测试通过；最终平台 fixture 配置调整后单独复跑通过 |
 | Git diff 检查 / commit-msg hook | 通过 |
+| [GitHub PR CI](https://github.com/ShaoClean/Alune/actions/runs/36399592357)（Node 22.22） | 四组单元测试（desktop/web/server/ssh-client）及 macOS 14、Ubuntu 22.04、Windows 本地 Git 回归全部通过 |
 
 专项覆盖：有/无首次提交，两种范围，多文件修改及删除，暂存后再次编辑，已暂存新文件/仅暂存文件，已暂存删除、重命名，忽略文件、多个 worktree，特殊字面路径（中文、空格、引号、换行、pathspec magic、前导短横线），符号链接与嵌套仓库保护，冲突/子模块/意向添加阻止，确认后文件内容/暂存区/分支/目标集合变化，执行中其他写入、删除后重建、权限失败、SSH 写后断连和通道数量限制。
 
@@ -75,4 +76,4 @@ HTTP 验证使用真实临时本地仓库核对磁盘和暂存区；重复执行
 
 ## 未验证与限制
 
-Windows/Linux 原生桌面交互、Windows OpenSSH 实机和超大仓库性能未在本机验证。CI 新增在 macOS、Windows、Linux 运行本地批量放弃回归；其结果以 PR checks 为准。指纹检查不能替代跨进程文件系统事务，应用也无法恢复直接删除的未跟踪文件。
+Windows/Linux 原生桌面交互、Windows OpenSSH 实机和超大仓库性能未在本机验证。CI 已在 macOS、Windows、Linux 运行本地批量放弃回归并通过（上表关联实际运行）。这不替代原生桌面和 Windows OpenSSH 实机交互验收。指纹检查不能替代跨进程文件系统事务，应用也无法恢复直接删除的未跟踪文件。
