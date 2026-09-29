@@ -3,7 +3,7 @@
 - 类型：功能 / 缺陷修复
 - 状态：已实现，待 PR 审阅
 - Issue：https://github.com/ShaoClean/Alune/issues/126
-- PR：待创建
+- PR：https://github.com/ShaoClean/Alune/pull/132
 - 最近更新：2026-09-30
 - 代码基线：development / 547e3f369c9107486acbd581dfb36adc9186ab15
 - 实现提交：[b695fc7](https://github.com/ShaoClean/Alune/commit/b695fc7ea7399742e3c769ae04922fd1b86c7c04)

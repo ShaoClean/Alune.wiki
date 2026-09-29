@@ -29,6 +29,6 @@
 | [#118](https://github.com/ShaoClean/Alune/issues/118) | [页面反馈弹窗与通知入口](Issue-118) | [迁移清单、macOS 验收与前后截图](Issue-118#验收记录)；已实现，待合并 | [#123](https://github.com/ShaoClean/Alune/pull/123) |
 | [#119](https://github.com/ShaoClean/Alune/issues/119) | [Markdown 文件 Preview 渲染预览](Issue-119) | [本地/SSH 验收与源码/预览对照](Issue-119#验证记录)；已实现，待审阅 | [#124](https://github.com/ShaoClean/Alune/pull/124) |
 | [#122](https://github.com/ShaoClean/Alune/issues/122) | [应用内 PR/MR 详情、Diff 与评论讨论](Issue-122) | 已实现；[验收与截图](Issue-122#验证记录)，真实私有 GitLab 与跨平台桌面待验收 | [#125](https://github.com/ShaoClean/Alune/pull/125) |
-| [#126](https://github.com/ShaoClean/Alune/issues/126) | [恢复上次打开的仓库标签](Issue-126) | 已实现；[macOS 进程重启、强杀及网页复验](Issue-126#验证记录)，Windows/Linux 原生待验收 | 待创建 |
+| [#126](https://github.com/ShaoClean/Alune/issues/126) | [恢复上次打开的仓库标签](Issue-126) | 已实现；[macOS 进程重启、强杀及网页复验](Issue-126#验证记录)，Windows/Linux 原生待验收 | [#132](https://github.com/ShaoClean/Alune/pull/132) |
 
 无 Issue 的早期规划与 PR #1 验收见[历史规划](Archive)。新页面从[模板](Design-Template)开始，完成后在本表补充入口。
