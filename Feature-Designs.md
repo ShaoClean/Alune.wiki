@@ -27,6 +27,6 @@
 | [#109](https://github.com/ShaoClean/Alune/issues/109) | [放弃所有更改，保留暂存区并明确删除范围](Issue-109) | 已实现；[验收与前后截图](Issue-109-Validation)，原生跨平台桌面待验收 | [#115](https://github.com/ShaoClean/Alune/pull/115)（草稿） |
 | [#114](https://github.com/ShaoClean/Alune/issues/114) | [代码主题、字体与自定义主题导入](Issue-114) | [macOS 本地/SSH 验证与前后截图](Issue-114-Validation)；已实现，Windows/Linux 原生桌面待验收 | [#116](https://github.com/ShaoClean/Alune/pull/116)（草稿） |
 | [#118](https://github.com/ShaoClean/Alune/issues/118) | [页面反馈弹窗与通知入口](Issue-118) | [迁移清单、macOS 验收与前后截图](Issue-118#验收记录)；已实现，待合并 | [#123](https://github.com/ShaoClean/Alune/pull/123) |
-| [#119](https://github.com/ShaoClean/Alune/issues/119) | [Markdown 文件 Preview 渲染预览](Issue-119) | [本地/SSH 验收与源码/预览对照](Issue-119#验证记录)；已实现，待审阅 | 待创建 |
+| [#119](https://github.com/ShaoClean/Alune/issues/119) | [Markdown 文件 Preview 渲染预览](Issue-119) | [本地/SSH 验收与源码/预览对照](Issue-119#验证记录)；已实现，待审阅 | [#124](https://github.com/ShaoClean/Alune/pull/124) |
 
 无 Issue 的早期规划与 PR #1 验收见[历史规划](Archive)。新页面从[模板](Design-Template)开始，完成后在本表补充入口。

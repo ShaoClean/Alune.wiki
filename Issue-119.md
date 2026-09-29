@@ -3,7 +3,7 @@
 - 类型：功能
 - 状态：已实现，本地验收通过，待审阅
 - Issue：https://github.com/ShaoClean/Alune/issues/119
-- PR：待创建
+- PR：https://github.com/ShaoClean/Alune/pull/124
 - 最近更新：2026-09-29
 - 代码基线：`development` / `7f42589`
 - 实现提交：`877538989f0b49b09aba57c0bf7e8982f795996f`
@@ -90,6 +90,7 @@ SVG 等额外图片格式、HTML、MDX、Mermaid 和公式不在支持范围。�
 ## 关联资料
 
 - [Issue #119](https://github.com/ShaoClean/Alune/issues/119)
+- [PR #124](https://github.com/ShaoClean/Alune/pull/124)
 - [文件视图接入](https://github.com/ShaoClean/Alune/blob/877538989f0b49b09aba57c0bf7e8982f795996f/apps/web/src/components/FilesView.tsx)
 - [Markdown 渲染与图片加载](https://github.com/ShaoClean/Alune/blob/877538989f0b49b09aba57c0bf7e8982f795996f/apps/web/src/components/MarkdownPreview.tsx)
 - [资源边界与标题锚点](https://github.com/ShaoClean/Alune/blob/877538989f0b49b09aba57c0bf7e8982f795996f/apps/web/src/components/markdown-resources.ts)
