@@ -3,7 +3,7 @@
 - 类型：功能
 - 状态：已实现，待 PR 审阅；真实私有 GitLab 与跨平台桌面待验收
 - Issue：https://github.com/ShaoClean/Alune/issues/122
-- PR：待创建
+- PR：https://github.com/ShaoClean/Alune/pull/125
 - 最近更新：2026-09-29
 - 代码基线：`development` / `08ff93c`
 - 实现提交：[d06b505bd37f9f70d091b06ae2f984702e1294ca](https://github.com/ShaoClean/Alune/commit/d06b505bd37f9f70d091b06ae2f984702e1294ca)
