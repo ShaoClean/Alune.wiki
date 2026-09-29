@@ -67,30 +67,30 @@ Electron 中只允许应用自身可信 renderer/origin 的 `clipboard-sanitized
 
 迁移前 Git 取消：
 
-![迁移前 Git 取消横幅](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/before-git-cancel.png)
+![迁移前 Git 取消横幅](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/before-git-cancel.png?v=25f9044)
 
 迁移后浅色弹窗：
 
-![迁移后 Git 取消弹窗](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/after-git-cancel-light.png)
+![迁移后 Git 取消弹窗](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/after-git-cancel-light.png?v=25f9044)
 
 历史、文件、PR/MR：
 
-![历史读取失败](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/history-error.png)
-![目录刷新失败](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/files-error.png)
-![PR/MR 读取失败](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/pull-requests-error.png)
+![历史读取失败](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/history-error.png?v=25f9044)
+![目录刷新失败](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/files-error.png?v=25f9044)
+![PR/MR 读取失败](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/pull-requests-error.png?v=25f9044)
 
 设置与代理：
 
-![提交生成设置保存失败](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/settings-save-error.png)
-![代理配置冲突](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/proxy-conflict.png)
-![版本更新失败](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/update-error.png)
+![提交生成设置保存失败](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/settings-save-error.png?v=25f9044)
+![代理配置冲突](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/proxy-conflict.png?v=25f9044)
+![版本更新失败](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/update-error.png?v=25f9044)
 
 持续说明与边界：
 
-![按需查看仓库说明](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/repository-notices.png)
-![深色 Diff 全屏中的反馈](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/fullscreen-dark.png)
-![全屏内按需打开提示](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/fullscreen-notices.png)
-![窄窗口长错误](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/long-error-narrow.png)
+![按需查看仓库说明](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/repository-notices.png?v=25f9044)
+![深色 Diff 全屏中的反馈](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/fullscreen-dark.png?v=25f9044)
+![全屏内按需打开提示](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/fullscreen-notices.png?v=25f9044)
+![窄窗口长错误](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/long-error-narrow.png?v=25f9044)
 
 ## 复验与边界
 
