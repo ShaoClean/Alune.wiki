@@ -518,6 +518,7 @@ main {
   line-height: 1.04;
   letter-spacing: -0.02em;
   text-wrap: balance;
+  word-break: keep-all;
 }
 .h2 .en {
   display: block;
@@ -642,6 +643,7 @@ main {
   align-items: center;
   min-height: 100dvh;
   padding: 150px 0 110px;
+  overflow-x: clip;
 }
 .cover-grid {
   display: grid;
@@ -664,6 +666,7 @@ main {
   font-size: clamp(24px, 2.4vw, 34px);
   font-weight: 500;
   letter-spacing: 0.02em;
+  word-break: keep-all;
 }
 .cover .lede {
   margin-top: 18px;
@@ -1858,6 +1861,20 @@ main {
 .pop-stage.is-up .pop {
   transform-origin: bottom right;
 }
+.pop-stage.is-up.is-left .pop {
+  transform-origin: bottom left;
+}
+.menus-pair {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 48px 64px;
+  width: 100%;
+}
+.menus-pair .pop-stage {
+  width: auto;
+}
 .pc-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -2007,7 +2024,8 @@ main {
 }
 .phone-wrap {
   display: grid;
-  justify-items: center;
+  flex: 0 1 375px;
+  min-width: 0;
   gap: 16px;
 }
 .phone-wrap figcaption {
@@ -2016,7 +2034,7 @@ main {
   text-align: center;
 }
 .phone {
-  width: min(375px, 100%);
+  width: 100%;
   height: 760px;
   padding: 10px;
   border-radius: 54px;
@@ -2094,6 +2112,7 @@ main {
    --------------------------------------------------------------------- */
 .impl {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 20px;
 }
 .impl .matrix {

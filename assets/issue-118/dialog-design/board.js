@@ -195,8 +195,9 @@
     const map = states.get(scope);
     if (!map) return;
     within(scope, '[data-group]').forEach((ctrl) => syncControl(ctrl, map.get(ctrl.dataset.group)));
+    // toggleAttribute also covers SVG glyph variants, which have no `hidden` property.
     within(scope, '[data-case]').forEach((el) => {
-      el.hidden = !matches(el.dataset.case, map);
+      el.toggleAttribute('hidden', !matches(el.dataset.case, map));
     });
     within(scope, '[data-enable]').forEach((el) => setEnabled(el, matches(el.dataset.enable, map)));
   }

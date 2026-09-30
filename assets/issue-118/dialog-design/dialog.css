@@ -615,6 +615,11 @@
 .dlg-hints.is-warn {
   color: var(--tone-fg);
 }
+.dlg-hints .ic {
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
 .dlg-actions {
   display: flex;
   align-items: center;
@@ -1509,6 +1514,7 @@ kbd,
 .stat span {
   font-size: 11.5px;
   color: var(--text-muted);
+  word-break: keep-all;
 }
 .stat em {
   justify-self: start;
@@ -1516,12 +1522,67 @@ kbd,
   font-size: 11px;
   font-style: normal;
 }
-.stat[data-tone] b {
+.stat[data-tone] b,
+.stat.tone b {
   color: var(--tone-fg);
 }
 .stat.is-off b {
   color: var(--text-muted);
   opacity: 0.55;
+}
+.stats.is-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.stat b small {
+  margin-left: 2px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* Switch rows (layout settings) */
+.sw-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 11px 14px;
+}
+.sw-row + .sw-row {
+  box-shadow: inset 0 1px 0 var(--hair);
+}
+.sw-row > span {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+  font-size: 13px;
+  font-weight: 500;
+}
+.sw-row small {
+  font-size: 11.5px;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+/* Release notes */
+.rel {
+  display: grid;
+  gap: 7px;
+  padding: 12px 14px 13px;
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+.rel li {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr);
+  gap: 10px;
+  align-items: baseline;
+}
+.rel li > b {
+  justify-self: start;
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--tone-fg);
 }
 
 /* Ledger: will change vs will keep */
@@ -1936,6 +1997,10 @@ kbd,
   height: 1px;
   margin: 4px 8px;
   background: var(--hair);
+}
+.menu > [role='group'][hidden] + .menu-sep,
+.menu > .menu-sep:has(+ [role='group'][hidden]) {
+  display: none;
 }
 .pop-search {
   display: flex;
@@ -2393,6 +2458,19 @@ kbd,
   }
   .mn-layer .opt-grid {
     grid-template-columns: 1fr;
+  }
+  /* Context pill may wrap instead of clipping the level tag */
+  .dlg-eyebrow {
+    flex-wrap: wrap;
+    row-gap: 1px;
+    height: auto;
+    padding-block: 2px;
+    border-radius: 11px;
+  }
+  .dlg-eyebrow .lvl {
+    margin-left: 0;
+    padding-left: 0;
+    box-shadow: none;
   }
 }
 

@@ -26,7 +26,7 @@
 | [#107](https://github.com/ShaoClean/Alune/issues/107) | [设置页管理命名令牌，仓库按名称选择](Issue-107) | 已实现；[验证与前后截图](Issue-107-Validation)，真实私有平台及 Windows/Linux 原生桌面待验收 | [#110](https://github.com/ShaoClean/Alune/pull/110) |
 | [#109](https://github.com/ShaoClean/Alune/issues/109) | [放弃所有更改，保留暂存区并明确删除范围](Issue-109) | 已实现；[验收与前后截图](Issue-109-Validation)，原生跨平台桌面待验收 | [#115](https://github.com/ShaoClean/Alune/pull/115)（草稿） |
 | [#114](https://github.com/ShaoClean/Alune/issues/114) | [代码主题、字体与自定义主题导入](Issue-114) | [macOS 本地/SSH 验证与前后截图](Issue-114-Validation)；已实现，Windows/Linux 原生桌面待验收 | [#116](https://github.com/ShaoClean/Alune/pull/116)（草稿） |
-| [#118](https://github.com/ShaoClean/Alune/issues/118) | [页面反馈弹窗与通知入口](Issue-118) | [迁移清单、macOS 验收与前后截图](Issue-118#验收记录)；已实现，待合并 | [#123](https://github.com/ShaoClean/Alune/pull/123) |
+| [#118](https://github.com/ShaoClean/Alune/issues/118) | [页面反馈弹窗与通知入口](Issue-118) | [迁移清单、macOS 验收与前后截图](Issue-118#验收记录)；已实现，待合并；[弹窗系统 UI 设计稿](Issue-118#弹窗系统-ui-设计稿)待确认 | [#123](https://github.com/ShaoClean/Alune/pull/123) |
 | [#119](https://github.com/ShaoClean/Alune/issues/119) | [Markdown 文件 Preview 渲染预览](Issue-119) | [本地/SSH 验收与源码/预览对照](Issue-119#验证记录)；已实现，待审阅 | [#124](https://github.com/ShaoClean/Alune/pull/124) |
 | [#122](https://github.com/ShaoClean/Alune/issues/122) | [应用内 PR/MR 详情、Diff 与评论讨论](Issue-122) | 已实现；[验收与截图](Issue-122#验证记录)，真实私有 GitLab 与跨平台桌面待验收 | [#125](https://github.com/ShaoClean/Alune/pull/125) |
 | [#126](https://github.com/ShaoClean/Alune/issues/126) | [恢复上次打开的仓库标签](Issue-126) | 已实现；[macOS 进程重启、强杀及网页复验](Issue-126#验证记录)，Windows/Linux 原生待验收 | [#132](https://github.com/ShaoClean/Alune/pull/132) |
