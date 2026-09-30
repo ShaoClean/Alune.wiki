@@ -21,11 +21,11 @@
 ## 验证记录
 
 - 类型：功能；状态：已实现，待代码审阅。
-- 日期：2026-10-01；实现提交：`451c768`，最终验证提交：`3aa0bca`（分支 `codex/file-context-menu-135`，基于 development / `6a35428`）；PR：[#141](https://github.com/ShaoClean/Alune/pull/141)（草稿）。
+- 日期：2026-10-01；实现提交：`451c768`，最终验证提交：`2657d95`（分支 `codex/file-context-menu-135`，基于 development / `6a35428`）；PR：[#141](https://github.com/ShaoClean/Alune/pull/141)（草稿）。
 - 环境：macOS arm64，Node.js 25.5.0，本机 Git；临时 loopback SSH/SFTP 服务，不访问实际远端仓库。
 - 构建：shared、ssh-client、server、web 通过；Vite 仍报告已有的大 chunk 提示。
-- 受影响 transport 回归：45 项通过（首轮 43 项，加 2 项子模块与删除后断线回归）（workspace-file-actions、local-connection、new-file-deletion、new-file-deletion-ssh、repository-files）。
-- HTTP / local Git 集成：19/19 通过，包括工作区文件接口参数、令牌校验与索引保留。
+- 受影响 transport 回归：46 项通过（首轮 43 项，加 2 项子模块与删除后断线回归，以及 1 项仅大小写重命名完成后丢失响应的回归）（workspace-file-actions、local-connection、new-file-deletion、new-file-deletion-ssh、repository-files）。
+- HTTP / local Git 集成：20/20 通过，包括工作区文件接口参数、令牌校验与索引保留。
 - 前端：独立功能分支 197/197 通过。此前混合工作区 204/204 通过；最终截图与构建均来自独立分支，不包含并行的文件状态着色改动。
 - 浏览器：两视图右键目标独立于选中文件；Shift+F10 呼出、方向键与 Enter 执行、Esc、取消、外部点击关闭、窗口右下角定位未超出可视区域；中文/空格名称重命名与列表刷新；已暂存文件永久删除后索引原 blob 保留；已消失文件禁用修改并说明原因；绝对路径与相对路径复制成功，注入剪贴板拒绝后显示失败反馈。
 
@@ -43,7 +43,7 @@
 
 Windows/Linux 原生 UI、Windows OpenSSH 服务端以及真实网络断线尚未现场验证。已将工作区 HTTP 测试加入现有三平台 local-git CI，测试中的 SSH 为真实协议的临时本机服务，权限/断线还包含故障注入，不能等同真实服务器验收。
 
-SFTP v3 不提供基于目录文件描述符的事务和原子 compare-and-delete；在校验与远端文件操作之间主动恶意替换父目录的极小竞态无法完全消除。普通外部修改通过令牌和操作前路径核验拒绝。非覆盖本地重命名使用 hard link/unlink；不支持硬链接的文件系统会明确报错，极端 unlink 失败可能保留两个路径并提示核对，不冒险删除并发替换后的目标。仅大小写改名中断时会尝试恢复，恢复失败报告临时路径。
+SFTP v3 不提供基于目录文件描述符的事务和原子 compare-and-delete；在校验与远端文件操作之间主动恶意替换父目录的极小竞态无法完全消除。普通外部修改通过令牌和操作前路径核验拒绝。非覆盖本地重命名使用 hard link/unlink；不支持硬链接的文件系统会明确报错，极端 unlink 失败可能保留两个路径并提示核对，不冒险删除并发替换后的目标。仅大小写改名中断时会尝试恢复，无法确认恢复结果时列出原路径、新路径和临时路径，要求核对实际文件位置，不断言文件留在临时路径。
 
 回退代码后需单独回退本 Wiki 的功能说明。已执行的工作区删除/重命名不随代码回退恢复；暂存内容保留。
 
@@ -55,4 +55,7 @@ SFTP v3 不提供基于目录文件描述符的事务和原子 compare-and-delet
 - Windows 本地 Git 首轮失败：[运行记录](https://github.com/ShaoClean/Alune/actions/runs/36774196130)。新测试夹具使用 JavaScript `realpathSync` 保留了 `RUNNER~1` 短路径，而生产适配器使用 `realpath.native` 正确返回 `runneradmin` 完整路径；断言不一致，文件操作未报错。
 - `3aa0bca` 将夹具改为原生路径解析，并补充仅大小写重命名的 HTTP 原生文件系统验证。本机 3 项 workspace-file 测试通过；与原 local-git 合计 20 项。
 
-- 最终 `3aa0bca` 的 Windows/macOS/Linux 本地 Git（含新工作区 HTTP 测试）、网络代理及全部单元测试通过：[完整三平台运行](https://github.com/ShaoClean/Alune/actions/runs/36775261014)。Windows 仅大小写重命名、路径规范化及暂存保留由原生 CI 验证。原生桌面 UI 仍按上文列为未现场验收。
+- `3aa0bca` 的 Windows/macOS/Linux 本地 Git（含新工作区 HTTP 测试）、网络代理及全部单元测试通过：[完整三平台运行](https://github.com/ShaoClean/Alune/actions/runs/36775261014)。Windows 仅大小写重命名、路径规范化及暂存保留由原生 CI 验证。原生桌面 UI 仍按上文列为未现场验收。
+
+- `2657d95` 修正仅大小写改名在完成后丢失响应且恢复结果无法确认时的提示，列出所有可能路径，避免错误断言文件仍在临时位置。新增跨平台回归模拟操作已成功但连接随后断开，核验文件实际位于新路径、临时路径不存在，且错误提示不误报位置。本机 workspace-file-actions 8/8 通过，shared 与 ssh-client 包构建通过。
+- 最终提交 `2657d95` 的全部单元测试、Windows/macOS/Linux 本地 Git 与网络代理检查通过：[最终完整三平台运行](https://github.com/ShaoClean/Alune/actions/runs/36777556656)。
