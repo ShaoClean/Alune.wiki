@@ -1,7 +1,7 @@
 # Issue #127：设置页 UI 适配主界面布局
 
 - 类型：优化
-- 状态：待确认（设计稿）；尚未实现
+- 状态：设计已确认；实现与验收进行中
 - Issue：https://github.com/ShaoClean/Alune/issues/127
 - PR：待创建
 - 最近更新：2026-09-30
@@ -135,14 +135,16 @@ AI 服务商：正文宽 1204px，服务商列表 210px，详情内容最大 760
 8. **设计稿**：实现前先确认本页设计稿。
 9. **左栏隐藏时的返回入口**：左栏收起或处于抽屉模式时，在顶栏左侧、左栏开关旁显示同一个返回按钮。
 
-## 设计稿建议（待确认）
+## 设计稿决定（2026-09-30 已确认）
+
+用户在实现任务中确认现有设计稿与以下 a–d 项，随后开始实现；同时确认普通输入框、下拉和密码框统一为 34px。
 
 - **(a) 正文宽度**：两档，均左对齐。表单类（提交生成、布局、外观、版本更新）最大 760px；宽内容（访问令牌、网络代理）最大 1180px。服务商页铺满正文，详情内容最大 760px。
 - **(b) 状态栏**：设置中保持工作区上下文（当前仓库与路径），同时提示返回后所在的位置，不另外显示设置专用内容。
 - **(c) 可访问名称**：设置中左栏开关为“隐藏 / 显示设置分类”，拖拽手柄为“调整设置分类宽度”，抽屉遮罩为“关闭设置分类”，左栏区域为“设置导航”；分类导航仍为“设置分类”。目前左栏开关固定为“隐藏 / 显示左侧工作区”（[PanelToggle.tsx:10](https://github.com/ShaoClean/Alune/blob/547e3f369c9107486acbd581dfb36adc9186ab15/apps/web/src/components/PanelToggle.tsx#L10)）。
 - **(d) 返回按钮样式**：顶栏中的返回按钮为 30 × 30 图标按钮，与左栏开关同尺寸；左栏标题旁为小号文字图标按钮。两处的 `aria-label` 与 `title` 均为“返回工作区”。
 
-另外，设置页中的普通 antd `Input`（如 API 地址、服务器地址）高 26px，而 `Select` 和密码框为 34px。这是现有行为，源于 `.settings-center input { font: inherit }` 覆盖了 antd 的字体与行高（[settings.css:28](https://github.com/ShaoClean/Alune/blob/547e3f369c9107486acbd581dfb36adc9186ab15/apps/web/src/settings.css#L28-L33)），v0.5.0 截图中也是如此，设计稿保持原样。改用 antd `Select` 后同一表单中的高度差更明显，是否在本次统一为 34px 待确认。
+另外，设置页中的普通 antd `Input`（如 API 地址、服务器地址）高 26px，而 `Select` 和密码框为 34px。这是现有行为，源于 `.settings-center input { font: inherit }` 覆盖了 antd 的字体与行高（[settings.css:28](https://github.com/ShaoClean/Alune/blob/547e3f369c9107486acbd581dfb36adc9186ab15/apps/web/src/settings.css#L28-L33)），v0.5.0 截图中也是如此，设计稿保持原样。改用 antd `Select` 后同一表单中的高度差更明显，用户于 2026-09-30 确认按设计稿实施，并在本次将输入框统一为 34px。
 
 ## 验收标准
 
