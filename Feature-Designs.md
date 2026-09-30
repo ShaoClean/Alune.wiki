@@ -35,3 +35,4 @@
 | [#137](https://github.com/ShaoClean/Alune/issues/137) | [仓库数据总览：功能、图表与交互视觉稿](Issue-137) | 综合看板方向已确认；视觉稿与演示数据检查完成，产品未实现／未验收 | 待创建 |
 
 无 Issue 的早期规划与 PR #1 验收见[历史规划](Archive)。新页面从[模板](Design-Template)开始，完成后在本表补充入口。
+| [#135](https://github.com/ShaoClean/Alune/issues/135) | [文件列表右键菜单](Issue-135) | 已实现；macOS 本地、Worktree、SSH/SFTP 自动测试及浏览器验收通过；Windows/Linux 原生待 CI 验证 | [#141](https://github.com/ShaoClean/Alune/pull/141)（草稿） |
