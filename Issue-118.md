@@ -4,7 +4,7 @@
 - 状态：已实现，待 PR 合并
 - Issue：https://github.com/ShaoClean/Alune/issues/118
 - PR：https://github.com/ShaoClean/Alune/pull/123
-- 最近更新：2026-09-29
+- 最近更新：2026-09-30
 - 代码基线：`development` / `7c5b9ee`；实现：`25f90446a952610e5dea8ef5777b5e64cf4b1694`
 - 工作分支：`codex/issue-118-feedback`，独立 worktree
 
@@ -97,6 +97,20 @@ Electron 中只允许应用自身可信 renderer/origin 的 `clipboard-sanitized
 合成 API：`node apps/web/tests/fixtures/feedback-api.mjs 3198`，将开发 Vite 的 `/api` 代理指向 `http://127.0.0.1:3198`。`POST /__faults` 接受例如 `{"log":true}`、`{"tree":true}`、`{"outdated":true}`；空对象恢复正常响应。页面由真实组件渲染，未修改截图中的 DOM。
 
 Windows/Linux 原生桌面、真实私有 GitHub/GitLab、真实发布源与真实 SSH 断网取消场景未在本机逐项执行；本次不改变后端 Git 取消、回滚、鉴权与配置持久化语义。回退代码 PR 后需单独核对 Wiki 修订。
+
+## 历史弹窗设计附件
+
+归档日期：2026-09-30。以下三个文件从主仓库工作区的未跟踪目录 `docs/design/dialogs/assets/` 原样转存到 Wiki，作为弹窗设计资源备份；文件内容没有修改。
+
+这些资源不改变本页已记录的实现方案与验收结论，也不代表已接入当前产品。本次归档仅包含 CSS/JS 文件，没有配套 HTML 入口。
+
+| 附件 | 用途 | 字节数 | SHA-256 |
+| --- | --- | --- | --- |
+| [board.css](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/dialog-design/board.css) | 设计画板的布局与展示样式 | 53,225 | `9cef0e619d86ae4e30fda2fb2e28507bd10d84924e7610bda44e218a06b37c6f` |
+| [board.js](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/dialog-design/board.js) | 设计画板的交互脚本 | 29,009 | `6f17eae0325280acf9a0ff6efdc6fba0fbd7581158850819a4e760dd015ef9cf` |
+| [dialog.css](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/dialog-design/dialog.css) | 月光弹窗的主题与组件样式 | 54,123 | `a98430bf8f56c0c5ac50f3d15127cfcfdba9556b411aa0346ef455a067622f36` |
+
+需要恢复原始资料时，下载三个附件并放回 `docs/design/dialogs/assets/`；可按上表的字节数与 SHA-256 校验内容。附件在 Wiki 的独立 Git 历史中保存，主仓库无需再次提交完整副本。
 
 ## 关联资料
 
