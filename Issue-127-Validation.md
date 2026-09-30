@@ -52,6 +52,7 @@
 | `npm run desktop:build` | 通过；包含后端、shared、Web及Electron原生依赖构建。 |
 | `npm run desktop:test` | 45项单元测试、Electron write/restore两阶段冒烟全部通过，包含新增设置外壳测试。 |
 | 补充本地/SSH代码阅读验收 | 本地通过；SSH失败：ssh2 SFTP通道关闭抛出 `No response from server`。使用改造前Web产物和原始测试脚本复跑，得到相同异常；确认本环境基线同样失败，不计为本次通过项。 |
+| PR CI（同一提交） | [测试工作流](https://github.com/ShaoClean/Alune/actions/runs/36704546509)和[commitlint](https://github.com/ShaoClean/Alune/actions/runs/36704546517)全部通过：Web/desktop/server/ssh-client单元测试，macOS/Windows/Linux本地Git与网络代理检查。这些服务测试不代表Windows/Linux原生窗口验收。 |
 | `git diff --check` | 通过。改动的TS/TSX格式检查通过；workspace-layout.css原基线存在格式差异，本次未批量格式化。 |
 
 过程中的失败保留：截图检查发现多行输入被压成34px、代理保存栏底部留白、窄屏开关与文字间距不足，修复后重新截图并运行桌面回归；新增非零滚动测试首次受窗口680px最小高度限制，测试临时解除限制并在finally恢复，重跑通过。额外代码阅读测试首次沿用原生Select定位，更新为antd后本地场景通过，SSH场景曾在60/120秒整体时限内超时；进一步采样定位为Electron未捕获异常弹窗阻塞，测试启动器现将异常写入日志并退出；使用原Web产物/原始脚本复验也出现相同SFTP异常，见上表。
