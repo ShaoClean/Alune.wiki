@@ -21,7 +21,7 @@
 ## 验证记录
 
 - 类型：功能；状态：已实现，待代码审阅。
-- 日期：2026-10-01；代码提交：`451c768`（分支 `codex/file-context-menu-135`，基于 development / `6a35428`）；PR：[#141](https://github.com/ShaoClean/Alune/pull/141)（草稿）。
+- 日期：2026-10-01；实现提交：`451c768`，最终验证提交：`3aa0bca`（分支 `codex/file-context-menu-135`，基于 development / `6a35428`）；PR：[#141](https://github.com/ShaoClean/Alune/pull/141)（草稿）。
 - 环境：macOS arm64，Node.js 25.5.0，本机 Git；临时 loopback SSH/SFTP 服务，不访问实际远端仓库。
 - 构建：shared、ssh-client、server、web 通过；Vite 仍报告已有的大 chunk 提示。
 - 受影响 transport 回归：45 项通过（首轮 43 项，加 2 项子模块与删除后断线回归）（workspace-file-actions、local-connection、new-file-deletion、new-file-deletion-ssh、repository-files）。
@@ -48,3 +48,11 @@ SFTP v3 不提供基于目录文件描述符的事务和原子 compare-and-delet
 回退代码后需单独回退本 Wiki 的功能说明。已执行的工作区删除/重命名不随代码回退恢复；暂存内容保留。
 
 代码永久链接：[实现提交](https://github.com/ShaoClean/Alune/commit/451c768)。
+
+### CI 补充记录
+
+- 2026-10-01，`451c768` 的全部单元测试、macOS/Linux 本地 Git 与网络代理检查通过。
+- Windows 本地 Git 首轮失败：[运行记录](https://github.com/ShaoClean/Alune/actions/runs/36774196130)。新测试夹具使用 JavaScript `realpathSync` 保留了 `RUNNER~1` 短路径，而生产适配器使用 `realpath.native` 正确返回 `runneradmin` 完整路径；断言不一致，文件操作未报错。
+- `3aa0bca` 将夹具改为原生路径解析，并补充仅大小写重命名的 HTTP 原生文件系统验证。本机 3 项 workspace-file 测试通过；与原 local-git 合计 20 项。
+
+- 最终 `3aa0bca` 的 Windows/macOS/Linux 本地 Git（含新工作区 HTTP 测试）、网络代理及全部单元测试通过：[完整三平台运行](https://github.com/ShaoClean/Alune/actions/runs/36775261014)。Windows 仅大小写重命名、路径规范化及暂存保留由原生 CI 验证。原生桌面 UI 仍按上文列为未现场验收。
