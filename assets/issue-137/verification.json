@@ -1,0 +1,111 @@
+{
+  "checks": [
+    {
+      "source": "all",
+      "days": 7,
+      "repositories": 48,
+      "commits": 101,
+      "valid": true
+    },
+    {
+      "source": "all",
+      "days": 30,
+      "repositories": 48,
+      "commits": 427,
+      "valid": true
+    },
+    {
+      "source": "all",
+      "days": 90,
+      "repositories": 48,
+      "commits": 1082,
+      "valid": true
+    },
+    {
+      "source": "local",
+      "days": 7,
+      "repositories": 24,
+      "commits": 46,
+      "valid": true
+    },
+    {
+      "source": "local",
+      "days": 30,
+      "repositories": 24,
+      "commits": 189,
+      "valid": true
+    },
+    {
+      "source": "local",
+      "days": 90,
+      "repositories": 24,
+      "commits": 480,
+      "valid": true
+    },
+    {
+      "source": "dev",
+      "days": 7,
+      "repositories": 12,
+      "commits": 30,
+      "valid": true
+    },
+    {
+      "source": "dev",
+      "days": 30,
+      "repositories": 12,
+      "commits": 138,
+      "valid": true
+    },
+    {
+      "source": "dev",
+      "days": 90,
+      "repositories": 12,
+      "commits": 350,
+      "valid": true
+    },
+    {
+      "source": "staging",
+      "days": 7,
+      "repositories": 8,
+      "commits": 22,
+      "valid": true
+    },
+    {
+      "source": "staging",
+      "days": 30,
+      "repositories": 8,
+      "commits": 87,
+      "valid": true
+    },
+    {
+      "source": "staging",
+      "days": 90,
+      "repositories": 8,
+      "commits": 220,
+      "valid": true
+    },
+    {
+      "source": "build",
+      "days": 7,
+      "repositories": 4,
+      "commits": 3,
+      "valid": true
+    },
+    {
+      "source": "build",
+      "days": 30,
+      "repositories": 4,
+      "commits": 13,
+      "valid": true
+    },
+    {
+      "source": "build",
+      "days": 90,
+      "repositories": 4,
+      "commits": 32,
+      "valid": true
+    }
+  ],
+  "allPassed": true,
+  "charts": 5
+}
