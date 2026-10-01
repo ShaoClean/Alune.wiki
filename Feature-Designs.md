@@ -39,4 +39,6 @@
 
 | [#146](https://github.com/ShaoClean/Alune/issues/146) | [月光主题统一（仅主题替换）](Issue-146) | 已实现；前后截图、208 项前端测试、45 项桌面单元测试及完整烟雾测试通过，待合并 | [#147](https://github.com/ShaoClean/Alune/pull/147) |
 
+| [#161](https://github.com/ShaoClean/Alune/issues/161) | [工作区按钮 hover 与提示、推送顶部白线](Issue-161) | 已实现；218 项测试、构建、Web 深浅主题与交互验收通过，原生桌面未运行 | [#162](https://github.com/ShaoClean/Alune/pull/162) |
+
 无 Issue 的早期规划与 PR #1 验收见[历史规划](Archive)。新页面从[模板](Design-Template)开始，完成后在本表补充入口。
