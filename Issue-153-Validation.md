@@ -130,7 +130,7 @@ postMessage 接收代码核对 origin、source 和示例 ID，未放宽任意消
 - [x] Pages 部署。
 - [x] 公开 UI / 组件 / preview 直接访问、刷新、资源、主题与交互。
 
-Windows / Linux 原生现场 UI 未执行；现有跨平台 CI 作为自动验证，不能冒充现场验收。公开部署已验收；总 Issue / P6 在最终状态同步后关闭。
+Windows / Linux 原生现场 UI 未执行；现有跨平台 CI 作为自动验证，不能冒充现场验收。公开部署已验收；总 Issue / P6 的全部关闭条件已满足。
 
 ### CI 交接
 
@@ -151,7 +151,7 @@ Wiki 初次推送遇到 HTTP400 和 github.com DNS 连接故障；通过 GitHub 
 - [AluneModal](https://shaoclean.github.io/Alune/ui/alune-modal/)：直访 / 刷新，浅外层 + 深 iframe 独立、浮层隔离、L0 聚焦 / Escape 恢复、真实复制成功。
 - [独立预览](https://shaoclean.github.io/Alune/ui/preview/modal/?theme=dark&motion=reduced)：直访 / 刷新，L2 取消焦点、文字与勾选门槛、Enter 停用通过。
 - 390×844 组件页无页面横向溢出，移动目录 Escape 后恢复。
-- 真实已加载资源（主页面与 iframe 的 JS/CSS/图片/字体）21 项全部 HEAD 200，无失败。
+- 真实已加载资源（主页面与 iframe 的 JS/CSS/图片/字体）21 项 HEAD 请求均成功，无失败。
 - Wiki 方案、覆盖、验收 Markdown 与代表截图公开 GET/HEAD 200；截图如下。
 
 ![Alune 公开 UI 文档](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-153/public-index.webp)
@@ -159,3 +159,11 @@ Wiki 初次推送遇到 HTTP400 和 github.com DNS 连接故障；通过 GitHub 
 ![Alune 公开文档窄屏](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-153/public-mobile.webp)
 
 ![Alune 公开独立预览危险确认](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-153/public-preview.webp)
+
+### 合入后的持续检查
+
+- [development 全套单元与跨平台测试](https://github.com/ShaoClean/Alune/actions/runs/36902903429)：全部成功。
+- [development commitlint](https://github.com/ShaoClean/Alune/actions/runs/36902903400)：成功。
+- [公开更新日志](https://github.com/ShaoClean/Alune/actions/runs/36902903496)：成功。
+
+P0～P6、PR、部署和公开验收均完成。Windows/Linux 原生现场 UI 未执行，已明确区别于通过的跨平台自动测试；不影响本计划已定义的关闭条件。
