@@ -43,6 +43,7 @@
 | `npm test -w web` | 208 / 208 通过，包含深浅主题文字、语义色与焦点对比度校验 |
 | `npm run desktop:build` | 通过，5 个构建任务成功 |
 | `npm run desktop:test` | 45 / 45 单元测试通过；完整 write / restore 烟雾测试通过 |
+| GitHub CI | PR #147 的 22 项检查全部通过（提交规范、各包单元测试、macOS / Windows / Linux 本地 Git 与网络代理自动回归）；不等同于跨平台原生视觉验收 |
 | 桌面回归 | 弹窗焦点/风险确认/减少动态效果、窄设置页、Diff/历史、本地 Git、主题及代码外观重启持久化通过 |
 | 深浅与系统主题 | 手动切换及模拟系统 light / dark 后 UI 正确切换 |
 | 减少动态效果 | 模拟系统 reduce 后根节点 reducedMotion=true |
