@@ -298,6 +298,8 @@ Alune 的桌面应用、Web 工作区与官网统一采用从[弹窗系统设计
 <a id="implementation"></a>
 ## 规范目标与当前实现差异
 
+> 主题替换实现更新：[Issue #146](Issue-146) / [PR #147](https://github.com/ShaoClean/Alune/pull/147) 已统一全局字体、共享材质令牌与控件皮肤并完成本机验收。仅替换主题，保留既有布局和控件尺寸；下表仍记录原基线，不能视为全量尺寸迁移已经完成。
+
 以下为 2026-10-01 的源码核对，主仓库基线为 [`c6cf2a7`](https://github.com/ShaoClean/Alune/commit/c6cf2a711aca0eef96423846e9c4f5fdbefc7ffe)。这里只说明源码现状，不替代发布或跨平台验收记录。
 
 | 项目 | 规范目标 | 当前实现 | 后续处理 |

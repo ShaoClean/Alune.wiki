@@ -37,4 +37,6 @@
 | [#139](https://github.com/ShaoClean/Alune/issues/139) | [弹窗系统 UI 落地](Issue-139) | 已实现；[差异清单与截图](Issue-139#验证记录)，桌面完整冒烟待在前台复跑 | [#144](https://github.com/ShaoClean/Alune/pull/144) |
 | [#140](https://github.com/ShaoClean/Alune/issues/140) | [文件树按 Git 状态显示颜色](Issue-140) | 已实现；203 项测试、构建、本机／SSH 及深浅主题验收通过；后台定时刷新未确认 | [#142](https://github.com/ShaoClean/Alune/pull/142) |
 
+| [#146](https://github.com/ShaoClean/Alune/issues/146) | [月光主题统一（仅主题替换）](Issue-146) | 已实现；前后截图、208 项前端测试、45 项桌面单元测试及完整烟雾测试通过，待合并 | [#147](https://github.com/ShaoClean/Alune/pull/147) |
+
 无 Issue 的早期规划与 PR #1 验收见[历史规划](Archive)。新页面从[模板](Design-Template)开始，完成后在本表补充入口。
