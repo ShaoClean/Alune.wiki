@@ -3,7 +3,7 @@
 - 类型：优化
 - 状态：已实现，待审阅
 - Issue：https://github.com/ShaoClean/Alune/issues/140
-- PR：待创建
+- PR：https://github.com/ShaoClean/Alune/pull/142
 - 最近更新：2026-10-01
 - 代码提交：`fe6099f`（`codex/issue-140-file-status-colors`）
 
