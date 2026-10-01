@@ -2,6 +2,8 @@
 
 [UI 规范](UI-Guidelines) / 弹窗系统
 
+本页是 Alune 全局 UI 规范的弹窗专项。应用与官网的通用配色、排版、尺寸、组件状态和页面规则见 [UI 规范](UI-Guidelines)；本页继续维护弹窗结构、风险确认、浮层与反馈中心的专用规则及原始设计附件。
+
 - 状态：已接入产品（[Issue #139](Issue-139)，PR https://github.com/ShaoClean/Alune/pull/144 待审阅）；与设计稿的差异见 [Issue-139](Issue-139#与设计稿的差异)
 - 最近更新：2026-10-01
 - 来源：[Issue #118：页面反馈改为弹窗与通知浮层](Issue-118)
