@@ -2,13 +2,13 @@
 
 [UI 规范](UI-Guidelines) / 弹窗系统
 
-- 状态：设计提案，待确认，尚未接入产品
-- 最近更新：2026-09-30
+- 状态：已接入产品（[Issue #139](Issue-139)，PR https://github.com/ShaoClean/Alune/pull/144 待审阅）；与设计稿的差异见 [Issue-139](Issue-139#与设计稿的差异)
+- 最近更新：2026-10-01
 - 来源：[Issue #118：页面反馈改为弹窗与通知浮层](Issue-118)
 - 关联 Issue：https://github.com/ShaoClean/Alune/issues/118
 - 现有反馈迁移 PR：https://github.com/ShaoClean/Alune/pull/123（不包含本重设计提案）
 
-本页从 Issue #118 的「弹窗系统 UI 设计稿」独立整理，作为弹窗、气泡确认、浮层菜单和反馈中心的 UI 规范提案。实现前需先确认；现有反馈迁移的实现方案与验收记录仍见 [Issue #118](Issue-118)。
+本页从 Issue #118 的「弹窗系统 UI 设计稿」独立整理，作为弹窗、气泡确认、浮层菜单和反馈中心的 UI 规范，已在 [Issue #139](Issue-139) 接入产品；现有反馈迁移的实现方案与验收记录仍见 [Issue #118](Issue-118)。
 
 [下载独立交互设计稿（HTML，约 0.4 MB）](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-118/dialog-design/ui-design.html)。保存后用浏览器打开，无需安装依赖或启动服务。联网时加载 Geist 字体，离线时回退到系统字体。
 
