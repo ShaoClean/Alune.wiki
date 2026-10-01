@@ -5,7 +5,7 @@
 - 时间：2026-10-02（北京时间）。负责人：Codex。
 - 代码：`56ee4b90dae64c7fbb08e2ce9d70af5773e1975b`，分支 `codex/alune-ui`。
 - 实施基线：`20a8dd7ffd912411549a1ceff9ec15b01406d41e`；视觉 fixture 提交 `4b4d96c`。
-- PR、Actions、公开验收：待补充。实现与本地通过不代表已发布。
+- PR：https://github.com/ShaoClean/Alune/pull/163；公开验收待完成，本地通过不代表已发布。
 
 ## 环境与安装
 
@@ -131,3 +131,12 @@ postMessage 接收代码核对 origin、source 和示例 ID，未放宽任意消
 - [ ] 公开 UI / 组件 / preview 直接访问、刷新、资源、主题与交互。
 
 Windows / Linux 原生现场 UI 未执行；现有跨平台 CI 作为自动验证，不能冒充现场验收。公开部署待完成，总 Issue 保持 Open。
+
+### CI 交接
+
+- [官网 PR 构建](https://github.com/ShaoClean/Alune/actions/runs/36901378989)：成功，deploy 在 PR 上按规则 skipped。
+- [分支全套单元与跨平台](https://github.com/ShaoClean/Alune/actions/runs/36900636628)：成功。
+- [PR 全套测试](https://github.com/ShaoClean/Alune/actions/runs/36901378955)：仍等待 Windows 本地 Git；其他项成功。
+- [PR commitlint](https://github.com/ShaoClean/Alune/actions/runs/36901378871)：成功。
+
+Wiki 初次推送遇到 HTTP400 和 github.com DNS 连接故障；通过 GitHub 官方 Git IP、保持主机名与 TLS 校验的单次 DNS 解析配置成功推送。没有改变全局网络配置。

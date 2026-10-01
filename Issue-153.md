@@ -1,11 +1,11 @@
 # Issue #153：Alune-UI 共享组件库与官网文档
 
 - 类型：功能。
-- 状态：已实现，浏览器与集成验收中；PR / 公开部署待完成。
+- 状态：本地与官网 CI 验收通过；PR 完整 CI / 合并与公开部署待完成。
 - Issue：https://github.com/ShaoClean/Alune/issues/153
 - 执行阶段：#154、#155、#156、#157、#158、#159、#160。
-- PR：待创建。
-- 最近更新：2026-10-02 01:04（北京时间）。
+- PR：https://github.com/ShaoClean/Alune/pull/163。
+- 最近更新：2026-10-02 01:50（北京时间）。
 - 实施基线：development / `20a8dd7ffd912411549a1ceff9ec15b01406d41e`，起始工作区干净。
 - 分支：codex/alune-ui，负责人：Codex。
 
@@ -37,7 +37,8 @@ AluneUIProvider 接收必填 theme（light | dark）、可选 reduceMotion（默
 - [x] Electron 反馈交互与状态回归通过。
 - [x] 文档搜索、复制、移动目录、iframe 与无 JS 浏览器验收完成。
 - [x] 全新官网依赖环境通过，Electron / 服务端依赖未安装。
-- [ ] PR 与 CI 通过。
+- [x] PR 已创建，官网 CI 与分支全套 CI 通过。
+- [ ] PR 完整 CI、合并与公开部署通过。
 - [ ] Pages 部署与公开深层访问验收完成。
 
 [实际验证与截图](Issue-153-Validation)。实现完成不等同于发布完成，未执行项保持未勾选。
