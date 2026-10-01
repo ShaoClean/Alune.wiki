@@ -4,7 +4,7 @@
 - Issue：[仓库数据总览](https://github.com/ShaoClean/Alune/issues/137)
 - 设计：[Issue-137](Issue-137)；UI 以新版 [UI 规范](UI-Guidelines) 和现有统一弹窗为准。
 - PR：[#150（草稿）](https://github.com/ShaoClean/Alune/pull/150)
-- 代码：[`d0a81c62f467b40eb2be279688db8b4d3a22f806`](https://github.com/ShaoClean/Alune/tree/d0a81c62f467b40eb2be279688db8b4d3a22f806)（分支 `codex/repository-overview-137`）
+- 代码：[`2745885bda01064f4bef4346db88c454e4652023`](https://github.com/ShaoClean/Alune/tree/2745885bda01064f4bef4346db88c454e4652023)（分支 `codex/repository-overview-137`）
 - 状态：实现完成，草稿 PR 待审阅／合并；以下为 macOS 开发环境验收，未声称跨平台生产验收。
 
 ## 实现结果
@@ -83,6 +83,10 @@
 [原始采集／缓存记录](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-137/benchmark.json) · [浏览器初次渲染、DOM、请求与分页记录](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-137/browser-performance.json)
 
 从真实浏览器点击完整采集 500 个工作区：**17.248 秒，25 个摘要请求、500 个状态请求，统计和状态均为 500/500**；500 个活动仓库、500 次提交，无改动／待同步／未知均为 0。[页面完整采集记录](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-137/browser-collection-500.json)
+
+## CI 补充验证
+
+新增统计采集测试已加入 macOS、Linux、Windows 的本地 Git 矩阵。首次 Windows 验证暴露浅克隆测试夹具的 `file:///C:/…` 路径兼容性问题（前序统计断言已通过），已改为原生路径加 `--no-local`；修复提交 `2745885`，macOS 针对性 5 项复验通过。GitHub 上一次 macOS 网络代理任务在下载 Electron 时返回 HTTP 504，属于依赖下载失败；不将失败记录直接改成通过。最终提交 `2745885bda01064f4bef4346db88c454e4652023` 的[完整 CI](https://github.com/ShaoClean/Alune/actions/runs/36867890847)已通过：Web/Server/SSH client/Desktop 单元测试、macOS/Linux/Windows 本地 Git（包含新增统计采集）与三平台网络代理均成功；提交规范检查也通过。这验证了三平台 Git/构建链路，仍不等同于 Windows/Linux 原生桌面的视觉验收。
 
 ## 尚未验证与回退
 
