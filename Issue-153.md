@@ -1,11 +1,11 @@
 # Issue #153：Alune-UI 共享组件库与官网文档
 
 - 类型：功能。
-- 状态：本地与官网 CI 验收通过；PR 完整 CI / 合并与公开部署待完成。
+- 状态：已合入，Pages 部署与公开访问验收通过。
 - Issue：https://github.com/ShaoClean/Alune/issues/153
 - 执行阶段：#154、#155、#156、#157、#158、#159、#160。
 - PR：https://github.com/ShaoClean/Alune/pull/163。
-- 最近更新：2026-10-02 01:50（北京时间）。
+- 最近更新：2026-10-02 02:00（北京时间）。
 - 实施基线：development / `20a8dd7ffd912411549a1ceff9ec15b01406d41e`，起始工作区干净。
 - 分支：codex/alune-ui，负责人：Codex。
 
@@ -38,8 +38,8 @@ AluneUIProvider 接收必填 theme（light | dark）、可选 reduceMotion（默
 - [x] 文档搜索、复制、移动目录、iframe 与无 JS 浏览器验收完成。
 - [x] 全新官网依赖环境通过，Electron / 服务端依赖未安装。
 - [x] PR 已创建，官网 CI 与分支全套 CI 通过。
-- [ ] PR 完整 CI、合并与公开部署通过。
-- [ ] Pages 部署与公开深层访问验收完成。
+- [x] PR 完整 CI、合并与公开部署通过。
+- [x] Pages 部署与公开深层访问验收完成。
 
 [实际验证与截图](Issue-153-Validation)。实现完成不等同于发布完成，未执行项保持未勾选。
 
@@ -62,3 +62,9 @@ graph TD
 ```
 
 依赖方向是宿主消费共享 UI；库无 apps/web、Electron 或后端反向依赖。P0 提供基线与覆盖表，P1/P2 提供唯一入口与类型，P3 提供 UIDocument 注册、slot 与路由，P4 的示例/API 与 P5 规范采用同一接口；P6 的实际证据见验收页。
+
+## 最终交付
+
+[PR #163](https://github.com/ShaoClean/Alune/pull/163) 已合入 development，提交 `bdc2c4f7258727f5b3eb41a4a994f22b2ea26d75`。合入提交与验证分支的 Git tree 均为 `fd6b004cd074c0b38c5f34aeaea059e01fce4b6e`。
+
+[Pages 构建与部署](https://github.com/ShaoClean/Alune/actions/runs/36902903610) 成功；[公开文档](https://shaoclean.github.io/Alune/ui/)、[组件页](https://shaoclean.github.io/Alune/ui/alune-modal/)、[独立预览](https://shaoclean.github.io/Alune/ui/preview/modal/) 实际直访、刷新与交互通过。详见验收页。

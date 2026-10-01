@@ -42,4 +42,4 @@
 | [#161](https://github.com/ShaoClean/Alune/issues/161) | [工作区按钮 hover 与提示、推送顶部白线](Issue-161) | 已实现；218 项测试、构建、Web 深浅主题与交互验收通过，原生桌面未运行 | [#162](https://github.com/ShaoClean/Alune/pull/162) |
 
 无 Issue 的早期规划与 PR #1 验收见[历史规划](Archive)。新页面从[模板](Design-Template)开始，完成后在本表补充入口。
-| [#153](https://github.com/ShaoClean/Alune/issues/153) | [Alune-UI 共享组件与官网文档](Issue-153) | [覆盖表](Issue-153-Coverage) / [验收](Issue-153-Validation)，实现与集成验收中 | 待创建 |
+| [#153](https://github.com/ShaoClean/Alune/issues/153) | [Alune-UI 共享组件与官网文档](Issue-153) | [覆盖表](Issue-153-Coverage) / [验收](Issue-153-Validation)，已部署并公开验收 | [#163](https://github.com/ShaoClean/Alune/pull/163) |

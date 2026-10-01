@@ -5,7 +5,7 @@
 - 时间：2026-10-02（北京时间）。负责人：Codex。
 - 代码：`56ee4b90dae64c7fbb08e2ce9d70af5773e1975b`，分支 `codex/alune-ui`。
 - 实施基线：`20a8dd7ffd912411549a1ceff9ec15b01406d41e`；视觉 fixture 提交 `4b4d96c`。
-- PR：https://github.com/ShaoClean/Alune/pull/163；公开验收待完成，本地通过不代表已发布。
+- PR：https://github.com/ShaoClean/Alune/pull/163；现已合入并完成公开部署验收。
 
 ## 环境与安装
 
@@ -126,17 +126,36 @@ postMessage 接收代码核对 origin、source 和示例 ID，未放宽任意消
 
 ## 集成与公开验收
 
-- [ ] PR、Actions 与 required checks。
-- [ ] Pages 部署。
-- [ ] 公开 UI / 组件 / preview 直接访问、刷新、资源、主题与交互。
+- [x] PR、Actions 与 required checks。
+- [x] Pages 部署。
+- [x] 公开 UI / 组件 / preview 直接访问、刷新、资源、主题与交互。
 
-Windows / Linux 原生现场 UI 未执行；现有跨平台 CI 作为自动验证，不能冒充现场验收。公开部署待完成，总 Issue 保持 Open。
+Windows / Linux 原生现场 UI 未执行；现有跨平台 CI 作为自动验证，不能冒充现场验收。公开部署已验收；总 Issue / P6 在最终状态同步后关闭。
 
 ### CI 交接
 
 - [官网 PR 构建](https://github.com/ShaoClean/Alune/actions/runs/36901378989)：成功，deploy 在 PR 上按规则 skipped。
 - [分支全套单元与跨平台](https://github.com/ShaoClean/Alune/actions/runs/36900636628)：成功。
-- [PR 全套测试](https://github.com/ShaoClean/Alune/actions/runs/36901378955)：仍等待 Windows 本地 Git；其他项成功。
+- [PR 全套测试](https://github.com/ShaoClean/Alune/actions/runs/36901378955)：全部成功，包括 Windows 本地 Git 与代理。
 - [PR commitlint](https://github.com/ShaoClean/Alune/actions/runs/36901378871)：成功。
 
 Wiki 初次推送遇到 HTTP400 和 github.com DNS 连接故障；通过 GitHub 官方 Git IP、保持主机名与 TLS 校验的单次 DNS 解析配置成功推送。没有改变全局网络配置。
+
+快速开始与贡献指南的 TSX 模板分别提取到全新依赖副本，Node 22 的示例 tsconfig 检查通过；没有依赖应用私有路径。
+
+### 公开部署验收（2026-10-02 02:00，北京时间）
+
+- 合并提交：`bdc2c4f7258727f5b3eb41a4a994f22b2ea26d75`；与本地已验证内容 tree 完全一致。
+- [Pages Actions](https://github.com/ShaoClean/Alune/actions/runs/36902903610)：build / deploy 成功，选择性安装与 UI / 官网检查均成功。
+- [公开入口](https://shaoclean.github.io/Alune/ui/)：直接访问、刷新、搜索 Modal → Enter 导航通过。
+- [AluneModal](https://shaoclean.github.io/Alune/ui/alune-modal/)：直访 / 刷新，浅外层 + 深 iframe 独立、浮层隔离、L0 聚焦 / Escape 恢复、真实复制成功。
+- [独立预览](https://shaoclean.github.io/Alune/ui/preview/modal/?theme=dark&motion=reduced)：直访 / 刷新，L2 取消焦点、文字与勾选门槛、Enter 停用通过。
+- 390×844 组件页无页面横向溢出，移动目录 Escape 后恢复。
+- 真实已加载资源（主页面与 iframe 的 JS/CSS/图片/字体）21 项全部 HEAD 200，无失败。
+- Wiki 方案、覆盖、验收 Markdown 与代表截图公开 GET/HEAD 200；截图如下。
+
+![Alune 公开 UI 文档](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-153/public-index.webp)
+
+![Alune 公开文档窄屏](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-153/public-mobile.webp)
+
+![Alune 公开独立预览危险确认](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-153/public-preview.webp)
