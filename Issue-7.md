@@ -65,7 +65,7 @@
 | 旧 Issue 描述 | 2026-10-02 核对结果 |
 | --- | --- |
 | 发布版 v0.3.2，开发分支 c4a2f13，主题尚未发布 | 最新公开稳定版是 [v0.6.1](https://github.com/ShaoClean/Alune/releases/tag/v0.6.1)，tag 和 development 均为 ebe8b15；浅深主题、共享 UI 和减少动态效果均已在代码基线中。 |
-| 产品通过 SSH 管理仓库，本机仓库 #82 尚未交付 | [#82](https://github.com/ShaoClean/Alune/issues/82) 已于 2026-09-27 关闭；当前 Repository 已支持 `source: local | ssh`，本地 Git 操作和 Worktree 已存在。 |
+| 产品通过 SSH 管理仓库，本机仓库 #82 尚未交付 | [#82](https://github.com/ShaoClean/Alune/issues/82) 已于 2026-09-27 关闭；当前 Repository 已支持 `source: local \| ssh`，本地 Git 操作和 Worktree 已存在。 |
 | 面板位置与本机是否纳入仍未设计 | 本稿选择中间内容区底部；本机与 SSH 使用统一设计，首版目标同时覆盖，平台 PTY 依赖仍需 PoC。 |
 | execCommandStream 的 cwd 直接拼接需要审查 | 当前代码已使用 `quotePosixArgument(cwd)`；仍是命令执行通道，不是交互式 PTY，也不能直接复用为 shell 会话。 |
 | 尚无交互终端、PTY 会话与入口 | 本次在发布提交中仍未找到终端模块、xterm、node-pty 或 SSH PTY shell / resize 封装；此项仍待开发。 |
