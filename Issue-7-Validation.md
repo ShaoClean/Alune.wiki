@@ -59,7 +59,7 @@ Windows 首轮集成测试在 fixture 初始化阶段失败：直接使用 Windo
 
 CI 使用 Node 22.22.0，矩阵为 macos-14、ubuntu-22.04、windows-latest。构建后运行真实 PTY 集成，再打包并从 `.app` / `.exe` / Linux 可执行文件运行 renderer 输入测试。Linux 使用 xvfb。Windows 使用 ConPTY / cmd；SSH POSIX fixture 在 Windows 不运行。
 
-最终 [CI 运行 37022304301](https://github.com/ShaoClean/Alune/actions/runs/37022304301) 三个平台全部通过，且 PR #180 当前所有 CI 检查通过。
+PR 提交 `b0b074c` 的 [CI 运行 37022304301](https://github.com/ShaoClean/Alune/actions/runs/37022304301) 三个平台全部通过。合并到 `development` 后，提交 `c322bbb` 的 [CI 运行 37024930921](https://github.com/ShaoClean/Alune/actions/runs/37024930921) 再次通过三平台真实 PTY 集成与原生包终端检查，[单元测试 CI](https://github.com/ShaoClean/Alune/actions/runs/37024930948) 也已通过。本轮包含同时合入的工作区与 PR 页面改动；下表结果在合并提交上复验通过，不代表完整旧桌面冒烟或尚未完成的现场检查通过。
 
 | 平台 | PTY 集成 | 打包后原生窗口测试 | shell / 范围 |
 | --- | --- | --- | --- |
