@@ -32,5 +32,5 @@ server.listen(0,'127.0.0.1',()=>{
  state.browserUrl=`http://127.0.0.1:${server.address().port}`;
  state.browserAuthUrl=`${state.browserUrl}/__demo/${key}`;
  fs.writeFileSync(statePath,JSON.stringify(state,null,2),{mode:0o600});
- console.log('Open this one-time demo session URL locally: '+state.browserAuthUrl);
+ console.log('Open this temporary demo session URL locally: '+state.browserAuthUrl);
 });

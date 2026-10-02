@@ -61,3 +61,7 @@ node /path/to/Alune.wiki/assets/readme-v0.7.0/browser-gateway.cjs /path/from/out
 - macOS arm64 桌面真实冒烟通过：Git、Diff、历史、通知、L2 确认框、键盘焦点、390px 弹窗、设置、更新测试适配器、关闭后端及重启恢复。
 - 首轮桌面检查因后台提示抢占 Escape 失败；修复后使用原测试通过，没有删除断言或跳过检查。
 - 四个平台安装包与公开部署结果以 v0.7.0 的 GitHub Actions / Release 为准。
+
+### 正式发布结果（2026-10-03，Asia/Shanghai）
+
+[v0.7.0](https://github.com/ShaoClean/Alune/releases/tag/v0.7.0) 已公开并确认为最新稳定版。[四平台发布流程](https://github.com/ShaoClean/Alune/actions/runs/37030691482)、单元测试、仓库终端、提交规范、官网部署和公开更新日志全部成功。14 个附件完整；13 条 SHA256SUMS 记录与 GitHub 返回的附件 SHA-256 摘要逐一匹配，Windows/Linux 更新元数据版本均为 0.7.0。官网线上仓库终端与 PR/MR 新截图已核对，README 的 10 张图片原址均返回有效 PNG。
