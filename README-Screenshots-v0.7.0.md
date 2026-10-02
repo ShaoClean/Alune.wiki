@@ -51,3 +51,13 @@ node /path/to/Alune.wiki/assets/readme-v0.7.0/browser-gateway.cjs /path/from/out
 依次打开 alune、design-system、api-service，再返回 alune。选择 Workspace.tsx 的未暂存差异，切换分栏，填写示例提交草稿但不提交。终端“新建”后执行只读的 `git status --short`。在设置中选择浅／深外观，再进入文件、历史、仓库列表、数据总览、代码阅读和网络代理；总览点击“采集统计”。PR/MR 截图单独启动上述测试 fixture，进入 PR/MR 并打开 #98 的演示详情。
 
 旧版本基线保留在 [README-Screenshots-v0.5.0](README-Screenshots-v0.5.0)。当前使用说明见 [README](https://github.com/ShaoClean/Alune#readme)、[工作区说明](https://github.com/ShaoClean/Alune/blob/development/docs/workspace.md)与[官网](https://shaoclean.github.io/Alune/)。
+
+## 发布前验证
+
+最终发布提交为 [`adfded0`](https://github.com/ShaoClean/Alune/commit/adfded0)。采集后的发布检查发现：弹窗焦点循环可能短暂触及后台仓库标签，使身份提示进入 Escape 浮层栈。本轮在 [`c593e2c`](https://github.com/ShaoClean/Alune/commit/c593e2c) 限制有可见模态框时打开后台仓库提示，未改变截图布局或 Git 行为。
+
+- hooks 22 项、发布说明 10 项、桌面单元测试 45 项、前端测试 240 项通过。
+- 官网类型检查、静态构建及 5 项产物测试通过；1440px 桌面与 390px 手机页面检查无横向溢出，仓库终端截图页签可切换。
+- macOS arm64 桌面真实冒烟通过：Git、Diff、历史、通知、L2 确认框、键盘焦点、390px 弹窗、设置、更新测试适配器、关闭后端及重启恢复。
+- 首轮桌面检查因后台提示抢占 Escape 失败；修复后使用原测试通过，没有删除断言或跳过检查。
+- 四个平台安装包与公开部署结果以 v0.7.0 的 GitHub Actions / Release 为准。
