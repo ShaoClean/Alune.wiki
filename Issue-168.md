@@ -1,7 +1,7 @@
 # Issue #168：仓库列表增加工作区标识
 
 - 类型：优化
-- 状态：已实现并完成本地验收，PR #174 待审阅
+- 状态：初版 #174 已合并；方案 A 后续优化已实现并完成本地验收，待提交 PR
 - Issue：https://github.com/ShaoClean/Alune/issues/168
 - PR：https://github.com/ShaoClean/Alune/pull/174
 - 最近更新：2026-10-02
@@ -115,3 +115,8 @@ Windows / Linux 桌面视觉交互未在本机运行；跨平台服务测试结�
 真实 SSH 分组及工作区切换：
 
 ![SSH 工作区身份与路径](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-168/after-ssh.png)
+
+
+## 后续优化：方案 A（2026-10-02）
+
+初版完成身份识别后，用户要求精简行高并让标签页同样可辨认，已确认使用方案 A。列表与标签页改用统一的类型图标、短名称和完整详情；设计对照、前后截图、238 项前端测试及真实 SSH / Electron 回归见[方案 A 验收](Issue-168-Validation)。本次 PR 待创建；上方初版方案及验收保留为历史记录。
