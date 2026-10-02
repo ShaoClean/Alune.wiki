@@ -4,7 +4,7 @@
 - PR：https://github.com/ShaoClean/Alune/pull/180
 - 设计：[Issue-7](Issue-7)
 - 日期：2026-10-02；开发基线 `ebe8b15`，最终代码 [`b0b074c`](https://github.com/ShaoClean/Alune/commit/b0b074c528ded838bca8ded548d23cdb017bf044)。
-- 状态：功能已实现、PR 待审阅。未合并、未发布；仍有系统 IME 与独立远程部署的现场验证项，因此没有关闭 Issue。
+- 状态：PR #180 已于 2026-10-02 合并到 `development`，合并提交 [`c322bbb`](https://github.com/ShaoClean/Alune/commit/c322bbbb062493267fe23bfd207dbf38adf2f78f)。当前公开稳定版仍为 v0.6.1，终端尚未发布；系统 IME 与独立远程部署等现场验证项尚未完成，因此没有关闭 Issue。
 
 ## 产品行为
 

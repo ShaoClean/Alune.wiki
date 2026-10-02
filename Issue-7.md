@@ -1,9 +1,9 @@
 # Issue #7：当前仓库终端 · UI 与实现设计
 
 - 类型：新功能。
-- 状态：**产品实现已提交 PR #180；本机 / SSH / Worktree 真实 PTY 与三平台原生包专项 CI 通过，完整验收见下方记录。**
+- 状态：**产品实现已通过 PR #180 合并到 development；本机 / SSH / Worktree 真实 PTY 与三平台原生包专项 CI 通过，剩余现场验收见下方记录。**
 - Issue：https://github.com/ShaoClean/Alune/issues/7
-- PR：https://github.com/ShaoClean/Alune/pull/180（草稿；未合并、未发布）。
+- PR：https://github.com/ShaoClean/Alune/pull/180（已合并；合并提交 `c322bbbb062493267fe23bfd207dbf38adf2f78f`，尚未发布）。
 - 实现验收：[Issue-7-Validation](Issue-7-Validation)。历史 UI 原型与下方设计稿仍为模拟数据，不代表产品验收。
 - 最近更新：2026-10-02。
 - 代码基线：[`v0.6.1 / development@ebe8b15`](https://github.com/ShaoClean/Alune/commit/ebe8b15874a05d19bc5aba29dcdeb4a94450f6d6)。本次核对时 Release tag 与 development 指向同一提交。
