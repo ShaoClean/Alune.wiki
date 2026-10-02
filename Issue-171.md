@@ -3,7 +3,7 @@
 - 类型：优化
 - 状态：已实现，本地验证通过，待 PR 审阅与合并
 - Issue：https://github.com/ShaoClean/Alune/issues/171
-- PR：待创建
+- PR：https://github.com/ShaoClean/Alune/pull/172
 - 最近更新：2026-10-02
 - 代码基线：`1d5cbe11ba537ed59c7135a7865b6dc616b8b7ee`（development）
 - 实现提交：[`ac9840ac989246b34f3089048f92d3e2ab16dc29`](https://github.com/ShaoClean/Alune/commit/ac9840ac989246b34f3089048f92d3e2ab16dc29)
