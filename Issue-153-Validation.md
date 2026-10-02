@@ -167,3 +167,57 @@ Wiki 初次推送遇到 HTTP400 和 github.com DNS 连接故障；通过 GitHub 
 - [公开更新日志](https://github.com/ShaoClean/Alune/actions/runs/36902903496)：成功。
 
 P0～P6、PR、部署和公开验收均完成。Windows/Linux 原生现场 UI 未执行，已明确区别于通过的跨平台自动测试；不影响本计划已定义的关闭条件。
+
+
+## 官网文档排版修正（2026-10-02，北京时间）
+
+- 状态：本地实现与验收完成，PR 待审阅；本节不改变上方原组件库交付的已发布状态。
+- PR：[官网文档圆角与示例布局 #176](https://github.com/ShaoClean/Alune/pull/176)；关联 [Issue #153](https://github.com/ShaoClean/Alune/issues/153)。
+- 代码：[b76cf51fbfa8c89ab5b698d43f34fb5f34a29505](https://github.com/ShaoClean/Alune/commit/b76cf51fbfa8c89ab5b698d43f34fb5f34a29505)，基于 development 的 `378192e`。
+- 环境：macOS arm64，Node 25.5.0，npm 11.8.0，Chromium 本地静态预览。
+
+### 问题与调整
+
+侧栏链接的负外边距伸出滚动容器，导致左侧圆角被裁切。移除负边距并留出内侧空间，使 hover、选中和键盘焦点均显示完整四角圆角。实测 hover 四角均为 8px，左侧内缩 4px、右侧 12px。
+
+全部 31 个示例补齐文档专用布局：图标分类网格、表单字段、按钮组、状态区域及组合内容均有明确宽度、分组和间距。样式保存在官网 `ui-examples.css`，不扩展共享组件 API。示例源码仍是运行与复制的唯一来源。
+
+长示例和窄屏换行由 ResizeObserver 测量内容高度并通知父页面；父页面继续检查同源、iframe 实例和示例 ID，并保留注册表中的最小高度供浮层展示。侧栏及示例主题保持独立。
+
+官网页眉、页脚、分享图统一使用 Alune；截图下方的版本文案已移除，截图来源和版本记录仍在官网 README 中。
+
+### 验证结果
+
+| 检查 | 结果 |
+| --- | --- |
+| `npm run website:check` | 通过：0 类型错误、0 警告；79 页构建；5/5 测试，包括资源/锚点/源码一致性 |
+| `npm run ui:check` | 通过：类型与 20/20 测试；131 导出、46 文档、31 示例覆盖 |
+| 31 个示例桌面浅色 | 逐页查看；发现固定高度不足后补齐自动高度适配 |
+| 31 个示例在 390px 文档深色 | 页面及 iframe 无横向溢出；内容高度均完整适配，见审计数据 |
+| 表单 | 必填校验、保存成功、模拟失败及输入保留通过 |
+| 弹窗 | L0/L1/L2、Enter/Escape、焦点恢复、typed+checkbox、异步失败保留输入、同一轮重复提交锁定通过 |
+| 宿主控件 | 主题、390px 宽度切换、重置通过 |
+| 首页 | 页眉与页脚均为 Alune，无截图版本说明，无页面横向溢出 |
+| `git diff --check` | 通过 |
+
+弹窗回归复用 `ui-dialog-browser.mjs`。其 Electron 按键名称 `Return` 在 ego-browser 中不被识别；适配为 `Enter` 后完整回归通过，未修改仓库测试脚本。
+
+[31 个示例窄屏尺寸审计](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-153/website-polish/mobile-audit.json)。线上合并与部署未执行，CI 状态以 PR 页面为准。本次未更改桌面业务代码；Wiki 随独立 Git 历史维护，代码回退时需核对本记录。
+
+### 前后截图
+
+修改前，来自本次问题反馈：
+
+![修改前：图标与文件名缺少分组](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-153/website-polish/examples-before.webp)
+
+修改后，侧栏圆角与图标分类网格：
+
+![修改后：文档侧栏 hover 与图标示例](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-153/website-polish/docs-after.webp)
+
+窄屏深色示例：
+
+![修改后：窄屏深色图标示例](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-153/website-polish/icons-mobile-dark.webp)
+
+首页品牌与截图区域：
+
+![修改后：Alune 首页](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-153/website-polish/home-after.webp)

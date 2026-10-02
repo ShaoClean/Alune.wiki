@@ -68,3 +68,8 @@ graph TD
 [PR #163](https://github.com/ShaoClean/Alune/pull/163) 已合入 development，提交 `bdc2c4f7258727f5b3eb41a4a994f22b2ea26d75`。合入提交与验证分支的 Git tree 均为 `fd6b004cd074c0b38c5f34aeaea059e01fce4b6e`。
 
 [Pages 构建与部署](https://github.com/ShaoClean/Alune/actions/runs/36902903610) 成功；[公开文档](https://shaoclean.github.io/Alune/ui/)、[组件页](https://shaoclean.github.io/Alune/ui/alune-modal/)、[独立预览](https://shaoclean.github.io/Alune/ui/preview/modal/) 实际直访、刷新与交互通过。详见验收页。
+
+
+## 官网排版后续修正（2026-10-02）
+
+[PR #176](https://github.com/ShaoClean/Alune/pull/176) 修正侧栏圆角、31 个示例的分组与自适应高度，统一 Alune 品牌并移除截图版本说明。本地实现与验收完成，待审阅；详见[验收记录末尾的后续修正](Issue-153-Validation)。此记录独立于上方已发布的初始组件库交付。
