@@ -6,7 +6,7 @@
 | [#170](https://github.com/ShaoClean/Alune/issues/170) | [重新设计整体 UI，统一工作区与共享组件的视觉体系](Issue-170) | 需求已记录，待设计、实现与验收 | 待创建 |
 | [#169](https://github.com/ShaoClean/Alune/issues/169) | [增加分支下拉列表搜索框高度，协调输入区与列表的比例](Issue-169) | 已实现，本地构建、浏览器与 Electron 缩放验收通过，待合并 | [#173](https://github.com/ShaoClean/Alune/pull/173) |
 | [#168](https://github.com/ShaoClean/Alune/issues/168) | [仓库列表增加工作区标识](Issue-168) | 已实现并完成本地验收，待审阅 | [#174](https://github.com/ShaoClean/Alune/pull/174) |
-| [#166](https://github.com/ShaoClean/Alune/issues/166) | [改动列表右侧图标尺寸、提示与“+”号 hover](Issue-166) | 需求已记录，待实现与验收 | 待创建 |
+| [#166](https://github.com/ShaoClean/Alune/issues/166) | [改动列表右侧图标尺寸、提示与“+”号 hover](Issue-166) | 已实现并完成本地验收，待合入 | [#175](https://github.com/ShaoClean/Alune/pull/175) |
 | [#5](https://github.com/ShaoClean/Alune/issues/5) | [[优化] 优先展示已登记仓库，异步刷新远程状态并区分加载失败与空列表](Issue-5) | [验收记录](Issue-5-Validation) | [#11](https://github.com/ShaoClean/Alune/pull/11) |
 | [#6](https://github.com/ShaoClean/Alune/issues/6) | [[优化] 重构工作区布局，突出改动与检查器并提升侧栏灵活性](Issue-6) | [验收记录](Issue-6-Validation) | [#10](https://github.com/ShaoClean/Alune/pull/10) |
 | [#12](https://github.com/ShaoClean/Alune/issues/12) | [[功能] 更新下载完成后支持一键重启安装，无需手动重新安装](Issue-12) | [验收记录](Issue-12-Validation) | [#14](https://github.com/ShaoClean/Alune/pull/14) / [#17](https://github.com/ShaoClean/Alune/pull/17) |

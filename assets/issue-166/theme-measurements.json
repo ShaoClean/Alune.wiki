@@ -1,0 +1,376 @@
+[
+  {
+    "theme": "light",
+    "tip": {
+      "color": "rgb(255, 255, 255)",
+      "background": "rgb(27, 41, 67)"
+    },
+    "panel": 280,
+    "buttons": [
+      {
+        "label": "暂存 partially-staged.txt",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(82, 96, 118)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "丢弃 partially-staged.txt",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(173, 59, 73)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "暂存 tracked.txt",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(65, 90, 176)",
+        "bg": "rgba(65, 90, 176, 0.07)",
+        "title": ""
+      },
+      {
+        "label": "丢弃 tracked.txt",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(173, 59, 73)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "暂存 generated-cache/result.txt",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(82, 96, 118)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "删除整个新增文件 generated-cache/result.txt（未暂存）",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(173, 59, 73)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "打开 Worktree linked-worktree/",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(82, 96, 118)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "本地忽略 linked-worktree/",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(82, 96, 118)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "打开仓库 nested-repo/",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(82, 96, 118)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "本地忽略 nested-repo/",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(82, 96, 118)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "暂存 new-file.txt",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(82, 96, 118)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "删除整个新增文件 new-file.txt（未暂存）",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(173, 59, 73)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "取消暂存 new-staged.txt",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(82, 96, 118)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "删除整个新增文件 new-staged.txt（已暂存）",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(173, 59, 73)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "取消暂存 partially-staged.txt",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(82, 96, 118)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "取消暂存 staged.txt",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(82, 96, 118)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      }
+    ],
+    "contrast": 14.534611021610361
+  },
+  {
+    "theme": "dark",
+    "tip": {
+      "color": "rgb(32, 44, 67)",
+      "background": "rgb(232, 239, 252)"
+    },
+    "panel": 280,
+    "buttons": [
+      {
+        "label": "暂存 partially-staged.txt",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(183, 200, 236)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "丢弃 partially-staged.txt",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(255, 183, 192)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "暂存 tracked.txt",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(175, 198, 255)",
+        "bg": "rgba(175, 198, 255, 0.08)",
+        "title": ""
+      },
+      {
+        "label": "丢弃 tracked.txt",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(255, 183, 192)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "暂存 generated-cache/result.txt",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(183, 200, 236)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "删除整个新增文件 generated-cache/result.txt（未暂存）",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(255, 183, 192)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "打开 Worktree linked-worktree/",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(183, 200, 236)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "本地忽略 linked-worktree/",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(183, 200, 236)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "打开仓库 nested-repo/",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(183, 200, 236)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "本地忽略 nested-repo/",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(183, 200, 236)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "暂存 new-file.txt",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(183, 200, 236)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "删除整个新增文件 new-file.txt（未暂存）",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(255, 183, 192)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "取消暂存 new-staged.txt",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(183, 200, 236)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "删除整个新增文件 new-staged.txt（已暂存）",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(255, 183, 192)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "取消暂存 partially-staged.txt",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(183, 200, 236)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      },
+      {
+        "label": "取消暂存 staged.txt",
+        "size": [
+          24,
+          24
+        ],
+        "radius": "4px",
+        "color": "rgb(183, 200, 236)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "title": ""
+      }
+    ],
+    "contrast": 12.100194170543718
+  }
+]
