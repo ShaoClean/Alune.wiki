@@ -1,7 +1,7 @@
 # Issue #7：当前仓库终端 · UI 与实现设计
 
 - 类型：新功能。
-- 状态：**产品实现已提交 PR #180；本机 / SSH / Worktree 真实 PTY 与 macOS 原生包通过，完整验收见下方记录。**
+- 状态：**产品实现已提交 PR #180；本机 / SSH / Worktree 真实 PTY 与三平台原生包专项 CI 通过，完整验收见下方记录。**
 - Issue：https://github.com/ShaoClean/Alune/issues/7
 - PR：https://github.com/ShaoClean/Alune/pull/180（草稿；未合并、未发布）。
 - 实现验收：[Issue-7-Validation](Issue-7-Validation)。历史 UI 原型与下方设计稿仍为模拟数据，不代表产品验收。
@@ -130,7 +130,9 @@
 
 Socket 临时断开后，首版不承诺恢复原 PTY；销毁该传输和本地资源，停止接收旧输入，保留客户端已有输出。SSH 池的自动重连不能将旧 channel 标为恢复。对远端进程只报告已知事实，主动关闭 channel 不等于杀死所有后代进程。
 
-## 技术方案与落点（候选，尚未实现）
+## 技术方案与落点（设计阶段记录）
+
+当前实现与实际验证见 [验收记录](Issue-7-Validation)；本节保留实现前的候选落点。
 
 | 层 | 接入方向与当前差异 |
 | --- | --- |
@@ -151,7 +153,9 @@ Socket 临时断开后，首版不承诺恢复原 PTY；销毁该传输和本地
 - [工作区布局与仓库标签](https://github.com/ShaoClean/Alune/blob/ebe8b15874a05d19bc5aba29dcdeb4a94450f6d6/apps/web/src/components/Layout.tsx)
 - [仓库登记与路径解析](https://github.com/ShaoClean/Alune/blob/ebe8b15874a05d19bc5aba29dcdeb4a94450f6d6/apps/server/src/repository/repository.service.ts)
 
-## 产品实现验收标准（均待开发验证）
+## 产品实现验收标准（完整现场清单）
+
+已完成的自动验证、支持矩阵与未验证项见 [验收记录](Issue-7-Validation)。以下完整现场清单不因部分测试通过而整项勾选。
 
 - [ ] 本机仓库、两个不同 SSH 连接分别新建终端，以 hostname/用户名及 pwd 确认环境和 cwd；Web 服务主机文案无歧义。
 - [ ] 同仓库多开、不同仓库、同名仓库、主/关联 Worktree、同分支不同路径保持 session 和输出隔离；切换标签不迁移进程。
@@ -163,7 +167,7 @@ Socket 临时断开后，首版不承诺恢复原 PTY；销毁该传输和本地
 - [ ] 深浅主题、用户代码字体/字号、44px 窄屏目标、200% 缩放、减少动态效果、完整键盘与焦点恢复通过实际产品验收。
 - [ ] macOS、Windows、Linux 真实桌面包测试；记录 OS/架构、shell、PTY/ConPTY、远端系统与依赖版本。不能只以网页原型通过代替。
 
-## 本次设计验证记录
+## 设计阶段验证记录（实现前）
 
 环境：macOS 上的 Codex 内置 Chromium 浏览器；日期 2026-10-02。HTML 模拟交互，基线构建来自 ebe8b15。
 
@@ -176,7 +180,9 @@ Socket 临时断开后，首版不承诺恢复原 PTY；销毁该传输和本地
 - 设计稿的关键文字色对比度测量与附件校验见 [附件清单](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-7/verification.txt)。仅声明所列颜色组合，未进行全产品无障碍认证。
 - **未验证**：真实 PTY/SSH、跨平台 shell/原生打包、屏幕阅读器、系统级 200% 缩放、真实高吞吐与进程清理。减少动态效果已写入设计 CSS，系统开关实测留待实现验收。示例中的“7 passed”只是终端假数据，不是测试结果。
 
-## 未决技术事项与回退
+## 设计阶段未决技术事项与回退（历史记录）
+
+当前参数已在代码中落定，三平台专项 CI 已通过；具体 shell 范围和仍待现场检查的项目以 [验收记录](Issue-7-Validation) 为准。代码回退应撤回 PR #180 的实现，Wiki 修改则单独回退。
 
 产品方向、面板位置和 UI 状态已有本稿；macOS/zsh、Linux/bash、Windows/PowerShell 与 ConPTY 的实际支持矩阵需要 PoC 决定。POSIX 远端为首轮验证对象，Windows SSH shell 的 cwd 与信号语义单列验证；失败时明确告知不支持，不回退错误环境。会话/缓存上限、背压阈值仍是待验证参数。任何缩减首版平台支持的决定均须回写本页和 Issue。
 

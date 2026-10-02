@@ -3,7 +3,7 @@
 - Issue：https://github.com/ShaoClean/Alune/issues/7
 - PR：https://github.com/ShaoClean/Alune/pull/180
 - 设计：[Issue-7](Issue-7)
-- 日期：2026-10-02；开发基线 `ebe8b15`，实现提交 `3e149f2`，官网独立安装修复 `4fac9ee`。
+- 日期：2026-10-02；开发基线 `ebe8b15`，最终代码 [`b0b074c`](https://github.com/ShaoClean/Alune/commit/b0b074c528ded838bca8ded548d23cdb017bf044)。
 - 状态：功能已实现、PR 待审阅。未合并、未发布；仍有系统 IME 与独立远程部署的现场验证项，因此没有关闭 Issue。
 
 ## 产品行为
@@ -27,6 +27,7 @@ v0.6.1 的仓库工具栏没有终端。此 PR 在中央区域底部加入真实
 | `npm test -w server -- --runInBand` | 26 suites / 282 tests 通过 |
 | `npm test -w web` | 235 tests 通过 |
 | `npm run test:unit -w desktop` | 45 tests 通过 |
+| `npm run test -w desktop`（完整旧桌面冒烟） | 未通过：`settings-shell-smoke.cjs:111` 的设置页返回按钮焦点断言失败，现场 `documentFocused:false`；不能标为完整桌面回归通过 |
 | `node --test apps/server/test/terminal.integration.cjs` | 2 集成测试通过，使用真实 node-pty、HTTP、Socket.IO、两个独立 SSH 服务 |
 | `npm run desktop:build` | shared / ssh-client / server / web / Electron stage 通过 |
 | `npm run pack -w desktop` | macOS ARM64 `.app` 生成通过，未签名/公证 |
@@ -58,6 +59,18 @@ Windows 首轮集成测试在 fixture 初始化阶段失败：直接使用 Windo
 
 CI 使用 Node 22.22.0，矩阵为 macos-14、ubuntu-22.04、windows-latest。构建后运行真实 PTY 集成，再打包并从 `.app` / `.exe` / Linux 可执行文件运行 renderer 输入测试。Linux 使用 xvfb。Windows 使用 ConPTY / cmd；SSH POSIX fixture 在 Windows 不运行。
 
-CI 最终结果待本次运行结束后补充。
+最终 [CI 运行 37022304301](https://github.com/ShaoClean/Alune/actions/runs/37022304301) 三个平台全部通过，且 PR #180 当前所有 CI 检查通过。
+
+| 平台 | PTY 集成 | 打包后原生窗口测试 | shell / 范围 |
+| --- | --- | --- | --- |
+| macOS ARM64 (`macos-14`) | 2 / 2 通过 | `TERMINAL_DESKTOP_SMOKE_OK darwin arm64` | 本机 `/bin/sh`、两个隔离 POSIX SSH 服务、Worktree |
+| Linux x64 (`ubuntu-22.04`) | 2 / 2 通过 | `TERMINAL_DESKTOP_SMOKE_OK linux x64`，xvfb | 本机 `/bin/sh`、两个隔离 POSIX SSH 服务、Worktree |
+| Windows x64 (`windows-latest`) | 2 / 2 通过 | `TERMINAL_DESKTOP_SMOKE_OK win32 x64` | 本机 cmd / ConPTY、Worktree；此 runner 未运行 POSIX SSH fixture |
+
+各原生包实际验证输入、读取测试文件、cwd、隐藏/恢复、L2 关闭、12,000 行历史裁剪、200% 缩放完整可见、应用关闭取消、exit 7 与最终 registry 清理。备用屏幕测试在 POSIX 平台执行。以下保留排错经过，最终结果以上表为准。
+
+Windows 第二轮的真实 PTY 用例已执行到清理，但 fixture 未关闭 SQLite，删除临时库报 `EBUSY`。已补数据库连接关闭。排查测试进程不结束时，也发现 node-pty 的 Windows 输出线程在 shell 正常退出后仍需显式 `kill()` 清理；产品传输层已修复（`1e9a14b`）。后续 CI 的 Windows PTY 集成已通过，进程可正常结束。原生包首次检查因 Windows 短路径 `RUNNER~1` 与真实长路径比较失败；已改用原生路径规范化。
+
+200% 缩放检查进一步要求输出区完整落在面板范围内，发现短窗口预留预览空间会裁切输入区。已修正短窗口布局并复验；先前仅检查元素非零高度的结果不足以证明可见。多行粘贴现在展示完整的 16 KiB 范围内内容供确认。Windows 的较小可用桌面进一步暴露短窗口控制栏占用过高。已将短窗口复制、粘贴、复制路径、关闭操作合并到菜单；高度不足时用“全部会话”切换，优先保留 PTY。自动检查现在使用 `1024×680` 内容窗口加 200% 缩放，并验证输出区域完整位于面板内。原生桌面包最终结果见上表。
 
 尚未声称通过：系统中文输入法候选/组合过程、Windows/Linux 人工视觉与剪贴板、独立远程 sshd 的 bash/zsh/fish 部署矩阵、断网后主动脱离 PTY 的远端任务清理。现有测试不等价于这些现场检查，发布前应逐项复验。
