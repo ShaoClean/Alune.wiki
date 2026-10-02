@@ -5,7 +5,7 @@
 | [#171](https://github.com/ShaoClean/Alune/issues/171) | [Worktree 弹窗列表的信息层级与操作布局](Issue-171) | 已实现，本地构建与浏览器检查通过，待合并 | [#172](https://github.com/ShaoClean/Alune/pull/172) |
 | [#170](https://github.com/ShaoClean/Alune/issues/170) | [重新设计整体 UI，统一工作区与共享组件的视觉体系](Issue-170) | 需求已记录，待设计、实现与验收 | 待创建 |
 | [#169](https://github.com/ShaoClean/Alune/issues/169) | [增加分支下拉列表搜索框高度，协调输入区与列表的比例](Issue-169) | 需求已记录，待设计、实现与验收 | 待创建 |
-| [#168](https://github.com/ShaoClean/Alune/issues/168) | [仓库列表增加工作区标识](Issue-168) | 需求已记录，待实现与验收 | 待创建 |
+| [#168](https://github.com/ShaoClean/Alune/issues/168) | [仓库列表增加工作区标识](Issue-168) | 已实现并完成本地验收，待审阅 | [#174](https://github.com/ShaoClean/Alune/pull/174) |
 | [#166](https://github.com/ShaoClean/Alune/issues/166) | [改动列表右侧图标尺寸、提示与“+”号 hover](Issue-166) | 需求已记录，待实现与验收 | 待创建 |
 | [#5](https://github.com/ShaoClean/Alune/issues/5) | [[优化] 优先展示已登记仓库，异步刷新远程状态并区分加载失败与空列表](Issue-5) | [验收记录](Issue-5-Validation) | [#11](https://github.com/ShaoClean/Alune/pull/11) |
 | [#6](https://github.com/ShaoClean/Alune/issues/6) | [[优化] 重构工作区布局，突出改动与检查器并提升侧栏灵活性](Issue-6) | [验收记录](Issue-6-Validation) | [#10](https://github.com/ShaoClean/Alune/pull/10) |
