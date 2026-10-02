@@ -1,10 +1,10 @@
 # Issue #168：工作区列表与标签页方案 A 验收
 
 - 类型：优化 / 界面修复
-- 状态：已实现，本地验证通过，PR 待创建
+- 状态：已实现，本地验证通过，PR #177 待审阅
 - Issue：https://github.com/ShaoClean/Alune/issues/168
 - 初版 PR：https://github.com/ShaoClean/Alune/pull/174
-- 本次 PR：待创建
+- 本次 PR：https://github.com/ShaoClean/Alune/pull/177
 - 最近更新：2026-10-02
 - 代码基线：`ebe8b15874a05d19bc5aba29dcdeb4a94450f6d6`
 - 本次代码：`eac40ad19f3a695ee4d9a5ff7ef7e2b63304af11`
