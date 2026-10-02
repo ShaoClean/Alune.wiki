@@ -41,6 +41,7 @@
 | `npm test -w web` | 233 项通过，包括 6 项 PR/MR 单元测试。首次与共享包构建同时启动时因 dist 尚未生成失败；依赖构建完成后重跑全量通过 |
 | `node --test apps/web/tests/pull-requests.integration.cjs` | 最终 4 项通过；真实 Nest／SQLite／临时 Git／SSH，托管响应模拟；覆盖 GitHub、GitLab、自建 GitLab、令牌、分页、错误恢复及 Review 写入 |
 | Prettier、`git diff --check`、commitlint | 通过 |
+| GitHub Actions（提交 `33e8090`） | push 与 PR 共 24 项检查全部通过：commitlint、web/server/ssh-client/ui/desktop 单元测试，macOS/Linux/Windows 本地 Git 与网络代理测试。PR run：[37004548263](https://github.com/ShaoClean/Alune/actions/runs/37004548263) |
 | 1500 × 791 常规视口 | 头部约 71px，内容 510px／详情 620px，约 82%；并非所有尺寸的固定要求 |
 | 900 × 850 与 390 × 850，深浅主题 | 无页面横向溢出；390px 长标题实测 48px（两行），目标分支 development 完整显示 |
 | 长内容 fixture | 31 文件、长标题／分支、额外 160 行 Diff；列表 scrollTop 300 时 Diff 为 0，随后 Diff 滚到 700 时列表仍为 300 |
