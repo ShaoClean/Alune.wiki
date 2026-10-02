@@ -6,7 +6,7 @@
 - PR：https://github.com/ShaoClean/Alune/pull/167
 - 最近更新：2026-10-02（北京时间）
 - 代码基线：development / `038af66`
-- 实现提交：[8fcd405](https://github.com/ShaoClean/Alune/commit/8fcd405310a624a2534ce7d58dd4b2bbd2d3e8c1)
+- 实现提交：[893e180](https://github.com/ShaoClean/Alune/commit/893e180277634a44f0269bfa364b739c4d448a96)
 - 验证版本：Alune 0.6.0 开发版，macOS 15.5 arm64，Electron 44.2.0；网页为 Chromium / Ego Lite。
 
 ## 背景、复现和根因
@@ -20,7 +20,7 @@
 1. `useCodeTheme` 复用既有 `resolveCodeTheme` 和 `codeAppearanceStyle`，文件预览、文本 Diff、PR/MR 文件和评论上下文共同订阅同一偏好。浅深色分别选择，字体／字号即时应用。
 2. 主题 CSS 仅施加于文本展示节点。图片 Diff、外围工具栏、应用主题不受影响。行号列随字号及最大行号调整宽度。
 3. 共享惰性加载的 Prism。Git patch 按文件和差异块分别还原旧／新侧文本，整块 tokenization 后分行，保留块内多行注释与字符串。多文件提交按文件路径切换语言；PR/MR 无文件头的 patch 使用条目或评论中的路径。
-4. 完整文本对比保留原库折叠、统一／分栏和行内差异；使用仅由可信 token 映射生成、对源文本转义的 HTML 适配器，让语法和行内标记共存。没有新增依赖。
+4. 完整文本对比保留原库折叠、统一／分栏和行内差异；使用仅由可信 token 映射生成、对源文本转义的 HTML 适配器，让语法和行内标记共存。没有新增依赖。针对原库的实体二次解码行为，将源文本中的 `&` 隔离在独立安全 span 中；真实 `renderWordDiff` 回归确认 `&quot;`／`&nbsp;` 等字面量及恶意标签文本不截断、不执行。
 5. 可导入 VS Code 的 `diffEditor.insertedLineBackground`、`removedLineBackground`、`insertedTextBackground`、`removedTextBackground`。未提供时用所选主题的 inserted/deleted 色与代码背景按 12%（整行）／26%（行内）混合。增删仍有 `+`／`-` 标记，普通代码保留语法色。
 6. 自定义主题新增可选 `diff` 字段，旧偏好无需迁移；损坏或缺失主题继续回退到对应 Catppuccin 默认值。未知语言、过大 patch（256 Ki 字符）及高亮异常保留纯文本。
 
@@ -38,7 +38,7 @@
 | 命令／场景 | 实际结果 |
 | --- | --- |
 | `npm run desktop:build` | 共享包、SSH、服务端、网页 TypeScript／Vite、Electron staging 均通过；原有大 bundle 提示保留 |
-| `npm test -w web` | 225 项通过，含新增 5 项主题／patch／转义／持久化、Git 中文路径测试 |
+| `npm test -w web` | 226 项通过，含新增 6 项主题／patch／转义／持久化、Git 中文路径测试 |
 | `npm run desktop:test:unit` | 45 项通过 |
 | `npm run test:code-appearance -w desktop` | 本地及 SSH 的 TS／Python／JSON、未知／大文件、系统主题切换、行号、选区及滚动保持通过 |
 | `npm run desktop:test:diff-theme` | 真实临时 Git + SSH，改动与历史、统一／分栏／全屏、图片、导入主题，以及第二次 Electron 进程启动通过 |
