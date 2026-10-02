@@ -1,0 +1,41 @@
+Alune Issue #7 - design verification, 2026-10-02
+Code baseline: ebe8b15874a05d19bc5aba29dcdeb4a94450f6d6; release v0.6.1
+HTML simulation only; no real PTY, shell, SSH or Git operations.
+Browser: Codex in-app Chromium on macOS.
+Checked page widths: 1440, 1024, 768, 560, 390, 320 CSS px; no page horizontal overflow.
+Checked: light/dark, local/SSH/worktree identity, new/switch sessions, simulated pwd, collapse/restore, maximize/restore, keyboard resize, close cancel focus, checkbox gate, Enter does not confirm even when checked.
+Console errors observed in prototype: none.
+Not verified: real PTY/SSH, native platform packages, actual OS 200% zoom, screen reader, system reduced-motion toggle, throughput/backpressure, process cleanup.
+Fixed during visual review: dark code theme; compact grid; design header scrolling; warning placement; input visibility after resize.
+
+Contrast samples from shared tokens; foreground/background shown. Disabled controls and full application audit excluded.
+light: text/code #1b2943/#fbfcfe = 14.16:1
+light: text-muted/surface #526076/#ffffff = 6.38:1
+light: green/code #0f6d56/#fbfcfe = 6.12:1
+light: cyan/cyan-soft #146c89/#e6f4f7 = 5.27:1
+light: orange/orange-soft #995413/#fff3e3 = 5.28:1
+light: red/red-soft #ad3b49/#fcecef = 5.25:1
+light: blue/surface #415ab0/#ffffff = 6.34:1
+dark: text/code #e8effc/#192438 = 13.46:1
+dark: text-muted/surface #b7c8ec/#202c43 = 8.31:1
+dark: green/code #b0e5cc/#192438 = 11.05:1
+dark: cyan/cyan-soft #8fe3ee/#16313b = 9.36:1
+dark: orange/orange-soft #ffd096/#3b2d20 = 9.30:1
+dark: red/red-soft #ffb7c0/#431d27 = 8.86:1
+dark: blue/surface #afc6ff/#202c43 = 8.21:1
+
+Attachment sizes, dimensions and SHA-256:
+baseline-light.png: 98413 bytes (1440, 900); sha256 e35da20a2911c4be3e072e2c509e464bba84da6579ffa993e709354959ff9a5f
+comparison.png: 942802 bytes (2880, 940); sha256 b30cd08258938cf5b0bfcfaf9fd9ae08dd9f2f56e58b61304726896c8449f204
+terminal-390.png: 50475 bytes (390, 844); sha256 5af14471ac7bbc33d65272dfb71679f4acaa6c64ab4be0eb39fd590c06944c5d
+terminal-close.png: 56951 bytes (1440, 956); sha256 3678f86984fc1c3f6a7601ff55438401fa7ae6c85a30361689362100d4b6bc7d
+terminal-connecting.png: 129103 bytes (1440, 956); sha256 41742f3e6428530dcaa28a38265ccba41f7ce1e6e82222e34fcff828ea606950
+terminal-dark.png: 132009 bytes (1440, 956); sha256 783429400bc1d3767a465fd6b5b5c30e339f91feac746dc44e03d3b064805f47
+terminal-disconnected.png: 139479 bytes (1440, 956); sha256 52c3ec4260dd3089cc8b57ecd6c96cff566bf970730721f0a3591c700ca1af67
+terminal-empty.png: 120714 bytes (1440, 956); sha256 12869e70c74668a30eac6c8d615a0837c3e3dfea9f8fd7196fc0e49eddfc6cd7
+terminal-exited.png: 136792 bytes (1440, 956); sha256 b0aa48c20e6f73f267eeb27f4f3076905ecbbcf37592eccd2b807653c1795baf
+terminal-failed.png: 132231 bytes (1440, 956); sha256 44fa003ac3b434a4697059f24f46ef57e1e72fe78da3978fb3ef355fe7dd5e9d
+terminal-light.png: 129411 bytes (1440, 956); sha256 c502da5cfbb935fcf5f179b7d4a99313897b6f8d1562a5131516fe894fd62cc9
+terminal-local.png: 132438 bytes (1440, 956); sha256 14e6477bb46c865bbdfe2c90c4530aa889813544dfb481ca7a30ce5114800b83
+terminal-narrow.png: 77901 bytes (768, 956); sha256 1a987bcec8f1bc551f24e84e92040d471708541f2e5dff73681c17993068af8e
+terminal-ui.html: 728303 bytes; sha256 a8b88c2f91bd28e1155d6e8d2518cd23962d6519a3147d01cac6dde0bfb83ca9
