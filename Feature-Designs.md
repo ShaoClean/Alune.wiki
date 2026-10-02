@@ -2,6 +2,7 @@
 
 | Issue | 设计 | 实现与验收 | 关联 PR |
 | --- | --- | --- | --- |
+| [#171](https://github.com/ShaoClean/Alune/issues/171) | [Worktree 弹窗列表的信息层级与操作布局](Issue-171) | 已实现，本地构建与浏览器检查通过，待合并 | 待创建 |
 | [#170](https://github.com/ShaoClean/Alune/issues/170) | [重新设计整体 UI，统一工作区与共享组件的视觉体系](Issue-170) | 需求已记录，待设计、实现与验收 | 待创建 |
 | [#169](https://github.com/ShaoClean/Alune/issues/169) | [增加分支下拉列表搜索框高度，协调输入区与列表的比例](Issue-169) | 需求已记录，待设计、实现与验收 | 待创建 |
 | [#168](https://github.com/ShaoClean/Alune/issues/168) | [仓库列表增加工作区标识](Issue-168) | 需求已记录，待实现与验收 | 待创建 |
