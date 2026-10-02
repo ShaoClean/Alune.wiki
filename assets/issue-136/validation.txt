@@ -1,0 +1,24 @@
+Alune issue 136 validation, 2026-10-02, macOS 15.5 arm64, source 8fcd405310a624a2534ce7d58dd4b2bbd2d3e8c1
+
+build:
+ Tasks:    6 successful, 6 total
+  Time:    8.109s 
+
+web-tests:
+ℹ tests 225
+ℹ pass 225
+ℹ fail 0
+
+desktop-unit:
+ℹ tests 45
+ℹ pass 45
+ℹ fail 0
+
+code-appearance:
+Code appearance passed for local: TypeScript/Python/JSON, unknown/large fallbacks, OS mode changes, per-mode theme, aligned gutters, selection and scroll preservation.
+Code appearance passed for ssh: TypeScript/Python/JSON, unknown/large fallbacks, OS mode changes, per-mode theme, aligned gutters, selection and scroll preservation.
+
+desktop:
+Diff theme passed for local: preview/changes/history, unified/split/fullscreen, OS mode switch, image Diff, file reload.
+Diff theme passed for ssh: preview/changes/history, unified/split/fullscreen, OS mode switch, image Diff, file reload.
+Diff theme restart passed: selected imported theme and font restored in a new Electron process, local and SSH.
