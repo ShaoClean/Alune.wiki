@@ -8,7 +8,7 @@
 - 代码基线：`c567e48`；实现分支：`codex/interactive-rebase`
 - 首次实现提交：[d1fd4ce68f76b6a05730b9108db8a627ae7d0ffe](https://github.com/ShaoClean/Alune/commit/d1fd4ce68f76b6a05730b9108db8a627ae7d0ffe)
 
-- 最新修复提交：[076f2f24202f2a207491c0d42f6c93bda1252792](https://github.com/ShaoClean/Alune/commit/076f2f24202f2a207491c0d42f6c93bda1252792)
+- 最新集成提交：[ad29517ff84dd7c686bb6ef02dbe74003c22b888](https://github.com/ShaoClean/Alune/commit/ad29517ff84dd7c686bb6ef02dbe74003c22b888)（合入 development 的通用冲突处理）
 
 ## 背景与问题
 
@@ -20,7 +20,7 @@
 
 支持 pick、reword、squash、fixup、drop，拖拽、按钮及 `Alt+↑/↓` 排序，完整提交信息编辑、执行前预览和取消。包含远程跟踪引用可达的提交时，需要明确确认重写已推送历史的影响。冲突可编辑文本、选择当前或传入版本、删除并暂存，然后继续、跳过或中止。
 
-本期不包括 edit、autosquash、rebase-merges、游离 HEAD、自动强制推送或自动签名。#181 和 #182 的通用历史菜单、通用冲突管理仍独立跟踪；这里只实现交互式变基必需的入口和冲突流程。
+本期不包括 edit、autosquash、rebase-merges、游离 HEAD、自动强制推送或自动签名。#181 的通用历史菜单仍独立跟踪。development 已通过 #194 引入 #182 的通用冲突管理，本实现与其共用文件及冲突块解决入口，并保留交互式变基的会话与提交信息管理。
 
 ## 方案与取舍
 
@@ -34,9 +34,9 @@
 
 ### 恢复和写入隔离
 
-独占创建会话目录并记录原始分支、HEAD 和随机归属标记。标记写入 Git 变基状态目录，重开应用或重建连接后可恢复；即使旧会话残留，也不会接管外部重新发起的变基。Git 已结束时可清理中断准备产生的残留。应用外发起的变基只提示状态，继续和中止交由原操作环境。
+独占创建会话目录并记录原始分支、HEAD 和随机归属标记。标记写入 Git 变基状态目录，重开应用或重建连接后可恢复；即使旧会话残留，也不会接管外部重新发起的变基。Git 已结束时可清理中断准备产生的残留。应用外发起的变基由通用冲突控制栏提供继续、跳过和中止；不会归入本功能的托管会话。托管变基通过通用控制接口操作时，仍委托交互式变基执行器处理，以保留改写后的提交信息并清理会话。
 
-托管变基期间拦截无关 Git 写操作，保留暂存与取消暂存。专用持续状态面板承载冲突、继续、跳过和中止反馈，避免通用通知重复显示。中止恢复原始分支、HEAD 与工作区文件；Worktree 操作不会改变主工作区的 HEAD 或未提交文件。
+托管变基期间拦截无关 Git 写操作，保留暂存、取消暂存、冲突解决及变基控制。专用持续状态面板承载冲突、继续、跳过和中止反馈，变更列表保留通用文件及冲突块解决入口，并隐藏重复的通用操作栏。中止恢复原始分支、HEAD 与工作区文件；Worktree 操作不会改变主工作区的 HEAD 或未提交文件。
 
 普通 SSH Git 操作先通过命令检查变基标记；无标记时不打开 SFTP。本地仓库使用原生文件检查，保持不执行任意 shell 命令的约束。存在恢复标记时仍执行完整会话检查，读取失败不会绕过写入保护。
 
@@ -89,6 +89,31 @@
 | 格式检查及 `git diff --check` | 最终修复 | 通过 |
 
 修复已推送至同一 PR，GitHub CI 重新运行；未把未完成的 CI 或跨平台现场验证记为通过。
+
+### 合入通用冲突处理后的集成验证
+
+2026-10-05，提交 [ad29517ff84dd7c686bb6ef02dbe74003c22b888](https://github.com/ShaoClean/Alune/commit/ad29517ff84dd7c686bb6ef02dbe74003c22b888) 合入 development 的 [6bbb7e7](https://github.com/ShaoClean/Alune/commit/6bbb7e737edfb24e33c1ed9c13c9c5cd3c5ec891)（PR #194），解决 Git 冲突及两套变基控制的行为重叠。以下为合入后的独立验证记录，不与历史测试数量累加。
+
+| 检查 / 场景 | 实际结果 |
+| --- | --- |
+| shared、ssh-client、server、web 构建 | 全部通过 |
+| `npm test -w web` | 248 通过；覆盖托管变基隐藏重复操作栏且保留冲突文件操作 |
+| `npm test -w server -- --ci --runInBand` | 27 suites / 289 通过；新增真实 Git HTTP 场景覆盖通用接口继续、跳过及中止托管变基，校验提交信息和会话清理 |
+| `npm test -w @alune/ssh-client` | 共 185 项，183 通过，2 项 Windows 原生用例按平台跳过 |
+| 代理传输及服务端代理集成回归 | 7 通过 |
+| 真实浏览器：托管交互式变基 | 仅显示专用变基控制栏；通过通用文件解决器连续解决两次冲突并继续，状态栏消失，工作区干净，两条改写后的提交信息均保留 |
+| 真实浏览器：应用外发起的变基 | 仅显示通用变基控制栏；选择传入文件版本并继续成功，状态栏消失，工作区干净，最终提交信息正确 |
+| `git diff --check`、提交信息与推送 hook | 通过 |
+
+浏览器使用隔离服务和临时合成仓库，截图已检查，无真实用户凭据。未重复跨平台实机或 Electron 安装包验收；CI 状态以 PR 检查页为准。
+
+托管变基保留专用控制栏，同时使用通用文件解决器：
+
+![合入后的托管交互式变基冲突处理](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-192/merged-managed.png)
+
+应用外变基使用通用控制栏与文件解决器：
+
+![合入后的外部变基冲突处理](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-192/merged-external.png)
 
 ### 界面证据
 
