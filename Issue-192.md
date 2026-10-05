@@ -6,7 +6,9 @@
 - PR：https://github.com/ShaoClean/Alune/pull/198
 - 最近更新：2026-10-05
 - 代码基线：`c567e48`；实现分支：`codex/interactive-rebase`
-- 实现提交：[d1fd4ce68f76b6a05730b9108db8a627ae7d0ffe](https://github.com/ShaoClean/Alune/commit/d1fd4ce68f76b6a05730b9108db8a627ae7d0ffe)
+- 首次实现提交：[d1fd4ce68f76b6a05730b9108db8a627ae7d0ffe](https://github.com/ShaoClean/Alune/commit/d1fd4ce68f76b6a05730b9108db8a627ae7d0ffe)
+
+- 最新修复提交：[076f2f24202f2a207491c0d42f6c93bda1252792](https://github.com/ShaoClean/Alune/commit/076f2f24202f2a207491c0d42f6c93bda1252792)
 
 ## 背景与问题
 
@@ -35,6 +37,8 @@
 独占创建会话目录并记录原始分支、HEAD 和随机归属标记。标记写入 Git 变基状态目录，重开应用或重建连接后可恢复；即使旧会话残留，也不会接管外部重新发起的变基。Git 已结束时可清理中断准备产生的残留。应用外发起的变基只提示状态，继续和中止交由原操作环境。
 
 托管变基期间拦截无关 Git 写操作，保留暂存与取消暂存。专用持续状态面板承载冲突、继续、跳过和中止反馈，避免通用通知重复显示。中止恢复原始分支、HEAD 与工作区文件；Worktree 操作不会改变主工作区的 HEAD 或未提交文件。
+
+普通 SSH Git 操作先通过命令检查变基标记；无标记时不打开 SFTP。本地仓库使用原生文件检查，保持不执行任意 shell 命令的约束。存在恢复标记时仍执行完整会话检查，读取失败不会绕过写入保护。
 
 ### 冲突和 HTTP 边界
 
@@ -69,6 +73,22 @@
 | 真实浏览器 | 键盘重排引发冲突，先编辑文本解决，继续后选传入版本解决第二次冲突，再继续完成 | 通过，最终 Git log 与文件内容一致，见冲突截图 |
 | 真实浏览器 | 深浅主题及 390px 宽度 | 通过，见主题和窄屏截图 |
 | 提交 `d1fd4ce` | `git diff --check`、commit-msg 与 pre-push hook | 通过 |
+
+### PR 创建后的代理回归修复
+
+首版提交 `d1fd4ce` 的 GitHub CI 在 macOS 与 Linux 网络代理场景失败，错误为 `Unable to start subsystem: sftp`。原因是新增状态检查使普通 fetch / pull / push 也尝试连接 SFTP。此失败确实由本 PR 引入，已在 `076f2f2` 修复。
+
+2026-10-05 补充记录：无变基标记时跳过 SFTP，存在恢复标记时仍严格校验；本地路径检查使用原生文件 API。中间试跑曾因 LocalConnection 不支持任意 shell 命令及适配层未透传原生探测能力失败，修正后验证如下。原有首次验证记录保留，不以新结果覆盖历史失败。
+
+| 命令 / 范围 | 环境 | 实际结果 |
+| --- | --- | --- |
+| `npm run build -w @alune/ssh-client`、`npm run build -w server` | macOS arm64 | 通过 |
+| `node --test packages/ssh-client/tests/proxy-transport.test.cjs apps/server/test/proxy.integration.cjs packages/ssh-client/tests/interactive-rebase.test.cjs` | 最终修复、本地 / Worktree / 真实 SSH | 28 通过：含 21 项变基测试，以及无 SFTP 服务上通过代理执行 HTTPS/SSH fetch / pull / push 的集成场景 |
+| `npm test -w server -- --ci --runInBand` | 最终修复 | 27 suites / 286 全部通过 |
+| `npm test -w @alune/ssh-client` | 状态探测修复版本 | 172 项中 170 通过、2 项 Windows 原生用例跳过；随后补充取消信号透传及服务端适配后，上述 28 项与服务端全量重新通过 |
+| 格式检查及 `git diff --check` | 最终修复 | 通过 |
+
+修复已推送至同一 PR，GitHub CI 重新运行；未把未完成的 CI 或跨平台现场验证记为通过。
 
 ### 界面证据
 
