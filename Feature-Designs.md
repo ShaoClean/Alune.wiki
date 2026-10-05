@@ -2,6 +2,7 @@
 
 | Issue | 设计 | 实现与验收 | 关联 PR |
 | --- | --- | --- | --- |
+| [#187](https://github.com/ShaoClean/Alune/issues/187) | [文件预览逐行追溯](Issue-187) | 已实现；66 项测试、本地/Worktree/隔离 SSH 与浏览器验收通过，待合并；跨平台原生待验收 | [#196](https://github.com/ShaoClean/Alune/pull/196) |
 | [#193](https://github.com/ShaoClean/Alune/issues/193) | [应用内创建 PR/MR 与 AI 起草](Issue-193) | 已实现；376 项自动测试及浏览器验收通过，真实平台创建待验收 | [#195](https://github.com/ShaoClean/Alune/pull/195) |
 | [#185](https://github.com/ShaoClean/Alune/issues/185) | [Git 标签创建、删除、推送与检出](Issue-185) | 已实现；macOS 本地／Worktree／回环 SSH、接口、浏览器及桌面构建通过，Windows/Linux 原生现场待验收 | [#197](https://github.com/ShaoClean/Alune/pull/197) |
 | [#192](https://github.com/ShaoClean/Alune/issues/192) | [可视化交互式变基](Issue-192) | 已实现；本地、Worktree、SSH/SFTP、HTTP 与浏览器验收通过，跨平台现场验证未完成，待合并 | [#198](https://github.com/ShaoClean/Alune/pull/198) |
