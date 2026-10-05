@@ -51,3 +51,4 @@
 
 无 Issue 的早期规划与 PR #1 验收见[历史规划](Archive)。新页面从[模板](Design-Template)开始，完成后在本表补充入口。
 | [#153](https://github.com/ShaoClean/Alune/issues/153) | [Alune-UI 共享组件与官网文档](Issue-153) | [覆盖表](Issue-153-Coverage) / [验收](Issue-153-Validation)，初始交付已部署；官网排版后续修正待审阅 | [#163](https://github.com/ShaoClean/Alune/pull/163) / [#176](https://github.com/ShaoClean/Alune/pull/176) |
+| [#185](https://github.com/ShaoClean/Alune/issues/185) | [Git 标签创建、删除、推送与检出](Issue-185) | 已实现；macOS 本地／Worktree／回环 SSH、接口、浏览器及桌面构建通过，Windows/Linux 原生现场待验收 | [#197](https://github.com/ShaoClean/Alune/pull/197) |
