@@ -1,0 +1,107 @@
+# Issue #192：可视化交互式变基
+
+- 类型：功能
+- 状态：已实现，本地验收通过，待 PR 审阅合并；跨平台现场验证未完成
+- Issue：https://github.com/ShaoClean/Alune/issues/192
+- PR：https://github.com/ShaoClean/Alune/pull/198
+- 最近更新：2026-10-05
+- 代码基线：`c567e48`；实现分支：`codex/interactive-rebase`
+- 实现提交：[d1fd4ce68f76b6a05730b9108db8a627ae7d0ffe](https://github.com/ShaoClean/Alune/commit/d1fd4ce68f76b6a05730b9108db8a627ae7d0ffe)
+
+## 背景与问题
+
+整理本地提交需要在终端运行 `git rebase -i` 并编辑 todo 和提交信息。Alune 现在提供历史入口、计划编辑、结果预览与冲突恢复，让用户在同一仓库页面完成整个流程。
+
+## 目标与范围
+
+选择当前分支的祖先提交作为基准，整理基准之后的线性历史；基准本身不变。本地、独立 Worktree 和 SSH 仓库使用相同界面与原生 Git 语义。
+
+支持 pick、reword、squash、fixup、drop，拖拽、按钮及 `Alt+↑/↓` 排序，完整提交信息编辑、执行前预览和取消。包含远程跟踪引用可达的提交时，需要明确确认重写已推送历史的影响。冲突可编辑文本、选择当前或传入版本、删除并暂存，然后继续、跳过或中止。
+
+本期不包括 edit、autosquash、rebase-merges、游离 HEAD、自动强制推送或自动签名。#181 和 #182 的通用历史菜单、通用冲突管理仍独立跟踪；这里只实现交互式变基必需的入口和冲突流程。
+
+## 方案与取舍
+
+### 计划和执行
+
+共享类型和 `previewRebasePlan` 统一预览与执行的合并规则。计划必须完整包含所有提交且不重复，第一个保留提交不得合并到上一个。提交信息支持完整正文，上限 32 KiB；序列化计划最多 900 KiB，提交数最多 500。
+
+服务端读取当前分支、HEAD、基准、提交和远程引用形成快照；开始执行时再次核对，拒绝已过期的计划、脏工作区、无关基准、合并历史或游离 HEAD。已推送判断只依据已有远程跟踪引用，不隐式 fetch；用户可先获取远程更新。
+
+执行器通过 `GIT_SEQUENCE_EDITOR`、`GIT_EDITOR` 调用生成的脚本及消息文件，使用原生 `git rebase -i`，不会启动外部编辑器。文件通过本地传输或 SSH/SFTP 写入对应 Worktree 的 Git 目录，命令参数进行安全引用。要求执行端 Git 2.38+。
+
+### 恢复和写入隔离
+
+独占创建会话目录并记录原始分支、HEAD 和随机归属标记。标记写入 Git 变基状态目录，重开应用或重建连接后可恢复；即使旧会话残留，也不会接管外部重新发起的变基。Git 已结束时可清理中断准备产生的残留。应用外发起的变基只提示状态，继续和中止交由原操作环境。
+
+托管变基期间拦截无关 Git 写操作，保留暂存与取消暂存。专用持续状态面板承载冲突、继续、跳过和中止反馈，避免通用通知重复显示。中止恢复原始分支、HEAD 与工作区文件；Worktree 操作不会改变主工作区的 HEAD 或未提交文件。
+
+### 冲突和 HTTP 边界
+
+读取冲突索引与工作区内容形成 token，写入前重查，避免覆盖外部已修改的解决结果。只允许解决当前冲突集合中的路径，并防护越界与符号链接。64 KiB 内 UTF-8 普通文件可编辑最终文本；其他文件可选择一侧、删除或外部处理后暂存。
+
+变基路由 JSON 上限单独提升至 1 MiB，其他 JSON 路由保持默认 100 KiB。显式保留全局 JSON 解析器，防止 Nest 将局部解析器误识别为已安装全局解析器，影响登录及普通接口。
+
+## 验收标准
+
+- [x] 重排、改写、连续 squash / fixup、删除与全部 drop 的结果正确；独立原生 CLI 对照的文件树、作者、提交信息一致。
+- [x] 执行前可预览和取消，取消不修改历史；已推送提交需要确认且提示可能需要强制推送。
+- [x] 应用内解决冲突后可继续，支持跳过；中止恢复原始 HEAD、分支及文件。
+- [x] 不弹出外部编辑器；测试将用户编辑器配置为失败命令，仍能完成变基。
+- [x] macOS 上本地、链接 Worktree、真实 loopback SSH/SFTP 的临时仓库验证通过。
+- [x] 计划过期、冲突内容变化、脏工作区、不合法计划、外部变基和中断准备均有回归覆盖。
+- [x] 浅色、深色和 390px 窄屏完成浏览器检查，窄屏无横向溢出。
+- [ ] Windows / Linux 原生环境、真实远程主机和 Electron 安装包现场验收；本次未运行。
+
+## 验证记录
+
+日期均为 2026-10-05。环境：macOS arm64、Node.js 25.5.0、Git 2.43.1。自动化使用临时仓库；浏览器使用隔离数据与合成提交，没有改写用户仓库历史。下表区分全量测试时点与最终补充测试，不累加重复用例。
+
+| 代码 / 环境 | 命令或场景 | 结果与证据 |
+| --- | --- | --- |
+| 实现工作树，macOS | `npm run build -w @alune/shared`、`npm run build -w @alune/ssh-client`、`npm run build -w @alune/ui`、`npm run build -w server`、`npm run build -w web` | 全部通过；Vite 仍有既有大 chunk 提示 |
+| 最终实现 | `npm test -w web` | 240 通过 |
+| 最终启动请求体回归加入前 | `npm test -w server -- --runInBand` | 27 suites / 285 通过 |
+| 最终实现 | `npm test -w server -- --runInBand src/git/interactive-rebase.spec.ts` | 4 通过；真实启动验证普通 JSON / 登录、120+ KiB 计划、其他路由 100 KiB 限制、变基 1 MiB 限制 |
+| 实现工作树，本地 / Worktree / SSH | `npm test -w @alune/ssh-client` | 171 项中 169 通过，2 项 Windows 原生测试按平台跳过 |
+| 最终实现，本地 / Worktree / SSH | `node --test packages/ssh-client/tests/interactive-rebase.test.cjs` | 20 通过；涵盖原生 CLI 等价性、会话恢复、中止、全部 drop、skip、过期状态和外部变基归属 |
+| 真实浏览器 | 预览后取消；勾选已推送确认；执行成功并检查历史与磁盘 | 通过，见预览截图 |
+| 真实浏览器 | 键盘重排引发冲突，先编辑文本解决，继续后选传入版本解决第二次冲突，再继续完成 | 通过，最终 Git log 与文件内容一致，见冲突截图 |
+| 真实浏览器 | 深浅主题及 390px 宽度 | 通过，见主题和窄屏截图 |
+| 提交 `d1fd4ce` | `git diff --check`、commit-msg 与 pre-push hook | 通过 |
+
+### 界面证据
+
+采集日期：2026-10-05；版本：本 PR 实现工作树。旧版本没有可视化变基流程，本次未保存改动前截图；以下均为新流程的实际截图，不构造前后对照。
+
+预览最终提交及已推送确认（未勾选时禁用执行）：
+
+![Alune 交互式变基结果预览与已推送确认](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-192/preview.png)
+
+应用内选择版本、编辑冲突结果并暂存：
+
+![Alune 交互式变基冲突处理](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-192/conflict.png)
+
+深色主题计划编辑：
+
+![Alune 深色主题交互式变基计划](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-192/dark-plan.png)
+
+390px 浅色主题窄屏：
+
+![Alune 390px 窄屏交互式变基计划](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-192/narrow-light.png)
+
+## 风险、未决事项与回退
+
+重写历史会改变提交 ID；是否需要强制推送依赖实际远端状态，应用不自动推送。新提交不会自动签名。其他分支、标签和远程引用可能仍保留旧提交，所有分支提交图可能同时显示两组历史。
+
+SSH/SFTP 已使用真实 loopback 服务验证，但未验证真实网络中断及其他操作系统；持久恢复通过重建执行器测试，不将此等同于所有断线场景通过。Windows 的 2 项原生测试按平台跳过，Windows / Linux 实机及 Electron 安装包仍未验证。
+
+没有数据库迁移。回退代码前应先完成或中止托管变基；不要在 Git 操作进行中直接删除会话文件。Wiki 独立于代码仓库，代码回退后需单独核对页面和验收记录。
+
+## 关联资料
+
+- [功能与优化索引](Feature-Designs)
+- [UI 规范](UI-Guidelines) / [弹窗规范](UI-Dialogs)：沿用既有共享弹窗和风险确认体系，无全局视觉规范扩展。
+- [工作区使用说明](https://github.com/ShaoClean/Alune/blob/d1fd4ce68f76b6a05730b9108db8a627ae7d0ffe/docs/workspace.md)
+- [执行器](https://github.com/ShaoClean/Alune/blob/d1fd4ce68f76b6a05730b9108db8a627ae7d0ffe/packages/ssh-client/src/interactive-rebase.ts)
+- [真实 Git 与 SSH 回归](https://github.com/ShaoClean/Alune/blob/d1fd4ce68f76b6a05730b9108db8a627ae7d0ffe/packages/ssh-client/tests/interactive-rebase.test.cjs)
