@@ -3,6 +3,7 @@
 | Issue | 设计 | 实现与验收 | 关联 PR |
 | --- | --- | --- | --- |
 | [#193](https://github.com/ShaoClean/Alune/issues/193) | [应用内创建 PR/MR 与 AI 起草](Issue-193) | 已实现；376 项自动测试及浏览器验收通过，真实平台创建待验收 | [#195](https://github.com/ShaoClean/Alune/pull/195) |
+| [#185](https://github.com/ShaoClean/Alune/issues/185) | [Git 标签创建、删除、推送与检出](Issue-185) | 已实现；macOS 本地／Worktree／回环 SSH、接口、浏览器及桌面构建通过，Windows/Linux 原生现场待验收 | [#197](https://github.com/ShaoClean/Alune/pull/197) |
 | [#178](https://github.com/ShaoClean/Alune/issues/178) | [PR/MR 布局与审阅层级](Issue-178) | 已实现；构建、233 项前端测试、4 项集成测试、深浅主题与真实平台只读验收通过，待合并 | [#179](https://github.com/ShaoClean/Alune/pull/179) |
 | [#7](https://github.com/ShaoClean/Alune/issues/7) | [当前仓库终端：本机 / SSH / Worktree UI 与实现设计](Issue-7) | 已合并，尚未发布；[真实 PTY、三平台原生包 CI 与 UI 验收记录](Issue-7-Validation)，剩余现场项待完成 | [#180（已合并）](https://github.com/ShaoClean/Alune/pull/180) |
 | [#171](https://github.com/ShaoClean/Alune/issues/171) | [Worktree 弹窗列表的信息层级与操作布局](Issue-171) | 已实现，本地构建与浏览器检查通过，待合并 | [#172](https://github.com/ShaoClean/Alune/pull/172) |
@@ -51,4 +52,3 @@
 
 无 Issue 的早期规划与 PR #1 验收见[历史规划](Archive)。新页面从[模板](Design-Template)开始，完成后在本表补充入口。
 | [#153](https://github.com/ShaoClean/Alune/issues/153) | [Alune-UI 共享组件与官网文档](Issue-153) | [覆盖表](Issue-153-Coverage) / [验收](Issue-153-Validation)，初始交付已部署；官网排版后续修正待审阅 | [#163](https://github.com/ShaoClean/Alune/pull/163) / [#176](https://github.com/ShaoClean/Alune/pull/176) |
-| [#185](https://github.com/ShaoClean/Alune/issues/185) | [Git 标签创建、删除、推送与检出](Issue-185) | 已实现；macOS 本地／Worktree／回环 SSH、接口、浏览器及桌面构建通过，Windows/Linux 原生现场待验收 | [#197](https://github.com/ShaoClean/Alune/pull/197) |
