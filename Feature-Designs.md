@@ -2,6 +2,7 @@
 
 | Issue | 设计 | 实现与验收 | 关联 PR |
 | --- | --- | --- | --- |
+| [#183](https://github.com/ShaoClean/Alune/issues/183) | [Diff 按块与按行暂存、取消暂存和放弃](Issue-183) | 已实现；本地/Worktree/实际 SSH 通道、HTTP、全屏/窄屏及外部修改拒绝验收通过；跨平台原生现场待验收 | [#201](https://github.com/ShaoClean/Alune/pull/201)（草稿） |
 | [#186](https://github.com/ShaoClean/Alune/issues/186) | [提交历史搜索筛选与文件历史](Issue-186) | 已实现；本地/Worktree/隔离 SSH、HTTP 与浏览器验收通过，待合并；大仓库性能与跨平台原生待验收 | [#199](https://github.com/ShaoClean/Alune/pull/199) |
 | [#187](https://github.com/ShaoClean/Alune/issues/187) | [文件预览逐行追溯](Issue-187) | 已实现；66 项测试、本地/Worktree/隔离 SSH 与浏览器验收通过，待合并；跨平台原生待验收 | [#196](https://github.com/ShaoClean/Alune/pull/196) |
 | [#193](https://github.com/ShaoClean/Alune/issues/193) | [应用内创建 PR/MR 与 AI 起草](Issue-193) | 已实现；376 项自动测试及浏览器验收通过，真实平台创建待验收 | [#195](https://github.com/ShaoClean/Alune/pull/195) |
