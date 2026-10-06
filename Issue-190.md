@@ -6,7 +6,7 @@
 - PR：https://github.com/ShaoClean/Alune/pull/202
 - 最近更新：2026-10-06
 - 代码基线：`development` / `9653431709afec3dc4d8f41a07892a188f10221d`
-- 实现提交：`6f7db3697d26b59dfa4c58e3edd6d9df9c8ea9b3`
+- 实现提交：`6f7db3697d26b59dfa4c58e3edd6d9df9c8ea9b3`；测试修正：`ada5f7b`
 
 ## 背景与目标
 
@@ -80,3 +80,7 @@
 - [使用说明](https://github.com/ShaoClean/Alune/blob/6f7db3697d26b59dfa4c58e3edd6d9df9c8ea9b3/docs/commit-signing.md)
 - [签名实现](https://github.com/ShaoClean/Alune/blob/6f7db3697d26b59dfa4c58e3edd6d9df9c8ea9b3/packages/ssh-client/src/git-signing.ts)
 - [功能设计索引](Feature-Designs)
+
+### 2026-10-06 PR CI 补充
+
+首轮 CI 暴露两项测试问题：控制器 mock 未包含新增 amend 参数，真实 GPG 用例的 CLI 复核沿用了创建 fixture 时捕获的环境，没有读取临时 GNUPGHOME。生产签名与签名状态断言在 GPG 用例中已通过，失败发生于随后独立 CLI 复核。`ada5f7b` 修正断言与复核环境；本地控制器 10 项、签名 5 项通过，2 项 GPG 仍因本机缺少 GPG 跳过。已触发 CI 重验，结果未确认前不记为通过。
