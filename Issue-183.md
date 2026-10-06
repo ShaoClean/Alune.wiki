@@ -86,3 +86,7 @@
 构建后运行 `node apps/web/tests/partial-diff-fixture.cjs`，打开输出的 URL。独立本机控制接口可 POST `{ "reset": true }` 恢复测试状态、`{ "edit": true }` 模拟外部修改，并返回工作区／索引内容和两侧 Diff。退出进程清理临时数据。
 
 无数据库迁移，回退实现提交恢复整文件操作；回退代码不会撤回已经执行的 Git 改动，Wiki 需单独回退。使用说明见主仓库 `docs/workspace.md`，源码与自动测试随上述提交维护。
+
+## CI 补充记录（2026-10-06）
+
+实现提交 `df9f1317a055e84e8fddc82eb077eb91ad8c7a0f` 的 PR／分支检查共 27 项全部成功，包括 server、web、UI、desktop、ssh-client 单元测试，macOS／Ubuntu／Windows 本地 Git 与网络代理，以及三平台 PTY 和原生包检查。结果见 [CI](https://github.com/ShaoClean/Alune/actions/runs/37448555184) 与 [PTY／原生包](https://github.com/ShaoClean/Alune/actions/runs/37448555254)。CI 通过不替代前文尚未执行的跨平台人工现场及真实远端主机验收。
