@@ -2,7 +2,7 @@
 
 | Issue | 设计 | 实现与验收 | 关联 PR |
 | --- | --- | --- | --- |
-| [#190](https://github.com/ShaoClean/Alune/issues/190) | [GPG / SSH 提交签名与验证状态](Issue-190) | 已实现；本地/隔离 SSH 签名与 HTTP、界面验证通过；真实 GPG、pinentry、跨平台原生待验收 | 待创建 |
+| [#190](https://github.com/ShaoClean/Alune/issues/190) | [GPG / SSH 提交签名与验证状态](Issue-190) | 已实现；本地/隔离 SSH 签名与 HTTP、界面验证通过；真实 GPG、pinentry、跨平台原生待验收 | [#202](https://github.com/ShaoClean/Alune/pull/202) |
 | [#183](https://github.com/ShaoClean/Alune/issues/183) | [Diff 按块与按行暂存、取消暂存和放弃](Issue-183) | 已实现；本地/Worktree/实际 SSH 通道、HTTP、全屏/窄屏及外部修改拒绝验收通过；跨平台原生现场待验收 | [#201](https://github.com/ShaoClean/Alune/pull/201)（草稿） |
 | [#186](https://github.com/ShaoClean/Alune/issues/186) | [提交历史搜索筛选与文件历史](Issue-186) | 已实现；本地/Worktree/隔离 SSH、HTTP 与浏览器验收通过，待合并；大仓库性能与跨平台原生待验收 | [#199](https://github.com/ShaoClean/Alune/pull/199) |
 | [#187](https://github.com/ShaoClean/Alune/issues/187) | [文件预览逐行追溯](Issue-187) | 已实现；66 项测试、本地/Worktree/隔离 SSH 与浏览器验收通过，待合并；跨平台原生待验收 | [#196](https://github.com/ShaoClean/Alune/pull/196) |

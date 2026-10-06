@@ -3,7 +3,7 @@
 - 类型：功能
 - 状态：已实现，待审阅；真实 GPG、桌面 pinentry 与跨平台原生现场待验收
 - Issue：https://github.com/ShaoClean/Alune/issues/190
-- PR：待创建
+- PR：https://github.com/ShaoClean/Alune/pull/202
 - 最近更新：2026-10-06
 - 代码基线：`development` / `9653431709afec3dc4d8f41a07892a188f10221d`
 - 实现提交：`6f7db3697d26b59dfa4c58e3edd6d9df9c8ea9b3`
