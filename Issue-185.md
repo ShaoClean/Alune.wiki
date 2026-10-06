@@ -4,7 +4,7 @@
 - 状态：已实现，本地验证通过，待 PR 审阅
 - Issue：https://github.com/ShaoClean/Alune/issues/185
 - PR：https://github.com/ShaoClean/Alune/pull/197
-- 最近更新：2026-10-05（北京时间）
+- 最近更新：2026-10-06（北京时间）
 - 代码基线：`development` / `c567e48`；实现提交：[`01416cdbca85407ba892fd4c063e505d141fa117`](https://github.com/ShaoClean/Alune/commit/01416cdbca85407ba892fd4c063e505d141fa117)
 
 ## 背景与问题
@@ -76,6 +76,22 @@
 ![Alune 标签搜索、附注与操作](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-185/tags-wide.png)
 
 ![Alune 390px 窄窗口标签管理](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-185/tags-narrow.png)
+
+### 2026-10-06：同步 development 后的回归
+
+合并提交：[`420dd6fd55bc7663da2494d58edc3d9b10487c46`](https://github.com/ShaoClean/Alune/commit/420dd6fd55bc7663da2494d58edc3d9b10487c46)，同步 `development` / `aaaa4bc45e4e6d404beb0dafd62b5f408d765692`。解决 7 个文件中的类型导入、API、样式入口和操作提示冲突，保留标签管理、冲突处理与交互式变基功能。
+
+本次验证环境为 macOS ARM64、Node.js 25.5.0；真实 Git、临时仓库与回环 SSH 服务。
+
+| 命令或场景 | 结果与证据 |
+| --- | --- |
+| `npm run desktop:build` | 6 个构建任务通过；已有大 chunk 提示仍存在。 |
+| `npm test -w web` | 248 项通过。 |
+| `node --test packages/ssh-client/tests/tags.test.cjs packages/ssh-client/tests/conflict-resolution.test.cjs packages/ssh-client/tests/interactive-rebase.test.cjs` | 40 项通过，覆盖标签、冲突处理和交互式变基。 |
+| `npm test -w server -- --runInBand git/local-git.spec.ts git/git.controller.spec.ts git/interactive-rebase.spec.ts` | 35 项通过。补充标签与变基保护的集成回归：暂停时允许列出标签，创建、删除、推送、创建分支与游离检出均返回 409；HEAD、工作区状态、标签引用不变，中止后恢复创建标签。 |
+| `git diff --check`、commitlint | 通过，无未解决的冲突。 |
+
+此次未重新执行浏览器现场验收；上方界面证据保留为 2026-10-05 的历史记录。Windows/Linux 原生桌面与生产 SSH 主机仍未现场验证。
 
 ## 风险、未决事项与回退
 

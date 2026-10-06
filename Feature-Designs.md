@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | [#187](https://github.com/ShaoClean/Alune/issues/187) | [文件预览逐行追溯](Issue-187) | 已实现；66 项测试、本地/Worktree/隔离 SSH 与浏览器验收通过，待合并；跨平台原生待验收 | [#196](https://github.com/ShaoClean/Alune/pull/196) |
 | [#193](https://github.com/ShaoClean/Alune/issues/193) | [应用内创建 PR/MR 与 AI 起草](Issue-193) | 已实现；376 项自动测试及浏览器验收通过，真实平台创建待验收 | [#195](https://github.com/ShaoClean/Alune/pull/195) |
-| [#185](https://github.com/ShaoClean/Alune/issues/185) | [Git 标签创建、删除、推送与检出](Issue-185) | 已实现；macOS 本地／Worktree／回环 SSH、接口、浏览器及桌面构建通过，Windows/Linux 原生现场待验收 | [#197](https://github.com/ShaoClean/Alune/pull/197) |
+| [#185](https://github.com/ShaoClean/Alune/issues/185) | [Git 标签创建、删除、推送与检出](Issue-185) | 已实现；10-06 同步 development 后构建及标签／冲突／变基回归通过；既有浏览器验收通过，Windows/Linux 原生现场待验收 | [#197](https://github.com/ShaoClean/Alune/pull/197) |
 | [#192](https://github.com/ShaoClean/Alune/issues/192) | [可视化交互式变基](Issue-192) | 已实现；本地、Worktree、SSH/SFTP、HTTP 与浏览器验收通过，跨平台现场验证未完成，待合并 | [#198](https://github.com/ShaoClean/Alune/pull/198) |
 | [#178](https://github.com/ShaoClean/Alune/issues/178) | [PR/MR 布局与审阅层级](Issue-178) | 已实现；构建、233 项前端测试、4 项集成测试、深浅主题与真实平台只读验收通过，待合并 | [#179](https://github.com/ShaoClean/Alune/pull/179) |
 | [#7](https://github.com/ShaoClean/Alune/issues/7) | [当前仓库终端：本机 / SSH / Worktree UI 与实现设计](Issue-7) | 已合并，尚未发布；[真实 PTY、三平台原生包 CI 与 UI 验收记录](Issue-7-Validation)，剩余现场项待完成 | [#180（已合并）](https://github.com/ShaoClean/Alune/pull/180) |
