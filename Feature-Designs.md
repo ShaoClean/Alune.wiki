@@ -50,7 +50,7 @@
 | [#135](https://github.com/ShaoClean/Alune/issues/135) | [文件列表右键菜单](Issue-135) | 已实现；本地、Worktree、SSH/SFTP 自动测试、macOS 浏览器验收及三平台 CI 通过；Windows/Linux 原生 UI 待现场验收 | [#141](https://github.com/ShaoClean/Alune/pull/141)（草稿） |
 | [#137](https://github.com/ShaoClean/Alune/issues/137) | [仓库数据总览：功能、图表与新版 UI](Issue-137) | 已实现；[macOS 本机/SSH、500 仓库与浏览器验收](Issue-137-Validation)，跨平台原生待验收 | [#150（草稿）](https://github.com/ShaoClean/Alune/pull/150) |
 | [#139](https://github.com/ShaoClean/Alune/issues/139) | [弹窗系统 UI 落地](Issue-139) | 已实现；[差异清单与截图](Issue-139#验证记录)，桌面完整冒烟待在前台复跑 | [#144](https://github.com/ShaoClean/Alune/pull/144) |
-| [#140](https://github.com/ShaoClean/Alune/issues/140) | [文件树按 Git 状态显示颜色](Issue-140) | 已实现；203 项测试、构建、本机／SSH 及深浅主题验收通过；后台定时刷新未确认 | [#142](https://github.com/ShaoClean/Alune/pull/142) |
+| [#140](https://github.com/ShaoClean/Alune/issues/140) | [文件树按 Git 状态显示颜色](Issue-140) | 初始配色及 2026-10-07 [忽略状态补齐验收](Issue-140-Validation)通过；本地／SSH、深浅主题及显式刷新通过；后台定时刷新未确认，忽略状态补齐待审阅 | [#142](https://github.com/ShaoClean/Alune/pull/142) / [#207](https://github.com/ShaoClean/Alune/pull/207) |
 
 | [#146](https://github.com/ShaoClean/Alune/issues/146) | [月光主题统一（仅主题替换）](Issue-146) | 已实现；前后截图、208 项前端测试、45 项桌面单元测试及完整烟雾测试通过，待合并 | [#147](https://github.com/ShaoClean/Alune/pull/147) |
 
