@@ -96,3 +96,8 @@
 窄屏保留入口、筛选与可滚动列表：
 
 ![Alune PR/MR 窄屏](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-98/narrow.png)
+
+
+## 后续扩展：全局 PR/MR 中心（2026-10-08）
+
+新增跨仓库中心的方案、验证范围和截图见 [PR/MR 中心](Issue-98-PR-Center)，关联 [PR #212](https://github.com/ShaoClean/Alune/pull/212)。本节补充后续能力，不替换上文历史验收记录。
