@@ -51,6 +51,8 @@ PR/MR 截图运行 `node apps/web/tests/pull-requests-fixture.cjs`，参照同�
 - hooks 22 项、发布说明 10 项、前端 280 项、共享 UI 20 项测试通过。
 - UI 类型与文档覆盖检查通过：131 个导出、46 篇文档、31 个真实 TSX 示例。
 - 官网类型检查、静态构建及 5 项产物测试通过。
+- 最终桌面 45 项单元测试通过；完整桌面冒烟及进程重启恢复通过，包含 L2 取消焦点、焦点循环、Enter 禁用、Escape 与 390px 弹窗。
+- 发布提交为 [`d5983e0`](https://github.com/ShaoClean/Alune/commit/d5983e0)，包含焦点修复 `37616ae`。
 - 浏览器核对 1440px 与 390px 布局均无横向溢出，深浅主题、移动导航与 Escape、终端截图页签均可用。
 - 原始产品截图共 11 张，校验值见 assets/readme-v0.8.2/SHA256SUMS。
 
