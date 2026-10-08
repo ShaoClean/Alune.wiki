@@ -12,7 +12,7 @@
 | [编写与维护约定](Contributing) | 命名、附件、Issue / PR 关联和更新流程 |
 | [设计文档模板](Design-Template) | 新功能或缺陷修复可复用的页面结构 |
 | [Issue #25 迁移清单](Migration-25) | 原路径、新页面、文件校验及保留范围 |
-| [README 界面截图（v0.7.0）](README-Screenshots-v0.7.0) | 当前版本的截图、演示环境与文档核对范围 |
+| [README 界面截图（v0.8.2）](README-Screenshots-v0.8.2) | 当前版本的截图、演示环境与文档核对范围 |
 
 [项目 README](https://github.com/ShaoClean/Alune#readme) · [贡献指南](https://github.com/ShaoClean/Alune/blob/development/.github/CONTRIBUTING.md) · [Issues](https://github.com/ShaoClean/Alune/issues) · [公开 TODO 看板](https://github.com/users/ShaoClean/projects/1)
 
