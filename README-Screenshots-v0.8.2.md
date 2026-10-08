@@ -57,3 +57,13 @@ PR/MR 截图运行 `node apps/web/tests/pull-requests-fixture.cjs`，参照同�
 - 原始产品截图共 11 张，校验值见 assets/readme-v0.8.2/SHA256SUMS。
 
 正式发布与四平台安装包的最终结果以 [v0.8.2 Release](https://github.com/ShaoClean/Alune/releases/tag/v0.8.2) 和 GitHub Actions 为准。
+
+## 正式发布结果
+
+2026-10-08 18:18（Asia/Shanghai），[v0.8.2](https://github.com/ShaoClean/Alune/releases/tag/v0.8.2) 已公开并设为最新稳定版。[发布流程](https://github.com/ShaoClean/Alune/actions/runs/37758855503) 四个平台构建、桌面冒烟与打包后测试全部通过。Intel runner 前两次分别出现系统剪贴板读取为空和界面脚本执行失败，第三次保留全部断言通过。
+
+- 14 个附件完整，SHA256SUMS 的 13 条记录与 GitHub 附件 SHA-256 摘要逐项一致。
+- Windows / Linux 更新元数据版本为 0.8.2，文件名、大小与附件一致。
+- 官网部署、单元测试、仓库终端、提交规范与发布后的公开更新日志工作流全部成功。
+- 线上官网已核对新文案和 PR/MR 中心截图；README 的 11 张 PNG 均与本地原图哈希一致。
+- 主仓库本地与远端仅保留 development；仅保留该分支的主 worktree，工作区干净。
