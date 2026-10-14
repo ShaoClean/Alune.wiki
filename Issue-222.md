@@ -3,7 +3,7 @@
 - 类型：功能
 - 状态：已实现，待审阅；Windows/Linux 原生桌面、真实 SSH 主机与真实托管平台/AI 请求现场待验收
 - Issue：https://github.com/ShaoClean/Alune/issues/222
-- PR：待创建
+- PR：https://github.com/ShaoClean/Alune/pull/229
 - 最近更新：2026-10-14
 - 代码基线：`feat/issue-222-logging` @ `28c003f507ccb13e819ba6b8ffc48dd15747abae`（基于 development `b65ad6b`）
 
@@ -120,4 +120,5 @@ Alune 之前没有统一的日志。服务端只有少量 `console.log`，桌面
 ## 关联资料
 
 - Issue：https://github.com/ShaoClean/Alune/issues/222
+- PR：https://github.com/ShaoClean/Alune/pull/229
 - 代码：https://github.com/ShaoClean/Alune/tree/28c003f507ccb13e819ba6b8ffc48dd15747abae/apps/server/src/logging
