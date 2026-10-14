@@ -2,6 +2,7 @@
 
 | Issue | 设计 | 实现与验收 | 关联 PR |
 | --- | --- | --- | --- |
+| [#222](https://github.com/ShaoClean/Alune/issues/222) | [本地分级日志与终端风格实时日志窗口](Issue-222) | 已实现；server 367 项、web 294 项、desktop 45 项及桌面集成测试通过，浏览器验收通过；Windows/Linux 原生与真实 SSH/平台请求待验收 | 待创建 |
 | [#98](https://github.com/ShaoClean/Alune/issues/98)（后续扩展） | [全局 PR/MR 中心](Issue-98-PR-Center) | 已实现；280 项前端、147 项后端、5 项集成测试及浏览器验收通过；真实平台写入与跨平台桌面待验收 | [#212](https://github.com/ShaoClean/Alune/pull/212) |
 | [#191](https://github.com/ShaoClean/Alune/issues/191) | [子模块管理与 Git LFS 文件展示](Issue-191) | 已实现；本地／回环 SSH、构建与浏览器交互通过；截图、跨平台原生现场待验收 | [#205](https://github.com/ShaoClean/Alune/pull/205) |
 | [#190](https://github.com/ShaoClean/Alune/issues/190) | [GPG / SSH 提交签名与验证状态](Issue-190) | 已实现；PR 单元测试 11 项任务通过，含三平台本地真实 GPG；本地/隔离 SSH 与界面验证通过；桌面 pinentry、独立远端待验收 | [#202](https://github.com/ShaoClean/Alune/pull/202) |
