@@ -95,3 +95,28 @@
 未执行真实平台评论、合并或关闭；未验证真实私有仓库的凭据场景、GitLab 认证讨论或 Windows／Linux 原生桌面。此次无 API、数据迁移、服务生命周期或持久化格式变更。代码回退通过撤销本 PR；Wiki 为独立历史，需单独回退。
 
 关联：[UI 规范](UI-Guidelines)、[#98](Issue-98)、[#122](Issue-122)、[#130](Issue-130)。
+
+## 2026-11-01：PR/MR 中心详情进一步压缩导航
+
+关联实现：[PR #240](https://github.com/ShaoClean/Alune/pull/240)。代码修订：`92cc620924ac9303ef367604d47fa9163a52f1b2`。此节是既有布局方案的后续改进，不变更此前验收记录。状态：本地实现与验证完成，待 CI / 合并。
+
+默认进入文件变动，概览专注描述，评论入口归入讨论页。描述摘要、参与者、账号与访问配置、权限及辅助操作移至可收起侧栏。中心返回入口、仓库路径和唯一的 MR 切换器整合到应用顶部，删除内容区重复返回按钮及编号；仓库内详情仍保留自身导航。界面继续使用 Alune UI 的组件和主题。
+
+### 截图
+
+以下均使用隔离 fixture，不包含真实服务地址或访问令牌。第一张记录导航合并前的中间版本，不代表原版完整页面；第二张为最终代码。
+
+![Alune 导航合并前的中间版本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-178/review-layout-intermediate.png)
+
+![Alune 最终单层顶部导航与文件审查布局](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-178/review-layout-final.png)
+
+### 验收
+
+- macOS：`npm run build -w web` 通过；保留既有 highlight CSS / chunk 提示。
+- `node --import ./tests/resolve-ts.mjs --test tests/pull-requests.test.mjs tests/pull-request-center.test.mjs`（apps/web）：11 项通过。
+- 修改文件 Prettier 检查、`git diff --check` 通过。
+- Ego Browser + 隔离 fixture：默认文件审查、侧栏展开/收起、概览/讨论切换、顶部返回列表正常。
+- 800px / 390px 无页面横向溢出；窄屏侧栏覆盖展开；桌面侧栏约占工作区宽度 25%。合并顶部导航后，桌面 Review 区域约占详情区高度 84%（随窗口高度变化）。
+- GitLab fixture：合并确认和取消、行内选区、刷新保留草稿、转普通评论保留正文通过。没有操作真实 MR。
+- 最终去重检查：内容区返回按钮数量为 0，全页 MR 切换器数量为 1。
+- 未验证：Windows / Linux 原生包运行、真实托管平台写操作。本次不包含数据迁移或后端协议更改。

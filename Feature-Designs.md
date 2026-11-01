@@ -12,7 +12,7 @@
 | [#193](https://github.com/ShaoClean/Alune/issues/193) | [应用内创建 PR/MR 与 AI 起草](Issue-193) | 已实现；376 项自动测试及浏览器验收通过，真实平台创建待验收 | [#195](https://github.com/ShaoClean/Alune/pull/195) |
 | [#185](https://github.com/ShaoClean/Alune/issues/185) | [Git 标签创建、删除、推送与检出](Issue-185) | 已实现；10-06 同步 development 后构建及标签／冲突／变基回归通过；既有浏览器验收通过，Windows/Linux 原生现场待验收 | [#197](https://github.com/ShaoClean/Alune/pull/197) |
 | [#192](https://github.com/ShaoClean/Alune/issues/192) | [可视化交互式变基](Issue-192) | 已实现；本地、Worktree、SSH/SFTP、HTTP 与浏览器验收通过，跨平台现场验证未完成，待合并 | [#198](https://github.com/ShaoClean/Alune/pull/198) |
-| [#178](https://github.com/ShaoClean/Alune/issues/178) | [PR/MR 布局与审阅层级](Issue-178) | 已实现；构建、233 项前端测试、4 项集成测试、深浅主题与真实平台只读验收通过，待合并 | [#179](https://github.com/ShaoClean/Alune/pull/179) |
+| [#178](https://github.com/ShaoClean/Alune/issues/178) | [PR/MR 布局与审阅层级](Issue-178) | 已实现；构建、233 项前端测试、4 项集成测试、深浅主题与真实平台只读验收通过，待合并；2026-11-01 中心详情进一步重构，本地验证通过 | [#179](https://github.com/ShaoClean/Alune/pull/179)；[#240](https://github.com/ShaoClean/Alune/pull/240) |
 | [#7](https://github.com/ShaoClean/Alune/issues/7) | [当前仓库终端：本机 / SSH / Worktree UI 与实现设计](Issue-7) | 已合并，尚未发布；[真实 PTY、三平台原生包 CI 与 UI 验收记录](Issue-7-Validation)，剩余现场项待完成 | [#180（已合并）](https://github.com/ShaoClean/Alune/pull/180) |
 | [#171](https://github.com/ShaoClean/Alune/issues/171) | [Worktree 弹窗列表的信息层级与操作布局](Issue-171) | 已实现，本地构建与浏览器检查通过，待合并 | [#172](https://github.com/ShaoClean/Alune/pull/172) |
 | [#170](https://github.com/ShaoClean/Alune/issues/170) | [重新设计整体 UI，统一工作区与共享组件的视觉体系](Issue-170) | 需求已记录，待设计、实现与验收 | 待创建 |
