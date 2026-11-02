@@ -6,7 +6,7 @@
 | [#98](https://github.com/ShaoClean/Alune/issues/98)（后续扩展） | [全局 PR/MR 中心](Issue-98-PR-Center) | 已实现；280 项前端、147 项后端、5 项集成测试及浏览器验收通过；真实平台写入与跨平台桌面待验收 | [#212](https://github.com/ShaoClean/Alune/pull/212) |
 | [#191](https://github.com/ShaoClean/Alune/issues/191) | [子模块管理与 Git LFS 文件展示](Issue-191) | 已实现；本地／回环 SSH、构建与浏览器交互通过；截图、跨平台原生现场待验收 | [#205](https://github.com/ShaoClean/Alune/pull/205) |
 | [#190](https://github.com/ShaoClean/Alune/issues/190) | [GPG / SSH 提交签名与验证状态](Issue-190) | 已实现；PR 单元测试 11 项任务通过，含三平台本地真实 GPG；本地/隔离 SSH 与界面验证通过；桌面 pinentry、独立远端待验收 | [#202](https://github.com/ShaoClean/Alune/pull/202) |
-| [#183](https://github.com/ShaoClean/Alune/issues/183) | [Diff 按块与按行暂存、取消暂存和放弃](Issue-183) | 已实现；本地/Worktree/实际 SSH 通道、HTTP、全屏/窄屏及外部修改拒绝验收通过；跨平台原生现场待验收 | [#201](https://github.com/ShaoClean/Alune/pull/201)（草稿） |
+| [#183](https://github.com/ShaoClean/Alune/issues/183) | [Diff 按块与按行暂存、取消暂存和放弃](Issue-183) | 已实现；本地/Worktree/实际 SSH 通道、HTTP、全屏/窄屏及外部修改拒绝验收通过；跨平台原生现场待验收；2026-11-02 整文件差异与图标入口扩展，77 项相关测试及浏览器验收通过 | [#201](https://github.com/ShaoClean/Alune/pull/201)（草稿）；[#241](https://github.com/ShaoClean/Alune/pull/241) |
 | [#186](https://github.com/ShaoClean/Alune/issues/186) | [提交历史搜索筛选与文件历史](Issue-186) | 已实现；本地/Worktree/隔离 SSH、HTTP 与浏览器验收通过，待合并；大仓库性能与跨平台原生待验收 | [#199](https://github.com/ShaoClean/Alune/pull/199) |
 | [#187](https://github.com/ShaoClean/Alune/issues/187) | [文件预览逐行追溯](Issue-187) | 已实现；66 项测试、本地/Worktree/隔离 SSH 与浏览器验收通过，待合并；跨平台原生待验收 | [#196](https://github.com/ShaoClean/Alune/pull/196) |
 | [#193](https://github.com/ShaoClean/Alune/issues/193) | [应用内创建 PR/MR 与 AI 起草](Issue-193) | 已实现；376 项自动测试及浏览器验收通过，真实平台创建待验收 | [#195](https://github.com/ShaoClean/Alune/pull/195) |

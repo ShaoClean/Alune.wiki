@@ -90,3 +90,49 @@
 ## CI 补充记录（2026-10-06）
 
 实现提交 `df9f1317a055e84e8fddc82eb077eb91ad8c7a0f` 的 PR／分支检查共 27 项全部成功，包括 server、web、UI、desktop、ssh-client 单元测试，macOS／Ubuntu／Windows 本地 Git 与网络代理，以及三平台 PTY 和原生包检查。结果见 [CI](https://github.com/ShaoClean/Alune/actions/runs/37448555184) 与 [PTY／原生包](https://github.com/ShaoClean/Alune/actions/runs/37448555254)。CI 通过不替代前文尚未执行的跨平台人工现场及真实远端主机验收。
+
+
+## 2026-11-02：整文件差异与工具栏图标（PR #241）
+
+- 关联 PR：[支持整文件差异切换并优化工具栏图标](https://github.com/ShaoClean/Alune/pull/241)，目标分支 `development`，待审阅。
+- 本次需求来自用户直接提出的差异查看改进，作为现有 Diff 能力的扩展记录于此；不关闭原 Issue。
+- 实现提交：[`60c18b837c4c361d6a1ef0283d75d730b9885fb6`](https://github.com/ShaoClean/Alune/commit/60c18b837c4c361d6a1ef0283d75d730b9885fb6)。改动前界面基线：`63e52c8f81962b68ed36b7bfae33ba39ca22c209`。
+
+### 行为与实现
+
+默认仅显示改动及附近上下文；点击“在整个文件中查看差异”后，显示文件首尾和中间未改动的内容，再次点击恢复仅查看改动。新开关与“开启按行操作”相邻，均使用图标并在悬停时显示提示；统一、分栏及全屏视图均支持。工作区、暂存区与提交历史共用该能力，刷新保留当前范围，工作区与历史分别保存状态。
+
+可选 `fullFile` 参数贯穿普通 Diff、可操作快照及部分改动请求。切换范围时旧快照失效，重新生成对应范围的 Git Diff；应用时服务端重新读取相同范围并验证快照。整文件上下文会合并 Git 改动块，按块操作作用于当前显示的块；按行操作仍只应用所选行。仍保留现有大小与行数限制，整文件超限时可切回仅查看改动。没有持久化数据迁移。
+
+### 本次验证
+
+环境：macOS、本机临时 Git 仓库、关联 Worktree、本机 SSH/SFTP 服务及 ego-browser。测试数据与应用数据目录均为临时目录。
+
+| 检查 | 命令或场景 | 结果 |
+| --- | --- | --- |
+| 构建 | `npm run build -w @alune/shared`、`npm run build -w @alune/ssh-client`、`npm run build -w web`、`npm run build -w server` | 通过 |
+| 前端 | 在 `apps/web` 使用 Node 22 执行 `node --import ./tests/resolve-ts.mjs --test tests/diff-loading.test.mjs tests/diff-preview.test.mjs tests/partial-diff.test.mjs tests/diff-change-navigation.test.mjs` | 43 项通过 |
+| Git | `node --test packages/ssh-client/tests/diff.test.cjs packages/ssh-client/tests/partial-changes.test.cjs` | 24 项通过，含本地、Worktree、SSH |
+| API | `npm test -w server -- --runInBand repository.controller.spec.ts` | 10 项通过 |
+| 浏览器 | 相邻图标、两个悬停提示、整文件首尾及中间上下文、分栏/全屏切换、返回仅查看改动 | 通过 |
+| 浏览器与真实 Git | 选中第 3 行的删除与新增，暂存后读取索引与工作区；第 70、125 行保持未暂存 | 通过 |
+| 并发与刷新 | 切换范围取消旧请求；刷新保留范围并重新准备快照；历史与工作区状态隔离 | 自动测试通过 |
+| 规范 | `git diff --check`、提交 hook、推送 hook | 通过 |
+
+首次前端测试在 Node 26 下遇到既有测试加载器递归解析错误，改用已安装的 Node 22 后通过。首次 SSH 测试受执行沙箱禁止监听端口影响，允许临时回环服务后重跑通过。构建保留已有 CSS highlight 与大包提示。Windows/Linux 原生 UI、独立远端主机以及桌面安装包未在本次现场验收；CI 以 PR 最新检查为准。
+
+### 前后截图
+
+改动前：文字“开启按行操作”，没有整文件开关。使用基线提交构建的前端与临时 fixture 采集。
+
+![Alune 改动前差异工具栏](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-183/pr241-before.png)
+
+改动后：相邻图标按钮及“开启按行操作”悬停提示，当前为默认仅改动视图。
+
+![Alune 差异工具栏图标及提示](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-183/pr241-icons.png)
+
+改动后：整文件分栏全屏视图；截图采集于第 3 行已暂存后，因此第 3 行两侧相同，第 70、125 行仍为待处理改动。“仅查看改动”提示表示再次点击可恢复默认范围。
+
+![Alune 整文件分栏全屏视图](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-183/pr241-full-file-split.png)
+
+回退可撤销上述代码提交；Wiki 记录与附件属于独立仓库，需要单独回退，不会自动随代码 PR 撤回。
