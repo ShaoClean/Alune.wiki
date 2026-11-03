@@ -100,3 +100,40 @@ ALUNE_FIXTURE_WEB_ROOT="$baseline_dir/apps/web/dist" node apps/web/tests/reposit
 ```
 
 本次不改数据库结构，不重新登记用户仓库，不保存远程状态到持久化工作区偏好。Vite 构建仍有原有的大 bundle 提示。
+
+
+## 2026-11-03：慢仓库索引刷新与前台查询预算
+
+关联 [Issue #5](https://github.com/ShaoClean/Alune/issues/5) · [PR #243](https://github.com/ShaoClean/Alune/pull/243) · [实现提交 6d17ef7](https://github.com/ShaoClean/Alune/commit/6d17ef7965e606381d8b4f7846656ff79d5f399b)。本节为历史实现的后续优化，PR 待审阅；不改变历史验收或发布状态。
+
+### 现象与根因证据
+
+在一个包含约 3.35 GB 已跟踪模型文件及 LFS 二进制文件的 Windows SSH 仓库中，使用 Alune 同参数的状态查询总耗时 65.61 秒，Git 性能日志中的 refresh index 占 65.28 秒。原有服务端 10 秒限时不足以完成本次检查。后台 `--no-optional-locks` 不保存刷新后的索引元数据，缓存失效后可能重复校验。Windows/WSL 混用只是可能的触发因素，未确认。
+
+在原仓库运行普通 git status 刷新文件信息缓存后，首次耗时 60,201 ms，再用 `--no-optional-locks status --porcelain=v2 --branch --untracked-files=all` 复测为 68 ms；前后改动列表一致，未暂存或修改工作区文件。该数据只代表此样本，不能外推为所有仓库的性能保证。私人主机地址、路径及业务内容不公开。
+
+### 实现与取舍
+
+- 主动打开仓库允许刷新索引缓存，前台服务端/客户端预算为 120/122 秒；后台维持 10/12 秒与 `--no-optional-locks`。
+- 10 秒后显示继续读取提示及取消按钮，原有内容与加载界面保留；取消后可重试。
+- 后台请求转前台时切换客户端请求预算；后端合并同仓库查询，最后一个读取方离开才取消共享操作。
+- 防止取消后的旧结果覆盖新结果或清理新请求；不修改数据库结构、依赖、版本号及远端 Git 配置。
+- 已启动的后台 Git 命令被共享前台请求接管时，只延长查询预算，不会重写已经发出的 Git 参数；后续独立前台查询才允许保存索引缓存。
+
+### 验证记录
+
+环境：macOS 开发机，本机 Node 测试与构建；远端 Windows SSH 实仓测量。
+
+| 检查 | 命令 / 方法 | 结果 |
+| --- | --- | --- |
+| 服务与路由 | `npm test -w server -- --runInBand repository.service.spec.ts repository.controller.spec.ts` | 27 项通过 |
+| 状态、会话、标签页 | `node --import ./tests/resolve-ts.mjs --test tests/repository-status.test.mjs tests/repository-session.test.mjs tests/repository-tabs.test.mjs`（apps/web）；新增后台转前台测试另行复跑状态测试 | 共 36 项通过 |
+| SSH 查询与取消 | `node --test packages/ssh-client/tests/status.test.cjs` | 7 项通过 |
+| 构建 | `npm run build -w @alune/shared`、`npm run build -w @alune/ssh-client`、`npm run build -w server`、`npm run build -w web` | 全部通过 |
+| 真实仓库 | 索引刷新后同参数复测，核对改动列表 | 68 ms，列表一致 |
+| 桌面 UI 冒烟、前后截图 | 本次未执行 | 待补充，不能视为视觉验收通过 |
+| Windows/Linux 桌面整包 | 本次未执行 | 待验证 |
+
+覆盖前台 65 秒等待、120 秒上限、后台 10 秒上限、请求合并与提升、单订阅取消和最后订阅取消、立即重试、旧响应隔离。构建保留已有 CSS `::highlight` 和大 bundle 提示；未阻断构建。本次未打包安装或发布。
+
+代码可通过回退上述提交恢复旧策略；Wiki 为独立版本，回退代码不会自动回退本节。
