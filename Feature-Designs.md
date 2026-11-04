@@ -2,6 +2,7 @@
 
 | Issue | 设计 | 实现与验收 | 关联 PR |
 | --- | --- | --- | --- |
+| —（PR 验收） | [紧凑分支总览与共享表格](PR-244-Validation) | 已实现；16 仓库桌面布局、本地测试/构建、键盘与缓存状态验证通过；远端 CI 运行中 | [#244](https://github.com/ShaoClean/Alune/pull/244) |
 | [#222](https://github.com/ShaoClean/Alune/issues/222) | [本地分级日志与终端风格实时日志窗口](Issue-222) | 已实现；server 367 项、web 294 项、desktop 45 项及桌面集成测试通过，浏览器验收通过；Windows/Linux 原生与真实 SSH/平台请求待验收 | [#229](https://github.com/ShaoClean/Alune/pull/229) |
 | [#98](https://github.com/ShaoClean/Alune/issues/98)（后续扩展） | [全局 PR/MR 中心](Issue-98-PR-Center) | 已实现；280 项前端、147 项后端、5 项集成测试及浏览器验收通过；真实平台写入与跨平台桌面待验收 | [#212](https://github.com/ShaoClean/Alune/pull/212) |
 | [#191](https://github.com/ShaoClean/Alune/issues/191) | [子模块管理与 Git LFS 文件展示](Issue-191) | 已实现；本地／回环 SSH、构建与浏览器交互通过；截图、跨平台原生现场待验收 | [#205](https://github.com/ShaoClean/Alune/pull/205) |
