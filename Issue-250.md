@@ -3,9 +3,9 @@
 - 总计划：[Issue-248](Issue-248)；前置：[P0 基线](Issue-249)、[边界决策](Issue-249-Decisions)
 - Issue：https://github.com/ShaoClean/Alune/issues/250
 - PR：https://github.com/ShaoClean/Alune/pull/261（草稿，暂以 P0 PR #260 分支为 base）
-- 状态：运行时、SDK、流控与独立包已实现；四平台最终 CI/归档复核中，P1 尚未放行。
+- 状态：P1 已完成并通过阶段验收；P2～P9 未完成，旧默认入口仍保留。
 - 日期：2026-11-04（北京时间）
-- 本次代码：`3a64f1914645918c766570539ae3564687644eeb`
+- 首批代码：`3a64f1914645918c766570539ae3564687644eeb`；最终 P1 head：`c9f152f6bcb20aeb0570c09ad79bc62d138cae37`
 
 ## 首批提取记录（3a64f19，历史）
 
@@ -38,7 +38,7 @@ macOS 15.5 arm64 / Node 22.23.3 / Git 2.43.1；LFS 使用 P0 校验过的任务�
 
 上述是首批契约/兼容回归，不支持“P1 已完成”结论。旧服务商和账户语义未迁移，未访问私人服务器或真实令牌。
 
-## 待完成与放行条件
+## 首批提交时的未完成项（历史，见后续实现与最终放行）
 
 - 独立 Agent CLI（serve/doctor/version）、初始化/health/version/capabilities dispatch、stdout/stderr 隔离、EOF 清理。
 - agent-client browser/node 入口、请求关联、取消/断线 unknown、订阅序号、能力协商；真实进程乱序/重复/取消竞态/断线测试。
@@ -94,8 +94,36 @@ macOS 15.5 arm64 / 开发 Node 22.23.3：protocol 8、client 9、Agent 19 项通
 
 CI 的 sourceSha 是 actions/checkout 的 PR 合并预览提交，和 PR head 分别列明，不混称同一个 SHA。历史失败不被后续成功覆盖。
 
-## 当前放行审计
+## 最终 CI 完成前的放行审计（历史）
 
 - 已有实现/证据：独立进程、无 Electron 包内运行、同源契约、浏览器无 Node 依赖、版本/错误/取消/乱序/重复/断线、流控与重同步、旧入口保留。
 - 待最终确认：修复后的四平台完整归档上传及最后代码对应的全部旧架构回归 CI。P1 issue 暂不关闭。
 - P2～P9 尚未完成；真实配置/凭据迁移、Git/文件/PTY 业务迁移、SSH 路由、默认 UI 切换、正式安装/升级/恢复仍各自阻止最终目标完成。
+
+## P1 最终放行（2026-11-04）
+
+代码 head：`c9f152f6bcb20aeb0570c09ad79bc62d138cae37`；四平台原生 CI 实际 checkout merge：`9035d775843424a9868b658c4b65834aaf0bfbd4`。
+
+[独立 Agent run 41813426837](https://github.com/ShaoClean/Alune/actions/runs/41813426837) 四个 job 全部 success，包括干净 checkout、protocol 8 / client 9 / Agent 19 测试（各 0 跳过）、浏览器边界/依赖图、官方 Node 原生包、包内协议/SQLite/PTY/EOF/身份恢复、tar.gz 归档和上传。
+
+| 平台 | 原生 job | 验证文件数 | 归档 artifact |
+| --- | --- | --- | --- |
+| Linux x64 | [126518091218](https://github.com/ShaoClean/Alune/actions/runs/41813426837/job/126518091218) | 503 | [alune-agent-linux-x64](https://github.com/ShaoClean/Alune/actions/runs/41813426837/artifacts/13313381933) |
+| Windows x64 | [126518091362](https://github.com/ShaoClean/Alune/actions/runs/41813426837/job/126518091362) | 503 | [alune-agent-win32-x64](https://github.com/ShaoClean/Alune/actions/runs/41813426837/artifacts/13312929897) |
+| macOS arm64 | [126518091649](https://github.com/ShaoClean/Alune/actions/runs/41813426837/job/126518091649) | 499 | [alune-agent-darwin-arm64](https://github.com/ShaoClean/Alune/actions/runs/41813426837/artifacts/13313327966) |
+| macOS x64 | [126518091919](https://github.com/ShaoClean/Alune/actions/runs/41813426837/job/126518091919) | 500 | [alune-agent-darwin-x64](https://github.com/ShaoClean/Alune/actions/runs/41813426837/artifacts/13313637816) |
+
+[逐步骤状态](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-250/native-jobs-final.json) · [artifact ID/大小/散列/到期时间](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-250/native-artifacts-final.json)。这些是有保留期的 CI 原型包，不是正式 Release，也不代表安装升级已验收。
+
+P1 PR 当前共 40 个检查 success，官网 deploy 按 PR 策略跳过 1 个；没有失败/排队/运行项。[全部检查快照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-250/pr-checks-final.json)。包括旧 Web/server/SSH/UI/desktop、本地 Git/网络代理和旧终端原生包回归。
+
+### 逐要求审计
+
+1. 无 Electron 独立启动与 initialize/health/version/capabilities：四平台包内验证器在仓库外运行，Electron/server/web 无法解析；退出/重启身份和进程终止有断言。
+2. 同源协议、browser/node SDK、无 Node 浏览器构建、无环：源码依赖约束及实际浏览器 bundle 在四平台检查通过。
+3. 未知方法、非法参数、不同 major/协商 minor、乱序、取消竞态、重复、断线、stdout 隔离：协议/SDK 单测及真实子进程测试通过；写后崩溃不会被重放，已完成写不会被迟到取消再次中断。
+4. 高频事件：有界队列、可靠流消费后 ACK、超时/取消清理、状态合并与重同步、恶意快事件客户端上限有测试；长会话用序号上界去重，不靠无限集合或强制周期断线。
+5. 四平台独立包原生依赖：均用官方 Node 22.22.0 / ABI 127 完成真实内存 SQLite 查询和真实 PTY Node 子进程，文件清单校验、归档和上传完成。
+6. 旧入口回归：当前 PR 对应旧工作流全部成功；业务/数据默认路径未切换，P0 已知偶发焦点失败保留在历史记录，没有删改断言掩盖回归。
+
+P1 可交接 P2。总目标 #248 仍未完成：存储/凭据迁移、业务模块、SSH 路由、UI 默认切换、安装/升级/恢复和旧架构退役均按后续阶段执行。PR #261 未合并，不宣称已发布。

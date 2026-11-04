@@ -165,3 +165,7 @@ P0 已开始，尚未放行；P1～P9 未实施。[逐入口台账](Issue-249)�
 ### P1 当前实施
 
 [P1 实施记录](Issue-250)：首批 domain/protocol 契约和兼容提取见 [PR #261](https://github.com/ShaoClean/Alune/pull/261)。P1 未放行，独立进程、SDK、背压和跨平台包待完成。
+
+### P1 放行补充
+
+[P1](Issue-250) 的独立进程/SDK/协议流控及四平台原型包已通过阶段验收，PR #261 可审阅。P2～P9 未完成，默认业务入口未切换，未发布正式 Agent Release。
