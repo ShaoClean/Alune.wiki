@@ -1,0 +1,22 @@
+web:build: 
+web:build: ✓ built in 859ms
+web:build: [plugin builtin:vite-reporter] 
+web:build: (!) Some chunks are larger than 500 kB after minification. Consider:
+web:build: - Using dynamic import() to code-split the application
+web:build: - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+web:build: - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+desktop:build: cache bypass, force executing e68b54a12dc550fd
+desktop:build: 
+desktop:build: > desktop@0.1.1 build
+desktop:build: > node scripts/stage.mjs
+desktop:build: 
+desktop:build: 
+desktop:build: added 6 packages in 4s
+desktop:build: Searching dependency tree
+desktop:build: Building modules: better-sqlite3, node-pty
+desktop:build: ✔ Rebuild Complete
+
+ Tasks:    10 successful, 10 total
+Cached:    0 cached, 10 total
+  Time:    17.185s 
+

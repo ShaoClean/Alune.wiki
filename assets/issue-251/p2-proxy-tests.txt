@@ -1,0 +1,22 @@
+  ...
+# Subtest: ProxyCommand avoids characters that ssh or fish would rewrite
+ok 23 - ProxyCommand avoids characters that ssh or fish would rewrite
+  ---
+  duration_ms: 0.324542
+  type: 'test'
+  ...
+# Subtest: loopback originators are recognised
+ok 24 - loopback originators are recognised
+  ---
+  duration_ms: 0.226584
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 21
+# fail 0
+# cancelled 0
+# skipped 3
+# todo 0
+# duration_ms 17199.299208

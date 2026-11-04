@@ -1,0 +1,22 @@
+  ...
+# Subtest: private state permissions are real POSIX modes or a protected Windows DACL
+ok 30 - private state permissions are real POSIX modes or a protected Windows DACL
+  ---
+  duration_ms: 27.040417
+  type: 'test'
+  ...
+# Subtest: directory junctions and hardlinked databases cannot escape private state ownership
+ok 31 - directory junctions and hardlinked databases cannot escape private state ownership
+  ---
+  duration_ms: 28.049667
+  type: 'test'
+  ...
+1..31
+# tests 31
+# suites 0
+# pass 31
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2938.358292

@@ -1,0 +1,22 @@
+  ...
+# Subtest: the real disk log and live listener receive only redacted entries
+ok 4 - the real disk log and live listener receive only redacted entries
+  ---
+  duration_ms: 13.064375
+  type: 'test'
+  ...
+# Subtest: older on-disk entries are redacted again before being returned to a client
+ok 5 - older on-disk entries are redacted again before being returned to a client
+  ---
+  duration_ms: 9.70275
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 122.429917
