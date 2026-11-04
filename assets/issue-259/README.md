@@ -1,3 +1,5 @@
+> 最新决定（2026-11-04）：用户已选定小月兽作为产品视觉方向；Alune 卡通头像和月牙 a 留作历史探索。以下历史过程不覆盖这一选择。配套资产清单：https://github.com/ShaoClean/Alune/wiki/Issue-259-Applications 。母版精修与产品接入尚未完成。
+
 # Alune 月牙 a 图标概念
 
 - 日期：2026-11-04。
