@@ -21,3 +21,13 @@
 - `mascot-asset-metadata.json`：新候选来源、文件参数与待验证项。
 
 原月牙 a 文件保留为历史备选。两个候选都没有接入产品，也未完成平台资源或小尺寸验证。
+
+## 最新反馈与 Alune 卡通头像
+
+用户认可小月兽可作备选，但指出它不够符合 Alune 角色背景。当前继续探索保留蓝紫长发、额头月牙和 Git 发饰的卡通人物头像，尚未定稿。
+
+- `alune-cartoon-portrait-concept.png`：Alune 卡通头像候选，1254 × 1254 RGBA。
+- `portrait-generation-prompt.txt`：卡通化重绘完整提示词。
+- `portrait-asset-metadata.json`：角色身份参考、风格参考与验收状态。
+
+旧候选完整保留，正式产品资源没有替换。
