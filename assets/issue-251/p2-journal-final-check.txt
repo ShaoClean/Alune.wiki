@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: protected credentials survive reopen and authenticate ciphertext; closed stores cannot access keys
+ok 1 - protected credentials survive reopen and authenticate ciphertext; closed stores cannot access keys
+  ---
+  duration_ms: 83.764334
+  type: 'test'
+  ...
+# Subtest: ready credentials never regenerate missing, truncated or mismatched keys
+ok 2 - ready credentials never regenerate missing, truncated or mismatched keys
+  ---
+  duration_ms: 74.020459
+  type: 'test'
+  ...
+# Subtest: interrupted initialization resumes the persisted key intent without replacing the key
+ok 3 - interrupted initialization resumes the persisted key intent without replacing the key
+  ---
+  duration_ms: 36.633583
+  type: 'test'
+  ...
+# Subtest: missing or corrupt descriptors and fixed backend mismatches fail without overwriting state
+ok 4 - missing or corrupt descriptors and fixed backend mismatches fail without overwriting state
+  ---
+  duration_ms: 37.63175
+  type: 'test'
+  ...
+# Subtest: credential ciphertext is bound to the Agent identity even with identical master bytes
+ok 5 - credential ciphertext is bound to the Agent identity even with identical master bytes
+  ---
+  duration_ms: 66.241083
+  type: 'test'
+  ...
+# Subtest: credential key paths reject links and cancellation leaves no initialized descriptor
+ok 6 - credential key paths reject links and cancellation leaves no initialized descriptor
+  ---
+  duration_ms: 49.9045
+  type: 'test'
+  ...
+# Subtest: mutation receipts survive process restart without storing parameters or operation results
+ok 7 - mutation receipts survive process restart without storing parameters or operation results
+  ---
+  duration_ms: 350.935666
+  type: 'test'
+  ...
+# Subtest: crashed mutations become unknown and an identical request is never executed again
+ok 8 - crashed mutations become unknown and an identical request is never executed again
+  ---
+  duration_ms: 335.287458
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 822.116625

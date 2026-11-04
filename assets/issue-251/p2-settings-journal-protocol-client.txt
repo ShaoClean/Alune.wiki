@@ -1,0 +1,118 @@
+TAP version 13
+# Subtest: correlates reverse-order replies and ignores only known duplicate responses
+ok 1 - correlates reverse-order replies and ignores only known duplicate responses
+  ---
+  duration_ms: 10.989791
+  type: 'test'
+  ...
+# Subtest: pre-cancel never sends; timeout cancels once and never replays the request
+ok 2 - pre-cancel never sends; timeout cancels once and never replays the request
+  ---
+  duration_ms: 10.8145
+  type: 'test'
+  ...
+# Subtest: event ACK follows async consumption, duplicates are not redelivered, gaps close the connection
+ok 3 - event ACK follows async consumption, duplicates are not redelivered, gaps close the connection
+  ---
+  duration_ms: 4.744041
+  type: 'test'
+  ...
+# Subtest: malicious fast events cannot grow the client queue without bound
+ok 4 - malicious fast events cannot grow the client queue without bound
+  ---
+  duration_ms: 2.7745
+  type: 'test'
+  ...
+# Subtest: typed health response rejects a different Agent identity
+ok 5 - typed health response rejects a different Agent identity
+  ---
+  duration_ms: 0.559375
+  type: 'test'
+  ...
+# Subtest: incompatible server handshake closes once and never silently downgrades or retries
+ok 6 - incompatible server handshake closes once and never silently downgrades or retries
+  ---
+  duration_ms: 0.15325
+  type: 'test'
+  ...
+# Subtest: framing handles byte-at-a-time Unicode and several messages in one chunk
+ok 7 - framing handles byte-at-a-time Unicode and several messages in one chunk
+  ---
+  duration_ms: 3.686917
+  type: 'test'
+  ...
+# Subtest: framing rejects malformed UTF-8, incomplete EOF and oversize unterminated frames
+ok 8 - framing rejects malformed UTF-8, incomplete EOF and oversize unterminated frames
+  ---
+  duration_ms: 33.445042
+  type: 'test'
+  ...
+# Subtest: stdio outbox is bounded and rejects pending deliveries as unknown when interrupted
+ok 9 - stdio outbox is bounded and rejects pending deliveries as unknown when interrupted
+  ---
+  duration_ms: 1.099459
+  type: 'test'
+  ...
+# Subtest: request IDs carry a safe monotonic sequence while result IDs remain opaque
+ok 10 - request IDs carry a safe monotonic sequence while result IDs remain opaque
+  ---
+  duration_ms: 1.204959
+  type: 'test'
+  ...
+# Subtest: request, notification, result and structured errors round-trip as one NDJSON frame
+ok 11 - request, notification, result and structured errors round-trip as one NDJSON frame
+  ---
+  duration_ms: 1.059083
+  type: 'test'
+  ...
+# Subtest: rejects ambiguous envelopes, invalid IDs and non-JSON numbers before dispatch
+ok 12 - rejects ambiguous envelopes, invalid IDs and non-JSON numbers before dispatch
+  ---
+  duration_ms: 0.392375
+  type: 'test'
+  ...
+# Subtest: frame limit counts UTF-8 bytes and recursive payloads have a depth bound
+ok 13 - frame limit counts UTF-8 bytes and recursive payloads have a depth bound
+  ---
+  duration_ms: 30.103833
+  type: 'test'
+  ...
+# Subtest: handshake rejects incompatible major, malformed minor, and invalid server identity
+ok 14 - handshake rejects incompatible major, malformed minor, and invalid server identity
+  ---
+  duration_ms: 2.198291
+  type: 'test'
+  ...
+# Subtest: events require host/session sequence and cannot attach another host resource
+ok 15 - events require host/session sequence and cannot attach another host resource
+  ---
+  duration_ms: 5.181541
+  type: 'test'
+  ...
+# Subtest: core result schemas reject structurally valid JSON with incorrect protocol meanings
+ok 16 - core result schemas reject structurally valid JSON with incorrect protocol meanings
+  ---
+  duration_ms: 2.380166
+  type: 'test'
+  ...
+# Subtest: task queries are unambiguous and task results preserve explicit unknown outcomes
+ok 17 - task queries are unambiguous and task results preserve explicit unknown outcomes
+  ---
+  duration_ms: 0.3195
+  type: 'test'
+  ...
+# Subtest: settings response schemas reject secret-bearing extra fields and malformed public values
+ok 18 - settings response schemas reject secret-bearing extra fields and malformed public values
+  ---
+  duration_ms: 2.178041
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 250.575583

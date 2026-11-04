@@ -16,7 +16,7 @@
 - 数据库按版本、结构、校验和与 agentId 验证；文档更新用修订 CAS，资源 ID 持久化。未知/未来 schema、损坏数据库和丢失身份均不以空数据替换。
 - 数据保存在独立 generation 目录，原子发布 current.json。备份有 SHA-256；显式恢复先验证并复制到新目录，再切换指针，保留旧目录和损坏指针，不混用旧 WAL/SHM。
 - CLI 新增 state-backup/state-restore，RPC 1.1 新增 storage.status/storage.backupDatabase，SDK 提供类型化结果校验。
-- 这些备份当前明确为 database-only。它们尚不是旧应用与完整凭据恢复工具；operations/imports 表是底层结构，RPC 写入尚未接入持久去重日志。
+- 这些备份当前明确为 database-only。它们尚不是旧应用与完整凭据恢复工具；imports 表仍为迁移基础；4cb459f 已接入 RPC 写入持久记录，详见下方增量。
 - POSIX 权限检查、链接/硬链接拒绝、Windows DACL 适配和带取消/超时的权限子进程均有实现；Windows 的实际 CI 修复仍在验证。
 
 ### 版本兼容
@@ -34,7 +34,7 @@
 - 新增 ciphertext/encryptedKey/encryptedCredentials/masterKey 及已知密文前缀脱敏，覆盖消息、来源、错误字段和重新读取的历史日志；不把旧磁盘记录未经校验直接回传。
 - 日志上下文保持可序列化并防止特殊属性改变输出对象原型。
 - 旧独立服务继续使用 ai-master-key；只读迁移入口不创建/替换来源密钥，也不修复来源文件权限。损坏、缺失或不安全的来源保持原样并报告不可用。
-- 新 Agent 文件密钥使用不同文件名，创建必须显式决定。目前尚未选择/接入完整 OS 凭据后端，不宣称 macOS Keychain 或 Windows DPAPI 已迁移。
+- 新 Agent 文件密钥使用不同文件名，创建必须显式决定。该旧适配器仍供兼容入口使用；5cb16e3 / 4cb459f 新增独立 Agent 后端与配置接入，平台验证边界见下方增量。
 
 ## 已执行验证
 
@@ -64,13 +64,48 @@
 
 ## P2 尚未完成
 
-- AI/命名令牌/主机档案/代理配置迁入 Agent 模块并接入完整配置 RPC；旧 SSH 表中的密码和口令也必须保护，不能只迁移 AI Key。
+- 命名令牌与主机档案迁入 Agent 模块并接入配置 RPC；AI/代理配置已接入，旧 SSH 表中的密码和口令仍须完整迁移保护。
 - 受限本机通道中的 Electron safeStorage 解密导入、macOS Keychain / Windows 平台保护 / Linux 无桌面适配，以及密钥损坏/取消清理的真实平台证据。
 - 旧 SQLite/JSON/工作区引用的脱敏夹具导入、验证/备份/重复执行、跨步骤故障恢复；完整身份/凭据恢复与当前 database-only 基础不同。
-- 实际 RPC 任务持久记录与去重、缓存版本和 Agent 日志查询/事件接入。
+- 补齐业务缓存版本和 Agent 日志查询/事件接入；持久 RPC 元数据记录与跨重启拒绝重复请求已实现，不保存操作结果正文，也不自动重放。
 - 新 Agent 上的代理设置、重连快照、更新器适配与原有覆盖范围的逐项对照。
 - 四平台全部放行与文档/台账交接，之后才进入 P3。P2 当前不能关闭。
 
 ## 迁移约束
 
 保持 P0 单执行者、未知结果不自动重放、本机账户与远端 Git 回环代理规则。正式旧数据导入和 UI 默认切换仍由 P8 控制。恢复应用状态不撤销 Git，不覆盖未提交内容。损坏来源及历史失败保留，凭据不进入公开记录。
+
+
+## 2026-11-05 增量：系统密钥、配置 RPC 与写操作记录
+
+代码：`5cb16e3`（OS 密钥与保护存储）、`4cb459f168a5eb7c990adc261cdf3a853ecd2f17`（配置 RPC / 任务记录）、`5ae69d5`（独立包原生密钥验收）。仍为草稿 PR #262，未切换原入口。
+
+- macOS 使用 Security.framework N-API 模块，在拥有生命周期的 Node 子进程中调用 Keychain；默认不弹出系统交互，超时/取消关闭子进程。Windows 使用系统 PowerShell 调用 CurrentUser DPAPI，密钥经私有 stdin/stdout 传输，不放进参数或环境变量。Linux 无桌面使用当前用户私有文件密钥。后端固定后不自动降级。
+- SQLite 保存 pending/ready 描述、Agent/Key ID 和 SHA-256 指纹。创建意图先于密钥，ready 之后不重新生成丢失或损坏的密钥；未完成初始化只能在没有历史凭据时继续。AES-GCM 加密绑定 Agent/Key ID。文件目录同步后才发布 ready，关闭时清零内存密钥。原文件或描述损坏时保留原样。
+- `settings.ai.get/saveProvider/saveModels/saveCommit`、`settings.proxy.get/save` 和显式 `settings.credentials.prepare` 已注册为 minor 1 方法；SDK 有结果白名单和形状校验。读取配置不创建 OS 密钥，首次保存凭据可初始化；密钥不可用时仍可读配置并明确不可用。读取/事件不返回明文或密文，不暴露内部 key/snapshot 方法。
+- 配置模块通过文档端口和 CAS 存储，同一 Agent 串行处理配置写入，旧修订冲突后需重新读取；旧服务复用同一核心并保留 Nest 错误语义。
+- Agent mutation 在执行前写入持久任务元数据，完成后记录最终状态；重启时未完成记录转 unknown。同一 requestId 在新会话仍拒绝再次执行。`tasks.get` 可返回 `scope: agent` 的历史记录，minor 0 会话维持 session 范围。日志不保存参数、凭据或结果正文，因此 completed 后仍通过业务读取核对当前状态。当前按 requestId 主键查询；按 taskId 的历史查询尚为扫描，后续性能验收必须计入。
+
+### 本机与独立包证据
+
+macOS arm64，源码测试 Node 22.23.3；独立包内官方 Node 22.22.0。
+
+| 场景 | 结果 |
+| --- | --- |
+| Agent 完整测试 | 52 通过，1 个 Windows DPAPI 专用用例跳过 |
+| protocol / agent-client | 9 / 9 通过 |
+| 旧 AI / 代理配置 | 25 通过；跨上下文 structuredClone 校验问题已修正 |
+| 最后目录 fsync / 任务返回白名单定向复核 | 8 通过 |
+| 真实临时 macOS Keychain | 创建/重读、锁定拒绝、解锁恢复通过；未使用用户真实凭据 |
+| 进程中断与错误重放 | 已写入副作用后进程退出；重启查询 unknown，相同 requestId 不重复写入 |
+| 独立包 4cb459f | 889 个文件校验通过；真实 SQLite/PTY、临时 Keychain、配置/任务重启、EOF 退出通过；Electron 不可解析 |
+| 浏览器边界 | Client 打包未引入 Node/native，11 个 workspace 依赖无环 |
+
+[Agent 完整](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-settings-journal-agent-tests.txt) · [协议/SDK](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-settings-journal-protocol-client.txt) · [旧配置](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-settings-legacy-tests.txt) · [定向复核](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-journal-final-check.txt) · [独立包](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-packaged-native-4cb459f.json)
+
+### 平台状态与剩余工作
+
+- 已复核 [桌面回归 41850246825](https://github.com/ShaoClean/Alune/actions/runs/41850246825)：在历史头 `4682189` 上 Windows、Linux、macOS arm64 / Intel 均通过。这不能代替新系统密钥代码的四平台验收。
+- 历史独立 Agent Windows 任务因临时目录清理早于第二个进程退出，出现 SQLite 文件 EBUSY 并超时。`e69337f` 已修正先等待全部拥有的进程退出再删除目录，本机进程用例通过；原失败保留。
+- 最新已观察 [Agent 41865623625](https://github.com/ShaoClean/Alune/actions/runs/41865623625)（4cb459f）仍 queued；Windows DPAPI 与新 ACL/退出行为尚无最终放行结果。排队不视为通过。
+- 新秘密存储不等于 safeStorage 导入已完成。受限本机迁移、命名令牌/SSH 密码、旧数据库与 JSON/布局导入、完整身份/密钥恢复、日志 RPC、更新器网络适配和所有性能/原生门禁仍未完成；当前备份仍 database-only。P2 保持开放。

@@ -1,0 +1,336 @@
+
+> @alune/agent@0.0.1 test
+> npm run build && node --test tests/*.test.cjs
+
+
+> @alune/agent@0.0.1 build
+> tsc -b && node scripts/version.cjs && node scripts/native-secrets.mjs
+
+TAP version 13
+# Subtest: Windows CRLF checkout plus npm shebang normalization leaves the Agent bin clean
+ok 1 - Windows CRLF checkout plus npm shebang normalization leaves the Agent bin clean
+  ---
+  duration_ms: 485.654042
+  type: 'test'
+  ...
+# Subtest: bounded reliable queue blocks on ACK and rejects overload without dropping data
+ok 2 - bounded reliable queue blocks on ACK and rejects overload without dropping data
+  ---
+  duration_ms: 4.421625
+  type: 'test'
+  ...
+# Subtest: state coalescing is bounded, owns payloads and announces resync
+ok 3 - state coalescing is bounded, owns payloads and announces resync
+  ---
+  duration_ms: 20.696208
+  type: 'test'
+  ...
+# Subtest: cancelled queued reliable writes are removed; delivered writes keep ACK accounting
+ok 4 - cancelled queued reliable writes are removed; delivered writes keep ACK accounting
+  ---
+  duration_ms: 0.424833
+  type: 'test'
+  ...
+# Subtest: missing ACK terminates stream instead of retaining data forever
+ok 5 - missing ACK terminates stream instead of retaining data forever
+  ---
+  duration_ms: 21.50125
+  type: 'test'
+  ...
+# Subtest: legacy imports read existing AES credentials without creating or replacing source keys
+ok 6 - legacy imports read existing AES credentials without creating or replacing source keys
+  ---
+  duration_ms: 15.699291
+  type: 'test'
+  ...
+# Subtest: Agent file cipher uses a separate key and an explicit create decision
+ok 7 - Agent file cipher uses a separate key and an explicit create decision
+  ---
+  duration_ms: 22.118666
+  type: 'test'
+  ...
+# Subtest: diagnostics never expose ciphertext or master material and keep valid JSON values
+ok 8 - diagnostics never expose ciphertext or master material and keep valid JSON values
+  ---
+  duration_ms: 7.039625
+  type: 'test'
+  ...
+# Subtest: the real disk log and live listener receive only redacted entries
+ok 9 - the real disk log and live listener receive only redacted entries
+  ---
+  duration_ms: 10.398875
+  type: 'test'
+  ...
+# Subtest: older on-disk entries are redacted again before being returned to a client
+ok 10 - older on-disk entries are redacted again before being returned to a client
+  ---
+  duration_ms: 7.164042
+  type: 'test'
+  ...
+# Subtest: macOS Keychain holds an immutable master key across child processes and fails closed while locked
+ok 11 - macOS Keychain holds an immutable master key across child processes and fails closed while locked
+  ---
+  duration_ms: 885.021292
+  type: 'test'
+  ...
+# Subtest: Windows DPAPI protects material for the current user and binds it to scope
+ok 12 - Windows DPAPI protects material for the current user and binds it to scope # SKIP
+  ---
+  duration_ms: 0.125666
+  type: 'test'
+  ...
+# Subtest: in-flight input budget rejects excess before execution and async validators cannot bypass it
+ok 13 - in-flight input budget rejects excess before execution and async validators cannot bypass it
+  ---
+  duration_ms: 676.020917
+  type: 'test'
+  ...
+# Subtest: standalone CLI handshake, identity persistence, core methods and EOF cleanup
+ok 14 - standalone CLI handshake, identity persistence, core methods and EOF cleanup
+  ---
+  duration_ms: 311.406334
+  type: 'test'
+  ...
+# Subtest: out-of-order responses, validation and cancellation races use real stdio
+ok 15 - out-of-order responses, validation and cancellation races use real stdio
+  ---
+  duration_ms: 285.349834
+  type: 'test'
+  ...
+# Subtest: disconnect after mutation is unknown and never replayed; cancellation does not undo a write
+ok 16 - disconnect after mutation is unknown and never replayed; cancellation does not undo a write
+  ---
+  duration_ms: 167.60825
+  type: 'test'
+  ...
+# Subtest: reliable output awaits consumer ACK and state overflow requests resync
+ok 17 - reliable output awaits consumer ACK and state overflow requests resync
+  ---
+  duration_ms: 214.484083
+  type: 'test'
+  ...
+# Subtest: EOF aborts running tasks and invokes resource disposal
+ok 18 - EOF aborts running tasks and invokes resource disposal
+  ---
+  duration_ms: 87.459042
+  type: 'test'
+  ...
+# Subtest: duplicate request IDs cannot execute a mutation twice
+ok 19 - duplicate request IDs cannot execute a mutation twice
+  ---
+  duration_ms: 87.161333
+  type: 'test'
+  ...
+# Subtest: doctor performs real Node ABI SQLite and PTY checks
+ok 20 - doctor performs real Node ABI SQLite and PTY checks
+  ---
+  duration_ms: 165.905542
+  type: 'test'
+  ...
+# Subtest: timed-out request ID can be reconciled within its session without replay
+ok 21 - timed-out request ID can be reconciled within its session without replay
+  ---
+  duration_ms: 193.303792
+  type: 'test'
+  ...
+# Subtest: real process rejects pre-init, incompatible versions, unknown methods and bad core params
+ok 22 - real process rejects pre-init, incompatible versions, unknown methods and bad core params
+  ---
+  duration_ms: 162.232334
+  type: 'test'
+  ...
+# Subtest: truncated input ends the process instead of keeping a half-open session
+ok 23 - truncated input ends the process instead of keeping a half-open session
+  ---
+  duration_ms: 128.064125
+  type: 'test'
+  ...
+# Subtest: late cancellation and session close never abort an already completed mutation
+ok 24 - late cancellation and session close never abort an already completed mutation
+  ---
+  duration_ms: 81.470167
+  type: 'test'
+  ...
+# Subtest: long-lived sessions do not accumulate IDs or impose a 4096-request disconnect
+ok 25 - long-lived sessions do not accumulate IDs or impose a 4096-request disconnect
+  ---
+  duration_ms: 436.285458
+  type: 'test'
+  ...
+# Subtest: control queries and cancellation remain available when business concurrency is full
+ok 26 - control queries and cancellation remain available when business concurrency is full
+  ---
+  duration_ms: 87.631417
+  type: 'test'
+  ...
+# Subtest: protected credentials survive reopen and authenticate ciphertext; closed stores cannot access keys
+ok 27 - protected credentials survive reopen and authenticate ciphertext; closed stores cannot access keys
+  ---
+  duration_ms: 62.756041
+  type: 'test'
+  ...
+# Subtest: ready credentials never regenerate missing, truncated or mismatched keys
+ok 28 - ready credentials never regenerate missing, truncated or mismatched keys
+  ---
+  duration_ms: 49.4065
+  type: 'test'
+  ...
+# Subtest: interrupted initialization resumes the persisted key intent without replacing the key
+ok 29 - interrupted initialization resumes the persisted key intent without replacing the key
+  ---
+  duration_ms: 45.282833
+  type: 'test'
+  ...
+# Subtest: missing or corrupt descriptors and fixed backend mismatches fail without overwriting state
+ok 30 - missing or corrupt descriptors and fixed backend mismatches fail without overwriting state
+  ---
+  duration_ms: 52.467334
+  type: 'test'
+  ...
+# Subtest: credential ciphertext is bound to the Agent identity even with identical master bytes
+ok 31 - credential ciphertext is bound to the Agent identity even with identical master bytes
+  ---
+  duration_ms: 66.218834
+  type: 'test'
+  ...
+# Subtest: credential key paths reject links and cancellation leaves no initialized descriptor
+ok 32 - credential key paths reject links and cancellation leaves no initialized descriptor
+  ---
+  duration_ms: 84.577416
+  type: 'test'
+  ...
+# Subtest: minor 0 keeps core methods but cannot invoke minor 1 state handlers or receive unknown error kinds
+ok 33 - minor 0 keeps core methods but cannot invoke minor 1 state handlers or receive unknown error kinds
+  ---
+  duration_ms: 3.717209
+  type: 'test'
+  ...
+# Subtest: settings RPC persists revisions, encrypts credentials and exposes no credential read capability
+ok 34 - settings RPC persists revisions, encrypts credentials and exposes no credential read capability
+  ---
+  duration_ms: 487.565333
+  type: 'test'
+  ...
+# Subtest: missing credential keys leave settings readable but reject replacement and preserve recovery material
+ok 35 - missing credential keys leave settings readable but reject replacement and preserve recovery material
+  ---
+  duration_ms: 480.494125
+  type: 'test'
+  ...
+# Subtest: AI settings persist through the document port and never expose or resurrect cleared credentials
+ok 36 - AI settings persist through the document port and never expose or resurrect cleared credentials
+  ---
+  duration_ms: 107.397375
+  type: 'test'
+  ...
+# Subtest: document CAS refreshes stale settings without replacing the newer revision
+ok 37 - document CAS refreshes stale settings without replacing the newer revision
+  ---
+  duration_ms: 110.096459
+  type: 'test'
+  ...
+# Subtest: proxy authentication remains bound to destination and failure never becomes direct access
+ok 38 - proxy authentication remains bound to destination and failure never becomes direct access
+  ---
+  duration_ms: 59.485833
+  type: 'test'
+  ...
+# Subtest: JSON null is damaged settings, distinct from an absent document
+ok 39 - JSON null is damaged settings, distinct from an absent document
+  ---
+  duration_ms: 69.977167
+  type: 'test'
+  ...
+# Subtest: malformed AI public data cannot be read or replaced through valid settings writes
+ok 40 - malformed AI public data cannot be read or replaced through valid settings writes
+  ---
+  duration_ms: 52.917875
+  type: 'test'
+  ...
+# Subtest: CLI owns a single state writer and backup/restore preserve Agent identity
+ok 41 - CLI owns a single state writer and backup/restore preserve Agent identity
+  ---
+  duration_ms: 858.681959
+  type: 'test'
+  ...
+# Subtest: an existing state directory with a missing identity never gets a replacement UUID
+ok 42 - an existing state directory with a missing identity never gets a replacement UUID
+  ---
+  duration_ms: 237.0375
+  type: 'test'
+  ...
+# Subtest: state documents use revision CAS and resource IDs survive a restart
+ok 43 - state documents use revision CAS and resource IDs survive a restart
+  ---
+  duration_ms: 46.176584
+  type: 'test'
+  ...
+# Subtest: real process crash releases the writer and marks unfinished operations unknown
+ok 44 - real process crash releases the writer and marks unfinished operations unknown
+  ---
+  duration_ms: 189.147875
+  type: 'test'
+  ...
+# Subtest: backup/restore publishes a new generation, retains the previous data and never touches repository files
+ok 45 - backup/restore publishes a new generation, retains the previous data and never touches repository files
+  ---
+  duration_ms: 372.582125
+  type: 'test'
+  ...
+# Subtest: damaged database and pointer are retained and recover only through explicit validated restore
+ok 46 - damaged database and pointer are retained and recover only through explicit validated restore
+  ---
+  duration_ms: 91.787291
+  type: 'test'
+  ...
+# Subtest: empty active databases and unsupported schemas are not silently initialized
+ok 47 - empty active databases and unsupported schemas are not silently initialized
+  ---
+  duration_ms: 42.374042
+  type: 'test'
+  ...
+# Subtest: checksum mismatch and foreign identity cannot replace active state
+ok 48 - checksum mismatch and foreign identity cannot replace active state
+  ---
+  duration_ms: 42.625208
+  type: 'test'
+  ...
+# Subtest: backup cancellation cleans partial snapshots and repeated close waits for the same work
+ok 49 - backup cancellation cleans partial snapshots and repeated close waits for the same work
+  ---
+  duration_ms: 73.739
+  type: 'test'
+  ...
+# Subtest: private state permissions are real POSIX modes or a protected Windows DACL
+ok 50 - private state permissions are real POSIX modes or a protected Windows DACL
+  ---
+  duration_ms: 30.239167
+  type: 'test'
+  ...
+# Subtest: directory junctions and hardlinked databases cannot escape private state ownership
+ok 51 - directory junctions and hardlinked databases cannot escape private state ownership
+  ---
+  duration_ms: 31.1475
+  type: 'test'
+  ...
+# Subtest: mutation receipts survive process restart without storing parameters or operation results
+ok 52 - mutation receipts survive process restart without storing parameters or operation results
+  ---
+  duration_ms: 313.153166
+  type: 'test'
+  ...
+# Subtest: crashed mutations become unknown and an identical request is never executed again
+ok 53 - crashed mutations become unknown and an identical request is never executed again
+  ---
+  duration_ms: 389.166084
+  type: 'test'
+  ...
+1..53
+# tests 53
+# suites 0
+# pass 52
+# fail 0
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 3244.400208
