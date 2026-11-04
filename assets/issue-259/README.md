@@ -1,0 +1,13 @@
+# Alune 月牙 a 图标概念
+
+- 日期：2026-11-04。
+- 设计：https://github.com/ShaoClean/Alune/wiki/Issue-259 。
+- 任务：https://github.com/ShaoClean/Alune/issues/259 ，归属 Peach glow 总任务 #245。
+- `alune-moon-a-concept.png`：内置 image_gen 生成的原始候选，1254 × 1254 RGBA。
+- `generation-prompt.txt`：本次完整文字提示词。
+- `asset-metadata.json`：文件参数、来源与验收状态。
+- `SHA256SUMS.txt`：附件校验值。
+
+当前是设计探索，尚未替换产品图标。未产出矢量母版或多平台资源；需要完成符号与小尺寸识别、透明边缘、留白、Dock／任务栏及安装后的实际验证。
+
+图标不要求延续原角色头像。原“reg 图标”参考只用于材质和配色方向，没有复用其角色或标记。

@@ -5,6 +5,7 @@
 - 总 Issue：https://github.com/ShaoClean/Alune/issues/245
 - 共享组件：https://github.com/ShaoClean/Alune/issues/246
 - 应用接入：https://github.com/ShaoClean/Alune/issues/247
+- 图标设计：https://github.com/ShaoClean/Alune/issues/259
 - PR：未创建；本轮只创建 Issues、整理设计与附件
 - 最近更新：2026-11-04（北京时间）
 - 代码参考基线：[`3c05f64`](https://github.com/ShaoClean/Alune/commit/3c05f640fcc1a04c864e47bfc2880483ad48c984)
@@ -16,9 +17,13 @@
 
 用户随后在预览中把“组件圆角”调为 **14px**，要求先创建相关 Issues 并放入资料。本页记录这一轮方案与选择，不把归档视为最终视觉定稿或正式功能交付。
 
+## 2026-11-04 范围补充：产品图标
+
+用户补充允许大胆重新设计产品图标。本轮已新增[图标设计与平台适配 #259](Issue-259)，并生成“月牙 a”候选，详见该页原图与提示词。原“不包含正式产品图标更换”的限制已解除；当前工作区 HTML 和截图仍保留最初的示意月亮标识，不代表新图标已接入。
+
 ## 资料与预览
 
-- [完整资料包 ZIP](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-245/peach-glow-design-kit.zip)：设计说明、独立 HTML、片段源码、参考图、截图与参数快照。
+- [完整资料包 ZIP](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-245/peach-glow-design-kit.zip)：设计说明、独立 HTML、片段源码、参考图、截图与参数快照；新增图标资料单独见 #259。
 - [独立交互预览 HTML](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-245/peach-glow-preview.html)：下载保存为 `.html` 后用现代浏览器打开；GitHub Raw 页面可能只显示源码。
 - [预览片段源码](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-245/peach-glow-source.html)：供后续设计迭代使用，不是可直接接入产品的组件实现。
 - [当前参数快照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-245/preview-settings.json)：跟随系统、柔光开启、组件圆角 14px。
@@ -93,10 +98,11 @@
 | [#245](https://github.com/ShaoClean/Alune/issues/245) | 总方案与验收汇总 | 参考图、预览、候选参数、最终取舍与整体验收 |
 | [#246](https://github.com/ShaoClean/Alune/issues/246) | 主题令牌与共享组件 | 浅深语义变量、Button／Input／Select／Switch／标签／菜单／弹窗等状态矩阵、组件文档 |
 | [#247](https://github.com/ShaoClean/Alune/issues/247) | 工作区、设置及页面接入 | 依赖 #246；应用自定义控件、主题初始化与偏好兼容、真实工作流和平台回归 |
+| [#259](https://github.com/ShaoClean/Alune/issues/259) | 产品图标设计与平台适配 | “月牙 a”概念、母版、小尺寸方案、派生资源与安装后验收 |
 
 首批覆盖导航、仓库标签、工具栏、文件／改动列表、提交区、状态栏、分支浮层与设置；随后检查仓库／连接、历史／分支、PR/MR 与关键弹窗。
 
-本轮不包含正式应用图标更换、角色制作、官网整体改版、新导航信息架构、Git／SSH 行为调整或通知策略变更。预览中的月亮标识、宣传性短句、外观独立弹窗和操作成功 Toast 只服务于设计展示，不自动进入正式产品。
+本轮现包含产品图标重新设计，独立由 #259 跟踪；不包含角色全身素材制作、官网整体改版、新导航信息架构、Git／SSH 行为调整或通知策略变更。最初工作区预览中的月亮标识、宣传性短句、外观独立弹窗和操作成功 Toast 只服务于设计展示，不自动进入正式产品。
 
 ## 代码线索
 
@@ -119,7 +125,7 @@
 - [ ] 可调面板、窄窗口、长路径、多标签、大列表和 200% 缩放无新增遮挡或裁切。
 - [ ] 本地、Worktree、SSH 与 PR/MR 代表工作流回归通过；确认等级和反馈策略不变。
 - [ ] 键盘导航、焦点恢复、减少动态效果与读取性能通过实际验证。
-- [ ] #246、#247 完成，并附实际产品前后截图、命令结果与各平台未验证项。
+- [ ] #246、#247、#259 完成，并附实际产品前后截图、命令结果与各平台未验证项。
 
 ## 验证记录
 

@@ -2,6 +2,7 @@
 
 | Issue | 设计 | 实现与验收 | 关联 PR |
 | --- | --- | --- | --- |
+| [#259](https://github.com/ShaoClean/Alune/issues/259) | [Peach glow 产品图标重新设计](Issue-259) | 首个“月牙 a”概念已归档；待定稿、平台适配与接入 | 待创建 |
 | [#245](https://github.com/ShaoClean/Alune/issues/245) | [Peach glow 主题与组件总方案](Issue-245) | 第一版预览与 14px 圆角选择已归档；待确认、实现与产品验收 | 待创建 |
 | [#246](https://github.com/ShaoClean/Alune/issues/246) | [Peach glow 主题令牌与共享组件](Issue-246) | 待实现；方案与附件见 #245 | 待创建 |
 | [#247](https://github.com/ShaoClean/Alune/issues/247) | [Peach glow 工作区与设置接入](Issue-247) | 待实现；依赖 #246，含产品回归验收 | 待创建 |
