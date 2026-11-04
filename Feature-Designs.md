@@ -6,6 +6,7 @@
 | [#245](https://github.com/ShaoClean/Alune/issues/245) | [Peach glow 主题与组件总方案](Issue-245) | 第一版预览与 14px 圆角选择已归档；待确认、实现与产品验收 | 待创建 |
 | [#246](https://github.com/ShaoClean/Alune/issues/246) | [Peach glow 主题令牌与共享组件](Issue-246) | 待实现；方案与附件见 #245 | 待创建 |
 | [#247](https://github.com/ShaoClean/Alune/issues/247) | [Peach glow 工作区与设置接入](Issue-247) | 待实现；依赖 #246，含产品回归验收 | 待创建 |
+| [#248](https://github.com/ShaoClean/Alune/issues/248) | [统一 Agent 核心与本地/远程架构](Issue-248) · [阶段计划](Issue-248-Plan) · [模块目录](Issue-248-Modules) | 仅完成规划；P0～P9 为 #249～#258，实施与功能验收均未开始 | 待创建 |
 | —（PR 验收） | [紧凑分支总览与共享表格](PR-244-Validation) | 已合并；16 仓库桌面布局、本地测试/构建、键盘与缓存状态验证通过；合并前 28 项 CI 通过 | [#244](https://github.com/ShaoClean/Alune/pull/244) |
 | [#222](https://github.com/ShaoClean/Alune/issues/222) | [本地分级日志与终端风格实时日志窗口](Issue-222) | 已实现；server 367 项、web 294 项、desktop 45 项及桌面集成测试通过，浏览器验收通过；Windows/Linux 原生与真实 SSH/平台请求待验收 | [#229](https://github.com/ShaoClean/Alune/pull/229) |
 | [#98](https://github.com/ShaoClean/Alune/issues/98)（后续扩展） | [全局 PR/MR 中心](Issue-98-PR-Center) | 已实现；280 项前端、147 项后端、5 项集成测试及浏览器验收通过；真实平台写入与跨平台桌面待验收 | [#212](https://github.com/ShaoClean/Alune/pull/212) |

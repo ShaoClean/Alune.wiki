@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Alune · 统一 Agent 架构（提案）",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "viewBox": [
+      1380,
+      760
+    ]
+  },
+  "components": [
+    {
+      "id": "desktop",
+      "type": "frontend",
+      "label": "桌面端 / CLI",
+      "sublabel": "界面交互 · 系统集成",
+      "pos": [
+        40,
+        190
+      ],
+      "size": [
+        190,
+        105
+      ]
+    },
+    {
+      "id": "client",
+      "type": "messagebus",
+      "label": "Agent Client",
+      "sublabel": "统一请求 · 订阅 · 取消",
+      "pos": [
+        340,
+        190
+      ],
+      "size": [
+        210,
+        105
+      ]
+    },
+    {
+      "id": "localAgent",
+      "type": "backend",
+      "label": "本机 Agent",
+      "sublabel": "完整核心 + 主机路由",
+      "pos": [
+        700,
+        185
+      ],
+      "size": [
+        250,
+        115
+      ],
+      "tag": "统一业务入口"
+    },
+    {
+      "id": "localHost",
+      "type": "database",
+      "label": "本机运行环境",
+      "sublabel": "Git · 文件 · PTY · 存储",
+      "pos": [
+        1080,
+        185
+      ],
+      "size": [
+        250,
+        115
+      ]
+    },
+    {
+      "id": "remoteAgent",
+      "type": "backend",
+      "label": "远程 Agent",
+      "sublabel": "同一程序 · 同一业务协议",
+      "pos": [
+        700,
+        520
+      ],
+      "size": [
+        250,
+        115
+      ],
+      "tag": "在目标主机执行"
+    },
+    {
+      "id": "remoteHost",
+      "type": "database",
+      "label": "远程运行环境",
+      "sublabel": "Git · 文件 · PTY · 存储",
+      "pos": [
+        1080,
+        520
+      ],
+      "size": [
+        250,
+        115
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "本机 · Agent 管理本机资源及远程连接",
+      "wraps": [
+        "localAgent",
+        "localHost"
+      ],
+      "pad": 35
+    },
+    {
+      "kind": "region",
+      "label": "远程主机 · 可同时连接多个实例",
+      "wraps": [
+        "remoteAgent",
+        "remoteHost"
+      ],
+      "pad": 35
+    }
+  ],
+  "connections": [
+    {
+      "id": "ui-client",
+      "from": "desktop",
+      "to": "client",
+      "label": "请求 / 订阅",
+      "variant": "default"
+    },
+    {
+      "id": "client-local",
+      "from": "client",
+      "to": "localAgent",
+      "label": "本机 IPC",
+      "variant": "emphasis"
+    },
+    {
+      "id": "local-resource",
+      "from": "localAgent",
+      "to": "localHost",
+      "label": "本地调用",
+      "variant": "default"
+    },
+    {
+      "id": "remote-rpc",
+      "from": "localAgent",
+      "to": "remoteAgent",
+      "label": "SSH 内 RPC",
+      "variant": "security",
+      "labelAt": [
+        825,
+        410
+      ]
+    },
+    {
+      "id": "remote-resource",
+      "from": "remoteAgent",
+      "to": "remoteHost",
+      "label": "本地调用",
+      "variant": "default"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "emerald",
+      "title": "一个核心，两种部署",
+      "items": [
+        "Agent 包含 Git、文件、终端、AI、PR/MR 等完整业务。",
+        "每台主机独立执行、存储和持有凭据。"
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "统一入口与业务归属",
+      "items": [
+        "本机 Agent 管理主机连接及跨主机聚合。",
+        "仓库任务路由到所属 Agent，目标端执行结果校验。"
+      ]
+    },
+    {
+      "dot": "violet",
+      "title": "通信与运行约定",
+      "items": [
+        "箭头表示请求方向；响应、事件沿原通道返回。",
+        "IPC / RPC 承载同一协议；常驻模式另行配置。"
+      ]
+    }
+  ]
+}

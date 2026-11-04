@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Alune · 模块与目录划分（提案）",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "viewBox": [
+      1380,
+      780
+    ]
+  },
+  "components": [
+    {
+      "id": "apps",
+      "type": "frontend",
+      "label": "apps/desktop · web",
+      "sublabel": "外壳与展示 · 不执行业务",
+      "pos": [
+        40,
+        300
+      ],
+      "size": [
+        250,
+        100
+      ]
+    },
+    {
+      "id": "ui",
+      "type": "frontend",
+      "label": "packages/ui",
+      "sublabel": "通用组件 · 视觉规范",
+      "pos": [
+        40,
+        65
+      ],
+      "size": [
+        250,
+        85
+      ]
+    },
+    {
+      "id": "sdk",
+      "type": "messagebus",
+      "label": "packages/agent-client",
+      "sublabel": "类型化调用 · 事件流 · 重连",
+      "pos": [
+        395,
+        300
+      ],
+      "size": [
+        250,
+        100
+      ]
+    },
+    {
+      "id": "protocol",
+      "type": "messagebus",
+      "label": "packages/protocol",
+      "sublabel": "消息契约 · 版本 · 运行时校验",
+      "pos": [
+        395,
+        65
+      ],
+      "size": [
+        250,
+        85
+      ]
+    },
+    {
+      "id": "agent",
+      "type": "backend",
+      "label": "packages/agent",
+      "sublabel": "CLI / RPC 入口 · 依赖装配",
+      "pos": [
+        725,
+        300
+      ],
+      "size": [
+        240,
+        100
+      ]
+    },
+    {
+      "id": "modules",
+      "type": "backend",
+      "label": "agent/src/modules",
+      "sublabel": "Git · 仓库 · 终端 · AI · PR/MR",
+      "pos": [
+        1090,
+        300
+      ],
+      "size": [
+        240,
+        100
+      ]
+    },
+    {
+      "id": "adapters",
+      "type": "backend",
+      "label": "agent/src/adapters",
+      "sublabel": "Git 进程 · SSH · 存储 · OS",
+      "pos": [
+        725,
+        615
+      ],
+      "size": [
+        240,
+        100
+      ]
+    },
+    {
+      "id": "runtime",
+      "type": "backend",
+      "label": "agent/src/runtime",
+      "sublabel": "任务 · 并发锁 · 缓存 · 事件",
+      "pos": [
+        1090,
+        615
+      ],
+      "size": [
+        240,
+        100
+      ]
+    },
+    {
+      "id": "domain",
+      "type": "external",
+      "label": "packages/domain",
+      "sublabel": "纯数据模型 · Diff 等纯算法",
+      "pos": [
+        1090,
+        65
+      ],
+      "size": [
+        240,
+        85
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "apps-ui",
+      "from": "apps",
+      "to": "ui",
+      "label": "使用组件",
+      "variant": "default"
+    },
+    {
+      "id": "apps-sdk",
+      "from": "apps",
+      "to": "sdk",
+      "label": "调用",
+      "variant": "default"
+    },
+    {
+      "id": "sdk-protocol",
+      "from": "sdk",
+      "to": "protocol",
+      "label": "契约",
+      "variant": "default"
+    },
+    {
+      "id": "sdk-agent",
+      "from": "sdk",
+      "to": "agent",
+      "label": "RPC",
+      "variant": "emphasis"
+    },
+    {
+      "id": "agent-modules",
+      "from": "agent",
+      "to": "modules",
+      "label": "分发用例",
+      "variant": "emphasis"
+    },
+    {
+      "id": "agent-adapters",
+      "from": "agent",
+      "to": "adapters",
+      "label": "注入实现",
+      "variant": "default",
+      "labelAt": [
+        845,
+        507
+      ]
+    },
+    {
+      "id": "modules-runtime",
+      "from": "modules",
+      "to": "runtime",
+      "label": "调度任务",
+      "variant": "default",
+      "labelAt": [
+        1210,
+        507
+      ]
+    },
+    {
+      "id": "modules-domain",
+      "from": "modules",
+      "to": "domain",
+      "label": "纯计算",
+      "variant": "default"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "emerald",
+      "title": "Agent 对外是一个运行包",
+      "items": [
+        "内部按 modules / runtime / ports / adapters 分层。",
+        "模块经 ports 访问系统，由入口装配具体适配器。"
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "契约与依赖方向",
+      "items": [
+        "Agent 与 Client 共同依赖 protocol；图中省略重复依赖线。",
+        "domain 无 I/O；前端只复用纯模型与展示算法。"
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "现有目录的归宿",
+      "items": [
+        "server 业务与 ssh-client 能力迁入 Agent。",
+        "shared 拆为 protocol / domain；website 保留。"
+      ]
+    }
+  ]
+}
