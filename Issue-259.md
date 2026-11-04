@@ -1,7 +1,7 @@
 # Issue #259：Alune 产品图标重新设计
 
 - 类型：设计／优化
-- 状态：第一版概念已生成；待定稿、资源制作与产品接入
+- 状态：卡通角色方向探索中；已生成小月兽候选，待定稿与接入
 - Issue：https://github.com/ShaoClean/Alune/issues/259
 - 总方案：[Peach glow #245](Issue-245)
 - 关联：[共享组件 #246](Issue-246)、[应用接入 #247](Issue-247)
@@ -15,7 +15,25 @@
 
 设计可重新探索符号与轮廓，不要求延续当前角色头像；保留 Alune 名称与月亮意象，并与橙粉紫主题形成一致视觉。旧图标资源暂未替换，产品名称、应用身份和升级方式不因设计探索改变。
 
-## 第一版：月牙 a
+## 当前方向：Rex 式卡通角色（2026-11-04 补充）
+
+用户进一步明确希望“类似于 Rex 的卡通人物风格”。当前优先探索原创卡通角色，不再以抽象字母图标作为主要方向；此前的“月牙 a”保留为历史备选。
+
+### 小月兽候选
+
+![Alune 小月兽图标概念：奶油白圆脸、月牙小角、紫色笑眼与橙粉紫底座](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-259/alune-moon-creature-concept.png)
+
+- 以原创小月兽／幼年小龙为主体，采用圆脸、月牙小角、紫色椭圆眼睛、微笑与少量腮红。
+- 角色大头近景，辅以小爪和月牙尾巴；奶油色柔软材质与橙粉紫底座延续 Peach glow。
+- 参考 Rex 的卡通角色表达、简洁剪影和圆润高光，不复制其具体角色、字样或 BETA 标记。
+- 这是一版探索稿。正式定稿需检查小角、侧鳍和尾巴是否过多，缩小后的眼睛／表情是否清楚，以及边缘清理、留白和真实平台显示。
+
+[原始透明 PNG](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-259/alune-moon-creature-concept.png) · [完整提示词](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-259/mascot-generation-prompt.txt) · [来源与元数据](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-259/mascot-asset-metadata.json)
+
+2026-11-04 使用内置 `image_gen` 全新生成，1254 × 1254 RGBA。已目视检查角色、表情和整体配色；尚未进行多尺寸、边缘清理、真实安装或平台资源验证。正式应用未替换图标。
+
+## 历史备选：月牙 a
+
 
 ![Alune 新图标概念：象牙白的月牙 a 符号与橙粉紫柔光底座](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-259/alune-moon-a-concept.png)
 
@@ -36,7 +54,7 @@
 
 ## 后续制作与接入
 
-1. 评估月牙与 a 的辨识度，精修负空间、开口、尾部与符号比例；形成稳定几何与可编辑母版。
+1. 优先评估小月兽的脸型、眼睛、表情和月牙小角，删减小尺寸不可辨识的细节；形成稳定角色设定与可编辑母版。月牙 a 留作备选。
 2. 确认彩色立体应用图标，以及用于小尺寸、favicon、单色入口的简化版本。
 3. 完成透明边缘清理与各平台留白方案。生成稿已自带圆角底座、透明外边距和阴影，不可直接叠加既有脚本的留白而不检查视觉尺寸。
 4. 从同一确认母版生成桌面、应用内品牌、Web favicon 和官网现有品牌入口；官网整体布局仍不在本项范围。
@@ -71,4 +89,4 @@
 
 ## 未决事项
 
-本稿仍为候选。最终 a／月牙几何、明暗对比、投影强度、小尺寸简化方案和品牌接入范围随评审完善。
+两稿均为候选，当前方向为卡通小月兽。最终角色轮廓、表情、材质、明暗对比、投影强度、小尺寸简化方案和品牌接入范围随评审完善。
