@@ -1,11 +1,12 @@
 # PR #244：紧凑分支总览与共享表格验收
 
-- 状态：已实现，本地验收通过，远端 CI 运行中，待合并。
+- 状态：已合并到 development，本地验收及远端 CI 通过。
 - 关联 PR：https://github.com/ShaoClean/Alune/pull/244
 - 关联 Issue：无独立 Issue，本页按 PR 编号维护实现与验收记录。
 - 最近更新：2026-11-04（北京时间）。
 - 对照基线：`96ed437a0f19006806b9a23d539cc947fcb10c31`。
 - 实现提交：`415b414e9fcee40d1bfe2854b0fa78947ccdd442`。
+- 合并提交：[`dbcce3dbd60e18c0744801a86bf3f1222f10b27a`](https://github.com/ShaoClean/Alune/commit/dbcce3dbd60e18c0744801a86bf3f1222f10b27a)，Squash merge。
 
 ## 问题与实现范围
 
@@ -67,12 +68,14 @@
 
 ## 远端 CI
 
-以下工作流针对 PR 实现提交运行；合并前核对最终结论。
+以下工作流针对 PR 实现提交运行。合并前已核对当前提交的完整检查汇总：28 项通过，1 项官网部署按 PR 条件正常跳过；没有失败或待完成项。[检查汇总](https://github.com/ShaoClean/Alune/pull/244/checks)。
 
-- [单元测试及三平台本地 Git / 网络代理](https://github.com/ShaoClean/Alune/actions/runs/41754370157)：运行中。
-- [三平台 PTY 与原生包](https://github.com/ShaoClean/Alune/actions/runs/41754370039)：运行中。
+- [单元测试及三平台本地 Git / 网络代理](https://github.com/ShaoClean/Alune/actions/runs/41754370157)：通过。
+- [三平台 PTY 与原生包](https://github.com/ShaoClean/Alune/actions/runs/41754370039)：通过。
 - [Website](https://github.com/ShaoClean/Alune/actions/runs/41754370245)：通过。
 - [提交规范](https://github.com/ShaoClean/Alune/actions/runs/41754370138)：通过。
+
+另核对了同一代码提交的 push 检查。其第一次 Windows 网络代理任务在 `npm ci` 编译 `better-sqlite3` 时出现 `node-gyp: Completion callback never invoked`，尚未进入测试。PR 中相同任务已经通过；仅对该 push 工作流的失败任务发起重跑，第二次通过：[重跑任务](https://github.com/ShaoClean/Alune/actions/runs/41753962096/job/126329228787)。重跑使用原提交与原工作流，成功后才执行合并。
 
 ## 兼容性与未验证项
 
