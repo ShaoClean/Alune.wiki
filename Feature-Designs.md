@@ -70,3 +70,5 @@
 - [Issue #249：Agent P0 迁移台账、边界和基线验证](Issue-249)
 
 - [Issue #249：界面行为与系统集成核对](Issue-249-UI)
+
+- [Issue #250：P1 Agent 协议与独立进程实施](Issue-250)

@@ -1,0 +1,18 @@
+web:build: - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+web:build: - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+web:build: ✓ built in 774ms
+desktop:build: cache bypass, force executing 8d2844b3a8ba944f
+desktop:build: 
+desktop:build: > desktop@0.1.1 build
+desktop:build: > node scripts/stage.mjs
+desktop:build: 
+desktop:build: 
+desktop:build: added 4 packages in 616ms
+desktop:build: Searching dependency tree
+desktop:build: Building modules: better-sqlite3, node-pty
+desktop:build: ✔ Rebuild Complete
+
+ Tasks:    8 successful, 8 total
+Cached:    1 cached, 8 total
+  Time:    16.757s 
+
