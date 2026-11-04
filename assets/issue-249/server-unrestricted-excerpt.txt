@@ -1,0 +1,20 @@
+    at next (<checkout>/node_modules/router/index.js:291:5)
+    at Function.handle (<checkout>/node_modules/router/index.js:186:3)
+    at Function.handle (<checkout>/node_modules/express/lib/application.js:177:15)
+    at Server.app (<checkout>/node_modules/express/lib/express.js:38:9)
+    at Server.<anonymous> (<checkout>/node_modules/engine.io/build/server.js:660:34)
+    at Server.<anonymous> (<checkout>/node_modules/socket.io/dist/index.js:330:28)
+    at Server.emit (node:events:519:28)
+    at parserOnIncoming (node:_http_server:1186:12)
+    at HTTPParser.parserOnHeadersComplete (node:_http_common:125:17) {
+  expected: 1048590,
+  length: 1048590,
+  limit: 1048576,
+  type: 'entity.too.large'
+}
+
+Test Suites: 33 passed, 33 total
+Tests:       372 passed, 372 total
+Snapshots:   0 total
+Time:        38.639 s
+Ran all test suites.

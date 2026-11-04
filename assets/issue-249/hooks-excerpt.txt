@@ -1,0 +1,20 @@
+ok 17 - a new branch push checks changes since its merge base with the default branch
+  ---
+  duration_ms: 1150.239458
+  type: 'test'
+  ...
+# Subtest: the initial default-branch push also checks its root commit
+ok 18 - the initial default-branch push also checks its root commit
+  ---
+  duration_ms: 1566.048792
+  type: 'test'
+  ...
+1..18
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 21062.156791

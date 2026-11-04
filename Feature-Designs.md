@@ -66,3 +66,5 @@
 
 无 Issue 的早期规划与 PR #1 验收见[历史规划](Archive)。新页面从[模板](Design-Template)开始，完成后在本表补充入口。
 | [#153](https://github.com/ShaoClean/Alune/issues/153) | [Alune-UI 共享组件与官网文档](Issue-153) | [覆盖表](Issue-153-Coverage) / [验收](Issue-153-Validation)，初始交付已部署；官网排版后续修正待审阅 | [#163](https://github.com/ShaoClean/Alune/pull/163) / [#176](https://github.com/ShaoClean/Alune/pull/176) |
+
+- [Issue #249：Agent P0 迁移台账、边界和基线验证](Issue-249)

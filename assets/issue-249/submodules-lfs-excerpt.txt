@@ -1,0 +1,20 @@
+ok 10 - ssh: missing required LFS filter leaves status and ordinary file diffs usable
+  ---
+  duration_ms: 110.774708
+  type: 'test'
+  ...
+# Subtest: ssh: actual git-lfs commit, push, clone, pull and image preview
+ok 11 - ssh: actual git-lfs commit, push, clone, pull and image preview
+  ---
+  duration_ms: 1677.839708
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8279.813333

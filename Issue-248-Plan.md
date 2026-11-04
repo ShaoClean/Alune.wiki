@@ -632,3 +632,7 @@ Electron 密文与 Node 密钥存储不能直接互换。统一 Agent 不等于�
 [统一 Agent 架构、分阶段计划与验收矩阵](https://github.com/ShaoClean/Alune/wiki/Issue-248)。
 
 实施后的证据需记录代码 SHA、平台/架构、命令/场景、结果、未验证项和关联 PR。
+
+## P0 实施记录（2026-11-04）
+
+P0 已开始，尚未放行；P1～P9 未实施。[逐入口台账](Issue-249)、[边界决策](Issue-249-Decisions)、[测试/性能与未验证项](Issue-249-Validation)，工具 [PR #260](https://github.com/ShaoClean/Alune/pull/260)。原规划段落保留为登记时历史状态，当前实际进度以本节和验收记录为准。

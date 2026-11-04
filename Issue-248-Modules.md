@@ -185,3 +185,7 @@ apps/server/src/repository/pull-requests.service.ts：PR/MR 能力与 repository
 apps/server/src/ai/ai.service.ts：AI 服务同时依赖仓库、连接和代理。
 apps/web/src/stores/workspaceStorage.ts：客户端持久化与桌面桥。
 apps/web/src/stores/commitDraftStore.ts：当前提交草稿只保存在页面会话中。
+
+## P0 实施记录（2026-11-04）
+
+P0 已开始，尚未放行；P1～P9 未实施。[逐入口台账](Issue-249)、[边界决策](Issue-249-Decisions)、[测试/性能与未验证项](Issue-249-Validation)，工具 [PR #260](https://github.com/ShaoClean/Alune/pull/260)。原规划段落保留为登记时历史状态，当前实际进度以本节和验收记录为准。

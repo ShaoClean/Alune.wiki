@@ -1,0 +1,20 @@
+ok 273 - removed/replaced directories never fall back to a containing or unrelated repository
+  ---
+  duration_ms: 626.81325
+  type: 'test'
+  ...
+# Subtest: a sole worktree is current, subdirectories/aliases resolve, and read failures remain failures
+ok 274 - a sole worktree is current, subdirectories/aliases resolve, and read failures remain failures
+  ---
+  duration_ms: 255.2315
+  type: 'test'
+  ...
+1..274
+# tests 276
+# suites 0
+# pass 267
+# fail 0
+# cancelled 0
+# skipped 9
+# todo 0
+# duration_ms 48432.856
