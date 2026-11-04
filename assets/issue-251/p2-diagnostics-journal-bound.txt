@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: logging settings use durable revisions and reject stale or invalid saves
+ok 1 - logging settings use durable revisions and reject stale or invalid saves
+  ---
+  duration_ms: 509.835667
+  type: 'test'
+  ...
+# Subtest: immutable log snapshots cross UTF-8 chunk boundaries, redact ciphertext and publish bounded invalidations
+ok 2 - immutable log snapshots cross UTF-8 chunk boundaries, redact ciphertext and publish bounded invalidations
+  ---
+  duration_ms: 238.856791
+  type: 'test'
+  ...
+# Subtest: renderer log flood is rate limited and stale snapshot handles fail explicitly
+ok 3 - renderer log flood is rate limited and stale snapshot handles fail explicitly
+  ---
+  duration_ms: 302.891792
+  type: 'test'
+  ...
+# Subtest: corrupt logging configuration stays intact and valid replacement is refused until recovery
+ok 4 - corrupt logging configuration stays intact and valid replacement is refused until recovery
+  ---
+  duration_ms: 31.244083
+  type: 'test'
+  ...
+# Subtest: mutation receipts survive process restart without storing parameters or operation results
+ok 5 - mutation receipts survive process restart without storing parameters or operation results
+  ---
+  duration_ms: 514.236083
+  type: 'test'
+  ...
+# Subtest: crashed mutations become unknown and an identical request is never executed again
+ok 6 - crashed mutations become unknown and an identical request is never executed again
+  ---
+  duration_ms: 542.238875
+  type: 'test'
+  ...
+# Subtest: failed durable finalization is immediately reported as unknown instead of stale running state
+ok 7 - failed durable finalization is immediately reported as unknown instead of stale running state
+  ---
+  duration_ms: 4.955666
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1194.27725

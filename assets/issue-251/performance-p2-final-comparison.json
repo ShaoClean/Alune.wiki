@@ -1,0 +1,737 @@
+{
+  "baselineSha": "3272a81872b6f829d92086b0a203041eed3aacdc",
+  "headSha": "99b56d5bb44f1f037ac35591f4f9f796deacc2e5",
+  "platform": "darwin",
+  "arch": "arm64",
+  "node": "v22.23.3",
+  "samples": 20,
+  "checks": 72,
+  "failures": [],
+  "rows": [
+    {
+      "fixture": "small",
+      "mode": "cold",
+      "metric": "status",
+      "stat": "p50Ms",
+      "baseline": 37.58854100000002,
+      "actual": 35.38854100000003,
+      "limit": 47.58854100000002,
+      "pass": true
+    },
+    {
+      "fixture": "small",
+      "mode": "cold",
+      "metric": "status",
+      "stat": "p95Ms",
+      "baseline": 44.277709000000016,
+      "actual": 47.533375000000035,
+      "limit": 54.277709000000016,
+      "pass": true
+    },
+    {
+      "fixture": "small",
+      "mode": "cold",
+      "metric": "diff",
+      "stat": "p50Ms",
+      "baseline": 27.782332999999994,
+      "actual": 26.283665999999982,
+      "limit": 37.782332999999994,
+      "pass": true
+    },
+    {
+      "fixture": "small",
+      "mode": "cold",
+      "metric": "diff",
+      "stat": "p95Ms",
+      "baseline": 31.636833000000024,
+      "actual": 29.949625000000026,
+      "limit": 41.636833000000024,
+      "pass": true
+    },
+    {
+      "fixture": "small",
+      "mode": "cold",
+      "metric": "history",
+      "stat": "p50Ms",
+      "baseline": 62.29224999999997,
+      "actual": 62.40320799999995,
+      "limit": 74.75069999999995,
+      "pass": true
+    },
+    {
+      "fixture": "small",
+      "mode": "cold",
+      "metric": "history",
+      "stat": "p95Ms",
+      "baseline": 80.16320800000005,
+      "actual": 81.64316600000001,
+      "limit": 96.19584960000006,
+      "pass": true
+    },
+    {
+      "fixture": "small",
+      "mode": "cold",
+      "metric": "terminalOutput",
+      "stat": "p50Ms",
+      "baseline": 80.97287500000004,
+      "actual": 77.82058300000006,
+      "limit": 97.16745000000004,
+      "pass": true
+    },
+    {
+      "fixture": "small",
+      "mode": "cold",
+      "metric": "terminalOutput",
+      "stat": "p95Ms",
+      "baseline": 86.989417,
+      "actual": 86.09033399999998,
+      "limit": 104.3873004,
+      "pass": true
+    },
+    {
+      "fixture": "small",
+      "mode": "cold",
+      "metric": "peakRssKiB",
+      "baseline": 158688,
+      "actual": 158480,
+      "limit": 190425.6,
+      "pass": true
+    },
+    {
+      "fixture": "small",
+      "mode": "warm",
+      "metric": "status",
+      "stat": "p50Ms",
+      "baseline": 20.089500000000044,
+      "actual": 19.682250000000067,
+      "limit": 30.089500000000044,
+      "pass": true
+    },
+    {
+      "fixture": "small",
+      "mode": "warm",
+      "metric": "status",
+      "stat": "p95Ms",
+      "baseline": 25.43316700000014,
+      "actual": 24.45833300000004,
+      "limit": 35.43316700000014,
+      "pass": true
+    },
+    {
+      "fixture": "small",
+      "mode": "warm",
+      "metric": "diff",
+      "stat": "p50Ms",
+      "baseline": 24.885499999999865,
+      "actual": 23.730083000000377,
+      "limit": 34.885499999999865,
+      "pass": true
+    },
+    {
+      "fixture": "small",
+      "mode": "warm",
+      "metric": "diff",
+      "stat": "p95Ms",
+      "baseline": 28.597334000000046,
+      "actual": 27.301375000000007,
+      "limit": 38.597334000000046,
+      "pass": true
+    },
+    {
+      "fixture": "small",
+      "mode": "warm",
+      "metric": "history",
+      "stat": "p50Ms",
+      "baseline": 52.348625000000084,
+      "actual": 51.60849999999982,
+      "limit": 62.818350000000095,
+      "pass": true
+    },
+    {
+      "fixture": "small",
+      "mode": "warm",
+      "metric": "history",
+      "stat": "p95Ms",
+      "baseline": 65.5625829999999,
+      "actual": 62.31512499999985,
+      "limit": 78.67509959999988,
+      "pass": true
+    },
+    {
+      "fixture": "small",
+      "mode": "warm",
+      "metric": "terminalOutput",
+      "stat": "p50Ms",
+      "baseline": 78.04545899999994,
+      "actual": 74.76541700000007,
+      "limit": 93.65455079999992,
+      "pass": true
+    },
+    {
+      "fixture": "small",
+      "mode": "warm",
+      "metric": "terminalOutput",
+      "stat": "p95Ms",
+      "baseline": 83.91808300000002,
+      "actual": 80.69054199999994,
+      "limit": 100.70169960000003,
+      "pass": true
+    },
+    {
+      "fixture": "small",
+      "mode": "warm",
+      "metric": "peakRssKiB",
+      "baseline": 182016,
+      "actual": 180096,
+      "limit": 218419.19999999998,
+      "pass": true
+    },
+    {
+      "fixture": "many-files",
+      "mode": "cold",
+      "metric": "status",
+      "stat": "p50Ms",
+      "baseline": 43.57208400000002,
+      "actual": 45.58116699999999,
+      "limit": 53.57208400000002,
+      "pass": true
+    },
+    {
+      "fixture": "many-files",
+      "mode": "cold",
+      "metric": "status",
+      "stat": "p95Ms",
+      "baseline": 57.2715,
+      "actual": 63.265709000000015,
+      "limit": 68.7258,
+      "pass": true
+    },
+    {
+      "fixture": "many-files",
+      "mode": "cold",
+      "metric": "diff",
+      "stat": "p50Ms",
+      "baseline": 28.943291000000045,
+      "actual": 28.17799999999994,
+      "limit": 38.943291000000045,
+      "pass": true
+    },
+    {
+      "fixture": "many-files",
+      "mode": "cold",
+      "metric": "diff",
+      "stat": "p95Ms",
+      "baseline": 34.65104199999996,
+      "actual": 36.99066700000003,
+      "limit": 44.65104199999996,
+      "pass": true
+    },
+    {
+      "fixture": "many-files",
+      "mode": "cold",
+      "metric": "history",
+      "stat": "p50Ms",
+      "baseline": 70.83779099999992,
+      "actual": 65.99862499999995,
+      "limit": 85.00534919999991,
+      "pass": true
+    },
+    {
+      "fixture": "many-files",
+      "mode": "cold",
+      "metric": "history",
+      "stat": "p95Ms",
+      "baseline": 96.09537499999999,
+      "actual": 81.45799999999997,
+      "limit": 115.31444999999998,
+      "pass": true
+    },
+    {
+      "fixture": "many-files",
+      "mode": "cold",
+      "metric": "terminalOutput",
+      "stat": "p50Ms",
+      "baseline": 80.41804200000001,
+      "actual": 77.21066699999994,
+      "limit": 96.50165040000002,
+      "pass": true
+    },
+    {
+      "fixture": "many-files",
+      "mode": "cold",
+      "metric": "terminalOutput",
+      "stat": "p95Ms",
+      "baseline": 89.09795899999995,
+      "actual": 82.79412500000001,
+      "limit": 106.91755079999993,
+      "pass": true
+    },
+    {
+      "fixture": "many-files",
+      "mode": "cold",
+      "metric": "peakRssKiB",
+      "baseline": 157392,
+      "actual": 157280,
+      "limit": 188870.4,
+      "pass": true
+    },
+    {
+      "fixture": "many-files",
+      "mode": "warm",
+      "metric": "status",
+      "stat": "p50Ms",
+      "baseline": 26.256458000000066,
+      "actual": 26.52500000000009,
+      "limit": 36.256458000000066,
+      "pass": true
+    },
+    {
+      "fixture": "many-files",
+      "mode": "warm",
+      "metric": "status",
+      "stat": "p95Ms",
+      "baseline": 32.166749999999865,
+      "actual": 30.763958000000002,
+      "limit": 42.166749999999865,
+      "pass": true
+    },
+    {
+      "fixture": "many-files",
+      "mode": "warm",
+      "metric": "diff",
+      "stat": "p50Ms",
+      "baseline": 25.88429199999996,
+      "actual": 24.223541999999725,
+      "limit": 35.88429199999996,
+      "pass": true
+    },
+    {
+      "fixture": "many-files",
+      "mode": "warm",
+      "metric": "diff",
+      "stat": "p95Ms",
+      "baseline": 37.90362499999992,
+      "actual": 26.514290999999957,
+      "limit": 47.90362499999992,
+      "pass": true
+    },
+    {
+      "fixture": "many-files",
+      "mode": "warm",
+      "metric": "history",
+      "stat": "p50Ms",
+      "baseline": 54.69525000000067,
+      "actual": 52.95595800000001,
+      "limit": 65.6343000000008,
+      "pass": true
+    },
+    {
+      "fixture": "many-files",
+      "mode": "warm",
+      "metric": "history",
+      "stat": "p95Ms",
+      "baseline": 73.0707910000001,
+      "actual": 59.87474999999995,
+      "limit": 87.68494920000012,
+      "pass": true
+    },
+    {
+      "fixture": "many-files",
+      "mode": "warm",
+      "metric": "terminalOutput",
+      "stat": "p50Ms",
+      "baseline": 79.26037499999984,
+      "actual": 75.05929199999991,
+      "limit": 95.11244999999981,
+      "pass": true
+    },
+    {
+      "fixture": "many-files",
+      "mode": "warm",
+      "metric": "terminalOutput",
+      "stat": "p95Ms",
+      "baseline": 92.54916600000024,
+      "actual": 81.41991699999994,
+      "limit": 111.05899920000029,
+      "pass": true
+    },
+    {
+      "fixture": "many-files",
+      "mode": "warm",
+      "metric": "peakRssKiB",
+      "baseline": 179312,
+      "actual": 179440,
+      "limit": 215174.4,
+      "pass": true
+    },
+    {
+      "fixture": "large-file",
+      "mode": "cold",
+      "metric": "status",
+      "stat": "p50Ms",
+      "baseline": 181.28162499999996,
+      "actual": 179.53212499999995,
+      "limit": 217.53794999999994,
+      "pass": true
+    },
+    {
+      "fixture": "large-file",
+      "mode": "cold",
+      "metric": "status",
+      "stat": "p95Ms",
+      "baseline": 243.28195800000003,
+      "actual": 193.70325000000003,
+      "limit": 291.93834960000004,
+      "pass": true
+    },
+    {
+      "fixture": "large-file",
+      "mode": "cold",
+      "metric": "diff",
+      "stat": "p50Ms",
+      "baseline": 28.612999999999943,
+      "actual": 25.913749999999936,
+      "limit": 38.61299999999994,
+      "pass": true
+    },
+    {
+      "fixture": "large-file",
+      "mode": "cold",
+      "metric": "diff",
+      "stat": "p95Ms",
+      "baseline": 32.56037500000002,
+      "actual": 33.30650000000003,
+      "limit": 42.56037500000002,
+      "pass": true
+    },
+    {
+      "fixture": "large-file",
+      "mode": "cold",
+      "metric": "history",
+      "stat": "p50Ms",
+      "baseline": 68.84212500000012,
+      "actual": 60.98062500000003,
+      "limit": 82.61055000000015,
+      "pass": true
+    },
+    {
+      "fixture": "large-file",
+      "mode": "cold",
+      "metric": "history",
+      "stat": "p95Ms",
+      "baseline": 147.0736669999999,
+      "actual": 85.12862500000006,
+      "limit": 176.48840039999985,
+      "pass": true
+    },
+    {
+      "fixture": "large-file",
+      "mode": "cold",
+      "metric": "terminalOutput",
+      "stat": "p50Ms",
+      "baseline": 83.13462499999991,
+      "actual": 76.8281669999999,
+      "limit": 99.7615499999999,
+      "pass": true
+    },
+    {
+      "fixture": "large-file",
+      "mode": "cold",
+      "metric": "terminalOutput",
+      "stat": "p95Ms",
+      "baseline": 106.56629100000009,
+      "actual": 79.59341700000016,
+      "limit": 127.8795492000001,
+      "pass": true
+    },
+    {
+      "fixture": "large-file",
+      "mode": "cold",
+      "metric": "peakRssKiB",
+      "baseline": 169360,
+      "actual": 170688,
+      "limit": 203232.0,
+      "pass": true
+    },
+    {
+      "fixture": "large-file",
+      "mode": "warm",
+      "metric": "status",
+      "stat": "p50Ms",
+      "baseline": 164.89141599999994,
+      "actual": 163.67045800000005,
+      "limit": 197.86969919999993,
+      "pass": true
+    },
+    {
+      "fixture": "large-file",
+      "mode": "warm",
+      "metric": "status",
+      "stat": "p95Ms",
+      "baseline": 176.58441700000003,
+      "actual": 170.21600000000012,
+      "limit": 211.90130040000003,
+      "pass": true
+    },
+    {
+      "fixture": "large-file",
+      "mode": "warm",
+      "metric": "diff",
+      "stat": "p50Ms",
+      "baseline": 24.668374999999287,
+      "actual": 24.21154099999967,
+      "limit": 34.66837499999929,
+      "pass": true
+    },
+    {
+      "fixture": "large-file",
+      "mode": "warm",
+      "metric": "diff",
+      "stat": "p95Ms",
+      "baseline": 27.409625000000005,
+      "actual": 28.969416999999794,
+      "limit": 37.409625000000005,
+      "pass": true
+    },
+    {
+      "fixture": "large-file",
+      "mode": "warm",
+      "metric": "history",
+      "stat": "p50Ms",
+      "baseline": 51.240208000000166,
+      "actual": 54.87237499999992,
+      "limit": 61.488249600000195,
+      "pass": true
+    },
+    {
+      "fixture": "large-file",
+      "mode": "warm",
+      "metric": "history",
+      "stat": "p95Ms",
+      "baseline": 66.62516700000015,
+      "actual": 67.92929200000026,
+      "limit": 79.95020040000017,
+      "pass": true
+    },
+    {
+      "fixture": "large-file",
+      "mode": "warm",
+      "metric": "terminalOutput",
+      "stat": "p50Ms",
+      "baseline": 79.50320899999997,
+      "actual": 74.45745800000077,
+      "limit": 95.40385079999996,
+      "pass": true
+    },
+    {
+      "fixture": "large-file",
+      "mode": "warm",
+      "metric": "terminalOutput",
+      "stat": "p95Ms",
+      "baseline": 95.62512500000048,
+      "actual": 79.85208299999977,
+      "limit": 114.75015000000057,
+      "pass": true
+    },
+    {
+      "fixture": "large-file",
+      "mode": "warm",
+      "metric": "peakRssKiB",
+      "baseline": 204256,
+      "actual": 212656,
+      "limit": 245107.19999999998,
+      "pass": true
+    },
+    {
+      "fixture": "lfs",
+      "mode": "cold",
+      "metric": "status",
+      "stat": "p50Ms",
+      "baseline": 216.24337500000001,
+      "actual": 192.92150000000004,
+      "limit": 259.49205,
+      "pass": true
+    },
+    {
+      "fixture": "lfs",
+      "mode": "cold",
+      "metric": "status",
+      "stat": "p95Ms",
+      "baseline": 322.3905410000001,
+      "actual": 225.63,
+      "limit": 386.8686492000001,
+      "pass": true
+    },
+    {
+      "fixture": "lfs",
+      "mode": "cold",
+      "metric": "diff",
+      "stat": "p50Ms",
+      "baseline": 30.91212500000006,
+      "actual": 26.80570799999998,
+      "limit": 40.91212500000006,
+      "pass": true
+    },
+    {
+      "fixture": "lfs",
+      "mode": "cold",
+      "metric": "diff",
+      "stat": "p95Ms",
+      "baseline": 34.48695799999996,
+      "actual": 30.857166000000007,
+      "limit": 44.48695799999996,
+      "pass": true
+    },
+    {
+      "fixture": "lfs",
+      "mode": "cold",
+      "metric": "history",
+      "stat": "p50Ms",
+      "baseline": 66.56041699999992,
+      "actual": 62.88533300000017,
+      "limit": 79.8725003999999,
+      "pass": true
+    },
+    {
+      "fixture": "lfs",
+      "mode": "cold",
+      "metric": "history",
+      "stat": "p95Ms",
+      "baseline": 104.98979200000008,
+      "actual": 75.19370900000013,
+      "limit": 125.9877504000001,
+      "pass": true
+    },
+    {
+      "fixture": "lfs",
+      "mode": "cold",
+      "metric": "terminalOutput",
+      "stat": "p50Ms",
+      "baseline": 82.70150000000012,
+      "actual": 76.9803330000002,
+      "limit": 99.24180000000014,
+      "pass": true
+    },
+    {
+      "fixture": "lfs",
+      "mode": "cold",
+      "metric": "terminalOutput",
+      "stat": "p95Ms",
+      "baseline": 102.484375,
+      "actual": 81.59670899999992,
+      "limit": 122.98124999999999,
+      "pass": true
+    },
+    {
+      "fixture": "lfs",
+      "mode": "cold",
+      "metric": "peakRssKiB",
+      "baseline": 156768,
+      "actual": 157840,
+      "limit": 188121.6,
+      "pass": true
+    },
+    {
+      "fixture": "lfs",
+      "mode": "warm",
+      "metric": "status",
+      "stat": "p50Ms",
+      "baseline": 199.28604199999972,
+      "actual": 175.53004099999998,
+      "limit": 239.14325039999966,
+      "pass": true
+    },
+    {
+      "fixture": "lfs",
+      "mode": "warm",
+      "metric": "status",
+      "stat": "p95Ms",
+      "baseline": 265.4189160000001,
+      "actual": 203.91766599999983,
+      "limit": 318.5026992000001,
+      "pass": true
+    },
+    {
+      "fixture": "lfs",
+      "mode": "warm",
+      "metric": "diff",
+      "stat": "p50Ms",
+      "baseline": 26.32104100000015,
+      "actual": 23.633458000000246,
+      "limit": 36.32104100000015,
+      "pass": true
+    },
+    {
+      "fixture": "lfs",
+      "mode": "warm",
+      "metric": "diff",
+      "stat": "p95Ms",
+      "baseline": 42.96008299999994,
+      "actual": 26.67474999999922,
+      "limit": 52.96008299999994,
+      "pass": true
+    },
+    {
+      "fixture": "lfs",
+      "mode": "warm",
+      "metric": "history",
+      "stat": "p50Ms",
+      "baseline": 60.97387499999968,
+      "actual": 51.762917000000016,
+      "limit": 73.16864999999962,
+      "pass": true
+    },
+    {
+      "fixture": "lfs",
+      "mode": "warm",
+      "metric": "history",
+      "stat": "p95Ms",
+      "baseline": 104.30491700000039,
+      "actual": 62.95520800000031,
+      "limit": 125.16590040000045,
+      "pass": true
+    },
+    {
+      "fixture": "lfs",
+      "mode": "warm",
+      "metric": "terminalOutput",
+      "stat": "p50Ms",
+      "baseline": 80.49283400000058,
+      "actual": 75.30083300000024,
+      "limit": 96.5914008000007,
+      "pass": true
+    },
+    {
+      "fixture": "lfs",
+      "mode": "warm",
+      "metric": "terminalOutput",
+      "stat": "p95Ms",
+      "baseline": 93.29204200000004,
+      "actual": 80.94845800000076,
+      "limit": 111.95045040000004,
+      "pass": true
+    },
+    {
+      "fixture": "lfs",
+      "mode": "warm",
+      "metric": "peakRssKiB",
+      "baseline": 167584,
+      "actual": 182320,
+      "limit": 201100.8,
+      "pass": true
+    }
+  ],
+  "methodology": {
+    "cold": "fresh application process; OS page cache NOT flushed",
+    "warm": "same process, one warm-up excluded",
+    "transport": "production HTTP + Socket.IO, loopback, local repository",
+    "memory": "25ms sampled aggregate RSS of application worker and observed descendants; includes startup; may miss short-lived peaks",
+    "processes": "25ms observed descendants; remaining PIDs checked 100ms after exit; short-lived/orphan races can be missed",
+    "terminal": "input to receipt of 64 KiB output plus sentinel; includes Node command startup; 1ms polling",
+    "limitations": [
+      "No SSH performance measured",
+      "No OS-cold cache claim",
+      "No UI rendering timing"
+    ]
+  }
+}

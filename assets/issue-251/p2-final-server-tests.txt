@@ -1,0 +1,269 @@
+
+> server@0.0.1 test
+> jest --runInBand
+
+HEAD is now at 4809d5a first commit
+To /private/var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-local-git-8ox1UV/remote.git
+ * [new branch]      HEAD -> feature/demo
+From /private/var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-local-git-8ox1UV/remote
+ * [new branch]      feature/demo -> other/feature/demo
+To /private/var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-local-git-d7IIw0/remote.git
+ * [new branch]      HEAD -> feature/demo
+From /private/var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-local-git-d7IIw0/remote
+ * [new branch]      feature/demo -> other/feature/demo
+To /private/var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-local-git-FKnkaB/remote.git
+ * [new branch]      HEAD -> feature/demo
+From /private/var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-local-git-FKnkaB/remote
+ * [new branch]      feature/demo -> other/feature/demo
+To /private/var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-local-git-8LC4SH/remote.git
+ * [new branch]      HEAD -> feature/demo
+From /private/var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-local-git-8LC4SH/remote
+ * [new branch]      feature/demo -> other/feature/demo
+Switched to a new branch 'temporary'
+To /private/var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-local-git-8LC4SH/remote.git
+   8e9d4bb..1b11307  HEAD -> feature/demo
+Switched to branch 'main'
+To /private/var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-local-git-KTRgUT/remote.git
+ * [new branch]      HEAD -> feature/demo
+From /private/var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-local-git-KTRgUT/remote
+ * [new branch]      feature/demo -> other/feature/demo
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [NestFactory] Starting Nest application...
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [InstanceLoader] SecretsModule dependencies initialized
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [InstanceLoader] DatabaseModule dependencies initialized
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [InstanceLoader] EventsModule dependencies initialized
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [InstanceLoader] TerminalRegistryModule dependencies initialized
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [InstanceLoader] LoggingModule dependencies initialized
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [InstanceLoader] ProxyModule dependencies initialized
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [InstanceLoader] AccessTokensModule dependencies initialized
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [InstanceLoader] AppModule dependencies initialized
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [InstanceLoader] FileModule dependencies initialized
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [InstanceLoader] ConnectionModule dependencies initialized
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [InstanceLoader] TerminalModule dependencies initialized
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [InstanceLoader] GitModule dependencies initialized
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [InstanceLoader] RepositoryModule dependencies initialized
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [InstanceLoader] AiModule dependencies initialized
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [WebSocketsController] EventsGateway subscribed to the "logs:subscribe" message
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [WebSocketsController] TerminalGateway subscribed to the "terminal:create" message
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [WebSocketsController] TerminalGateway subscribed to the "terminal:input" message
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [WebSocketsController] TerminalGateway subscribed to the "terminal:resize" message
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [WebSocketsController] TerminalGateway subscribed to the "terminal:ack" message
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [WebSocketsController] TerminalGateway subscribed to the "terminal:close" message
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RoutesResolver] AppController {/api}:
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RoutesResolver] ProxyController {/api/network-proxy}:
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/network-proxy, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/network-proxy, PUT} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/network-proxy/connections, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/network-proxy/connections/:id/reconnect, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/network-proxy/test, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RoutesResolver] AiController {/api/ai}:
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/ai/settings, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/ai/providers, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/ai/providers/:id, PUT} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/ai/commit-settings, PUT} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/ai/providers/:id/test, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/ai/providers/:id/models, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/ai/repositories/:id/pull-request, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/ai/repositories/:id/generate, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RoutesResolver] ConnectionController {/api/connections}:
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/connections, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/connections, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/connections/:id, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/connections/:id, DELETE} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/connections/:id/test, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RoutesResolver] RepositoryController {/api/repositories}:
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/submodules, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/lfs, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/submodules/open, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/scan, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/local/inspect, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/context, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id, DELETE} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/pin, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/status, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/worktrees, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/worktrees/open, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/log, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/commit-files, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/diff, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/diff-image, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/tree, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/file, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/blame, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/blame-commit, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/branches, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/stashes, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/remotes, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RoutesResolver] PullRequestsController {/api/repositories/:id/pull-requests}:
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/pull-requests/remotes, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/pull-requests/list, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/pull-requests/detail, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/pull-requests/files, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/pull-requests/discussions, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/pull-requests/actions, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/pull-requests/mutate, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/pull-requests/preview, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/pull-requests/create, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/pull-requests/token, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RoutesResolver] PullRequestCenterController {/api/pull-request-center}:
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/pull-request-center/sources, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/pull-request-center/context, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/pull-request-center/list, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RoutesResolver] RepositoryAnalyticsController {/api/repositories/analytics}:
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/analytics/summary, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RoutesResolver] AccessTokensController {/api/access-tokens}:
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/access-tokens, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/access-tokens, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/access-tokens/:id, PUT} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/access-tokens/:id, DELETE} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RoutesResolver] GitController {/api/repositories}:
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/submodules, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/interactive-rebase/preview, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/interactive-rebase, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/interactive-rebase, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/interactive-rebase/control, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/interactive-rebase/conflict, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/interactive-rebase/resolve, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/ignore-directory, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/partial-diff, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/stage, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/unstage, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/commit, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/push, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/pull, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/fetch, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/tags, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/tags/remote, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/tags, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/tags/delete, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/tags/push, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/tags/checkout, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/branch, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/switch, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/branch/delete, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/merge, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/rebase, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/stash, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/stash/pop, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/stash/apply, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/stash/drop, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/checkout, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/workspace-file/preview, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/workspace-file, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/delete-new-file/preview, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/discard-changes/preview, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/discard-changes, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/delete-new-file, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/reset, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/cherry-pick, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/revert, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/conflicts/continue, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/conflicts/skip, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/conflicts/abort, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/conflicts/resolve-file, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/conflicts/resolve-block, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/operation, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/operation/cancel, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/history/deepen, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/branch/rename, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/stash/show, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/remotes, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/signing, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/signing, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/signatures, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/author, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/worktrees/create, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/repositories/:id/worktrees/remove, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RoutesResolver] FileController {/api/files}:
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/files/list, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/files/read, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/files/write, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RoutesResolver] TerminalController {/api/terminals}:
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/terminals/impact, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RoutesResolver] LoggingController {/api/logs}:
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/logs/settings, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/logs/settings, PUT} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/logs/recent, GET} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [RouterExplorer] Mapped {/api/logs/client, POST} route
+[Nest] 53110  - 11/05/2026, 2:05:43 AM     LOG [NestApplication] Nest application successfully started
+[Nest] 53110  - 11/05/2026, 2:05:44 AM   ERROR [ExceptionsHandler] PayloadTooLargeError: request entity too large
+    at readStream (<checkout>/node_modules/raw-body/index.js:163:17)
+    at getRawBody (<checkout>/node_modules/raw-body/index.js:116:12)
+    at read (<checkout>/node_modules/body-parser/lib/read.js:113:3)
+    at jsonParser (<checkout>/node_modules/body-parser/lib/types/json.js:88:5)
+    at Layer.handleRequest (<checkout>/node_modules/router/lib/layer.js:152:17)
+    at trimPrefix (<checkout>/node_modules/router/index.js:342:13)
+    at <checkout>/node_modules/router/index.js:297:9
+    at processParams (<checkout>/node_modules/router/index.js:582:12)
+    at next (<checkout>/node_modules/router/index.js:291:5)
+    at <checkout>/apps/server/src/bootstrap.ts:45:9
+    at Layer.handleRequest (<checkout>/node_modules/router/lib/layer.js:152:17)
+    at trimPrefix (<checkout>/node_modules/router/index.js:342:13)
+    at <checkout>/node_modules/router/index.js:297:9
+    at processParams (<checkout>/node_modules/router/index.js:582:12)
+    at next (<checkout>/node_modules/router/index.js:291:5)
+    at <checkout>/node_modules/@nestjs/platform-express/adapters/express-adapter.js:34:17
+    at Layer.handleRequest (<checkout>/node_modules/router/lib/layer.js:152:17)
+    at trimPrefix (<checkout>/node_modules/router/index.js:342:13)
+    at <checkout>/node_modules/router/index.js:297:9
+    at processParams (<checkout>/node_modules/router/index.js:582:12)
+    at next (<checkout>/node_modules/router/index.js:291:5)
+    at Function.handle (<checkout>/node_modules/router/index.js:186:3)
+    at Function.handle (<checkout>/node_modules/express/lib/application.js:177:15)
+    at Server.app (<checkout>/node_modules/express/lib/express.js:38:9)
+    at Server.<anonymous> (<checkout>/node_modules/engine.io/build/server.js:660:34)
+    at Server.<anonymous> (<checkout>/node_modules/socket.io/dist/index.js:330:28)
+    at Server.emit (node:events:519:28)
+    at parserOnIncoming (node:_http_server:1186:12)
+    at HTTPParser.parserOnHeadersComplete (node:_http_common:125:17) {
+  expected: 110014,
+  length: 110014,
+  limit: 102400,
+  type: 'entity.too.large'
+}
+[Nest] 53110  - 11/05/2026, 2:05:44 AM   ERROR [ExceptionsHandler] PayloadTooLargeError: request entity too large
+    at readStream (<checkout>/node_modules/raw-body/index.js:163:17)
+    at getRawBody (<checkout>/node_modules/raw-body/index.js:116:12)
+    at read (<checkout>/node_modules/body-parser/lib/read.js:113:3)
+    at jsonParser (<checkout>/node_modules/body-parser/lib/types/json.js:88:5)
+    at Layer.handleRequest (<checkout>/node_modules/router/lib/layer.js:152:17)
+    at trimPrefix (<checkout>/node_modules/router/index.js:342:13)
+    at <checkout>/node_modules/router/index.js:297:9
+    at param (<checkout>/node_modules/router/index.js:600:14)
+    at param (<checkout>/node_modules/router/index.js:610:14)
+    at processParams (<checkout>/node_modules/router/index.js:664:3)
+    at next (<checkout>/node_modules/router/index.js:291:5)
+    at <checkout>/apps/server/src/bootstrap.ts:45:9
+    at Layer.handleRequest (<checkout>/node_modules/router/lib/layer.js:152:17)
+    at trimPrefix (<checkout>/node_modules/router/index.js:342:13)
+    at <checkout>/node_modules/router/index.js:297:9
+    at processParams (<checkout>/node_modules/router/index.js:582:12)
+    at next (<checkout>/node_modules/router/index.js:291:5)
+    at <checkout>/node_modules/@nestjs/platform-express/adapters/express-adapter.js:34:17
+    at Layer.handleRequest (<checkout>/node_modules/router/lib/layer.js:152:17)
+    at trimPrefix (<checkout>/node_modules/router/index.js:342:13)
+    at <checkout>/node_modules/router/index.js:297:9
+    at processParams (<checkout>/node_modules/router/index.js:582:12)
+    at next (<checkout>/node_modules/router/index.js:291:5)
+    at Function.handle (<checkout>/node_modules/router/index.js:186:3)
+    at Function.handle (<checkout>/node_modules/express/lib/application.js:177:15)
+    at Server.app (<checkout>/node_modules/express/lib/express.js:38:9)
+    at Server.<anonymous> (<checkout>/node_modules/engine.io/build/server.js:660:34)
+    at Server.<anonymous> (<checkout>/node_modules/socket.io/dist/index.js:330:28)
+    at Server.emit (node:events:519:28)
+    at parserOnIncoming (node:_http_server:1186:12)
+    at HTTPParser.parserOnHeadersComplete (node:_http_common:125:17) {
+  expected: 1048590,
+  length: 1048590,
+  limit: 1048576,
+  type: 'entity.too.large'
+}
+
+Test Suites: 33 passed, 33 total
+Tests:       372 passed, 372 total
+Snapshots:   0 total
+Time:        50.005 s
+Ran all test suites.

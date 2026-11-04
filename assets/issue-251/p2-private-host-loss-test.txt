@@ -1,0 +1,28 @@
+TAP version 13
+# Subtest: legacy-import CLI supports standalone source keys and duplicate execution reports the existing receipt
+ok 1 - legacy-import CLI supports standalone source keys and duplicate execution reports the existing receipt
+  ---
+  duration_ms: 538.286542
+  type: 'test'
+  ...
+# Subtest: desktop safeStorage migration uses only the dedicated inherited IPC channel and exact ciphertext allowlist
+ok 2 - desktop safeStorage migration uses only the dedicated inherited IPC channel and exact ciphertext allowlist
+  ---
+  duration_ms: 461.021291
+  type: 'test'
+  ...
+# Subtest: loss of the trusted old host cancels private import without partial business data
+ok 3 - loss of the trusted old host cancels private import without partial business data
+  ---
+  duration_ms: 257.057083
+  type: 'test'
+  ...
+1..3
+# tests 3
+# suites 0
+# pass 3
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1370.495542

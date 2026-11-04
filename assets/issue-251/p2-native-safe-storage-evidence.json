@@ -1,0 +1,54 @@
+{
+  "headSha": "99b56d5bb44f1f037ac35591f4f9f796deacc2e5",
+  "runId": 41896431056,
+  "records": [
+    {
+      "jobId": 126807068300,
+      "results": [
+        {
+          "scenario": "native-safeStorage-private-ipc-import",
+          "platform": "win32",
+          "arch": "x64",
+          "nativeAvailable": true,
+          "result": "credentials-migrated-and-duplicate-import-protected"
+        }
+      ]
+    },
+    {
+      "jobId": 126807068864,
+      "results": [
+        {
+          "scenario": "native-safeStorage-private-ipc-import",
+          "platform": "linux",
+          "arch": "x64",
+          "nativeAvailable": false,
+          "result": "unavailable-source-retained-without-fallback"
+        }
+      ]
+    },
+    {
+      "jobId": 126807069098,
+      "results": [
+        {
+          "scenario": "native-safeStorage-private-ipc-import",
+          "platform": "darwin",
+          "arch": "x64",
+          "nativeAvailable": true,
+          "result": "credentials-migrated-and-duplicate-import-protected"
+        }
+      ]
+    },
+    {
+      "jobId": 126807068777,
+      "results": [
+        {
+          "scenario": "native-safeStorage-private-ipc-import",
+          "platform": "darwin",
+          "arch": "arm64",
+          "nativeAvailable": true,
+          "result": "credentials-migrated-and-duplicate-import-protected"
+        }
+      ]
+    }
+  ]
+}

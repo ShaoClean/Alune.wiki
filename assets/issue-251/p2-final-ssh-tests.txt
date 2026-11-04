@@ -1,0 +1,1812 @@
+
+> @alune/ssh-client@0.0.1 test
+> npm run build && node --test tests/*.test.cjs
+
+
+> @alune/ssh-client@0.0.1 build
+> tsc -b
+
+TAP version 13
+# Preparing worktree (detached HEAD e1af819)
+# Subtest: local: blame matches Git, follows renames, maps parent lines, and supports worktrees
+ok 1 - local: blame matches Git, follows renames, maps parent lines, and supports worktrees
+  ---
+  duration_ms: 901.219625
+  type: 'test'
+  ...
+# Subtest: local: whitespace and ignore-revs file take effect, including ignored line markers
+ok 2 - local: whitespace and ignore-revs file take effect, including ignored line markers
+  ---
+  duration_ms: 563.614208
+  type: 'test'
+  ...
+# Preparing worktree (detached HEAD c50dc33)
+# Subtest: ssh: blame matches Git, follows renames, maps parent lines, and supports worktrees
+ok 3 - ssh: blame matches Git, follows renames, maps parent lines, and supports worktrees
+  ---
+  duration_ms: 982.97925
+  type: 'test'
+  ...
+# Subtest: ssh: whitespace and ignore-revs file take effect, including ignored line markers
+ok 4 - ssh: whitespace and ignore-revs file take effect, including ignored line markers
+  ---
+  duration_ms: 938.422583
+  type: 'test'
+  ...
+# Subtest: new, staged, unborn, empty, binary, encoded and large files have explicit states
+ok 5 - new, staged, unborn, empty, binary, encoded and large files have explicit states
+  ---
+  duration_ms: 402.070708
+  type: 'test'
+  ...
+# Subtest: parent line mapping handles insertions, deletions, replacements and unchanged offsets
+ok 6 - parent line mapping handles insertions, deletions, replacements and unchanged offsets
+  ---
+  duration_ms: 0.281042
+  type: 'test'
+  ...
+# Subtest: CRLF, no final newline and literal control characters keep Git line/path correspondence
+ok 7 - CRLF, no final newline and literal control characters keep Git line/path correspondence
+  ---
+  duration_ms: 683.689667
+  type: 'test'
+  ...
+# Subtest: cancellation reaches the running blame process
+ok 8 - cancellation reaches the running blame process
+  ---
+  duration_ms: 199.697167
+  type: 'test'
+  ...
+# Subtest: previous navigation rejects a changed displayed snapshot
+ok 9 - previous navigation rejects a changed displayed snapshot
+  ---
+  duration_ms: 452.7265
+  type: 'test'
+  ...
+# Subtest: local: classify, stage, discard and locally ignore directory entries without traversing them
+ok 10 - local: classify, stage, discard and locally ignore directory entries without traversing them
+  ---
+  duration_ms: 1166.095958
+  type: 'test'
+  ...
+# Subtest: local: identifies worktrees registered through a path alias with missing siblings
+ok 11 - local: identifies worktrees registered through a path alias with missing siblings
+  ---
+  duration_ms: 384.651208
+  type: 'test'
+  ...
+# Subtest: ssh: classify, stage, discard and locally ignore directory entries without traversing them
+ok 12 - ssh: classify, stage, discard and locally ignore directory entries without traversing them
+  ---
+  duration_ms: 1570.676167
+  type: 'test'
+  ...
+# warning: adding embedded git repository: module
+# hint: You've added another git repository inside your current repository.
+# hint: Clones of the outer repository will not contain the contents of
+# hint: the embedded repository and will not know how to obtain it.
+# hint: If you meant to add a submodule, use:
+# hint: 
+# hint: \\tgit submodule add <url> module
+# hint: 
+# hint: If you added this path by mistake, you can remove it from the
+# hint: index with:
+# hint: 
+# hint: \\tgit rm --cached module
+# hint: 
+# hint: See "git help submodule" for more information.
+# Subtest: ssh: identifies worktrees registered through a path alias with missing siblings
+ok 13 - ssh: identifies worktrees registered through a path alias with missing siblings
+  ---
+  duration_ms: 609.896292
+  type: 'test'
+  ...
+# Subtest: tracked submodules retain pointer previews/staging and are excluded from file discard/deletion
+ok 14 - tracked submodules retain pointer previews/staging and are excluded from file discard/deletion
+  ---
+  duration_ms: 1384.938667
+  type: 'test'
+  ...
+# Subtest: directory replacements and their children are skipped together while other files remain actionable
+ok 15 - directory replacements and their children are skipped together while other files remain actionable
+  ---
+  duration_ms: 640.541959
+  type: 'test'
+  ...
+# Subtest: ignore rules escape metacharacters, use the common Git directory, and reject unrelated paths
+ok 16 - ignore rules escape metacharacters, use the common Git directory, and reject unrelated paths
+  ---
+  duration_ms: 838.172375
+  type: 'test'
+  ...
+# Subtest: directory-to-file replacements stage without deleting working contents; file checkout remains guarded
+ok 17 - directory-to-file replacements stage without deleting working contents; file checkout remains guarded
+  ---
+  duration_ms: 393.503
+  type: 'test'
+  ...
+# Subtest: local ignore refuses a symlinked exclude file without touching its target
+ok 18 - local ignore refuses a symlinked exclude file without touching its target
+  ---
+  duration_ms: 467.351709
+  type: 'test'
+  ...
+# Subtest: staging and concurrent refreshes succeed with MaxSessions=10
+ok 19 - staging and concurrent refreshes succeed with MaxSessions=10
+  ---
+  duration_ms: 483.906333
+  type: 'test'
+  ...
+# Subtest: staging and concurrent refreshes succeed with MaxSessions=1
+ok 20 - staging and concurrent refreshes succeed with MaxSessions=1
+  ---
+  duration_ms: 693.828167
+  type: 'test'
+  ...
+# Subtest: file reads and failed SFTP operations release sessions before later refreshes
+ok 21 - file reads and failed SFTP operations release sessions before later refreshes
+  ---
+  duration_ms: 639.961708
+  type: 'test'
+  ...
+# (node:55996) ExperimentalWarning: The MockTimers API is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: streaming, buffered commands and SFTP share slots until their channels close
+ok 22 - streaming, buffered commands and SFTP share slots until their channels close
+  ---
+  duration_ms: 3.435125
+  type: 'test'
+  ...
+# Subtest: cancelled queued commands never execute; cancelled opens retain their slot until close
+ok 23 - cancelled queued commands never execute; cancelled opens retain their slot until close
+  ---
+  duration_ms: 0.864
+  type: 'test'
+  ...
+# Subtest: output limits close only the failing channel and unblock queued commands after close
+ok 24 - output limits close only the failing channel and unblock queued commands after close
+  ---
+  duration_ms: 0.280792
+  type: 'test'
+  ...
+# Subtest: disconnect rejects queued and opening work and disposes late channels
+ok 25 - disconnect rejects queued and opening work and disposes late channels
+  ---
+  duration_ms: 0.497459
+  type: 'test'
+  ...
+# Subtest: only refused channel opens retry, once; command failures and policy denial are preserved
+ok 26 - only refused channel opens retry, once; command failures and policy denial are preserved
+  ---
+  duration_ms: 0.323625
+  type: 'test'
+  ...
+# Subtest: SFTP timeout cancels queued opens and closes a late acknowledgement without running the operation
+ok 27 - SFTP timeout cancels queued opens and closes a late acknowledgement without running the operation
+  ---
+  duration_ms: 0.844417
+  type: 'test'
+  ...
+# Subtest: SFTP cancellation closes active sessions and retains the slot until close
+ok 28 - SFTP cancellation closes active sessions and retains the slot until close
+  ---
+  duration_ms: 0.38925
+  type: 'test'
+  ...
+# Subtest: SFTP cancellation removes queued work and disposes late channel opens
+ok 29 - SFTP cancellation removes queued work and disposes late channel opens
+  ---
+  duration_ms: 0.21075
+  type: 'test'
+  ...
+# Subtest: SFTP aborted immediately after opening never starts the file operation
+ok 30 - SFTP aborted immediately after opening never starts the file operation
+  ---
+  duration_ms: 0.193
+  type: 'test'
+  ...
+# Rebasing (1/2)
+# error: could not apply 929749d... feature edit
+# hint: Resolve all conflicts manually, mark them as resolved with
+# hint: "git add/rm <conflicted_files>", then run "git rebase --continue".
+# hint: You can instead skip this commit: run "git rebase --skip".
+# hint: To abort and get back to the state before "git rebase", run "git rebase --abort".
+# Could not apply 929749d... feature edit
+# Subtest: local: merge conflicts report kinds, resolve per block and continue
+ok 31 - local: merge conflicts report kinds, resolve per block and continue
+  ---
+  duration_ms: 956.481583
+  type: 'test'
+  ...
+# Rebasing (1/2)
+# error: could not apply 929749d... feature edit
+# hint: Resolve all conflicts manually, mark them as resolved with
+# hint: "git add/rm <conflicted_files>", then run "git rebase --continue".
+# hint: You can instead skip this commit: run "git rebase --skip".
+# hint: To abort and get back to the state before "git rebase", run "git rebase --abort".
+# Could not apply 929749d... feature edit
+# error: could not apply 218c609... feature edit
+# hint: After resolving the conflicts, mark them with
+# hint: "git add/rm <pathspec>", then run
+# hint: "git cherry-pick --continue".
+# hint: You can instead skip this commit with "git cherry-pick --skip".
+# hint: To abort and get back to the state before "git cherry-pick",
+# hint: run "git cherry-pick --abort".
+# Subtest: local: rebase reports progress, stops again on the next conflict, skips and aborts
+ok 32 - local: rebase reports progress, stops again on the next conflict, skips and aborts
+  ---
+  duration_ms: 1088.419416
+  type: 'test'
+  ...
+# error: could not apply 218c609... feature edit
+# hint: After resolving the conflicts, mark them with
+# hint: "git add/rm <pathspec>", then run
+# hint: "git cherry-pick --continue".
+# hint: You can instead skip this commit with "git cherry-pick --skip".
+# hint: To abort and get back to the state before "git cherry-pick",
+# hint: run "git cherry-pick --abort".
+# error: could not revert b2629bf... feature edit
+# hint: After resolving the conflicts, mark them with
+# hint: "git add/rm <pathspec>", then run
+# hint: "git revert --continue".
+# hint: You can instead skip this commit with "git revert --skip".
+# hint: To abort and get back to the state before "git revert",
+# hint: run "git revert --abort".
+# Subtest: local: cherry-pick and revert conflicts continue or abort like the CLI
+ok 33 - local: cherry-pick and revert conflicts continue or abort like the CLI
+  ---
+  duration_ms: 865.898125
+  type: 'test'
+  ...
+# Subtest: local: linked worktrees and stash conflicts
+ok 34 - local: linked worktrees and stash conflicts
+  ---
+  duration_ms: 882.432291
+  type: 'test'
+  ...
+# Rebasing (1/2)
+# error: could not apply 707ae1d... feature edit
+# hint: Resolve all conflicts manually, mark them as resolved with
+# hint: "git add/rm <conflicted_files>", then run "git rebase --continue".
+# hint: You can instead skip this commit: run "git rebase --skip".
+# hint: To abort and get back to the state before "git rebase", run "git rebase --abort".
+# Could not apply 707ae1d... feature edit
+# Subtest: exec: merge conflicts report kinds, resolve per block and continue
+ok 35 - exec: merge conflicts report kinds, resolve per block and continue
+  ---
+  duration_ms: 1006.616833
+  type: 'test'
+  ...
+# Rebasing (1/2)
+# error: could not apply 707ae1d... feature edit
+# hint: Resolve all conflicts manually, mark them as resolved with
+# hint: "git add/rm <conflicted_files>", then run "git rebase --continue".
+# hint: You can instead skip this commit: run "git rebase --skip".
+# hint: To abort and get back to the state before "git rebase", run "git rebase --abort".
+# Could not apply 707ae1d... feature edit
+# error: could not apply f2dd385... feature edit
+# hint: After resolving the conflicts, mark them with
+# hint: "git add/rm <pathspec>", then run
+# hint: "git cherry-pick --continue".
+# hint: You can instead skip this commit with "git cherry-pick --skip".
+# hint: To abort and get back to the state before "git cherry-pick",
+# hint: run "git cherry-pick --abort".
+# Subtest: exec: rebase reports progress, stops again on the next conflict, skips and aborts
+ok 36 - exec: rebase reports progress, stops again on the next conflict, skips and aborts
+  ---
+  duration_ms: 1545.243167
+  type: 'test'
+  ...
+# error: could not apply f2dd385... feature edit
+# hint: After resolving the conflicts, mark them with
+# hint: "git add/rm <pathspec>", then run
+# hint: "git cherry-pick --continue".
+# hint: You can instead skip this commit with "git cherry-pick --skip".
+# hint: To abort and get back to the state before "git cherry-pick",
+# hint: run "git cherry-pick --abort".
+# error: could not revert a7f8c23... feature edit
+# hint: After resolving the conflicts, mark them with
+# hint: "git add/rm <pathspec>", then run
+# hint: "git revert --continue".
+# hint: You can instead skip this commit with "git revert --skip".
+# hint: To abort and get back to the state before "git revert",
+# hint: run "git revert --abort".
+# Subtest: exec: cherry-pick and revert conflicts continue or abort like the CLI
+ok 37 - exec: cherry-pick and revert conflicts continue or abort like the CLI
+  ---
+  duration_ms: 1197.238958
+  type: 'test'
+  ...
+# Subtest: exec: linked worktrees and stash conflicts
+ok 38 - exec: linked worktrees and stash conflicts
+  ---
+  duration_ms: 954.952291
+  type: 'test'
+  ...
+# Subtest: ssh: merge conflicts report kinds, resolve per block and continue
+ok 39 - ssh: merge conflicts report kinds, resolve per block and continue
+  ---
+  duration_ms: 1947.005458
+  type: 'test'
+  ...
+# Rebasing (1/2)
+# error: could not apply a68288f... feature edit
+# hint: Resolve all conflicts manually, mark them as resolved with
+# hint: "git add/rm <conflicted_files>", then run "git rebase --continue".
+# hint: You can instead skip this commit: run "git rebase --skip".
+# hint: To abort and get back to the state before "git rebase", run "git rebase --abort".
+# Could not apply a68288f... feature edit
+# Rebasing (1/2)
+# error: could not apply a68288f... feature edit
+# hint: Resolve all conflicts manually, mark them as resolved with
+# hint: "git add/rm <conflicted_files>", then run "git rebase --continue".
+# hint: You can instead skip this commit: run "git rebase --skip".
+# hint: To abort and get back to the state before "git rebase", run "git rebase --abort".
+# Could not apply a68288f... feature edit
+# Subtest: ssh: rebase reports progress, stops again on the next conflict, skips and aborts
+ok 40 - ssh: rebase reports progress, stops again on the next conflict, skips and aborts
+  ---
+  duration_ms: 1523.172125
+  type: 'test'
+  ...
+# error: could not apply 7f22124... feature edit
+# hint: After resolving the conflicts, mark them with
+# hint: "git add/rm <pathspec>", then run
+# hint: "git cherry-pick --continue".
+# hint: You can instead skip this commit with "git cherry-pick --skip".
+# hint: To abort and get back to the state before "git cherry-pick",
+# hint: run "git cherry-pick --abort".
+# error: could not apply 7f22124... feature edit
+# hint: After resolving the conflicts, mark them with
+# hint: "git add/rm <pathspec>", then run
+# hint: "git cherry-pick --continue".
+# hint: You can instead skip this commit with "git cherry-pick --skip".
+# hint: To abort and get back to the state before "git cherry-pick",
+# hint: run "git cherry-pick --abort".
+# error: could not revert 84642f4... feature edit
+# hint: After resolving the conflicts, mark them with
+# hint: "git add/rm <pathspec>", then run
+# hint: "git revert --continue".
+# hint: You can instead skip this commit with "git revert --skip".
+# hint: To abort and get back to the state before "git revert",
+# hint: run "git revert --abort".
+# Subtest: ssh: cherry-pick and revert conflicts continue or abort like the CLI
+ok 41 - ssh: cherry-pick and revert conflicts continue or abort like the CLI
+  ---
+  duration_ms: 1423.881667
+  type: 'test'
+  ...
+# Subtest: ssh: linked worktrees and stash conflicts
+ok 42 - ssh: linked worktrees and stash conflicts
+  ---
+  duration_ms: 1029.735125
+  type: 'test'
+  ...
+# Subtest: local: per-block resolution keeps CRLF, BOM and refuses symlinked parents
+ok 43 - local: per-block resolution keeps CRLF, BOM and refuses symlinked parents
+  ---
+  duration_ms: 169.370292
+  type: 'test'
+  ...
+# Subtest: commit previews return both sides of a modified image and report added/deleted sides
+ok 44 - commit previews return both sides of a modified image and report added/deleted sides
+  ---
+  duration_ms: 622.536834
+  type: 'test'
+  ...
+# Subtest: worktree and index previews stay on their own side without touching the repository
+ok 45 - worktree and index previews stay on their own side without touching the repository
+  ---
+  duration_ms: 304.474291
+  type: 'test'
+  ...
+# Subtest: unsupported types, oversized files, directories, missing paths and traversal are rejected
+ok 46 - unsupported types, oversized files, directories, missing paths and traversal are rejected
+  ---
+  duration_ms: 168.918417
+  type: 'test'
+  ...
+# Subtest: Windows repositories reject backslash and stream paths before connecting
+ok 47 - Windows repositories reject backslash and stream paths before connecting
+  ---
+  duration_ms: 0.464583
+  type: 'test'
+  ...
+# Subtest: Windows diff rejects non-relative paths before contacting the remote host
+ok 48 - Windows diff rejects non-relative paths before contacting the remote host
+  ---
+  duration_ms: 1.221666
+  type: 'test'
+  ...
+# Subtest: Windows previews untracked and staged files with literal paths without changing the index
+ok 49 - Windows previews untracked and staged files with literal paths without changing the index # SKIP
+  ---
+  duration_ms: 0.055458
+  type: 'test'
+  ...
+# Subtest: untracked → staged → edited → unstaged preserves both comparisons (HEAD=true)
+ok 50 - untracked → staged → edited → unstaged preserves both comparisons (HEAD=true)
+  ---
+  duration_ms: 734.560584
+  type: 'test'
+  ...
+# Subtest: untracked → staged → edited → unstaged preserves both comparisons (HEAD=false)
+ok 51 - untracked → staged → edited → unstaged preserves both comparisons (HEAD=false)
+  ---
+  duration_ms: 553.946166
+  type: 'test'
+  ...
+# Subtest: empty, binary, oversized, invalid UTF-8, vanished and unreadable files have distinct results
+ok 52 - empty, binary, oversized, invalid UTF-8, vanished and unreadable files have distinct results
+  ---
+  duration_ms: 848.650625
+  type: 'test'
+  ...
+# Subtest: patch output is bounded even when a file itself is within the size limit
+ok 53 - patch output is bounded even when a file itself is within the size limit
+  ---
+  duration_ms: 480.34675
+  type: 'test'
+  ...
+# Subtest: a file disappearing after preflight is an error even when no-index exits with code 1
+ok 54 - a file disappearing after preflight is an error even when no-index exits with code 1
+  ---
+  duration_ms: 196.893708
+  type: 'test'
+  ...
+# Subtest: SFTP preflight distinguishes a vanished file from a directory and preserves dangling links
+ok 55 - SFTP preflight distinguishes a vanished file from a directory and preserves dangling links
+  ---
+  duration_ms: 397.660625
+  type: 'test'
+  ...
+# Subtest: literal paths cannot match neighbours, escape the repository, or invoke shell expansion
+ok 56 - literal paths cannot match neighbours, escape the repository, or invoke shell expansion
+  ---
+  duration_ms: 1865.396125
+  type: 'test'
+  ...
+# Subtest: modified, deleted, renamed and initial/history diffs retain Git semantics
+ok 57 - modified, deleted, renamed and initial/history diffs retain Git semantics
+  ---
+  duration_ms: 1145.990916
+  type: 'test'
+  ...
+# Subtest: full-file context includes unchanged head and tail for worktree, index and history
+ok 58 - full-file context includes unchanged head and tail for worktree, index and history
+  ---
+  duration_ms: 747.204708
+  type: 'test'
+  ...
+# Subtest: tracked: preserves the index and staged new files with existing HEAD
+ok 59 - tracked: preserves the index and staged new files with existing HEAD
+  ---
+  duration_ms: 766.838875
+  type: 'test'
+  ...
+# Subtest: all: preserves the index and staged new files with existing HEAD
+ok 60 - all: preserves the index and staged new files with existing HEAD
+  ---
+  duration_ms: 728.841542
+  type: 'test'
+  ...
+# Subtest: tracked: preserves the index and staged new files with unborn HEAD
+ok 61 - tracked: preserves the index and staged new files with unborn HEAD
+  ---
+  duration_ms: 572.368333
+  type: 'test'
+  ...
+# Subtest: all: preserves the index and staged new files with unborn HEAD
+ok 62 - all: preserves the index and staged new files with unborn HEAD
+  ---
+  duration_ms: 736.371166
+  type: 'test'
+  ...
+# Subtest: restores tracked deletions and staged renames without changing staged deletion entries
+ok 63 - restores tracked deletions and staged renames without changing staged deletion entries
+  ---
+  duration_ms: 861.318667
+  type: 'test'
+  ...
+# Subtest: literal paths cannot expand to other files or execute shell code
+ok 64 - literal paths cannot expand to other files or execute shell code
+  ---
+  duration_ms: 1330.898709
+  type: 'test'
+  ...
+# Subtest: touches only the current worktree and keeps the other worktree index intact
+ok 65 - touches only the current worktree and keeps the other worktree index intact
+  ---
+  duration_ms: 1349.59625
+  type: 'test'
+  ...
+# Subtest: rejects stale confirmation after content changes, without any writes
+ok 66 - rejects stale confirmation after content changes, without any writes
+  ---
+  duration_ms: 538.576
+  type: 'test'
+  ...
+# Subtest: rejects stale confirmation after untracked-content changes, without any writes
+ok 67 - rejects stale confirmation after untracked-content changes, without any writes
+  ---
+  duration_ms: 712.677166
+  type: 'test'
+  ...
+# Subtest: rejects stale confirmation after index changes, without any writes
+ok 68 - rejects stale confirmation after index changes, without any writes
+  ---
+  duration_ms: 613.730708
+  type: 'test'
+  ...
+# Subtest: rejects stale confirmation after branch changes, without any writes
+ok 69 - rejects stale confirmation after branch changes, without any writes
+  ---
+  duration_ms: 466.93125
+  type: 'test'
+  ...
+# Subtest: rejects stale confirmation after new-path changes, without any writes
+ok 70 - rejects stale confirmation after new-path changes, without any writes
+  ---
+  duration_ms: 995.402416
+  type: 'test'
+  ...
+# Subtest: blocks conflicts and intent-to-add before discarding
+    # Subtest: conflict
+    ok 1 - conflict
+      ---
+      duration_ms: 575.656958
+      type: 'test'
+      ...
+    # Subtest: intent
+    ok 2 - intent
+      ---
+      duration_ms: 376.326791
+      type: 'test'
+      ...
+    1..2
+ok 71 - blocks conflicts and intent-to-add before discarding
+  ---
+  duration_ms: 952.319542
+  type: 'test'
+  ...
+# Subtest: protects symlink targets, refuses symlink parents and skips newly nested repositories
+ok 72 - protects symlink targets, refuses symlink parents and skips newly nested repositories
+  ---
+  duration_ms: 998.522541
+  type: 'test'
+  ...
+# Subtest: returns actual partial results and preserves the index after a permission failure
+ok 73 - returns actual partial results and preserves the index after a permission failure
+  ---
+  duration_ms: 987.289333
+  type: 'test'
+  ...
+# Subtest: stops when another writer changes a remaining file during the batch
+ok 74 - stops when another writer changes a remaining file during the batch
+  ---
+  duration_ms: 544.014959
+  type: 'test'
+  ...
+# Subtest: does not report success when a deleted file is recreated
+ok 75 - does not report success when a deleted file is recreated
+  ---
+  duration_ms: 403.189209
+  type: 'test'
+  ...
+# Subtest: never deletes a file that becomes ignored after restoring .gitignore
+ok 76 - never deletes a file that becomes ignored after restoring .gitignore
+  ---
+  duration_ms: 603.091584
+  type: 'test'
+  ...
+# Subtest: clean repositories and invalid requests never perform writes
+ok 77 - clean repositories and invalid requests never perform writes
+  ---
+  duration_ms: 453.637458
+  type: 'test'
+  ...
+# Subtest: real SSH/SFTP uses the same scopes, preserves staged files and reports a lost connection
+ok 78 - real SSH/SFTP uses the same scopes, preserves staged files and reports a lost connection
+  ---
+  duration_ms: 1696.021916
+  type: 'test'
+  ...
+# Subtest: Windows PowerShell preserves Git stdout, stderr and exit status byte for byte
+ok 79 - Windows PowerShell preserves Git stdout, stderr and exit status byte for byte # SKIP
+  ---
+  duration_ms: 0.738208
+  type: 'test'
+  ...
+# Subtest: Windows SSH receives encoded literal arguments and relays raw Git output
+ok 80 - Windows SSH receives encoded literal arguments and relays raw Git output
+  ---
+  duration_ms: 1.21475
+  type: 'test'
+  ...
+# Subtest: Windows file paths cannot use backslash traversal or NTFS alternate data streams
+ok 81 - Windows file paths cannot use backslash traversal or NTFS alternate data streams
+  ---
+  duration_ms: 0.546583
+  type: 'test'
+  ...
+# Subtest: idle state does not require SFTP, but recovery markers still fail closed
+ok 82 - idle state does not require SFTP, but recovery markers still fail closed
+  ---
+  duration_ms: 224.263542
+  type: 'test'
+  ...
+# Subtest: local: reorder, reword, consecutive squash/fixup and drop use real Git
+ok 83 - local: reorder, reword, consecutive squash/fixup and drop use real Git
+  ---
+  duration_ms: 1570.630167
+  type: 'test'
+  ...
+# Subtest: local: conflict can be read, resolved and continued after constructing a new executor
+ok 84 - local: conflict can be read, resolved and continued after constructing a new executor
+  ---
+  duration_ms: 3079.231917
+  type: 'test'
+  ...
+# Subtest: local: abort restores the exact original HEAD, branch and files
+ok 85 - local: abort restores the exact original HEAD, branch and files
+  ---
+  duration_ms: 1933.384209
+  type: 'test'
+  ...
+# Subtest: local: dropping every commit resets only the current branch to the base
+ok 86 - local: dropping every commit resets only the current branch to the base
+  ---
+  duration_ms: 1861.456625
+  type: 'test'
+  ...
+# Subtest: worktree: reorder, reword, consecutive squash/fixup and drop use real Git
+ok 87 - worktree: reorder, reword, consecutive squash/fixup and drop use real Git
+  ---
+  duration_ms: 1767.342417
+  type: 'test'
+  ...
+# Subtest: worktree: conflict can be read, resolved and continued after constructing a new executor
+ok 88 - worktree: conflict can be read, resolved and continued after constructing a new executor
+  ---
+  duration_ms: 2003.27675
+  type: 'test'
+  ...
+# Subtest: worktree: abort restores the exact original HEAD, branch and files
+ok 89 - worktree: abort restores the exact original HEAD, branch and files
+  ---
+  duration_ms: 1750.892
+  type: 'test'
+  ...
+# Subtest: worktree: dropping every commit resets only the current branch to the base
+ok 90 - worktree: dropping every commit resets only the current branch to the base
+  ---
+  duration_ms: 1414.338916
+  type: 'test'
+  ...
+# Subtest: ssh: reorder, reword, consecutive squash/fixup and drop use real Git
+ok 91 - ssh: reorder, reword, consecutive squash/fixup and drop use real Git
+  ---
+  duration_ms: 1941.533208
+  type: 'test'
+  ...
+# Subtest: ssh: conflict can be read, resolved and continued after constructing a new executor
+ok 92 - ssh: conflict can be read, resolved and continued after constructing a new executor
+  ---
+  duration_ms: 2011.271667
+  type: 'test'
+  ...
+# Subtest: ssh: abort restores the exact original HEAD, branch and files
+ok 93 - ssh: abort restores the exact original HEAD, branch and files
+  ---
+  duration_ms: 1307.54175
+  type: 'test'
+  ...
+# Subtest: ssh: dropping every commit resets only the current branch to the base
+ok 94 - ssh: dropping every commit resets only the current branch to the base
+  ---
+  duration_ms: 1084.531
+  type: 'test'
+  ...
+# Subtest: rejects invalid plans, stale HEAD/ref snapshots, dirty files, and unacknowledged published commits
+ok 95 - rejects invalid plans, stale HEAD/ref snapshots, dirty files, and unacknowledged published commits
+  ---
+  duration_ms: 2424.779875
+  type: 'test'
+  ...
+# Subtest: skip continues the plan without applying the conflicting commit
+ok 96 - skip continues the plan without applying the conflicting commit
+  ---
+  duration_ms: 817.078292
+  type: 'test'
+  ...
+# Subtest: rejects stale conflict content and rejects paths outside the conflict set
+ok 97 - rejects stale conflict content and rejects paths outside the conflict set
+  ---
+  duration_ms: 826.945833
+  type: 'test'
+  ...
+# Subtest: rejects merges, detached HEAD and unrelated bases
+ok 98 - rejects merges, detached HEAD and unrelated bases
+  ---
+  duration_ms: 457.776125
+  type: 'test'
+  ...
+# Subtest: matches an independently executed native interactive rebase in trees, messages and authors
+ok 99 - matches an independently executed native interactive rebase in trees, messages and authors
+  ---
+  duration_ms: 1080.668417
+  type: 'test'
+  ...
+# Rebasing (1/2)
+# error: could not apply 9f01485... tracked.txt
+# hint: Resolve all conflicts manually, mark them as resolved with
+# hint: "git add/rm <conflicted_files>", then run "git rebase --continue".
+# hint: You can instead skip this commit: run "git rebase --skip".
+# hint: To abort and get back to the state before "git rebase", run "git rebase --abort".
+# Could not apply 9f01485... tracked.txt
+# Subtest: does not adopt an external rebase after an external abort leaves the private session behind
+ok 100 - does not adopt an external rebase after an external abort leaves the private session behind
+  ---
+  duration_ms: 749.372125
+  type: 'test'
+  ...
+# Subtest: cleans interrupted preparation even if its metadata is incomplete
+ok 101 - cleans interrupted preparation even if its metadata is incomplete
+  ---
+  duration_ms: 168.23375
+  type: 'test'
+  ...
+# Subtest: rejects an identically positioned branch switch and foreign session symlinks
+ok 102 - rejects an identically positioned branch switch and foreign session symlinks
+  ---
+  duration_ms: 335.512167
+  type: 'test'
+  ...
+# Subtest: keepalive drops a connection whose network went silent so the next request reconnects
+ok 103 - keepalive drops a connection whose network went silent so the next request reconnects
+  ---
+  duration_ms: 499.185458
+  type: 'test'
+  ...
+# Subtest: large Unicode path lists are checked completely with bounded bytes and concurrency
+ok 104 - large Unicode path lists are checked completely with bounded bytes and concurrency
+  ---
+  duration_ms: 207.599542
+  type: 'test'
+  ...
+# Subtest: finding LFS stops dispatching batches but waits for the in-flight sibling
+ok 105 - finding LFS stops dispatching batches but waits for the in-flight sibling
+  ---
+  duration_ms: 16.323833
+  type: 'test'
+  ...
+# Subtest: command failure aborts in-flight work and stops remaining batches
+ok 106 - command failure aborts in-flight work and stops remaining batches
+  ---
+  duration_ms: 26.916333
+  type: 'test'
+  ...
+# Subtest: deadline failure aborts in-flight work and stops remaining batches
+ok 107 - deadline failure aborts in-flight work and stops remaining batches
+  ---
+  duration_ms: 9.82475
+  type: 'test'
+  ...
+# Subtest: empty repositories skip attribute queries and oversized single paths fail explicitly
+ok 108 - empty repositories skip attribute queries and oversized single paths fail explicitly
+  ---
+  duration_ms: 0.296125
+  type: 'test'
+  ...
+# Subtest: local file and Git transports agree on paths containing native directory aliases
+ok 109 - local file and Git transports agree on paths containing native directory aliases
+  ---
+  duration_ms: 105.207875
+  type: 'test'
+  ...
+# Subtest: local commands use literal argv and bounded, byte-preserving output
+ok 110 - local commands use literal argv and bounded, byte-preserving output
+  ---
+  duration_ms: 506.836459
+  type: 'test'
+  ...
+# Subtest: cancellation stops a real commit hook and leaves staged data available
+ok 111 - cancellation stops a real commit hook and leaves staged data available
+  ---
+  duration_ms: 634.458125
+  type: 'test'
+  ...
+# Subtest: local commands discard inherited repository selectors
+ok 112 - local commands discard inherited repository selectors
+  ---
+  duration_ms: 304.484834
+  type: 'test'
+  ...
+# Subtest: shared path helpers preserve UNC shares, drive paths and POSIX literal backslashes
+ok 113 - shared path helpers preserve UNC shares, drive paths and POSIX literal backslashes
+  ---
+  duration_ms: 0.145083
+  type: 'test'
+  ...
+# Subtest: partial-clone show routes its real lazy fetch through the app proxy
+ok 114 - partial-clone show routes its real lazy fetch through the app proxy
+  ---
+  duration_ms: 1061.113375
+  type: 'test'
+  ...
+# Subtest: partial-clone lazy fetch never falls back to a directly reachable origin
+ok 115 - partial-clone lazy fetch never falls back to a directly reachable origin
+  ---
+  duration_ms: 615.844208
+  type: 'test'
+  ...
+# Subtest: ordinary repositories retain offline Git when app proxy settings cannot be read
+ok 116 - ordinary repositories retain offline Git when app proxy settings cannot be read
+  ---
+  duration_ms: 593.653417
+  type: 'test'
+  ...
+# Subtest: local HTTP Git overrides scoped proxy and NO_PROXY without persisting credentials or config
+ok 117 - local HTTP Git overrides scoped proxy and NO_PROXY without persisting credentials or config
+  ---
+  duration_ms: 385.344125
+  type: 'test'
+  ...
+# Subtest: unreadable proxy settings fail network operations but leave offline Git usable
+ok 118 - unreadable proxy settings fail network operations but leave offline Git usable
+  ---
+  duration_ms: 324.0405
+  type: 'test'
+  ...
+# Subtest: repository protocol overrides cannot bypass the enabled app proxy
+ok 119 - repository protocol overrides cannot bypass the enabled app proxy
+  ---
+  duration_ms: 261.266833
+  type: 'test'
+  ...
+# Subtest: cancelling a local Git transfer closes its proxy tunnel
+ok 120 - cancelling a local Git transfer closes its proxy tunnel
+  ---
+  duration_ms: 247.971291
+  type: 'test'
+  ...
+# Subtest: local SSH Git uses the application runtime for proxy tunnelling
+ok 121 - local SSH Git uses the application runtime for proxy tunnelling
+  ---
+  duration_ms: 1329.868
+  type: 'test'
+  ...
+# Subtest: message, author, date, branch and path filters combine like git log, across pages
+ok 122 - message, author, date, branch and path filters combine like git log, across pages
+  ---
+  duration_ms: 2602.781666
+  type: 'test'
+  ...
+# Subtest: a path filter rewrites parents so the remaining commits stay connected
+ok 123 - a path filter rewrites parents so the remaining commits stay connected
+  ---
+  duration_ms: 1189.847708
+  type: 'test'
+  ...
+# Subtest: file history follows renames and reports the path in each commit
+ok 124 - file history follows renames and reports the path in each commit
+  ---
+  duration_ms: 1158.898541
+  type: 'test'
+  ...
+# Subtest: a hash prefix leads the results once and still honours the other filters
+ok 125 - a hash prefix leads the results once and still honours the other filters
+  ---
+  duration_ms: 1131.923291
+  type: 'test'
+  ...
+# Subtest: malformed filters are rejected before Git runs
+ok 126 - malformed filters are rejected before Git runs
+  ---
+  duration_ms: 115.568083
+  type: 'test'
+  ...
+# Subtest: all references, parents and exact pagination agree with real Git over more than 150 commits
+ok 127 - all references, parents and exact pagination agree with real Git over more than 150 commits
+  ---
+  duration_ms: 5047.879542
+  type: 'test'
+  ...
+# Subtest: end detection with exactly 49 commits
+ok 128 - end detection with exactly 49 commits
+  ---
+  duration_ms: 1636.794083
+  type: 'test'
+  ...
+# Subtest: end detection with exactly 50 commits
+ok 129 - end detection with exactly 50 commits
+  ---
+  duration_ms: 1864.874916
+  type: 'test'
+  ...
+# Subtest: end detection with exactly 51 commits
+ok 130 - end detection with exactly 51 commits
+  ---
+  duration_ms: 1755.636666
+  type: 'test'
+  ...
+# Subtest: empty repositories and detached HEAD history are readable
+ok 131 - empty repositories and detached HEAD history are readable
+  ---
+  duration_ms: 393.932875
+  type: 'test'
+  ...
+# Subtest: a moved reference or a reference changed during reading never mixes history pages
+ok 132 - a moved reference or a reference changed during reading never mixes history pages
+  ---
+  duration_ms: 950.552667
+  type: 'test'
+  ...
+# Subtest: query values cannot become shell or Git options; malformed pages are rejected
+ok 133 - query values cannot become shell or Git options; malformed pages are rejected
+  ---
+  duration_ms: 146.291833
+  type: 'test'
+  ...
+# Subtest: deepening a shallow clone invalidates the revision even with unchanged tips
+ok 134 - deepening a shallow clone invalidates the revision even with unchanged tips
+  ---
+  duration_ms: 1103.041791
+  type: 'test'
+  ...
+# Subtest: octopus parents and nested annotated tags retain exact identities
+ok 135 - octopus parents and nested annotated tags retain exact identities
+  ---
+  duration_ms: 682.310584
+  type: 'test'
+  ...
+# Subtest: real SSH preserves Unicode, NUL-delimited parents and page boundaries
+ok 136 - real SSH preserves Unicode, NUL-delimited parents and page boundaries
+  ---
+  duration_ms: 1610.778792
+  type: 'test'
+  ...
+# Subtest: real SSH/SFTP previews and deletes new files, preserves parents, and reports permission failures
+ok 137 - real SSH/SFTP previews and deletes new files, preserves parents, and reports permission failures
+  ---
+  duration_ms: 2890.66325
+  type: 'test'
+  ...
+# Subtest: deletes only the selected untracked file (existing HEAD)
+ok 138 - deletes only the selected untracked file (existing HEAD)
+  ---
+  duration_ms: 736.1685
+  type: 'test'
+  ...
+# Subtest: deletes only the selected staged file (existing HEAD)
+ok 139 - deletes only the selected staged file (existing HEAD)
+  ---
+  duration_ms: 839.568667
+  type: 'test'
+  ...
+# Subtest: deletes only the selected mixed file (existing HEAD)
+ok 140 - deletes only the selected mixed file (existing HEAD)
+  ---
+  duration_ms: 733.539959
+  type: 'test'
+  ...
+# Subtest: deletes only the selected intent file (existing HEAD)
+ok 141 - deletes only the selected intent file (existing HEAD)
+  ---
+  duration_ms: 513.5575
+  type: 'test'
+  ...
+# Subtest: deletes only the selected untracked file (unborn HEAD)
+ok 142 - deletes only the selected untracked file (unborn HEAD)
+  ---
+  duration_ms: 407.0225
+  type: 'test'
+  ...
+# Subtest: deletes only the selected staged file (unborn HEAD)
+ok 143 - deletes only the selected staged file (unborn HEAD)
+  ---
+  duration_ms: 467.616
+  type: 'test'
+  ...
+# Subtest: deletes only the selected mixed file (unborn HEAD)
+ok 144 - deletes only the selected mixed file (unborn HEAD)
+  ---
+  duration_ms: 454.487083
+  type: 'test'
+  ...
+# Subtest: deletes only the selected intent file (unborn HEAD)
+ok 145 - deletes only the selected intent file (unborn HEAD)
+  ---
+  duration_ms: 398.052292
+  type: 'test'
+  ...
+# Subtest: treats Git pathspec magic, leading dashes and backslashes literally
+ok 146 - treats Git pathspec magic, leading dashes and backslashes literally
+  ---
+  duration_ms: 977.112917
+  type: 'test'
+  ...
+# Subtest: rejects directories, submodules, tracked files, traversal and symlinked parents
+ok 147 - rejects directories, submodules, tracked files, traversal and symlinked parents
+  ---
+  duration_ms: 304.55075
+  type: 'test'
+  ...
+# Subtest: unlinks a symlink without touching its outside target or empty parent directory
+ok 148 - unlinks a symlink without touching its outside target or empty parent directory
+  ---
+  duration_ms: 312.2845
+  type: 'test'
+  ...
+# Subtest: rejects confirmation after external content change
+ok 149 - rejects confirmation after external content change
+  ---
+  duration_ms: 275.084834
+  type: 'test'
+  ...
+# Subtest: rejects confirmation after external index change
+ok 150 - rejects confirmation after external index change
+  ---
+  duration_ms: 370.160459
+  type: 'test'
+  ...
+# Subtest: rejects confirmation after external committed change
+ok 151 - rejects confirmation after external committed change
+  ---
+  duration_ms: 308.985292
+  type: 'test'
+  ...
+# Subtest: rejects confirmation after external removed change
+ok 152 - rejects confirmation after external removed change
+  ---
+  duration_ms: 515.67325
+  type: 'test'
+  ...
+# Subtest: rejects confirmation after external directory change
+ok 153 - rejects confirmation after external directory change
+  ---
+  duration_ms: 325.162875
+  type: 'test'
+  ...
+# Subtest: rejects confirmation after external parent-symlink change
+ok 154 - rejects confirmation after external parent-symlink change
+  ---
+  duration_ms: 298.017333
+  type: 'test'
+  ...
+# Subtest: cleans staged additions already missing from disk after a fresh confirmation
+ok 155 - cleans staged additions already missing from disk after a fresh confirmation
+  ---
+  duration_ms: 223.033042
+  type: 'test'
+  ...
+# Subtest: reports partial completion on permission failure and permits a fresh retry
+ok 156 - reports partial completion on permission failure and permits a fresh retry
+  ---
+  duration_ms: 547.495584
+  type: 'test'
+  ...
+# Subtest: index lock failure leaves file and staged content intact
+ok 157 - index lock failure leaves file and staged content intact
+  ---
+  duration_ms: 308.301375
+  type: 'test'
+  ...
+# Subtest: a lost acknowledgement after clearing the index reports an unknown result
+ok 158 - a lost acknowledgement after clearing the index reports an unknown result
+  ---
+  duration_ms: 365.83825
+  type: 'test'
+  ...
+# Subtest: untracked directory contents and both sides of tracked mixed edits remain visible
+ok 159 - untracked directory contents and both sides of tracked mixed edits remain visible
+  ---
+  duration_ms: 162.879042
+  type: 'test'
+  ...
+# Subtest: deletes force-added ignored files even when they disappear from status after unstage
+ok 160 - deletes force-added ignored files even when they disappear from status after unstage
+  ---
+  duration_ms: 416.741167
+  type: 'test'
+  ...
+# Subtest: rejects renamed tracked files and preserves both the old and new paths in status
+ok 161 - rejects renamed tracked files and preserves both the old and new paths in status
+  ---
+  duration_ms: 176.797708
+  type: 'test'
+  ...
+# Subtest: preserves a file restaged by another writer after index cleanup
+ok 162 - preserves a file restaged by another writer after index cleanup
+  ---
+  duration_ms: 398.686375
+  type: 'test'
+  ...
+# Subtest: does not report success or remove a file recreated after unlink
+ok 163 - does not report success or remove a file recreated after unlink
+  ---
+  duration_ms: 320.965875
+  type: 'test'
+  ...
+# Subtest: local: hunk stage / unstage / discard preserve other hunks and both diff sides
+ok 164 - local: hunk stage / unstage / discard preserve other hunks and both diff sides
+  ---
+  duration_ms: 2867.99925
+  type: 'test'
+  ...
+# Subtest: local: line selections, CRLF, no final newline and late external changes
+ok 165 - local: line selections, CRLF, no final newline and late external changes
+  ---
+  duration_ms: 11986.22725
+  type: 'test'
+  ...
+# Subtest: worktree: hunk stage / unstage / discard preserve other hunks and both diff sides
+ok 166 - worktree: hunk stage / unstage / discard preserve other hunks and both diff sides
+  ---
+  duration_ms: 1747.282333
+  type: 'test'
+  ...
+# Subtest: worktree: line selections, CRLF, no final newline and late external changes
+ok 167 - worktree: line selections, CRLF, no final newline and late external changes
+  ---
+  duration_ms: 5700.856584
+  type: 'test'
+  ...
+# Subtest: ssh: hunk stage / unstage / discard preserve other hunks and both diff sides
+ok 168 - ssh: hunk stage / unstage / discard preserve other hunks and both diff sides
+  ---
+  duration_ms: 1422.152459
+  type: 'test'
+  ...
+# Subtest: ssh: line selections, CRLF, no final newline and late external changes
+ok 169 - ssh: line selections, CRLF, no final newline and late external changes
+  ---
+  duration_ms: 6744.511125
+  type: 'test'
+  ...
+# warning: in the working copy of 'tracked.txt', LF will be replaced by CRLF the next time Git touches it
+# Subtest: new indexed files, deleted files, staged renames and unborn HEAD
+ok 170 - new indexed files, deleted files, staged renames and unborn HEAD
+  ---
+  duration_ms: 2507.137875
+  type: 'test'
+  ...
+# Subtest: attributes normalize CRLF for index operations and preserve worktree CRLF on discard
+ok 171 - attributes normalize CRLF for index operations and preserve worktree CRLF on discard
+  ---
+  duration_ms: 927.530708
+  type: 'test'
+  ...
+# Subtest: rejects unsafe selection, missing confirmation, stale worktree/index/HEAD and late edits
+ok 172 - rejects unsafe selection, missing confirmation, stale worktree/index/HEAD and late edits
+  ---
+  duration_ms: 1513.943708
+  type: 'test'
+  ...
+# Subtest: untracked, binary, symlink and large files have explicit limitations; large text remains usable
+ok 173 - untracked, binary, symlink and large files have explicit limitations; large text remains usable
+  ---
+  duration_ms: 611.586125
+  type: 'test'
+  ...
+# Subtest: custom filters and ident conversion keep the ordinary preview but disable partial writes
+ok 174 - custom filters and ident conversion keep the ordinary preview but disable partial writes
+  ---
+  duration_ms: 183.979916
+  type: 'test'
+  ...
+# Subtest: preview reuses immutable blobs while still rejecting an index change between snapshots
+ok 175 - preview reuses immutable blobs while still rejecting an index change between snapshots
+  ---
+  duration_ms: 284.114083
+  type: 'test'
+  ...
+# Subtest: local: full-file line actions preserve untouched context and reject mismatched scope
+ok 176 - local: full-file line actions preserve untouched context and reject mismatched scope
+  ---
+  duration_ms: 919.235625
+  type: 'test'
+  ...
+# Subtest: worktree: full-file line actions preserve untouched context and reject mismatched scope
+ok 177 - worktree: full-file line actions preserve untouched context and reject mismatched scope
+  ---
+  duration_ms: 975.075041
+  type: 'test'
+  ...
+# Subtest: ssh: full-file line actions preserve untouched context and reject mismatched scope
+ok 178 - ssh: full-file line actions preserve untouched context and reject mismatched scope
+  ---
+  duration_ms: 1330.18475
+  type: 'test'
+  ...
+# Subtest: http: routes HTTP, credentials and proxy-side DNS; never sends proxy authorization to the origin
+ok 179 - http: routes HTTP, credentials and proxy-side DNS; never sends proxy authorization to the origin
+  ---
+  duration_ms: 39.031292
+  type: 'test'
+  ...
+# Subtest: socks5: routes HTTP, credentials and proxy-side DNS; never sends proxy authorization to the origin
+ok 180 - socks5: routes HTTP, credentials and proxy-side DNS; never sends proxy authorization to the origin
+  ---
+  duration_ms: 12.781833
+  type: 'test'
+  ...
+# Subtest: HTTPS proxies reject an untrusted certificate and closed proxies never fall back to direct
+ok 181 - HTTPS proxies reject an untrusted certificate and closed proxies never fall back to direct
+  ---
+  duration_ms: 23.728125
+  type: 'test'
+  ...
+# Subtest: bridge preserves old tunnels and uses saved changes for new requests
+ok 182 - bridge preserves old tunnels and uses saved changes for new requests
+  ---
+  duration_ms: 10.567209
+  type: 'test'
+  ...
+# Subtest: SSH connects through the proxy; forwarding, busy tasks, and disconnect cleanup are distinct
+ok 183 - SSH connects through the proxy; forwarding, busy tasks, and disconnect cleanup are distinct
+  ---
+  duration_ms: 400.088041
+  type: 'test'
+  ...
+# Subtest: denied forwarding leaves SSH usable and closes the listener
+ok 184 - denied forwarding leaves SSH usable and closes the listener
+  ---
+  duration_ms: 254.809959
+  type: 'test'
+  ...
+# Subtest: a wildcard-bound forward only relays connections that originate on the remote host
+ok 185 - a wildcard-bound forward only relays connections that originate on the remote host
+  ---
+  duration_ms: 229.918292
+  type: 'test'
+  ...
+# Subtest: SSH ProxyCommand tunnels through nc
+ok 186 - SSH ProxyCommand tunnels through nc
+  ---
+  duration_ms: 113.708583
+  type: 'test'
+  ...
+# Subtest: SSH ProxyCommand tunnels through ncat
+ok 187 - SSH ProxyCommand tunnels through ncat # SKIP ncat unavailable
+  ---
+  duration_ms: 0.083125
+  type: 'test'
+  ...
+# Subtest: SSH ProxyCommand tunnels through connect
+ok 188 - SSH ProxyCommand tunnels through connect # SKIP connect unavailable
+  ---
+  duration_ms: 0.04
+  type: 'test'
+  ...
+# Subtest: SSH ProxyCommand tunnels through socat
+ok 189 - SSH ProxyCommand tunnels through socat # SKIP socat unavailable
+  ---
+  duration_ms: 0.16025
+  type: 'test'
+  ...
+# Subtest: SSH ProxyCommand tunnels through python3
+ok 190 - SSH ProxyCommand tunnels through python3
+  ---
+  duration_ms: 194.689208
+  type: 'test'
+  ...
+# Subtest: SSH ProxyCommand explains which tools are missing
+ok 191 - SSH ProxyCommand explains which tools are missing
+  ---
+  duration_ms: 42.956541
+  type: 'test'
+  ...
+# Subtest: ProxyCommand avoids characters that ssh or fish would rewrite
+ok 192 - ProxyCommand avoids characters that ssh or fish would rewrite
+  ---
+  duration_ms: 0.304625
+  type: 'test'
+  ...
+# Subtest: loopback originators are recognised
+ok 193 - loopback originators are recognised
+  ---
+  duration_ms: 0.227625
+  type: 'test'
+  ...
+# Subtest: remote discovery reads real Git config from a quoted path and keeps fetch/push destinations separate
+ok 194 - remote discovery reads real Git config from a quoted path and keeps fetch/push destinations separate
+  ---
+  duration_ms: 446.538167
+  type: 'test'
+  ...
+# Subtest: remote discovery forwards command cancellation, output limits and Windows literal paths
+ok 195 - remote discovery forwards command cancellation, output limits and Windows literal paths
+  ---
+  duration_ms: 0.462542
+  type: 'test'
+  ...
+# Subtest: local remote discovery uses native Git with cancellation and bounded output
+ok 196 - local remote discovery uses native Git with cancellation and bounded output
+  ---
+  duration_ms: 0.4835
+  type: 'test'
+  ...
+# Preparing worktree (detached HEAD 8e3c336)
+# Subtest: local: real Git timestamps, UTC boundaries, empty HEAD, languages and detached HEAD
+ok 197 - local: real Git timestamps, UTC boundaries, empty HEAD, languages and detached HEAD
+  ---
+  duration_ms: 1122.057708
+  type: 'test'
+  ...
+# Preparing worktree (detached HEAD 8e3c336)
+# Subtest: ssh: real Git timestamps, UTC boundaries, empty HEAD, languages and detached HEAD
+ok 198 - ssh: real Git timestamps, UTC boundaries, empty HEAD, languages and detached HEAD
+  ---
+  duration_ms: 849.161416
+  type: 'test'
+  ...
+# Subtest: language excludes generated/vendor paths, deduplicates index conflict stages and resolves ties
+ok 199 - language excludes generated/vendor paths, deduplicates index conflict stages and resolves ties
+  ---
+  duration_ms: 0.200917
+  type: 'test'
+  ...
+# Subtest: missing repository, invalid day and aborted reads are errors, not empty histories
+ok 200 - missing repository, invalid day and aborted reads are errors, not empty histories
+  ---
+  duration_ms: 259.457625
+  type: 'test'
+  ...
+# Subtest: language failure retains activity and bounded logs explicitly mark truncation
+ok 201 - language failure retains activity and bounded logs explicitly mark truncation
+  ---
+  duration_ms: 22.651458
+  type: 'test'
+  ...
+# Subtest: previews wait for the file handle CLOSE reply before ending the SFTP channel
+ok 202 - previews wait for the file handle CLOSE reply before ending the SFTP channel
+  ---
+  duration_ms: 131.727958
+  type: 'test'
+  ...
+# Subtest: a file growing past the preview limit still closes its handle before returning
+ok 203 - a file growing past the preview limit still closes its handle before returning
+  ---
+  duration_ms: 180.634708
+  type: 'test'
+  ...
+# Subtest: channel closure during OPEN is an application error and another preview can succeed
+ok 204 - channel closure during OPEN is an application error and another preview can succeed
+  ---
+  duration_ms: 99.504583
+  type: 'test'
+  ...
+# Subtest: channel closure during READ is an application error and another preview can succeed
+ok 205 - channel closure during READ is an application error and another preview can succeed
+  ---
+  duration_ms: 77.012208
+  type: 'test'
+  ...
+# Subtest: channel closure during CLOSE is an application error and another preview can succeed
+ok 206 - channel closure during CLOSE is an application error and another preview can succeed
+  ---
+  duration_ms: 84.105542
+  type: 'test'
+  ...
+# Subtest: switching between overlapping text and image previews drains all SFTP channels
+ok 207 - switching between overlapping text and image previews drains all SFTP channels
+  ---
+  duration_ms: 108.723416
+  type: 'test'
+  ...
+# Subtest: disconnecting during a preview rejects it and reconnecting restores browsing
+ok 208 - disconnecting during a preview rejects it and reconnecting restores browsing
+  ---
+  duration_ms: 113.847625
+  type: 'test'
+  ...
+# Subtest: a stalled read times out without a late exception and retry opens a usable channel
+ok 209 - a stalled read times out without a late exception and retry opens a usable channel
+  ---
+  duration_ms: 15071.913958
+  type: 'test'
+  ...
+# Subtest: directories list lazily with folders first, natural order, links and nested repositories
+ok 210 - directories list lazily with folders first, natural order, links and nested repositories
+  ---
+  duration_ms: 191.1895
+  type: 'test'
+  ...
+# Subtest: local: listings respect Git ignore rules, negations and tracked files
+ok 211 - local: listings respect Git ignore rules, negations and tracked files
+  ---
+  duration_ms: 234.023375
+  type: 'test'
+  ...
+# Subtest: ssh: listings respect Git ignore rules, negations and tracked files
+ok 212 - ssh: listings respect Git ignore rules, negations and tracked files
+  ---
+  duration_ms: 280.374959
+  type: 'test'
+  ...
+# Subtest: paths outside the worktree, into .git or through links are refused
+ok 213 - paths outside the worktree, into .git or through links are refused
+  ---
+  duration_ms: 122.7805
+  type: 'test'
+  ...
+# Subtest: previews text, images, binaries, encodings and size limits explicitly
+ok 214 - previews text, images, binaries, encodings and size limits explicitly
+  ---
+  duration_ms: 169.488584
+  type: 'test'
+  ...
+# Subtest: permission failures are reported without breaking sibling reads
+ok 215 - permission failures are reported without breaking sibling reads
+  ---
+  duration_ms: 64.291083
+  type: 'test'
+  ...
+# Subtest: very large directories are truncated with the real total
+ok 216 - very large directories are truncated with the real total
+  ---
+  duration_ms: 608.775834
+  type: 'test'
+  ...
+# Subtest: text decoding sniffs binaries like Git and keeps UTF-16 apart from NUL bytes
+ok 217 - text decoding sniffs binaries like Git and keeps UTF-16 apart from NUL bytes
+  ---
+  duration_ms: 1.536167
+  type: 'test'
+  ...
+# Good "git" signature for fixture@example.invalid with ED25519 key SHA256:bFM3VsXfG87tUpXke9wh2sF26WdQXEiZ63G1vXbUca0
+# Subtest: local: SSH signed commit/amend/tag, trust changes, tampering and failure integrity
+ok 218 - local: SSH signed commit/amend/tag, trust changes, tampering and failure integrity
+  ---
+  duration_ms: 2556.802792
+  type: 'test'
+  ...
+# Subtest: local: real GPG signing, amend and tags
+ok 219 - local: real GPG signing, amend and tags # SKIP
+  ---
+  duration_ms: 0.179292
+  type: 'test'
+  ...
+# Good "git" signature for fixture@example.invalid with ED25519 key SHA256:DqC+s2npPU56ZeOByjdtPuhaWpePCnhdLSLPpB3yi/c
+# Subtest: ssh: SSH signed commit/amend/tag, trust changes, tampering and failure integrity
+ok 220 - ssh: SSH signed commit/amend/tag, trust changes, tampering and failure integrity
+  ---
+  duration_ms: 2025.9435
+  type: 'test'
+  ...
+# Subtest: ssh: real GPG signing, amend and tags
+ok 221 - ssh: real GPG signing, amend and tags # SKIP
+  ---
+  duration_ms: 0.114333
+  type: 'test'
+  ...
+# Subtest: validate inputs before executing Git and retain all Git verification states
+ok 222 - validate inputs before executing Git and retain all Git verification states
+  ---
+  duration_ms: 0.5595
+  type: 'test'
+  ...
+# Subtest: empty signing key removes only the local override, malformed config is reported
+ok 223 - empty signing key removes only the local override, malformed config is reported
+  ---
+  duration_ms: 315.769334
+  type: 'test'
+  ...
+# Subtest: invalid signing config waits for every in-flight Git read before rejecting
+ok 224 - invalid signing config waits for every in-flight Git read before rejecting
+  ---
+  duration_ms: 1.588584
+  type: 'test'
+  ...
+# Subtest: headless GPG pinentry failure gives advice and preserves HEAD/index
+ok 225 - headless GPG pinentry failure gives advice and preserves HEAD/index
+  ---
+  duration_ms: 610.93
+  type: 'test'
+  ...
+# Subtest: reads only staged data with existing HEAD
+ok 226 - reads only staged data with existing HEAD
+  ---
+  duration_ms: 300.12975
+  type: 'test'
+  ...
+# Subtest: reads only staged data with unborn HEAD
+ok 227 - reads only staged data with unborn HEAD
+  ---
+  duration_ms: 277.124833
+  type: 'test'
+  ...
+# Subtest: binary metadata, empty index, excessive diff and cancellation have explicit behavior
+ok 228 - binary metadata, empty index, excessive diff and cancellation have explicit behavior
+  ---
+  duration_ms: 256.822667
+  type: 'test'
+  ...
+# Subtest: changed index during snapshot capture is discarded
+ok 229 - changed index during snapshot capture is discarded
+  ---
+  duration_ms: 216.204208
+  type: 'test'
+  ...
+# Subtest: commits quotes, literal shell expressions and actual newlines without expansion
+ok 230 - commits quotes, literal shell expressions and actual newlines without expansion
+  ---
+  duration_ms: 230.647334
+  type: 'test'
+  ...
+# Subtest: UTF-8 paths remain exact when SSH splits a character across chunks
+ok 231 - UTF-8 paths remain exact when SSH splits a character across chunks
+  ---
+  duration_ms: 2.006792
+  type: 'test'
+  ...
+# Subtest: a cancelled status closes only its channel; other repository commands still complete
+ok 232 - a cancelled status closes only its channel; other repository commands still complete
+  ---
+  duration_ms: 0.743041
+  type: 'test'
+  ...
+# Subtest: bounded commands close only their own channel and count stderr against the limit
+ok 233 - bounded commands close only their own channel and count stderr against the limit
+  ---
+  duration_ms: 0.139792
+  type: 'test'
+  ...
+# Subtest: UTF-8 survives split SSH packets and invalid text can be rejected for previews
+ok 234 - UTF-8 survives split SSH packets and invalid text can be rejected for previews
+  ---
+  duration_ms: 0.324333
+  type: 'test'
+  ...
+# Subtest: a channel opened after cancellation is immediately closed
+ok 235 - a channel opened after cancellation is immediately closed
+  ---
+  duration_ms: 0.274875
+  type: 'test'
+  ...
+# Subtest: stream errors fail the request and an already aborted signal never starts a command
+ok 236 - stream errors fail the request and an already aborted signal never starts a command
+  ---
+  duration_ms: 0.250583
+  type: 'test'
+  ...
+# Subtest: only explicit foreground status permits saving refreshed index metadata
+ok 237 - only explicit foreground status permits saving refreshed index metadata
+  ---
+  duration_ms: 0.488
+  type: 'test'
+  ...
+# Subtest: strict LFS pointer parsing does not reinterpret ordinary text
+ok 238 - strict LFS pointer parsing does not reinterpret ordinary text
+  ---
+  duration_ms: 27.441833
+  type: 'test'
+  ...
+# Subtest: local: LFS detection excludes ignored untracked files but retains tracked ones
+ok 239 - local: LFS detection excludes ignored untracked files but retains tracked ones
+  ---
+  duration_ms: 213.15775
+  type: 'test'
+  ...
+# Subtest: local: nested submodule initialization, state, summaries, sync and open validation
+ok 240 - local: nested submodule initialization, state, summaries, sync and open validation
+  ---
+  duration_ms: 2152.153291
+  type: 'test'
+  ...
+# Subtest: local: absent git-lfs, cached images, OID verification and historical versions
+ok 241 - local: absent git-lfs, cached images, OID verification and historical versions
+  ---
+  duration_ms: 591.238167
+  type: 'test'
+  ...
+# Subtest: local: missing required LFS filter leaves status and ordinary file diffs usable
+ok 242 - local: missing required LFS filter leaves status and ordinary file diffs usable
+  ---
+  duration_ms: 196.50975
+  type: 'test'
+  ...
+# Subtest: local: actual git-lfs commit, push, clone, pull and image preview
+ok 243 - local: actual git-lfs commit, push, clone, pull and image preview
+  ---
+  duration_ms: 2119.178459
+  type: 'test'
+  ...
+# Subtest: ssh: LFS detection excludes ignored untracked files but retains tracked ones
+ok 244 - ssh: LFS detection excludes ignored untracked files but retains tracked ones
+  ---
+  duration_ms: 120.836625
+  type: 'test'
+  ...
+# Subtest: ssh: nested submodule initialization, state, summaries, sync and open validation
+ok 245 - ssh: nested submodule initialization, state, summaries, sync and open validation
+  ---
+  duration_ms: 1902.425125
+  type: 'test'
+  ...
+# Subtest: ssh: absent git-lfs, cached images, OID verification and historical versions
+ok 246 - ssh: absent git-lfs, cached images, OID verification and historical versions
+  ---
+  duration_ms: 500.480792
+  type: 'test'
+  ...
+# Subtest: ssh: missing required LFS filter leaves status and ordinary file diffs usable
+ok 247 - ssh: missing required LFS filter leaves status and ordinary file diffs usable
+  ---
+  duration_ms: 180.451917
+  type: 'test'
+  ...
+# Subtest: ssh: actual git-lfs commit, push, clone, pull and image preview
+ok 248 - ssh: actual git-lfs commit, push, clone, pull and image preview
+  ---
+  duration_ms: 1964.431416
+  type: 'test'
+  ...
+# Subtest: local: real Git tag create, history, single/all push, checkout and confirmed deletion
+ok 249 - local: real Git tag create, history, single/all push, checkout and confirmed deletion
+  ---
+  duration_ms: 1947.153375
+  type: 'test'
+  ...
+# Subtest: worktree: real Git tag create, history, single/all push, checkout and confirmed deletion
+ok 250 - worktree: real Git tag create, history, single/all push, checkout and confirmed deletion
+  ---
+  duration_ms: 1902.910209
+  type: 'test'
+  ...
+# Subtest: ssh: real Git tag create, history, single/all push, checkout and confirmed deletion
+ok 251 - ssh: real Git tag create, history, single/all push, checkout and confirmed deletion
+  ---
+  duration_ms: 1776.684917
+  type: 'test'
+  ...
+# Subtest: ssh-worktree: real Git tag create, history, single/all push, checkout and confirmed deletion
+ok 252 - ssh-worktree: real Git tag create, history, single/all push, checkout and confirmed deletion
+  ---
+  duration_ms: 1537.663334
+  type: 'test'
+  ...
+# To /var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-delete-Ya7eyu/push.git
+#  + 07c2a6f...785b2a8 v1 -> v1 (forced update)
+# Subtest: changed references, different push URLs, rejection and offline reads preserve local tags
+ok 253 - changed references, different push URLs, rejection and offline reads preserve local tags
+  ---
+  duration_ms: 816.233292
+  type: 'test'
+  ...
+# Subtest: unborn repositories stay empty; non-commit tags stay visible and cannot be checked out
+ok 254 - unborn repositories stay empty; non-commit tags stay visible and cannot be checked out
+  ---
+  duration_ms: 147.976292
+  type: 'test'
+  ...
+# Subtest: Windows SSH checks and opens a PTY without POSIX commands: D:\\workspace\\mt_business_daemon
+ok 255 - Windows SSH checks and opens a PTY without POSIX commands: D:\\workspace\\mt_business_daemon
+  ---
+  duration_ms: 2.894792
+  type: 'test'
+  ...
+# Subtest: Windows SSH checks and opens a PTY without POSIX commands: D:/工作区/[repo] ' ; $variable & %TEMP%
+ok 256 - Windows SSH checks and opens a PTY without POSIX commands: D:/工作区/[repo] ' ; $variable & %TEMP%
+  ---
+  duration_ms: 0.379958
+  type: 'test'
+  ...
+# Subtest: Windows SSH checks and opens a PTY without POSIX commands: /D:/workspace/repo
+ok 257 - Windows SSH checks and opens a PTY without POSIX commands: /D:/workspace/repo
+  ---
+  duration_ms: 0.1205
+  type: 'test'
+  ...
+# Subtest: Windows SSH checks and opens a PTY without POSIX commands: \\\\server\\share\\repo
+ok 258 - Windows SSH checks and opens a PTY without POSIX commands: \\\\server\\share\\repo
+  ---
+  duration_ms: 0.163834
+  type: 'test'
+  ...
+# Subtest: Windows SSH checks and opens a PTY without POSIX commands: //server/share/repo
+ok 259 - Windows SSH checks and opens a PTY without POSIX commands: //server/share/repo
+  ---
+  duration_ms: 0.318792
+  type: 'test'
+  ...
+# Subtest: invalid paths and failed or cancelled checks never start a PTY
+ok 260 - invalid paths and failed or cancelled checks never start a PTY
+  ---
+  duration_ms: 0.643416
+  type: 'test'
+  ...
+# Subtest: POSIX commands preserve literal paths, interactive input and exit status
+ok 261 - POSIX commands preserve literal paths, interactive input and exit status
+  ---
+  duration_ms: 95.093875
+  type: 'test'
+  ...
+# Subtest: workspace file actions preserve index and target only the requested file (local)
+ok 262 - workspace file actions preserve index and target only the requested file (local)
+  ---
+  duration_ms: 1971.192625
+  type: 'test'
+  ...
+# Subtest: workspace file actions preserve index and target only the requested file (SSH/SFTP)
+ok 263 - workspace file actions preserve index and target only the requested file (SSH/SFTP)
+  ---
+  duration_ms: 2545.849708
+  type: 'test'
+  ...
+# Subtest: rejects stale confirmations, overwrite, unsafe boundaries and invalid names
+ok 264 - rejects stale confirmations, overwrite, unsafe boundaries and invalid names
+  ---
+  duration_ms: 457.787583
+  type: 'test'
+  ...
+# Subtest: uses the selected Worktree root and refuses races creating the destination
+ok 265 - uses the selected Worktree root and refuses races creating the destination
+  ---
+  duration_ms: 321.806042
+  type: 'test'
+  ...
+# Subtest: reports permission failures and lost connection without success
+ok 266 - reports permission failures and lost connection without success
+  ---
+  duration_ms: 221.704916
+  type: 'test'
+  ...
+# Subtest: rejects files inside uninitialized gitlinks and edits with unchanged size/mtime
+ok 267 - rejects files inside uninitialized gitlinks and edits with unchanged size/mtime
+  ---
+  duration_ms: 181.899666
+  type: 'test'
+  ...
+# Subtest: does not report success when the connection fails after unlink
+ok 268 - does not report success when the connection fails after unlink
+  ---
+  duration_ms: 163.53625
+  type: 'test'
+  ...
+# Subtest: reports all possible paths when case-only rename loses its completion acknowledgement
+ok 269 - reports all possible paths when case-only rename loses its completion acknowledgement
+  ---
+  duration_ms: 145.852583
+  type: 'test'
+  ...
+# Subtest: SFTP drive paths become native Git paths without rewriting POSIX or UNC paths
+ok 270 - SFTP drive paths become native Git paths without rewriting POSIX or UNC paths
+  ---
+  duration_ms: 0.960917
+  type: 'test'
+  ...
+# Subtest: NUL records preserve literal paths, optional reasons, bare and detached states
+ok 271 - NUL records preserve literal paths, optional reasons, bare and detached states
+  ---
+  duration_ms: 0.445583
+  type: 'test'
+  ...
+# Subtest: real SSH discovers siblings and isolates staged, unstaged, untracked diffs and writes
+ok 272 - real SSH discovers siblings and isolates staged, unstaged, untracked diffs and writes
+  ---
+  duration_ms: 1276.467208
+  type: 'test'
+  ...
+# Subtest: removed/replaced directories never fall back to a containing or unrelated repository
+ok 273 - removed/replaced directories never fall back to a containing or unrelated repository
+  ---
+  duration_ms: 587.679167
+  type: 'test'
+  ...
+# Subtest: a sole worktree is current, subdirectories/aliases resolve, and read failures remain failures
+ok 274 - a sole worktree is current, subdirectories/aliases resolve, and read failures remain failures
+  ---
+  duration_ms: 265.137125
+  type: 'test'
+  ...
+1..274
+# tests 276
+# suites 0
+# pass 269
+# fail 0
+# cancelled 0
+# skipped 7
+# todo 0
+# duration_ms 51169.159209
