@@ -68,3 +68,5 @@
 | [#153](https://github.com/ShaoClean/Alune/issues/153) | [Alune-UI 共享组件与官网文档](Issue-153) | [覆盖表](Issue-153-Coverage) / [验收](Issue-153-Validation)，初始交付已部署；官网排版后续修正待审阅 | [#163](https://github.com/ShaoClean/Alune/pull/163) / [#176](https://github.com/ShaoClean/Alune/pull/176) |
 
 - [Issue #249：Agent P0 迁移台账、边界和基线验证](Issue-249)
+
+- [Issue #249：界面行为与系统集成核对](Issue-249-UI)

@@ -94,3 +94,9 @@ RSS 是应用 worker 与观察到的子进程之和，25ms 采样且包含启动
 ## PR #260 CI 复核
 
 2026-11-04 北京时间约 16:02 再次检查，PR #260 当前 27 个检查全部 success，包含 Windows/macOS/Linux 本地 Git/网络代理、三平台 PTY 与原生包，以及各 workspace 单元测试和 commitlint。[检查名称与 job 链接快照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-249/pr-260-checks.json)。development 仍为 `3c05f640`，本次没有新合入功能需要补录。这里只证明现有架构与 P0 工具分支的 CI，不是新 Agent 四平台验收。
+
+## P0 映射放行复核
+
+补查完成 [74 个文件 / 888 个界面入口与桌面系统能力](Issue-249-UI)。与扩展 AST 清单逐 ID 比较，2,758 条全部有 module/phase/scenario 归属，UI 全部有 behavior/case ID；127 个 HTTP 路由保持与运行时精确一致，新增的推送菜单、部分差异菜单、终端键盘、离开保护均已在实际源码输出中确认。格式与 diff 检查通过，未修改业务代码，无需重跑先前全部产品测试来证明静态文档变更。
+
+P0 五项验收现在都有对应证据，可交接 P1。这里的 100% 是所有已盘点现有入口有目标与可执行验收场景；缺少动态断言的条目已经列出补测要求，不把映射率称作测试覆盖率。新 Agent、四平台新包、全量 UI 迁移对照、真实升级/恢复均尚未完成，仍阻止 P8 默认切换/P9 退役。首次桌面偶发焦点失败和其他平台/工具限制继续保留。

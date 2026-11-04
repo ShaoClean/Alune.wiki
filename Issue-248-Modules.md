@@ -189,3 +189,7 @@ apps/web/src/stores/commitDraftStore.ts：当前提交草稿只保存在页面�
 ## P0 实施记录（2026-11-04）
 
 P0 已开始，尚未放行；P1～P9 未实施。[逐入口台账](Issue-249)、[边界决策](Issue-249-Decisions)、[测试/性能与未验证项](Issue-249-Validation)，工具 [PR #260](https://github.com/ShaoClean/Alune/pull/260)。原规划段落保留为登记时历史状态，当前实际进度以本节和验收记录为准。
+
+### P0 映射交接补充
+
+[UI/系统能力核对](Issue-249-UI) 已补齐，P0 的逐入口去向、验收场景与基线记录完成；原有失败/跳过仍保留。P1～P9 尚未实施，新架构没有任何默认入口切换。

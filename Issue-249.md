@@ -1,7 +1,7 @@
 # Issue #249：P0 逐入口迁移台账
 
 - 基线：`3c05f640fcc1a04c864e47bfc2880483ad48c984` / 0.11.0；日期：2026-11-04（北京时间）
-- 状态：P0 实施中。此表明确迁移去向，不代表新协议已实现或逐控件覆盖已验收。
+- 状态：P0 基线与迁移映射核对完成。新协议和逐能力迁移尚未实现，实际动态验收仍按 P1～P9 执行。
 - 总计划：[Issue-248](Issue-248)；[边界决策](Issue-249-Decisions)；[实际验证](Issue-249-Validation)
 - Issue：https://github.com/ShaoClean/Alune/issues/249
 - PR：https://github.com/ShaoClean/Alune/pull/260
@@ -196,8 +196,12 @@ JSON 每条保留旧文件/行/入口、目标 RPC、验收场景 ID、缺失新
 
 每次 development 新增提交后重新执行 `node scripts/agent-inventory.mjs`，对照稳定来源/入口而非仅总数；新增/消失条目逐项审阅，补充目标、平台和场景。写操作仅单执行者。
 
-P0 尚未满足“逐 UI 控件和每个入口到实际断言的 100% 人工覆盖确认”；本轮保留此放行项未勾选。P1 不提前替换默认入口。
+后续补查已完成 [界面行为与桌面能力核对](Issue-249-UI)：888 个界面回调/监听入口、74 个源文件均有明确目标、验收场景、旧测试引用与缺失用例。P0 放行的是映射和基线，不宣称现有/新架构的每个控件已有动态测试。P1 仍保留旧默认入口。
 
 ### HTTP / IPC 二次核对
 
-127 个 HTTP 入口已补充逐接口的副作用类别与可执行新旧对照场景，写操作只在两个独立夹具副本对照；52 个 Socket/IPC 注册按通道重新核对归属。修正了 merge/继续/跳过/中止归 conflicts，令牌绑定归 accounts，Git status/history/diff/blame/refs 查询归 Git RPC，以及桌面 workspace/update/log/terminal IPC 的单独边界。HTTP 使用 POST 不等于写操作（preview/list 等），partial-diff 是带 revision 的按行/块写操作，添加 remote 也是写操作；查询可能涉及缓存或补取对象，不能未经审核影子执行。UI 回调的逐控件覆盖审核仍未完成。
+127 个 HTTP 入口已补充逐接口的副作用类别与可执行新旧对照场景，写操作只在两个独立夹具副本对照；52 个 Socket/IPC 注册按通道重新核对归属。修正了 merge/继续/跳过/中止归 conflicts，令牌绑定归 accounts，Git status/history/diff/blame/refs 查询归 Git RPC，以及桌面 workspace/update/log/terminal IPC 的单独边界。HTTP 使用 POST 不等于写操作（preview/list 等），partial-diff 是带 revision 的按行/块写操作，添加 remote 也是写操作；查询可能涉及缓存或补取对象，不能未经审核影子执行。后续 UI 逐控件映射核对见 [专页](Issue-249-UI)，不以静态计数冒充运行结果。
+
+## P0 最终映射核对
+
+工具修订 `dbdb03e931e2b56f429aba934e3d92bcf251331a`；[扩展入口清单](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-249/inventory-expanded.json)。共 2,758 条 source/export/method/API/事件/界面入口，无重复 ID，无未归属条目；其中 888 条 UI 入口引用 74 个已核对行为定义。两个动态 IPC 模板已手动展开。原始清单保留为历史快照。
