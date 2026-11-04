@@ -3,11 +3,11 @@
 - 总计划：[Issue-248](Issue-248)；前置：[P0 基线](Issue-249)、[边界决策](Issue-249-Decisions)
 - Issue：https://github.com/ShaoClean/Alune/issues/250
 - PR：https://github.com/ShaoClean/Alune/pull/261（草稿，暂以 P0 PR #260 分支为 base）
-- 状态：实施中，未放行；仅契约与首批纯代码提取完成。
+- 状态：运行时、SDK、流控与独立包已实现；四平台最终 CI/归档复核中，P1 尚未放行。
 - 日期：2026-11-04（北京时间）
 - 本次代码：`3a64f1914645918c766570539ae3564687644eeb`
 
-## 已实现
+## 首批提取记录（3a64f19，历史）
 
 1. `packages/domain` 提供 `ResourceRef` 与从 shared 原样提取的 LFS 指针解析。编译不注入 Node/DOM 类型，不做 I/O。
 2. `packages/protocol` 定义 JSON-RPC 2.0 信封、v1.0 初始化版本/能力、稳定错误与 outcome、Agent 会话/资源事件及运行时校验。
@@ -15,7 +15,7 @@
 4. 旧 Socket.IO 类型移入 protocol 的 legacy-events。shared 保留既有导出；项目引用确保直接构建 shared 时先构建 domain/protocol。
 5. 桌面暂存把新依赖作为本地包收集；原服务/Web/桌面调用路径保留。CI 增加 domain/protocol 工作区测试。
 
-本次只建立契约：没有新 Agent 进程、RPC dispatch、Client SDK、事件队列或独立包。协议中的队列/块常量不代表背压已经实现；parseMessage 接受完整帧，不负责拼接 stdio 半帧。P1 的完整目标和验收继续按 issue 原文执行。
+该首批提交只建立契约，当时没有新 Agent 进程、RPC dispatch、Client SDK、事件队列或独立包；当前实现见下方续记。协议中的队列/块常量不代表背压已经实现；parseMessage 接受完整帧，不负责拼接 stdio 半帧。P1 的完整目标和验收继续按 issue 原文执行。
 
 ## 验证
 
@@ -50,3 +50,52 @@ macOS 15.5 arm64 / Node 22.23.3 / Git 2.43.1；LFS 使用 P0 校验过的任务�
 ## 回退
 
 本次无用户数据迁移。回退提交即可恢复 shared 原有实现与桌面暂存列表；Wiki 为独立历史，回退时单独核对。本次保留的 legacy-events/shared 适配器直到 P9 完整验收后才退役。
+
+## 运行时与 SDK 续记
+
+实现提交：`51fd01b`（运行时/SDK/打包）、`bd68924`（长会话去重与输入预算）、`881fea2`（根版本来源）。后续 Windows 打包修复为 `a9da3d6` 和 `c9f152f`。仍没有默认切换 Web/桌面，也未迁移 P2～P9 的业务。
+
+### 运行与协议
+
+- CLI `serve / doctor / version`；serve stdout 只有协议帧，诊断走 stderr。应用版本来自根 package.json，workspace 内部版本不作为发行版本。
+- Agent 数据目录保持 UUID 身份，连接每次新建 sessionId；身份损坏拒绝覆盖。EOF/信号取消运行中任务、调用资源回收；超时/回收失败明确非零退出。
+- Client 默认/browser 入口无 Node/native 依赖；node 入口提供 stdio 与受控子进程启动/关闭。初始化、核心查询/订阅/任务结果共用 protocol 类型与运行时校验。
+- requestId 为固定前缀与安全递增整数。同一会话拒绝前缀变化或历史序号，只保留高水位；不积累无限去重集合，也不以 4,096 请求上限迫使桌面长会话断线。
+- 同时最多 64 个业务任务；在途请求字节也受总预算约束，并为健康/取消/任务查询等控制请求预留容量。业务形状校验必须同步，异步校验不能绕过执行前检查。
+- 任务 ID / requestId 可在当前会话查询最近 1,024 条记录；缺失/淘汰/跨重启不授权重放。取消只发请求，完成后不再触发迟到 abort，写入后断线或取消仍可能 unknown。
+
+### 流控与恢复
+
+- UTF-8 按字节有界分帧，拒绝非法编码、过深/非有限数据、超限/EOF 半帧。
+- 出站队列、客户端事件队列和 Agent 事件队列均有字节/条目上限。
+- 可靠流 await 消费 ACK，ACK 超时终止会话；状态可合并，丢失时显式 events.resync-required。业务消费者重新读取快照，不能默默当成已消费。
+- 重复响应/事件不会重复交付，未知请求/会话和不能解释的序号缺口关闭通道。Client 不自动重连、降级或重放写入。
+
+### 本机实测
+
+macOS 15.5 arm64 / 开发 Node 22.23.3：protocol 8、client 9、Agent 19 项通过（含 Windows CRLF 回归）。真实进程覆盖未初始化/非法参数/版本、乱序、重复写、崩溃未知结果、取消竞态、可靠流/状态重同步、EOF、任务查询、5 MiB 在途预算、满并发控制通道和 4,100+ 请求长会话。浏览器 SDK 实际打包成功；11 个 workspace 依赖无环，domain/protocol 无 I/O 进口。
+
+[协议](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-250/protocol-runtime-excerpt.txt) · [Client](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-250/client-runtime-excerpt.txt) · [Agent](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-250/agent-runtime-excerpt.txt)
+
+本机干净提交 `881fea20f13b66bcb13a70eea24887f519cccf0c` 在仓库外构建并验证：官方 Node 22.22.0（核对官方 SHA-256）、真实 SQLite/PTY、499 文件散列、initialize/health/version/capabilities/subscription/tasks、EOF 与重启身份保持，无法解析 Electron/server/web。归档解包后重复验证通过。Git 仍为外部明确依赖；这不是正式安装/升级验收。
+
+[包信息](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-250/local-package.txt) · [验证](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-250/local-package-verification.txt) · [解包验证](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-250/local-archive-verification.txt) · [文件/依赖/运行时清单](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-250/local-manifest-881fea2.json)
+
+### 四平台 CI 与失败保留
+
+独立 Agent 工作流为 `.github/workflows/agent-tests.yml`，Windows x64、Linux x64、macOS 15 arm64、macOS 15 Intel 分别原生构建/验证；GitHub 官方 runner-images 已列出后两种标签。包使用官方 Node 22.22.0，不复制本机 Homebrew 的动态链接 Node。只收集运行依赖、许可证与 SHA-256 清单，拒绝在仓库内验证以免误用外层 node_modules；归档保留可执行权限。
+
+| 检查点 | 实际结果 |
+| --- | --- |
+| [run 41810798793](https://github.com/ShaoClean/Alune/actions/runs/41810798793)，PR head 881fea2 / checkout merge 298d5228b5323983e5ff1087e409791793a43532 | Linux、两种 macOS 包/验证/归档通过；Windows 单元/原生模块/打包通过，干净源码检查失败 |
+| a9da3d6 的 LF 修复 | 在 core.autocrlf=true + npm shebang 首行规范化的隔离 Git 夹具复现 dirty（即使 diff 为空）；对 bin 固定 LF，加入跨平台回归，未移除干净检出断言 |
+| [run 41812255968](https://github.com/ShaoClean/Alune/actions/runs/41812255968)，checkout merge b30f13d62511cafed088a0757fc3ab4fe07348cc | 四平台包内原生/协议/生命周期验证通过；Windows 503 个文件散列通过，但 GNU tar 将 D: 当远程主机导致归档失败，Windows 产物未上传 |
+| c9f152f 归档修复 | 使用 runner.temp 工作目录与相对归档文件名，保留 tar 格式与验证步骤；最终四平台任务待复核，不提前标记成功 |
+
+CI 的 sourceSha 是 actions/checkout 的 PR 合并预览提交，和 PR head 分别列明，不混称同一个 SHA。历史失败不被后续成功覆盖。
+
+## 当前放行审计
+
+- 已有实现/证据：独立进程、无 Electron 包内运行、同源契约、浏览器无 Node 依赖、版本/错误/取消/乱序/重复/断线、流控与重同步、旧入口保留。
+- 待最终确认：修复后的四平台完整归档上传及最后代码对应的全部旧架构回归 CI。P1 issue 暂不关闭。
+- P2～P9 尚未完成；真实配置/凭据迁移、Git/文件/PTY 业务迁移、SSH 路由、默认 UI 切换、正式安装/升级/恢复仍各自阻止最终目标完成。
