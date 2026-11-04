@@ -90,3 +90,7 @@ RSS 是应用 worker 与观察到的子进程之和，25ms 采样且包含启动
 - 尚未完成：逐控件和逐入口到实际测试断言的人工覆盖审核；桌面首次偶发焦点失败的根因（独立重跑完整通过）；真实 GPG、额外代理程序和本次非 macOS 平台手动验证。
 - P0 未勾选完成，不作为 P1 全面开工的放行证明。P1～P9 未实施，旧桌面/HTTP 路径仍为唯一默认执行者。
 - 工具回退删除新增脚本和开发文档段落即可；不涉及业务数据迁移。Wiki 是独立历史，需单独回退。
+
+## PR #260 CI 复核
+
+2026-11-04 北京时间约 16:02 再次检查，PR #260 当前 27 个检查全部 success，包含 Windows/macOS/Linux 本地 Git/网络代理、三平台 PTY 与原生包，以及各 workspace 单元测试和 commitlint。[检查名称与 job 链接快照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-249/pr-260-checks.json)。development 仍为 `3c05f640`，本次没有新合入功能需要补录。这里只证明现有架构与 P0 工具分支的 CI，不是新 Agent 四平台验收。

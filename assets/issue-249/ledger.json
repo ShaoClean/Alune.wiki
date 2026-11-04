@@ -122,13 +122,13 @@
       "name": "ipcMain.handle:workspace:choose-directory:281",
       "channel": "workspace:choose-directory",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "workspace state via Agent Client; choose-directory remains desktop capability",
       "scenarioId": "P0-BOOTSTRAP-0009",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "bootstrap"
+      "assignment": "workspace"
     },
     {
       "id": "channel:apps/desktop/src/main.cjs:ipcMain.handle:`workspace:${operation}`:292",
@@ -138,13 +138,13 @@
       "name": "ipcMain.handle:`workspace:${operation}`:292",
       "channel": null,
       "dynamic": true,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "workspace state via Agent Client; choose-directory remains desktop capability",
       "scenarioId": "P0-BOOTSTRAP-0010",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "bootstrap"
+      "assignment": "workspace"
     },
     {
       "id": "channel:apps/desktop/src/main.cjs:ipcMain.on:workspace:save-sync:298",
@@ -154,13 +154,13 @@
       "name": "ipcMain.on:workspace:save-sync:298",
       "channel": "workspace:save-sync",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "workspace state via Agent Client; choose-directory remains desktop capability",
       "scenarioId": "P0-BOOTSTRAP-0011",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "bootstrap"
+      "assignment": "workspace"
     },
     {
       "id": "channel:apps/desktop/src/main.cjs:ipcMain.handle:logs:open-window:310",
@@ -170,13 +170,13 @@
       "name": "ipcMain.handle:logs:open-window:310",
       "channel": "logs:open-window",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "diagnostics subscription/settings; native log window/directory picker retained",
       "scenarioId": "P0-BOOTSTRAP-0012",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "bootstrap"
+      "assignment": "diagnostics"
     },
     {
       "id": "channel:apps/desktop/src/main.cjs:ipcMain.handle:logs:open-directory:314",
@@ -186,13 +186,13 @@
       "name": "ipcMain.handle:logs:open-directory:314",
       "channel": "logs:open-directory",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "diagnostics subscription/settings; native log window/directory picker retained",
       "scenarioId": "P0-BOOTSTRAP-0013",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "bootstrap"
+      "assignment": "diagnostics"
     },
     {
       "id": "channel:apps/desktop/src/main.cjs:ipcMain.handle:logs:choose-directory:318",
@@ -202,13 +202,13 @@
       "name": "ipcMain.handle:logs:choose-directory:318",
       "channel": "logs:choose-directory",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "diagnostics subscription/settings; native log window/directory picker retained",
       "scenarioId": "P0-BOOTSTRAP-0014",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "bootstrap"
+      "assignment": "diagnostics"
     },
     {
       "id": "channel:apps/desktop/src/main.cjs:ipcMain.on:terminal:shutdown-response:545",
@@ -218,13 +218,13 @@
       "name": "ipcMain.on:terminal:shutdown-response:545",
       "channel": "terminal:shutdown-response",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol terminals event/request; shutdown confirmation retained in desktop",
       "scenarioId": "P0-BOOTSTRAP-0015",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "bootstrap"
+      "assignment": "terminals"
     },
     {
       "id": "channel:apps/desktop/src/main.cjs:target.webContents.send:terminal:shutdown-request:548",
@@ -234,13 +234,13 @@
       "name": "target.webContents.send:terminal:shutdown-request:548",
       "channel": "terminal:shutdown-request",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol terminals event/request; shutdown confirmation retained in desktop",
       "scenarioId": "P0-BOOTSTRAP-0016",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "bootstrap"
+      "assignment": "terminals"
     },
     {
       "id": "source:apps/desktop/src/preload.cjs:apps/desktop/src/preload.cjs",
@@ -264,13 +264,13 @@
       "name": "ipcRenderer.on:terminal:shutdown-request:6",
       "channel": "terminal:shutdown-request",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol terminals event/request; shutdown confirmation retained in desktop",
       "scenarioId": "P0-SHELL-0018",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "shell"
+      "assignment": "terminals"
     },
     {
       "id": "channel:apps/desktop/src/preload.cjs:ipcRenderer.send:terminal:shutdown-response:10",
@@ -280,13 +280,13 @@
       "name": "ipcRenderer.send:terminal:shutdown-response:10",
       "channel": "terminal:shutdown-response",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol terminals event/request; shutdown confirmation retained in desktop",
       "scenarioId": "P0-SHELL-0019",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "shell"
+      "assignment": "terminals"
     },
     {
       "id": "channel:apps/desktop/src/preload.cjs:ipcRenderer.invoke:updates:state:14",
@@ -296,13 +296,13 @@
       "name": "ipcRenderer.invoke:updates:state:14",
       "channel": "updates:state",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "desktop update IPC retained; no repository RPC",
       "scenarioId": "P0-SHELL-0020",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "shell"
+      "assignment": "updates"
     },
     {
       "id": "channel:apps/desktop/src/preload.cjs:ipcRenderer.invoke:updates:check:15",
@@ -312,13 +312,13 @@
       "name": "ipcRenderer.invoke:updates:check:15",
       "channel": "updates:check",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "desktop update IPC retained; no repository RPC",
       "scenarioId": "P0-SHELL-0021",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "shell"
+      "assignment": "updates"
     },
     {
       "id": "channel:apps/desktop/src/preload.cjs:ipcRenderer.invoke:updates:download:16",
@@ -328,13 +328,13 @@
       "name": "ipcRenderer.invoke:updates:download:16",
       "channel": "updates:download",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "desktop update IPC retained; no repository RPC",
       "scenarioId": "P0-SHELL-0022",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "shell"
+      "assignment": "updates"
     },
     {
       "id": "channel:apps/desktop/src/preload.cjs:ipcRenderer.invoke:updates:cancel:17",
@@ -344,13 +344,13 @@
       "name": "ipcRenderer.invoke:updates:cancel:17",
       "channel": "updates:cancel",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "desktop update IPC retained; no repository RPC",
       "scenarioId": "P0-SHELL-0023",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "shell"
+      "assignment": "updates"
     },
     {
       "id": "channel:apps/desktop/src/preload.cjs:ipcRenderer.invoke:updates:install:18",
@@ -360,13 +360,13 @@
       "name": "ipcRenderer.invoke:updates:install:18",
       "channel": "updates:install",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "desktop update IPC retained; no repository RPC",
       "scenarioId": "P0-SHELL-0024",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "shell"
+      "assignment": "updates"
     },
     {
       "id": "channel:apps/desktop/src/preload.cjs:ipcRenderer.invoke:updates:open-file:19",
@@ -376,13 +376,13 @@
       "name": "ipcRenderer.invoke:updates:open-file:19",
       "channel": "updates:open-file",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "desktop update IPC retained; no repository RPC",
       "scenarioId": "P0-SHELL-0025",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "shell"
+      "assignment": "updates"
     },
     {
       "id": "channel:apps/desktop/src/preload.cjs:ipcRenderer.invoke:updates:reveal-file:20",
@@ -392,13 +392,13 @@
       "name": "ipcRenderer.invoke:updates:reveal-file:20",
       "channel": "updates:reveal-file",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "desktop update IPC retained; no repository RPC",
       "scenarioId": "P0-SHELL-0026",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "shell"
+      "assignment": "updates"
     },
     {
       "id": "channel:apps/desktop/src/preload.cjs:ipcRenderer.on:updates:changed:23",
@@ -408,13 +408,13 @@
       "name": "ipcRenderer.on:updates:changed:23",
       "channel": "updates:changed",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "desktop update IPC retained; no repository RPC",
       "scenarioId": "P0-SHELL-0027",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "shell"
+      "assignment": "updates"
     },
     {
       "id": "channel:apps/desktop/src/preload.cjs:ipcRenderer.invoke:workspace:choose-directory:29",
@@ -424,13 +424,13 @@
       "name": "ipcRenderer.invoke:workspace:choose-directory:29",
       "channel": "workspace:choose-directory",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "workspace state via Agent Client; choose-directory remains desktop capability",
       "scenarioId": "P0-SHELL-0028",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "shell"
+      "assignment": "workspace"
     },
     {
       "id": "channel:apps/desktop/src/preload.cjs:ipcRenderer.invoke:workspace:load:30",
@@ -440,13 +440,13 @@
       "name": "ipcRenderer.invoke:workspace:load:30",
       "channel": "workspace:load",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "workspace state via Agent Client; choose-directory remains desktop capability",
       "scenarioId": "P0-SHELL-0029",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "shell"
+      "assignment": "workspace"
     },
     {
       "id": "channel:apps/desktop/src/preload.cjs:ipcRenderer.sendSync:workspace:save-sync:32",
@@ -456,13 +456,13 @@
       "name": "ipcRenderer.sendSync:workspace:save-sync:32",
       "channel": "workspace:save-sync",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "workspace state via Agent Client; choose-directory remains desktop capability",
       "scenarioId": "P0-SHELL-0030",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "shell"
+      "assignment": "workspace"
     },
     {
       "id": "channel:apps/desktop/src/preload.cjs:ipcRenderer.invoke:workspace:clear:35",
@@ -472,13 +472,13 @@
       "name": "ipcRenderer.invoke:workspace:clear:35",
       "channel": "workspace:clear",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "workspace state via Agent Client; choose-directory remains desktop capability",
       "scenarioId": "P0-SHELL-0031",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "shell"
+      "assignment": "workspace"
     },
     {
       "id": "channel:apps/desktop/src/preload.cjs:ipcRenderer.invoke:logs:open-window:39",
@@ -488,13 +488,13 @@
       "name": "ipcRenderer.invoke:logs:open-window:39",
       "channel": "logs:open-window",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "diagnostics subscription/settings; native log window/directory picker retained",
       "scenarioId": "P0-SHELL-0032",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "shell"
+      "assignment": "diagnostics"
     },
     {
       "id": "channel:apps/desktop/src/preload.cjs:ipcRenderer.invoke:logs:open-directory:40",
@@ -504,13 +504,13 @@
       "name": "ipcRenderer.invoke:logs:open-directory:40",
       "channel": "logs:open-directory",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "diagnostics subscription/settings; native log window/directory picker retained",
       "scenarioId": "P0-SHELL-0033",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "shell"
+      "assignment": "diagnostics"
     },
     {
       "id": "channel:apps/desktop/src/preload.cjs:ipcRenderer.invoke:logs:choose-directory:41",
@@ -520,13 +520,13 @@
       "name": "ipcRenderer.invoke:logs:choose-directory:41",
       "channel": "logs:choose-directory",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "diagnostics subscription/settings; native log window/directory picker retained",
       "scenarioId": "P0-SHELL-0034",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "shell"
+      "assignment": "diagnostics"
     },
     {
       "id": "source:apps/desktop/src/smoke-window.cjs:apps/desktop/src/smoke-window.cjs",
@@ -564,7 +564,7 @@
       "name": "ipcMain.handle:`updates:${channel}`:18",
       "channel": null,
       "dynamic": true,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "desktop update IPC retained; no repository RPC",
       "scenarioId": "P0-UPDATES-0037",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -580,7 +580,7 @@
       "name": "window.webContents.send:updates:changed:27",
       "channel": "updates:changed",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "desktop update IPC retained; no repository RPC",
       "scenarioId": "P0-UPDATES-0038",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -811,7 +811,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "accounts"
+      "assignment": "accounts",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0053",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /access-tokens -> accounts.tokens.list",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/access-tokens/access-tokens.controller.ts:AccessTokensController.create",
@@ -840,7 +852,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "accounts"
+      "assignment": "accounts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0055",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /access-tokens -> accounts.tokens.create",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/access-tokens/access-tokens.controller.ts:AccessTokensController.update",
@@ -869,7 +893,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "accounts"
+      "assignment": "accounts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0057",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "PUT /access-tokens/:id -> accounts.tokens.update",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/access-tokens/access-tokens.controller.ts:AccessTokensController.delete",
@@ -898,7 +934,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "accounts"
+      "assignment": "accounts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0059",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "DELETE /access-tokens/:id -> accounts.tokens.delete",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "source:apps/server/src/access-tokens/access-tokens.module.ts:apps/server/src/access-tokens/access-tokens.module.ts",
@@ -1461,7 +1509,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "ai"
+      "assignment": "ai",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0099",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /ai/settings -> ai.settings",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/ai/ai.controller.ts:AiController.create",
@@ -1490,7 +1550,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "ai"
+      "assignment": "ai",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0101",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /ai/providers -> ai.create",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/ai/ai.controller.ts:AiController.save",
@@ -1519,7 +1591,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "ai"
+      "assignment": "ai",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0103",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "PUT /ai/providers/:id -> ai.save",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/ai/ai.controller.ts:AiController.saveCommit",
@@ -1548,7 +1632,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "ai"
+      "assignment": "ai",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0105",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "PUT /ai/commit-settings -> ai.saveCommit",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/ai/ai.controller.ts:AiController.connected",
@@ -1591,7 +1687,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "ai"
+      "assignment": "ai",
+      "effect": "external request; no automatic replay",
+      "parityCase": {
+        "id": "HTTP-0108",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /ai/providers/:id/test -> ai.test",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/ai/ai.controller.ts:AiController.models",
@@ -1620,7 +1728,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "ai"
+      "assignment": "ai",
+      "effect": "external request; no automatic replay",
+      "parityCase": {
+        "id": "HTTP-0110",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /ai/providers/:id/models -> ai.models",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/ai/ai.controller.ts:AiController.generatePullRequest",
@@ -1649,7 +1769,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "ai"
+      "assignment": "ai",
+      "effect": "external request; no automatic replay",
+      "parityCase": {
+        "id": "HTTP-0112",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /ai/repositories/:id/pull-request -> ai.generatePullRequest",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/ai/ai.controller.ts:AiController.generate",
@@ -1678,7 +1810,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "ai"
+      "assignment": "ai",
+      "effect": "external request; no automatic replay",
+      "parityCase": {
+        "id": "HTTP-0114",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /ai/repositories/:id/generate -> ai.generate",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "source:apps/server/src/ai/ai.module.ts:apps/server/src/ai/ai.module.ts",
@@ -1939,13 +2083,25 @@
       "kind": "http",
       "name": "GET /",
       "handler": "AppController.getHello",
-      "targetRpc": "agent.getHello",
+      "targetRpc": "agent.health",
       "scenarioId": "P0-BOOTSTRAP-0134",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "bootstrap"
+      "assignment": "bootstrap",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0133",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET / -> agent.health",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "source:apps/server/src/app.module.ts:apps/server/src/app.module.ts",
@@ -2142,7 +2298,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "hosts"
+      "assignment": "hosts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0147",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /connections -> hosts.create",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/connection/connection.controller.ts:ConnectionController.list",
@@ -2171,7 +2339,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "hosts"
+      "assignment": "hosts",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0149",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /connections -> hosts.list",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/connection/connection.controller.ts:ConnectionController.get",
@@ -2200,7 +2380,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "hosts"
+      "assignment": "hosts",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0151",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /connections/:id -> hosts.get",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/connection/connection.controller.ts:ConnectionController.delete",
@@ -2229,7 +2421,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "hosts"
+      "assignment": "hosts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0153",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "DELETE /connections/:id -> hosts.delete",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/connection/connection.controller.ts:ConnectionController.test",
@@ -2258,7 +2462,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "hosts"
+      "assignment": "hosts",
+      "effect": "external request; no automatic replay",
+      "parityCase": {
+        "id": "HTTP-0155",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /connections/:id/test -> hosts.test",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "source:apps/server/src/connection/connection.module.ts:apps/server/src/connection/connection.module.ts",
@@ -2534,7 +2750,7 @@
       "name": "this.pool.on:connection:connecting:40",
       "channel": "connection:connecting",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol host connection event",
       "scenarioId": "P0-HOSTS-0176",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -2550,7 +2766,7 @@
       "name": "this.pool.on:connection:connected:43",
       "channel": "connection:connected",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol host connection event",
       "scenarioId": "P0-HOSTS-0177",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -2566,7 +2782,7 @@
       "name": "this.pool.on:connection:disconnected:46",
       "channel": "connection:disconnected",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol host connection event",
       "scenarioId": "P0-HOSTS-0178",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -2582,7 +2798,7 @@
       "name": "this.pool.on:connection:error:52",
       "channel": "connection:error",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol host connection event",
       "scenarioId": "P0-HOSTS-0179",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -2879,13 +3095,13 @@
       "name": "this.server?.to(LOG_ROOM).emit:log:entries:46",
       "channel": "log:entries",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol diagnostic entries event",
       "scenarioId": "P0-PROTOCOL-0200",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "protocol"
+      "assignment": "diagnostics"
     },
     {
       "id": "channel:apps/server/src/events/events.gateway.ts:this.server.emit:connection:status:76",
@@ -2895,13 +3111,13 @@
       "name": "this.server.emit:connection:status:76",
       "channel": "connection:status",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol host connection event",
       "scenarioId": "P0-PROTOCOL-0201",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "protocol"
+      "assignment": "hosts"
     },
     {
       "id": "channel:apps/server/src/events/events.gateway.ts:this.server.emit:repo:status:85",
@@ -2911,13 +3127,13 @@
       "name": "this.server.emit:repo:status:85",
       "channel": "repo:status",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol repository invalidation/status event",
       "scenarioId": "P0-PROTOCOL-0202",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "protocol"
+      "assignment": "repositories"
     },
     {
       "id": "channel:apps/server/src/events/events.gateway.ts:this.server.emit:command:output:94",
@@ -2927,7 +3143,7 @@
       "name": "this.server.emit:command:output:94",
       "channel": "command:output",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol task output/exit event",
       "scenarioId": "P0-PROTOCOL-0203",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -2943,7 +3159,7 @@
       "name": "this.server.emit:command:exit:98",
       "channel": "command:exit",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol task output/exit event",
       "scenarioId": "P0-PROTOCOL-0204",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -3034,7 +3250,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "files"
+      "assignment": "files",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0209",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /files/list -> files.listDirectory",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/file/file.controller.ts:FileController.readFile",
@@ -3063,7 +3291,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "files"
+      "assignment": "files",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0211",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /files/read -> files.readFile",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/file/file.controller.ts:FileController.writeFile",
@@ -3092,7 +3332,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "files"
+      "assignment": "files",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0213",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /files/write -> files.writeFile",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "source:apps/server/src/file/file.module.ts:apps/server/src/file/file.module.ts",
@@ -3247,7 +3499,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "extensions"
+      "assignment": "extensions",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0224",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/submodules -> git.updateSubmodules",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.previewRebase",
@@ -3276,7 +3540,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "conflicts"
+      "assignment": "conflicts",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0226",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/interactive-rebase/preview -> git.previewRebase",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.rebaseState",
@@ -3305,7 +3581,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "conflicts"
+      "assignment": "conflicts",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0228",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/interactive-rebase -> git.rebaseState",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.startRebase",
@@ -3334,7 +3622,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "conflicts"
+      "assignment": "conflicts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0230",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/interactive-rebase -> git.startRebase",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.controlRebase",
@@ -3363,7 +3663,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "conflicts"
+      "assignment": "conflicts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0232",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/interactive-rebase/control -> git.controlRebase",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.rebaseConflict",
@@ -3392,7 +3704,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "conflicts"
+      "assignment": "conflicts",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0234",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/interactive-rebase/conflict -> git.rebaseConflict",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.resolveRebaseConflict",
@@ -3421,7 +3745,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "conflicts"
+      "assignment": "conflicts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0236",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/interactive-rebase/resolve -> git.resolveRebaseConflict",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.ignoreDirectory",
@@ -3450,7 +3786,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "files"
+      "assignment": "files",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0238",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/ignore-directory -> files.ignoreDirectory",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.partialDiff",
@@ -3479,7 +3827,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "diff"
+      "assignment": "diff",
+      "effect": "single-writer selected-line mutation (stage/unstage/discard), guarded by revision",
+      "parityCase": {
+        "id": "HTTP-0240",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/partial-diff -> git.partialDiff",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.stage",
@@ -3508,7 +3868,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "changes"
+      "assignment": "changes",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0242",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/stage -> git.stage",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.unstage",
@@ -3537,7 +3909,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "changes"
+      "assignment": "changes",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0244",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/unstage -> git.unstage",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.commit",
@@ -3566,7 +3950,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "changes"
+      "assignment": "changes",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0246",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/commit -> git.commit",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.push",
@@ -3595,7 +3991,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0248",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/push -> git.push",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.pull",
@@ -3624,7 +4032,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0250",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/pull -> git.pull",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.fetch",
@@ -3653,7 +4073,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0252",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/fetch -> git.fetch",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.tags",
@@ -3682,7 +4114,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0254",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/tags -> git.tags",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.remoteTags",
@@ -3711,7 +4155,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0256",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/tags/remote -> git.remoteTags",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.createTag",
@@ -3740,7 +4196,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0258",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/tags -> git.createTag",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.deleteTag",
@@ -3769,7 +4237,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0260",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/tags/delete -> git.deleteTag",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.pushTag",
@@ -3798,7 +4278,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0262",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/tags/push -> git.pushTag",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.checkoutTag",
@@ -3827,7 +4319,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0264",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/tags/checkout -> git.checkoutTag",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.createBranch",
@@ -3856,7 +4360,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0266",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/branch -> git.createBranch",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.switchBranch",
@@ -3885,7 +4401,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0268",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/switch -> git.switchBranch",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.deleteBranch",
@@ -3914,7 +4442,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0270",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/branch/delete -> git.deleteBranch",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.merge",
@@ -3943,7 +4483,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "changes"
+      "assignment": "conflicts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0272",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/merge -> git.merge",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.rebase",
@@ -3972,7 +4524,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "conflicts"
+      "assignment": "conflicts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0274",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/rebase -> git.rebase",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.stash",
@@ -4001,7 +4565,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0276",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/stash -> git.stash",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.stashPop",
@@ -4030,7 +4606,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0278",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/stash/pop -> git.stashPop",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.stashApply",
@@ -4059,7 +4647,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0280",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/stash/apply -> git.stashApply",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.stashDrop",
@@ -4088,7 +4688,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0282",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/stash/drop -> git.stashDrop",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.checkout",
@@ -4117,7 +4729,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0284",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/checkout -> git.checkout",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.previewWorkspaceFile",
@@ -4146,7 +4770,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "files"
+      "assignment": "files",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0286",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/workspace-file/preview -> files.previewWorkspaceFile",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.mutateWorkspaceFile",
@@ -4175,7 +4811,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "files"
+      "assignment": "files",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0288",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/workspace-file -> files.mutateWorkspaceFile",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.previewNewFileDeletion",
@@ -4204,7 +4852,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "changes"
+      "assignment": "changes",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0290",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/delete-new-file/preview -> git.previewNewFileDeletion",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.previewDiscardChanges",
@@ -4233,7 +4893,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "changes"
+      "assignment": "changes",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0292",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/discard-changes/preview -> git.previewDiscardChanges",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.discardChanges",
@@ -4262,7 +4934,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "changes"
+      "assignment": "changes",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0294",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/discard-changes -> git.discardChanges",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.deleteNewFile",
@@ -4291,7 +4975,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "changes"
+      "assignment": "changes",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0296",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/delete-new-file -> git.deleteNewFile",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.reset",
@@ -4320,7 +5016,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "conflicts"
+      "assignment": "conflicts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0298",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/reset -> git.reset",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.cherryPick",
@@ -4349,7 +5057,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "conflicts"
+      "assignment": "conflicts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0300",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/cherry-pick -> git.cherryPick",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.revert",
@@ -4378,7 +5098,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "conflicts"
+      "assignment": "conflicts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0302",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/revert -> git.revert",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.continueOperation",
@@ -4401,13 +5133,25 @@
       "kind": "http",
       "name": "POST /repositories/:id/conflicts/continue",
       "handler": "GitController.continueOperation",
-      "targetRpc": "git.continueOperation",
+      "targetRpc": "git.conflicts.continue",
       "scenarioId": "P0-CHANGES-0305",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "changes"
+      "assignment": "conflicts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0304",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/conflicts/continue -> git.conflicts.continue",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.skipOperation",
@@ -4430,13 +5174,25 @@
       "kind": "http",
       "name": "POST /repositories/:id/conflicts/skip",
       "handler": "GitController.skipOperation",
-      "targetRpc": "git.skipOperation",
+      "targetRpc": "git.conflicts.skip",
       "scenarioId": "P0-CHANGES-0307",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "changes"
+      "assignment": "conflicts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0306",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/conflicts/skip -> git.conflicts.skip",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.abortOperation",
@@ -4459,13 +5215,25 @@
       "kind": "http",
       "name": "POST /repositories/:id/conflicts/abort",
       "handler": "GitController.abortOperation",
-      "targetRpc": "git.abortOperation",
+      "targetRpc": "git.conflicts.abort",
       "scenarioId": "P0-CHANGES-0309",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "changes"
+      "assignment": "conflicts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0308",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/conflicts/abort -> git.conflicts.abort",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.resolveConflictFile",
@@ -4494,7 +5262,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "conflicts"
+      "assignment": "conflicts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0310",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/conflicts/resolve-file -> git.resolveConflictFile",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.resolveConflictBlock",
@@ -4523,7 +5303,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "conflicts"
+      "assignment": "conflicts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0312",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/conflicts/resolve-block -> git.resolveConflictBlock",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.operation",
@@ -4552,7 +5344,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "conflicts",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0314",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/operation -> git.operation",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.cancel",
@@ -4575,13 +5379,25 @@
       "kind": "http",
       "name": "POST /repositories/:id/operation/cancel",
       "handler": "GitController.cancel",
-      "targetRpc": "git.cancel",
+      "targetRpc": "tasks.cancel",
       "scenarioId": "P0-REFS-0317",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "conflicts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0316",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/operation/cancel -> tasks.cancel",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.deepen",
@@ -4610,7 +5426,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "history"
+      "assignment": "history",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0318",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/history/deepen -> git.deepen",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.renameBranch",
@@ -4639,7 +5467,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0320",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/branch/rename -> git.renameBranch",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.stashShow",
@@ -4668,7 +5508,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0322",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/stash/show -> git.stashShow",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.addRemote",
@@ -4697,7 +5549,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "single-writer mutation: add remote name/url",
+      "parityCase": {
+        "id": "HTTP-0324",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/remotes -> git.addRemote",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.signingConfig",
@@ -4726,7 +5590,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "extensions"
+      "assignment": "extensions",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0326",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/signing -> git.signingConfig",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.saveSigningConfig",
@@ -4755,7 +5631,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "extensions"
+      "assignment": "extensions",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0328",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/signing -> git.saveSigningConfig",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.commitSignatures",
@@ -4784,7 +5672,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "extensions"
+      "assignment": "extensions",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0330",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/signatures -> git.commitSignatures",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.saveAuthor",
@@ -4813,7 +5713,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "changes"
+      "assignment": "changes",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0332",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/author -> git.saveAuthor",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.createWorktree",
@@ -4842,7 +5754,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "worktrees"
+      "assignment": "worktrees",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0334",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/worktrees/create -> worktrees.createWorktree",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.removeWorktree",
@@ -4871,7 +5795,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "worktrees"
+      "assignment": "worktrees",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0336",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/worktrees/remove -> worktrees.removeWorktree",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "source:apps/server/src/git/git.module.ts:apps/server/src/git/git.module.ts",
@@ -6272,7 +7208,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "diagnostics"
+      "assignment": "diagnostics",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0436",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /logs/settings -> diagnostics.settings",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/logging/logging.controller.ts:LoggingController.save",
@@ -6301,7 +7249,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "diagnostics"
+      "assignment": "diagnostics",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0438",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "PUT /logs/settings -> diagnostics.save",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/logging/logging.controller.ts:LoggingController.recent",
@@ -6330,7 +7290,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "diagnostics"
+      "assignment": "diagnostics",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0440",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /logs/recent -> diagnostics.recent",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/logging/logging.controller.ts:LoggingController.client",
@@ -6359,7 +7331,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "diagnostics"
+      "assignment": "diagnostics",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0442",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /logs/client -> diagnostics.client",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "source:apps/server/src/logging/logging.module.ts:apps/server/src/logging/logging.module.ts",
@@ -6738,7 +7722,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "proxy"
+      "assignment": "proxy",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0469",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /network-proxy -> settings.proxy.settings",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/proxy/proxy.controller.ts:ProxyController.save",
@@ -6767,7 +7763,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "proxy"
+      "assignment": "proxy",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0471",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "PUT /network-proxy -> settings.proxy.save",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/proxy/proxy.controller.ts:ProxyController.statuses",
@@ -6796,7 +7804,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "proxy"
+      "assignment": "proxy",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0473",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /network-proxy/connections -> settings.proxy.statuses",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/proxy/proxy.controller.ts:ProxyController.reconnect",
@@ -6825,7 +7845,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "proxy"
+      "assignment": "proxy",
+      "effect": "external request; no automatic replay",
+      "parityCase": {
+        "id": "HTTP-0475",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /network-proxy/connections/:id/reconnect -> settings.proxy.reconnect",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/proxy/proxy.controller.ts:ProxyController.test",
@@ -6854,7 +7886,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "proxy"
+      "assignment": "proxy",
+      "effect": "external request; no automatic replay",
+      "parityCase": {
+        "id": "HTTP-0477",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /network-proxy/test -> settings.proxy.test",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "source:apps/server/src/proxy/proxy.module.ts:apps/server/src/proxy/proxy.module.ts",
@@ -7093,7 +8137,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "reviews"
+      "assignment": "reviews",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0494",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /pull-request-center/sources -> catalog.reviews.sources",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/pull-request-center.controller.ts:PullRequestCenterController.context",
@@ -7122,7 +8178,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "reviews"
+      "assignment": "reviews",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0496",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /pull-request-center/context -> catalog.reviews.context",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/pull-request-center.controller.ts:PullRequestCenterController.list",
@@ -7151,7 +8219,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "reviews"
+      "assignment": "reviews",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0498",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /pull-request-center/list -> catalog.reviews.list",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "source:apps/server/src/repository/pull-request-center.service.ts:apps/server/src/repository/pull-request-center.service.ts",
@@ -7558,7 +8638,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "reviews"
+      "assignment": "reviews",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0527",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/pull-requests/remotes -> reviews.remotes",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/pull-requests.controller.ts:PullRequestsController.list",
@@ -7587,7 +8679,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "reviews"
+      "assignment": "reviews",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0529",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/pull-requests/list -> reviews.list",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/pull-requests.controller.ts:PullRequestsController.detail",
@@ -7616,7 +8720,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "reviews"
+      "assignment": "reviews",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0531",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/pull-requests/detail -> reviews.detail",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/pull-requests.controller.ts:PullRequestsController.files",
@@ -7645,7 +8761,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "reviews"
+      "assignment": "reviews",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0533",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/pull-requests/files -> reviews.files",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/pull-requests.controller.ts:PullRequestsController.discussions",
@@ -7674,7 +8802,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "reviews"
+      "assignment": "reviews",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0535",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/pull-requests/discussions -> reviews.discussions",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/pull-requests.controller.ts:PullRequestsController.actions",
@@ -7703,7 +8843,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "reviews"
+      "assignment": "reviews",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0537",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/pull-requests/actions -> reviews.actions",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/pull-requests.controller.ts:PullRequestsController.mutate",
@@ -7732,7 +8884,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "reviews"
+      "assignment": "reviews",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0539",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/pull-requests/mutate -> reviews.mutate",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/pull-requests.controller.ts:PullRequestsController.preview",
@@ -7761,7 +8925,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "reviews"
+      "assignment": "reviews",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0541",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/pull-requests/preview -> reviews.preview",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/pull-requests.controller.ts:PullRequestsController.create",
@@ -7790,7 +8966,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "reviews"
+      "assignment": "reviews",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0543",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/pull-requests/create -> reviews.create",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/pull-requests.controller.ts:PullRequestsController.applyToken",
@@ -7813,13 +9001,25 @@
       "kind": "http",
       "name": "POST /repositories/:id/pull-requests/token",
       "handler": "PullRequestsController.applyToken",
-      "targetRpc": "reviews.applyToken",
+      "targetRpc": "accounts.tokens.applyToRepository",
       "scenarioId": "P0-REVIEWS-0546",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "reviews"
+      "assignment": "accounts",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0545",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/pull-requests/token -> accounts.tokens.applyToRepository",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "source:apps/server/src/repository/pull-requests.service.ts:apps/server/src/repository/pull-requests.service.ts",
@@ -8184,7 +9384,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "repositories"
+      "assignment": "repositories",
+      "effect": "query with optional cache collection/refresh",
+      "parityCase": {
+        "id": "HTTP-0571",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/analytics/summary -> repositories.analytics.summary",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "source:apps/server/src/repository/repository-analytics.service.ts:apps/server/src/repository/repository-analytics.service.ts",
@@ -8305,13 +9517,25 @@
       "kind": "http",
       "name": "GET /repositories/:id/submodules",
       "handler": "RepositoryController.submodules",
-      "targetRpc": "repositories.submodules",
+      "targetRpc": "git.submodules.list",
       "scenarioId": "P0-EXTENSIONS-0581",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "extensions"
+      "assignment": "extensions",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0580",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/submodules -> git.submodules.list",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.lfs",
@@ -8334,13 +9558,25 @@
       "kind": "http",
       "name": "GET /repositories/:id/lfs",
       "handler": "RepositoryController.lfs",
-      "targetRpc": "repositories.lfs",
+      "targetRpc": "git.lfs.status",
       "scenarioId": "P0-EXTENSIONS-0583",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "extensions"
+      "assignment": "extensions",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0582",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/lfs -> git.lfs.status",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.openSubmodule",
@@ -8369,7 +9605,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "extensions"
+      "assignment": "extensions",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0584",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/submodules/open -> repositories.openSubmodule",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.scan",
@@ -8398,7 +9646,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "repositories"
+      "assignment": "repositories",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0586",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/scan -> repositories.scan",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.add",
@@ -8427,7 +9687,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "repositories"
+      "assignment": "repositories",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0588",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories -> repositories.add",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.inspectLocal",
@@ -8456,7 +9728,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "repositories"
+      "assignment": "repositories",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0590",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/local/inspect -> repositories.inspectLocal",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.context",
@@ -8485,7 +9769,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "repositories"
+      "assignment": "repositories",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0592",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/context -> repositories.context",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.list",
@@ -8514,7 +9810,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "repositories"
+      "assignment": "repositories",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0594",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories -> repositories.list",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.get",
@@ -8543,7 +9851,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "repositories"
+      "assignment": "repositories",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0596",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id -> repositories.get",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.delete",
@@ -8572,7 +9892,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "repositories"
+      "assignment": "repositories",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0598",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "DELETE /repositories/:id -> repositories.delete",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.pin",
@@ -8601,7 +9933,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "repositories"
+      "assignment": "repositories",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0600",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/pin -> repositories.pin",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getStatus",
@@ -8624,13 +9968,25 @@
       "kind": "http",
       "name": "GET /repositories/:id/status",
       "handler": "RepositoryController.getStatus",
-      "targetRpc": "repositories.getStatus",
+      "targetRpc": "git.status",
       "scenarioId": "P0-REPOSITORIES-0603",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "repositories"
+      "assignment": "repositories",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0602",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/status -> git.status",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getWorktrees",
@@ -8659,7 +10015,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "worktrees"
+      "assignment": "worktrees",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0604",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/worktrees -> worktrees.getWorktrees",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.openWorktree",
@@ -8688,7 +10056,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "worktrees"
+      "assignment": "worktrees",
+      "effect": "single-writer mutation",
+      "parityCase": {
+        "id": "HTTP-0606",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "POST /repositories/:id/worktrees/open -> worktrees.openWorktree",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getLog",
@@ -8711,13 +10091,25 @@
       "kind": "http",
       "name": "GET /repositories/:id/log",
       "handler": "RepositoryController.getLog",
-      "targetRpc": "repositories.getLog",
+      "targetRpc": "git.history.list",
       "scenarioId": "P0-HISTORY-0609",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "history"
+      "assignment": "history",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0608",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/log -> git.history.list",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getCommitFiles",
@@ -8740,13 +10132,25 @@
       "kind": "http",
       "name": "GET /repositories/:id/commit-files",
       "handler": "RepositoryController.getCommitFiles",
-      "targetRpc": "repositories.getCommitFiles",
+      "targetRpc": "git.history.files",
       "scenarioId": "P0-HISTORY-0611",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "history"
+      "assignment": "history",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0610",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/commit-files -> git.history.files",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getDiff",
@@ -8769,13 +10173,25 @@
       "kind": "http",
       "name": "GET /repositories/:id/diff",
       "handler": "RepositoryController.getDiff",
-      "targetRpc": "repositories.getDiff",
+      "targetRpc": "git.diff",
       "scenarioId": "P0-DIFF-0613",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "diff"
+      "assignment": "diff",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0612",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/diff -> git.diff",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getDiffImage",
@@ -8798,13 +10214,25 @@
       "kind": "http",
       "name": "GET /repositories/:id/diff-image",
       "handler": "RepositoryController.getDiffImage",
-      "targetRpc": "repositories.getDiffImage",
+      "targetRpc": "git.diffImage",
       "scenarioId": "P0-DIFF-0615",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "diff"
+      "assignment": "diff",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0614",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/diff-image -> git.diffImage",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getTree",
@@ -8833,7 +10261,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "files"
+      "assignment": "files",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0616",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/tree -> files.getTree",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getFile",
@@ -8862,7 +10302,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "files"
+      "assignment": "files",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0618",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/file -> files.getFile",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getBlame",
@@ -8885,13 +10337,25 @@
       "kind": "http",
       "name": "GET /repositories/:id/blame",
       "handler": "RepositoryController.getBlame",
-      "targetRpc": "repositories.getBlame",
+      "targetRpc": "git.blame",
       "scenarioId": "P0-HISTORY-0621",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "history"
+      "assignment": "history",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0620",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/blame -> git.blame",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getBlameCommit",
@@ -8914,13 +10378,25 @@
       "kind": "http",
       "name": "GET /repositories/:id/blame-commit",
       "handler": "RepositoryController.getBlameCommit",
-      "targetRpc": "repositories.getBlameCommit",
+      "targetRpc": "git.blameCommit",
       "scenarioId": "P0-HISTORY-0623",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "history"
+      "assignment": "history",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0622",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/blame-commit -> git.blameCommit",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.readFiles",
@@ -8957,13 +10433,25 @@
       "kind": "http",
       "name": "GET /repositories/:id/branches",
       "handler": "RepositoryController.getBranches",
-      "targetRpc": "repositories.getBranches",
+      "targetRpc": "git.branches.list",
       "scenarioId": "P0-REFS-0626",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0625",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/branches -> git.branches.list",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getStashes",
@@ -8986,13 +10474,25 @@
       "kind": "http",
       "name": "GET /repositories/:id/stashes",
       "handler": "RepositoryController.getStashes",
-      "targetRpc": "repositories.getStashes",
+      "targetRpc": "git.stashes.list",
       "scenarioId": "P0-REFS-0628",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0627",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/stashes -> git.stashes.list",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getRemotes",
@@ -9015,13 +10515,25 @@
       "kind": "http",
       "name": "GET /repositories/:id/remotes",
       "handler": "RepositoryController.getRemotes",
-      "targetRpc": "repositories.getRemotes",
+      "targetRpc": "git.remotes.list",
       "scenarioId": "P0-REFS-0630",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "refs"
+      "assignment": "refs",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0629",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /repositories/:id/remotes -> git.remotes.list",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "source:apps/server/src/repository/repository.module.ts:apps/server/src/repository/repository.module.ts",
@@ -10245,7 +11757,19 @@
         "新 RPC 等价输入/输出/事件/副作用对照",
         "跨主机资源标识与取消/未知写结果"
       ],
-      "assignment": "terminals"
+      "assignment": "terminals",
+      "effect": "query",
+      "parityCase": {
+        "id": "HTTP-0716",
+        "fixture": "隔离本地仓库/回环 SSH，沿用相同文件、refs、暂存区、账户/代理 fixture；写操作使用两个独立同源副本，禁止对同仓库双写。",
+        "trigger": "GET /terminals/impact -> terminals.impact",
+        "assertions": [
+          "比较旧控制器成功返回、错误分类/消息及资源事件（忽略随机ID/时间）",
+          "比较 HEAD、refs、index、文件内容和配置差异，确认未授权数据不泄露",
+          "按旧测试有效/无效/过期输入及断线/取消重放场景执行；未知写结果只查询，不重新执行"
+        ],
+        "status": "P0 定义；对应新 RPC 尚未实现，未执行对照"
+      }
     },
     {
       "id": "export:apps/server/src/terminal/terminal.module.ts:TerminalModule",
@@ -10535,7 +12059,7 @@
       "name": "entry.owner.emit:terminal:state:184",
       "channel": "terminal:state",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol terminals event/request; shutdown confirmation retained in desktop",
       "scenarioId": "P0-TERMINALS-0738",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -10551,7 +12075,7 @@
       "name": "entry.owner.emit:terminal:output:234",
       "channel": "terminal:output",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol terminals event/request; shutdown confirmation retained in desktop",
       "scenarioId": "P0-TERMINALS-0739",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -10567,7 +12091,7 @@
       "name": "entry.owner.emit:terminal:removed:316",
       "channel": "terminal:removed",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol terminals event/request; shutdown confirmation retained in desktop",
       "scenarioId": "P0-TERMINALS-0740",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -28007,7 +29531,7 @@
       "name": "socket.emit:logs:subscribe:146",
       "channel": "logs:subscribe",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "diagnostics subscription/settings; native log window/directory picker retained",
       "scenarioId": "P0-DIAGNOSTICS-1936",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -28023,7 +29547,7 @@
       "name": "socket.on:log:entries:151",
       "channel": "log:entries",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol diagnostic entries event",
       "scenarioId": "P0-DIAGNOSTICS-1937",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -31755,7 +33279,7 @@
       "name": "socket.on:terminal:state:64",
       "channel": "terminal:state",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol terminals event/request; shutdown confirmation retained in desktop",
       "scenarioId": "P0-TERMINALS-2194",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -31771,7 +33295,7 @@
       "name": "socket.on:terminal:removed:72",
       "channel": "terminal:removed",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol terminals event/request; shutdown confirmation retained in desktop",
       "scenarioId": "P0-TERMINALS-2195",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -31787,7 +33311,7 @@
       "name": "socket.on:terminal:output:73",
       "channel": "terminal:output",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol terminals event/request; shutdown confirmation retained in desktop",
       "scenarioId": "P0-TERMINALS-2196",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -31803,7 +33327,7 @@
       "name": "transport.emit:terminal:ack:111",
       "channel": "terminal:ack",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol terminals event/request; shutdown confirmation retained in desktop",
       "scenarioId": "P0-TERMINALS-2197",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -31889,7 +33413,7 @@
       "name": "socket.emit:terminal:close:300",
       "channel": "terminal:close",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol terminals event/request; shutdown confirmation retained in desktop",
       "scenarioId": "P0-TERMINALS-2203",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -35881,7 +37405,7 @@
       "name": "this.emit:connection:connecting:773",
       "channel": "connection:connecting",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol host connection event",
       "scenarioId": "P0-HOSTS-2488",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -35897,7 +37421,7 @@
       "name": "this.emit:connection:connecting:776",
       "channel": "connection:connecting",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol host connection event",
       "scenarioId": "P0-HOSTS-2489",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -35913,7 +37437,7 @@
       "name": "this.emit:connection:connected:779",
       "channel": "connection:connected",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol host connection event",
       "scenarioId": "P0-HOSTS-2490",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -35929,7 +37453,7 @@
       "name": "this.emit:connection:disconnected:782",
       "channel": "connection:disconnected",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol host connection event",
       "scenarioId": "P0-HOSTS-2491",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -35945,7 +37469,7 @@
       "name": "this.emit:connection:error:785",
       "channel": "connection:error",
       "dynamic": false,
-      "targetRpc": "内部实现/客户端展示：通过本组 RPC 或端口；不为 helper 新增公开 RPC",
+      "targetRpc": "protocol host connection event",
       "scenarioId": "P0-HOSTS-2492",
       "missingCases": [
         "新 RPC 等价输入/输出/事件/副作用对照",
@@ -39414,5 +40938,10 @@
     }
   },
   "schemaVersion": 1,
-  "resolution": "Each entry inherits module/phase/owner/scenario/test references from assignments[entry.assignment]; no coverage inferred."
+  "resolution": "Each entry inherits module/phase/owner/scenario/test references from assignments[entry.assignment]; no coverage inferred.",
+  "audit": {
+    "http": "127 routes reviewed for target RPC and side effects; source schema/body validation remains migration input",
+    "channels": "52 static registrations reviewed; 2 template IPC registrations manually expanded in Issue-249",
+    "ui": "source-level provisional assignments; per-control behavior/actual-assertion audit not finished"
+  }
 }
