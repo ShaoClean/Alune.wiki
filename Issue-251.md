@@ -3,7 +3,7 @@
 - 总计划：[Issue-248](Issue-248)；前置：[P1 验收](Issue-250)
 - Issue：[ShaoClean/Alune #251](https://github.com/ShaoClean/Alune/issues/251)
 - PR：[#262](https://github.com/ShaoClean/Alune/pull/262)，base `codex/agent-p1-runtime`
-- 当前候选：`99b56d5bb44f1f037ac35591f4f9f796deacc2e5`；实现已提交；四平台真实宿主迁移与桌面回归通过，最后一个 macOS ARM 独立 Agent 任务因未分配运行器被取消后单独重跑，暂不关闭阶段。
+- 放行代码：`99b56d5bb44f1f037ac35591f4f9f796deacc2e5`；P2 阶段验收完成；44 个检查成功，1 个官网部署按 PR 策略跳过。
 - 更新：2026-11-05（北京时间）。仅使用隔离夹具，没有导入真实用户数据或切换默认桌面入口。
 
 ## 实现与归属
@@ -48,7 +48,7 @@ Electron 来源由原宿主通过专用 Node 子进程的继承 IPC 解密。宿
 
 | 验证 | 已观察结果 / 源码范围 |
 | --- | --- |
-| Agent 总回归 | `9afd95c`：88 项，86 通过、2 个其他平台专用用例跳过 |
+| Agent 总回归 | 冻结头 `99b56d5` / 官方 Node 22.22.0：89 项，87 通过、2 个其他平台专用用例跳过 |
 | 旧服务 | 372 / 372 通过；迁移兼容器和来源只读检查追加定向回归通过 |
 | Web | 321 / 321 通过 |
 | 桌面单元 / 原生 DMG | 47 / 47 通过，含隔离测试应用升级 |
@@ -58,9 +58,9 @@ Electron 来源由原宿主通过专用 Node 子进程的继承 IPC 解密。宿
 | 文件/Git 原生端口 | 6 / 6，通过实际取消与 Git Hook 清理 |
 | 恢复 | 文件保护和真实临时 Keychain 恢复通过；原密钥/身份丢失、错误口令、篡改、活动写者、取消均有断言 |
 | 私有宿主断线 | Node IPC 断开取消导入，进程退出与两条输出流分别等待；未留下业务部分写入 |
-| 独立包 | `9afd95c`：973 个文件验证，SQLite/PTY、临时 Keychain、配置/任务重启、加密恢复 CLI 通过；Electron 不可解析 |
+| 独立包 | 冻结头 `99b56d5`：973 个文件验证，SQLite/PTY、临时 Keychain、配置/任务重启、加密恢复 CLI 通过；Electron 不可解析 |
 
-[Agent 总回归](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-final-boundary-agent-tests.txt) · [旧服务](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-final-server-tests.txt) · [SSH/LFS](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-final-ssh-tests.txt) · [桌面单元](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-desktop-unit-native.txt) · [独立包](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-final-candidate-packaged.json)
+[Agent 总回归](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-frozen-node22-agent-tests.txt) · [旧服务](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-final-server-tests.txt) · [SSH/LFS](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-final-ssh-tests.txt) · [桌面单元](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-desktop-unit-native.txt) · [独立包](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-frozen-packaged.json)
 
 ### 已确认性能阈值
 
@@ -72,27 +72,29 @@ Electron 来源由原宿主通过专用 Node 子进程的继承 IPC 解密。宿
 
 `9afd95c` 的 [独立 Agent run 41891528157](https://github.com/ShaoClean/Alune/actions/runs/41891528157) 四平台全部通过；同提交的 [桌面 write/restore run 41891528228](https://github.com/ShaoClean/Alune/actions/runs/41891528228) 四平台全部通过。Windows 包真实执行 DPAPI、严格 ACL、完整恢复及默认无桌面凭据；macOS 包真实执行 Keychain；Linux 无桌面文件后端已验证。
 
-| 候选运行产物 | Artifact ID |
+| 最终运行产物（99b56d5） | Artifact ID |
 | --- | --- |
-| Windows x64 | 13355210647 |
-| Linux x64 | 13355035822 |
-| macOS arm64 | 13355190116 |
-| macOS x64 | 13354427151 |
+| Windows x64 | 13356382456 |
+| Linux x64 | 13356381699 |
+| macOS arm64 | 13359265508 |
+| macOS x64 | 13357046677 |
 
 以上为可过期 CI 原型产物，不是正式 Release/安装发布。最终 `99b56d5` 的 [桌面/真实宿主迁移 run 41896431056](https://github.com/ShaoClean/Alune/actions/runs/41896431056) 四平台全部通过：Windows、两种 macOS 架构使用真实系统 safeStorage 完成私有 IPC 迁移及重复保护；Linux 在系统后端不可用时真实拒绝而不降级。[结构化结果](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-native-safe-storage-evidence.json)。
 
-[独立 Agent run 41896431165](https://github.com/ShaoClean/Alune/actions/runs/41896431165) 的 Windows、Linux、macOS x64 已通过；macOS ARM 首次未分配运行器（steps 为空）而取消，已仅重跑该任务，完成前不关闭 #251。CI checkout 为 PR merge `a3a9b471af4ae2310e79a68997e5198c6e32a745`，PR head 为 `99b56d5`，base 为 `c9f152f`。
+[独立 Agent run 41896431165](https://github.com/ShaoClean/Alune/actions/runs/41896431165) 四个平台全部通过；macOS ARM 首次未分配运行器（steps 为空）而取消，单独重跑后通过。CI checkout 为 PR merge `a3a9b471af4ae2310e79a68997e5198c6e32a745`，PR head 为 `99b56d5`，base 为 `c9f152f`。
+
+[最终检查状态](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-final-checks.json) · [最终产物清单/摘要](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-final-artifacts.json) · [P1/P2 双向二进制兼容](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-251/p2-frozen-binary-compat.json)。旧 Client → 新 Agent、新 Client → 旧 Agent 均协商 1.0、核心调用与退出通过，未暴露新能力。
 
 ## 阶段标准逐项核对
 
-| #251 标准 | 当前证据与剩余门禁 |
+| #251 标准 | 已核实证据 |
 | --- | --- |
 | 脱敏旧数据导入全部配置、凭据和引用 | legacy-import / legacy-cli / host / token / settings 用例通过；真实 safeStorage 宿主链路四平台通过 |
 | 校验、备份、失败恢复、重复保护、单写者 | 状态与恢复、导入中断/来源变化/重复运行测试通过；来源只读，目标使用独立目录和写锁 |
 | 密钥可用、无公开凭据、清除后无环境回退 | API/事件/日志/错误/封装断言通过，原生 Keychain/DPAPI 恢复与损坏路径已在原生机器执行 |
 | 代理开关/认证/快照/补取对象/失败不直连 | 真实 HTTP/HTTPS/SOCKS5、部分克隆、取消与回环生命周期测试通过 |
-| 更新器与 PR/MR 覆盖范围不变 | 共享 ProxyRuntime、Electron 更新网络栈及旧服务回归；最终分支 CI 继续核对 |
-| Windows/macOS/Linux 冲突/权限/损坏/取消/恢复 | `9afd95c` 四平台通过；真实宿主迁移四平台通过；最终头仅 macOS ARM 独立包重跑待完成 |
+| 更新器与 PR/MR 覆盖范围不变 | 共享 ProxyRuntime、Electron 更新网络栈及旧服务回归；最终分支相关 CI 通过 |
+| Windows/macOS/Linux 冲突/权限/损坏/取消/恢复 | `9afd95c` 四平台通过；最终头独立 Agent、真实宿主迁移及桌面回归四平台全部通过 |
 
 ## 保留的失败与修正
 
@@ -106,3 +108,7 @@ Electron 来源由原宿主通过专用 Node 子进程的继承 IPC 解密。宿
 - Node 22 的父端主动 IPC disconnect 可缺少 child.close 事件；断线用例改为分别等待 exit 和输出流结束，仍断言取消及无部分写入。
 
 阶段完成后保留旧入口、状态副本和恢复工具；不在 P2 切换默认执行路径或退役旧架构。后续业务迁移、路由和正式发布仍由各自阶段验收。
+
+## P2 放行与停止点
+
+#251 的阶段标准已有上述实现、真实平台和恢复证据，P2 可以交接。PR #262 转为可审阅，代码尚未合并，也未发布正式 Agent Release。保留 P0/P1 前置分支和旧执行入口。当前工作停在 P2；P3～P9 不在本次完成范围，#248 总体目标保持未完成。
