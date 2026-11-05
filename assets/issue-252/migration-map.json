@@ -1,0 +1,219 @@
+{
+  "p0Baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "implementationSha": "f171a798953dc61a8f6d367658630aa777ecb828",
+  "entries": [
+    {
+      "p0Id": "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/tags",
+      "scenarioId": "P0-REFS-0255",
+      "legacy": "GET /repositories/:id/tags",
+      "target": "repositories.read/tags",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/tags/remote",
+      "scenarioId": "P0-REFS-0257",
+      "legacy": "GET /repositories/:id/tags/remote",
+      "target": "repositories.read/tags with remote",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stash/show",
+      "scenarioId": "P0-REFS-0323",
+      "legacy": "POST /repositories/:id/stash/show",
+      "target": "repositories.read/stashDiff",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/signing",
+      "scenarioId": "P0-EXTENSIONS-0327",
+      "legacy": "GET /repositories/:id/signing",
+      "target": "repositories.read/signing",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/signatures",
+      "scenarioId": "P0-EXTENSIONS-0331",
+      "legacy": "POST /repositories/:id/signatures",
+      "target": "repositories.read/signatures",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/submodules",
+      "scenarioId": "P0-EXTENSIONS-0581",
+      "legacy": "GET /repositories/:id/submodules",
+      "target": "repositories.read/submodules",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/lfs",
+      "scenarioId": "P0-EXTENSIONS-0583",
+      "legacy": "GET /repositories/:id/lfs",
+      "target": "repositories.read/lfs",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/scan",
+      "scenarioId": "P0-REPOSITORIES-0587",
+      "legacy": "GET /repositories/scan",
+      "target": "repositories.discover (host-local; SSH route P7)",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:POST /repositories/local/inspect",
+      "scenarioId": "P0-REPOSITORIES-0591",
+      "legacy": "POST /repositories/local/inspect",
+      "target": "repositories.inspect",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/context",
+      "scenarioId": "P0-REPOSITORIES-0593",
+      "legacy": "GET /repositories/:id/context",
+      "target": "repositories.read/context",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories",
+      "scenarioId": "P0-REPOSITORIES-0595",
+      "legacy": "GET /repositories",
+      "target": "repositories.list",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id",
+      "scenarioId": "P0-REPOSITORIES-0597",
+      "legacy": "GET /repositories/:id",
+      "target": "repositories.get",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/status",
+      "scenarioId": "P0-REPOSITORIES-0603",
+      "legacy": "GET /repositories/:id/status",
+      "target": "repositories.read/status",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/worktrees",
+      "scenarioId": "P0-WORKTREES-0605",
+      "legacy": "GET /repositories/:id/worktrees",
+      "target": "repositories.read/worktrees",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/log",
+      "scenarioId": "P0-HISTORY-0609",
+      "legacy": "GET /repositories/:id/log",
+      "target": "repositories.read/log",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/commit-files",
+      "scenarioId": "P0-HISTORY-0611",
+      "legacy": "GET /repositories/:id/commit-files",
+      "target": "repositories.read/commitFiles",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff",
+      "scenarioId": "P0-DIFF-0613",
+      "legacy": "GET /repositories/:id/diff",
+      "target": "repositories.read/diff or editableDiff",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff-image",
+      "scenarioId": "P0-DIFF-0615",
+      "legacy": "GET /repositories/:id/diff-image",
+      "target": "repositories.read/diffImage",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/tree",
+      "scenarioId": "P0-FILES-0617",
+      "legacy": "GET /repositories/:id/tree",
+      "target": "repositories.read/tree",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/file",
+      "scenarioId": "P0-FILES-0619",
+      "legacy": "GET /repositories/:id/file",
+      "target": "repositories.read/file",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/blame",
+      "scenarioId": "P0-HISTORY-0621",
+      "legacy": "GET /repositories/:id/blame",
+      "target": "repositories.read/blame",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/blame-commit",
+      "scenarioId": "P0-HISTORY-0623",
+      "legacy": "GET /repositories/:id/blame-commit",
+      "target": "repositories.read/blameCommit",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/branches",
+      "scenarioId": "P0-REFS-0626",
+      "legacy": "GET /repositories/:id/branches",
+      "target": "repositories.read/branches",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/stashes",
+      "scenarioId": "P0-REFS-0628",
+      "legacy": "GET /repositories/:id/stashes",
+      "target": "repositories.read/stashes",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    },
+    {
+      "p0Id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/remotes",
+      "scenarioId": "P0-REFS-0630",
+      "legacy": "GET /repositories/:id/remotes",
+      "target": "repositories.read/remotes",
+      "status": "implemented; current validation in Issue-252",
+      "laterGate": "P7 SSH Agent route; P8 default UI switch"
+    }
+  ],
+  "additional": [
+    "repositories.register/pin/openRelated/get/unregister preserve catalog IDs and pin order; unregistration retains files",
+    "repositories.analytics preserves cache-only/collect/refresh scheduling",
+    "repositories.invalidate coordinates legacy writes without replay",
+    "repositories.read/snapshot supplies HEAD/index and common/worktree metadata scope"
+  ],
+  "remaining": [
+    "Git/file/rebase write previews belong to P4",
+    "terminal task/operation lifecycle P5",
+    "workspace layout aggregation and account/service operations P6",
+    "remote Agent routing P7",
+    "default UI catalog, layout and executor switch P8"
+  ]
+}

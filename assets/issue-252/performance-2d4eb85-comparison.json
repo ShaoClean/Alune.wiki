@@ -1,0 +1,514 @@
+{
+  "harnessSha": "2d4eb850771f1e705eb1f331df132c76e4033268",
+  "baselineImplementationSha": "99b56d5bb44f1f037ac35591f4f9f796deacc2e5",
+  "candidateImplementationSha": "2d4eb850771f1e705eb1f331df132c76e4033268",
+  "dirty": false,
+  "samples": 20,
+  "checks": [
+    {
+      "profile": "small",
+      "mode": "cold",
+      "metric": "status.p50Ms",
+      "baseline": 32.22745800000001,
+      "candidate": 22.955041000000023,
+      "limit": 42.22745800000001,
+      "pass": true
+    },
+    {
+      "profile": "small",
+      "mode": "cold",
+      "metric": "status.p95Ms",
+      "baseline": 42.81658399999998,
+      "candidate": 31.02554200000003,
+      "limit": 52.81658399999998,
+      "pass": true
+    },
+    {
+      "profile": "small",
+      "mode": "cold",
+      "metric": "diff.p50Ms",
+      "baseline": 28.70041600000002,
+      "candidate": 25.619000000000028,
+      "limit": 38.70041600000002,
+      "pass": true
+    },
+    {
+      "profile": "small",
+      "mode": "cold",
+      "metric": "diff.p95Ms",
+      "baseline": 34.21304199999997,
+      "candidate": 30.34050000000002,
+      "limit": 44.21304199999997,
+      "pass": true
+    },
+    {
+      "profile": "small",
+      "mode": "cold",
+      "metric": "history.p50Ms",
+      "baseline": 56.78708300000005,
+      "candidate": 48.33262500000001,
+      "limit": 68.14449960000006,
+      "pass": true
+    },
+    {
+      "profile": "small",
+      "mode": "cold",
+      "metric": "history.p95Ms",
+      "baseline": 70.13570800000002,
+      "candidate": 63.31800000000004,
+      "limit": 84.16284960000003,
+      "pass": true
+    },
+    {
+      "profile": "small",
+      "mode": "cold",
+      "metric": "peakRssKiB",
+      "baseline": 106656,
+      "candidate": 101744,
+      "limit": 127987.2,
+      "pass": true
+    },
+    {
+      "profile": "small",
+      "mode": "warm",
+      "metric": "status.p50Ms",
+      "baseline": 20.731374999999957,
+      "candidate": 15.054374999999936,
+      "limit": 30.731374999999957,
+      "pass": true
+    },
+    {
+      "profile": "small",
+      "mode": "warm",
+      "metric": "status.p95Ms",
+      "baseline": 36.0451250000001,
+      "candidate": 24.57899999999995,
+      "limit": 46.0451250000001,
+      "pass": true
+    },
+    {
+      "profile": "small",
+      "mode": "warm",
+      "metric": "diff.p50Ms",
+      "baseline": 25.154083000000014,
+      "candidate": 24.376708000000235,
+      "limit": 35.154083000000014,
+      "pass": true
+    },
+    {
+      "profile": "small",
+      "mode": "warm",
+      "metric": "diff.p95Ms",
+      "baseline": 27.086791000000062,
+      "candidate": 42.709749999999985,
+      "limit": 37.08679100000006,
+      "pass": false
+    },
+    {
+      "profile": "small",
+      "mode": "warm",
+      "metric": "history.p50Ms",
+      "baseline": 52.15516600000001,
+      "candidate": 48.86537499999986,
+      "limit": 62.58619920000001,
+      "pass": true
+    },
+    {
+      "profile": "small",
+      "mode": "warm",
+      "metric": "history.p95Ms",
+      "baseline": 68.10129200000006,
+      "candidate": 72.02462500000001,
+      "limit": 81.72155040000007,
+      "pass": true
+    },
+    {
+      "profile": "small",
+      "mode": "warm",
+      "metric": "peakRssKiB",
+      "baseline": 123152,
+      "candidate": 125728,
+      "limit": 147782.4,
+      "pass": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "cold",
+      "metric": "status.p50Ms",
+      "baseline": 33.56412499999999,
+      "candidate": 32.077292,
+      "limit": 43.56412499999999,
+      "pass": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "cold",
+      "metric": "status.p95Ms",
+      "baseline": 46.569666999999924,
+      "candidate": 37.005042,
+      "limit": 56.569666999999924,
+      "pass": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "cold",
+      "metric": "diff.p50Ms",
+      "baseline": 28.65383300000002,
+      "candidate": 26.829875000000015,
+      "limit": 38.65383300000002,
+      "pass": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "cold",
+      "metric": "diff.p95Ms",
+      "baseline": 35.08770800000002,
+      "candidate": 32.51012499999996,
+      "limit": 45.08770800000002,
+      "pass": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "cold",
+      "metric": "history.p50Ms",
+      "baseline": 56.847624999999994,
+      "candidate": 51.62037499999997,
+      "limit": 68.21714999999999,
+      "pass": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "cold",
+      "metric": "history.p95Ms",
+      "baseline": 72.388375,
+      "candidate": 62.448667,
+      "limit": 86.86604999999999,
+      "pass": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "cold",
+      "metric": "peakRssKiB",
+      "baseline": 109840,
+      "candidate": 102128,
+      "limit": 131808.0,
+      "pass": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "warm",
+      "metric": "status.p50Ms",
+      "baseline": 28.359249999999975,
+      "candidate": 22.925624999999968,
+      "limit": 38.359249999999975,
+      "pass": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "warm",
+      "metric": "status.p95Ms",
+      "baseline": 35.233332999999675,
+      "candidate": 28.019207999999935,
+      "limit": 45.233332999999675,
+      "pass": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "warm",
+      "metric": "diff.p50Ms",
+      "baseline": 27.26412500000015,
+      "candidate": 24.19904200000019,
+      "limit": 37.26412500000015,
+      "pass": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "warm",
+      "metric": "diff.p95Ms",
+      "baseline": 31.768291000000318,
+      "candidate": 28.775833000000034,
+      "limit": 41.76829100000032,
+      "pass": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "warm",
+      "metric": "history.p50Ms",
+      "baseline": 59.47595799999999,
+      "candidate": 45.984375,
+      "limit": 71.37114959999998,
+      "pass": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "warm",
+      "metric": "history.p95Ms",
+      "baseline": 82.02016600000002,
+      "candidate": 52.56224999999995,
+      "limit": 98.42419920000002,
+      "pass": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "warm",
+      "metric": "peakRssKiB",
+      "baseline": 126576,
+      "candidate": 127936,
+      "limit": 151891.19999999998,
+      "pass": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "cold",
+      "metric": "status.p50Ms",
+      "baseline": 176.73862499999996,
+      "candidate": 175.34966700000007,
+      "limit": 212.08634999999995,
+      "pass": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "cold",
+      "metric": "status.p95Ms",
+      "baseline": 190.03149999999994,
+      "candidate": 220.359084,
+      "limit": 228.03779999999992,
+      "pass": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "cold",
+      "metric": "diff.p50Ms",
+      "baseline": 26.45799999999997,
+      "candidate": 26.04983299999992,
+      "limit": 36.45799999999997,
+      "pass": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "cold",
+      "metric": "diff.p95Ms",
+      "baseline": 30.690917000000013,
+      "candidate": 29.397542000000044,
+      "limit": 40.69091700000001,
+      "pass": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "cold",
+      "metric": "history.p50Ms",
+      "baseline": 55.39716599999997,
+      "candidate": 51.577375000000075,
+      "limit": 66.47659919999997,
+      "pass": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "cold",
+      "metric": "history.p95Ms",
+      "baseline": 72.77762500000006,
+      "candidate": 66.38362500000005,
+      "limit": 87.33315000000006,
+      "pass": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "cold",
+      "metric": "peakRssKiB",
+      "baseline": 169584,
+      "candidate": 163600,
+      "limit": 203500.8,
+      "pass": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "warm",
+      "metric": "status.p50Ms",
+      "baseline": 169.79291700000022,
+      "candidate": 163.75520899999992,
+      "limit": 203.75150040000025,
+      "pass": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "warm",
+      "metric": "status.p95Ms",
+      "baseline": 178.11745800000017,
+      "candidate": 178.26299999999992,
+      "limit": 213.7409496000002,
+      "pass": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "warm",
+      "metric": "diff.p50Ms",
+      "baseline": 26.01558299999988,
+      "candidate": 25.122957999999926,
+      "limit": 36.01558299999988,
+      "pass": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "warm",
+      "metric": "diff.p95Ms",
+      "baseline": 33.00195799999983,
+      "candidate": 31.312082999999802,
+      "limit": 43.00195799999983,
+      "pass": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "warm",
+      "metric": "history.p50Ms",
+      "baseline": 57.91379099999995,
+      "candidate": 46.71954199999982,
+      "limit": 69.49654919999993,
+      "pass": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "warm",
+      "metric": "history.p95Ms",
+      "baseline": 73.89091700000017,
+      "candidate": 58.17579099999966,
+      "limit": 88.6691004000002,
+      "pass": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "warm",
+      "metric": "peakRssKiB",
+      "baseline": 185232,
+      "candidate": 190848,
+      "limit": 222278.4,
+      "pass": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "cold",
+      "metric": "status.p50Ms",
+      "baseline": 188.49675000000002,
+      "candidate": 193.58929200000006,
+      "limit": 226.19610000000003,
+      "pass": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "cold",
+      "metric": "status.p95Ms",
+      "baseline": 244.9854160000001,
+      "candidate": 218.20354099999997,
+      "limit": 293.9824992000001,
+      "pass": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "cold",
+      "metric": "diff.p50Ms",
+      "baseline": 25.730249999999955,
+      "candidate": 26.658042000000023,
+      "limit": 35.730249999999955,
+      "pass": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "cold",
+      "metric": "diff.p95Ms",
+      "baseline": 28.783290999999963,
+      "candidate": 32.036749999999984,
+      "limit": 38.78329099999996,
+      "pass": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "cold",
+      "metric": "history.p50Ms",
+      "baseline": 52.69958299999996,
+      "candidate": 50.59720800000002,
+      "limit": 63.23949959999995,
+      "pass": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "cold",
+      "metric": "history.p95Ms",
+      "baseline": 68.07479199999989,
+      "candidate": 69.54641700000002,
+      "limit": 81.68975039999987,
+      "pass": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "cold",
+      "metric": "peakRssKiB",
+      "baseline": 129296,
+      "candidate": 117808,
+      "limit": 155155.19999999998,
+      "pass": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "warm",
+      "metric": "status.p50Ms",
+      "baseline": 189.51999999999998,
+      "candidate": 197.11591699999917,
+      "limit": 227.42399999999998,
+      "pass": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "warm",
+      "metric": "status.p95Ms",
+      "baseline": 241.54570799999965,
+      "candidate": 273.6442500000003,
+      "limit": 289.85484959999957,
+      "pass": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "warm",
+      "metric": "diff.p50Ms",
+      "baseline": 26.014750000000276,
+      "candidate": 26.163416999999754,
+      "limit": 36.01475000000028,
+      "pass": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "warm",
+      "metric": "diff.p95Ms",
+      "baseline": 34.8628749999998,
+      "candidate": 31.44979199999989,
+      "limit": 44.8628749999998,
+      "pass": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "warm",
+      "metric": "history.p50Ms",
+      "baseline": 54.268790999999965,
+      "candidate": 48.5696660000001,
+      "limit": 65.12254919999995,
+      "pass": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "warm",
+      "metric": "history.p95Ms",
+      "baseline": 65.16141700000003,
+      "candidate": 66.13737499999979,
+      "limit": 78.19370040000003,
+      "pass": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "warm",
+      "metric": "peakRssKiB",
+      "baseline": 140336,
+      "candidate": 149152,
+      "limit": 168403.19999999998,
+      "pass": true
+    }
+  ],
+  "remainingObservedProcesses": []
+}
