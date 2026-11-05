@@ -23,3 +23,9 @@
 | 四平台矩阵 | [独立 Agent 包](https://github.com/ShaoClean/Alune/actions/runs/41978365167)、[真实终端与桌面包](https://github.com/ShaoClean/Alune/actions/runs/41978365642)，结果待核对。 |
 
 复验入口：[stdio 生命周期](https://github.com/ShaoClean/Alune/blob/05138473fb787816fb2f20e4ed6305247121a3c3/packages/agent/tests/terminals.test.cjs)、[双入口 SSH/PTY 集成](https://github.com/ShaoClean/Alune/blob/05138473fb787816fb2f20e4ed6305247121a3c3/apps/server/test/terminal.integration.cjs)、[桌面确认和历史](https://github.com/ShaoClean/Alune/blob/05138473fb787816fb2f20e4ed6305247121a3c3/apps/desktop/src/terminal-smoke.cjs)。
+
+### 首轮跨平台与补充验收（0513847）
+
+- Linux x64、macOS arm64/x64 的独立包及桌面终端 job 全部通过。Windows 的双窗口、旧/新网关与 SSH 集成通过；桌面安装包在 12,000 行输出及缩放后执行 `exit /b 0`，界面显示已断开，未正确显示退出码。[Windows 桌面日志](https://github.com/ShaoClean/Alune/actions/runs/41978365642/job/127082446929)。
+- Windows 独立 Agent 的正常终端、Agent 强制结束后回收前台进程均通过；stdio EOF 回收超过 3 秒导致 Agent 非零退出。[Windows 独立 Agent 日志](https://github.com/ShaoClean/Alune/actions/runs/41978365167/job/127082444875)。以上两项不算通过。
+- macOS 另用隔离 Electron 验收驱动加载打包后的同一 app.asar：发送单行粘贴并读取标记文件，多行粘贴弹出预览，取消生效；关闭仓库标签再从仓库列表重开，终端 ID 与历史输出均保留。完整测试进程正常退出。
