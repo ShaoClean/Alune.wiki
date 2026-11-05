@@ -1,6 +1,6 @@
 # Agent P6：AI 草稿、PR/MR 协作与工作区资源
 
-[执行 Issue #255](https://github.com/ShaoClean/Alune/issues/255) · [总计划 #248](Issue-248) · [P5](Issue-254)。状态：实现完成，真实测试账号写入尚未验收；不放行默认入口。2026-11-05（北京时间）。
+[执行 Issue #255](https://github.com/ShaoClean/Alune/issues/255) · [总计划 #248](Issue-248) · [P5](Issue-254)。状态：实现完成，真实 GitHub 测试 PR 的读写已验收；GitLab 授权读写待验收；不放行默认入口。2026-11-05（北京时间）。
 
 代码：基于 `cad0347` 的 `codex/agent-p6-collaboration`，提交 `a0be5e7b99f5ea733b93d04aa0dc1d3e0b6aea0e`。[代码 PR #266](https://github.com/ShaoClean/Alune/pull/266) 目标为 P5；[最终提交 4317c62](https://github.com/ShaoClean/Alune/commit/4317c62093b182f51430f844f737483674604d57) 的四平台 CI 已通过。
 
@@ -15,7 +15,7 @@
 
 ## 验收记录
 
-本地 macOS arm64、Node 22.23.3，均在临时仓库和数据目录运行。真实平台只做公开匿名读取。
+本地 macOS arm64、Node 22.23.3，均在临时仓库和数据目录运行。首轮真实平台只做公开匿名读取；后续 GitHub 授权读写见文末。
 
 | 场景 | 实际结果 |
 | --- | --- |
@@ -30,7 +30,7 @@
 
 ![隔离页面通过 Agent 生成的可撤销草稿](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-255/generated-draft.png)
 
-未验证：没有获准的真实测试账户/仓库，因此没有在托管平台执行创建、评论/审阅、合并或关闭，也未完成 GitLab 登录后讨论读取。夹具通过不代替这些项目。四平台自动化验证的实际范围见下文。P0 性能场景没有 AI 模型或协作平台耗时，不据此声明提速。
+首轮未验证（GitHub 补验见下）：当时没有获准的真实测试账户/仓库，因此没有在托管平台执行创建、评论/审阅、合并或关闭，也未完成 GitLab 登录后讨论读取。夹具通过不代替这些项目。四平台自动化验证的实际范围见下文。P0 性能场景没有 AI 模型或协作平台耗时，不据此声明提速。
 
 ### 远端发现的性能对照
 
@@ -57,3 +57,13 @@
 - [Intel Mac 桌面首轮](https://github.com/ShaoClean/Alune/actions/runs/41986933717/job/127109769381) 已通过实际 AI 连接、OS 凭据、390px 设置与仓库界面，后续反馈复制场景从系统剪贴板读到空串，未到达 restore。[复验](https://github.com/ShaoClean/Alune/actions/runs/41986933717/job/127115096290)保留相同的系统剪贴板断言。
 
 最终 [PR #266 的 44 项检查](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-255/pr-266-checks.json) 全部通过，包括四平台独立 Agent、终端原生包与桌面 write/restore。两项复验均使用原提交并通过。该结果不替代登录后真实托管平台读写验收；#255 保持开放。
+
+### GitHub 登录后实测：Alune 测试 PR #267
+
+使用已校验的 macOS arm64 独立包（Node 22.22.0，Agent 业务提交 `a0be5e7`）和隔离状态目录，调用生产 stdio RPC。在获准的 Alune 仓库中创建临时 head/base，两行测试文件是唯一差异。目标不是 development 或 P6 分支。
+
+- [测试 PR #267](https://github.com/ShaoClean/Alune/pull/267)：Agent 预览、创建草稿、读取详情/Diff、查询账号和权限。草稿禁止合并；PR 关闭后，为测试合并而通过 gh 重新打开、标记 ready。最终合并由 Agent 执行，独立查询 GitHub 确认 merged。两条临时分支已按预期 SHA 删除。
+- [普通评论](https://github.com/ShaoClean/Alune/pull/267#issuecomment-6652753062)：真实评论成功后，测试传输层丢弃返回给客户端的成功响应并断开。重启后按原操作 ID 查到 succeeded，同 ID 再提交被拒绝；GitHub 讨论中该评论恰好一条。这是客户端丢回执的实测，不是伪造 GitHub 返回未知状态。
+- [行内审阅评论](https://github.com/ShaoClean/Alune/pull/267#discussion_r4477897890)：Agent 在新增文件右侧第 2 行发出，走讨论接口读回并验证路径、行号。没有执行审批他人 PR。创建、普通评论、行内评论、关闭、合并五笔持久回执均在后续独立进程中查到。
+- 起草：真实 GitHub 分支比较、提交 SHA、文件和补丁进入本机确定性模型夹具，未向外部 AI 发送请求。模型请求里没有 GitHub 凭据，返回的草稿版本与真实比较快照一致。
+- [脱敏验收数据](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-255/github-live.json)。GitLab.com / HTTPS 自建 GitLab 的匿名列表、详情和文件已测；带账号的讨论读取及真实 MR 写入仍待授权的 GitLab 测试项目，不能用 GitHub 实测代替。

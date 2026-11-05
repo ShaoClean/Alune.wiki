@@ -1,0 +1,51 @@
+{
+  "repo": "ShaoClean/Alune",
+  "number": 267,
+  "base": "codex/p6-smoke-e4b6184f-base",
+  "head": "codex/p6-smoke-e4b6184f-head",
+  "baseSha": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "headSha": "b5ea2fd6fa34a51618c13218db9a008a1af63f95",
+  "mergeSha": "2c174a57652a87166eb323d059e214fa339cf65a",
+  "preview": true,
+  "readFiles": [
+    "p6-collaboration-smoke.txt"
+  ],
+  "ackDropped": true,
+  "recovered": "succeeded",
+  "commentCountAfterReplay": 1,
+  "issueCommentId": "6652753062",
+  "inlineCommentId": "4477897890",
+  "line": 2,
+  "closeState": "closed",
+  "mergeState": "merged",
+  "aiRealSnapshot": true,
+  "aiProvider": "local deterministic fixture",
+  "refsRemoved": true,
+  "tasks": {
+    "create": {
+      "method": "reviews.create",
+      "outcome": "completed",
+      "state": "succeeded"
+    },
+    "comment": {
+      "method": "reviews.mutate",
+      "outcome": "completed",
+      "state": "succeeded"
+    },
+    "inline": {
+      "method": "reviews.mutate",
+      "outcome": "completed",
+      "state": "succeeded"
+    },
+    "close": {
+      "method": "reviews.mutate",
+      "outcome": "completed",
+      "state": "succeeded"
+    },
+    "merge": {
+      "method": "reviews.mutate",
+      "outcome": "completed",
+      "state": "succeeded"
+    }
+  }
+}

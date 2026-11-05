@@ -189,4 +189,4 @@ P0 已开始，尚未放行；P1～P9 未实施。[逐入口台账](Issue-249)�
 
 ### P6 实现与待验收项（2026-11-05）
 
-[P6 记录](Issue-255)：协议 1.5 的 AI、PR/MR 与工作区业务已实现，凭据仍在本机使用。已验证隔离写入、真实 SSH 读取、浏览器草稿和匿名平台读取；[PR #266](https://github.com/ShaoClean/Alune/pull/266) 的 44 项 CI 检查已通过，包含四平台独立包及桌面 write/restore。真实平台写操作缺少测试账户/仓库，未放行。
+[P6 记录](Issue-255)：协议 1.5 的 AI、PR/MR 与工作区业务已实现，凭据仍在本机使用。已验证隔离写入、真实 SSH 读取、浏览器草稿和匿名平台读取；[PR #266](https://github.com/ShaoClean/Alune/pull/266) 的 44 项 CI 检查已通过，包含四平台独立包及桌面 write/restore。[真实 GitHub PR #267](https://github.com/ShaoClean/Alune/pull/267) 的创建、评论、断线去重、关闭与合并补验通过。GitLab 登录后讨论与真实 MR 写入尚缺授权测试项目。
