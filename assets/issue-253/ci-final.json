@@ -1,0 +1,442 @@
+{
+  "baseRefName": "codex/agent-p3-reads",
+  "baseRefOid": "f171a798953dc61a8f6d367658630aa777ecb828",
+  "headRefOid": "18a7e6072c1f8880c14402a7f1f7c1e24e2f13dd",
+  "mergeStateStatus": "CLEAN",
+  "mergeable": "MERGEABLE",
+  "number": 264,
+  "state": "OPEN",
+  "statusCheckRollup": [
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:05:10Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674888/job/127061145861",
+      "name": "commitlint",
+      "startedAt": "2026-11-05T05:04:31Z",
+      "status": "COMPLETED",
+      "workflowName": "Commit messages"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:05:16Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971616402/job/127060962884",
+      "name": "commitlint",
+      "startedAt": "2026-11-05T05:03:58Z",
+      "status": "COMPLETED",
+      "workflowName": "Commit messages"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:06:54Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674773/job/127061146784",
+      "name": "PTY 与原生包 (ubuntu-22.04)",
+      "startedAt": "2026-11-05T05:05:14Z",
+      "status": "COMPLETED",
+      "workflowName": "仓库终端"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:07:26Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674896/job/127061146791",
+      "name": "单元测试 (agent-client)",
+      "startedAt": "2026-11-05T05:06:40Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:05:01Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971616448/job/127060963685",
+      "name": "单元测试 (agent-client)",
+      "startedAt": "2026-11-05T05:03:58Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:08:52Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674874/job/127061147107",
+      "name": "桌面 write/restore (ubuntu-22.04)",
+      "startedAt": "2026-11-05T05:06:48Z",
+      "status": "COMPLETED",
+      "workflowName": "桌面界面回归"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:06:01Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674826/job/127061145912",
+      "name": "Agent / Node / SQLite / PTY (linux-x64)",
+      "startedAt": "2026-11-05T05:04:31Z",
+      "status": "COMPLETED",
+      "workflowName": "独立 Agent"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:07:22Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674773/job/127061146358",
+      "name": "PTY 与原生包 (macos-14)",
+      "startedAt": "2026-11-05T05:05:32Z",
+      "status": "COMPLETED",
+      "workflowName": "仓库终端"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:06:53Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674896/job/127061146983",
+      "name": "单元测试 (agent)",
+      "startedAt": "2026-11-05T05:06:16Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:05:02Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971616448/job/127060963702",
+      "name": "单元测试 (agent)",
+      "startedAt": "2026-11-05T05:03:58Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:15:02Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674874/job/127061146800",
+      "name": "桌面 write/restore (windows-latest)",
+      "startedAt": "2026-11-05T05:05:43Z",
+      "status": "COMPLETED",
+      "workflowName": "桌面界面回归"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:12:46Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674826/job/127061146183",
+      "name": "Agent / Node / SQLite / PTY (win32-x64)",
+      "startedAt": "2026-11-05T05:04:32Z",
+      "status": "COMPLETED",
+      "workflowName": "独立 Agent"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:14:21Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674773/job/127061146795",
+      "name": "PTY 与原生包 (windows-latest)",
+      "startedAt": "2026-11-05T05:05:19Z",
+      "status": "COMPLETED",
+      "workflowName": "仓库终端"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:06:57Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674896/job/127061146861",
+      "name": "单元测试 (domain)",
+      "startedAt": "2026-11-05T05:06:05Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:05:18Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971616448/job/127060963545",
+      "name": "单元测试 (domain)",
+      "startedAt": "2026-11-05T05:03:59Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:10:39Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674874/job/127061146946",
+      "name": "桌面 write/restore (macos-15)",
+      "startedAt": "2026-11-05T05:07:26Z",
+      "status": "COMPLETED",
+      "workflowName": "桌面界面回归"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:07:23Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674826/job/127061146312",
+      "name": "Agent / Node / SQLite / PTY (darwin-arm64)",
+      "startedAt": "2026-11-05T05:05:35Z",
+      "status": "COMPLETED",
+      "workflowName": "独立 Agent"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:07:02Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674896/job/127061146782",
+      "name": "单元测试 (protocol)",
+      "startedAt": "2026-11-05T05:06:02Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:05:04Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971616448/job/127060963559",
+      "name": "单元测试 (protocol)",
+      "startedAt": "2026-11-05T05:03:59Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:11:20Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674874/job/127061146576",
+      "name": "桌面 write/restore (macos-15-intel)",
+      "startedAt": "2026-11-05T05:05:22Z",
+      "status": "COMPLETED",
+      "workflowName": "桌面界面回归"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:11:26Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674826/job/127061146165",
+      "name": "Agent / Node / SQLite / PTY (darwin-x64)",
+      "startedAt": "2026-11-05T05:05:08Z",
+      "status": "COMPLETED",
+      "workflowName": "独立 Agent"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:06:37Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674896/job/127061146993",
+      "name": "单元测试 (desktop)",
+      "startedAt": "2026-11-05T05:06:03Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:05:12Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971616448/job/127060963762",
+      "name": "单元测试 (desktop)",
+      "startedAt": "2026-11-05T05:03:59Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:07:27Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674896/job/127061146907",
+      "name": "单元测试 (ui)",
+      "startedAt": "2026-11-05T05:06:56Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:05:20Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971616448/job/127060963578",
+      "name": "单元测试 (ui)",
+      "startedAt": "2026-11-05T05:03:58Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:06:41Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674896/job/127061146944",
+      "name": "单元测试 (web)",
+      "startedAt": "2026-11-05T05:05:05Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:06:00Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971616448/job/127060963811",
+      "name": "单元测试 (web)",
+      "startedAt": "2026-11-05T05:03:59Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:08:15Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674896/job/127061146772",
+      "name": "单元测试 (server)",
+      "startedAt": "2026-11-05T05:06:43Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:06:01Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971616448/job/127060963639",
+      "name": "单元测试 (server)",
+      "startedAt": "2026-11-05T05:03:58Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:09:05Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674896/job/127061147040",
+      "name": "单元测试 (ssh-client)",
+      "startedAt": "2026-11-05T05:06:55Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:06:56Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971616448/job/127060963579",
+      "name": "单元测试 (ssh-client)",
+      "startedAt": "2026-11-05T05:03:58Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:06:46Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674896/job/127061146642",
+      "name": "本地 Git (ubuntu-22.04)",
+      "startedAt": "2026-11-05T05:05:23Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:05:40Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971616448/job/127060963628",
+      "name": "本地 Git (ubuntu-22.04)",
+      "startedAt": "2026-11-05T05:03:58Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:06:45Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674896/job/127061146738",
+      "name": "本地 Git (macos-14)",
+      "startedAt": "2026-11-05T05:05:12Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:05:29Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971616448/job/127060963252",
+      "name": "本地 Git (macos-14)",
+      "startedAt": "2026-11-05T05:03:59Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:10:57Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674896/job/127061146715",
+      "name": "本地 Git (windows-latest)",
+      "startedAt": "2026-11-05T05:04:32Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:08:27Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971616448/job/127060963584",
+      "name": "本地 Git (windows-latest)",
+      "startedAt": "2026-11-05T05:03:59Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:06:14Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674896/job/127061146377",
+      "name": "网络代理 (ubuntu-22.04)",
+      "startedAt": "2026-11-05T05:05:03Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:06:03Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971616448/job/127060963667",
+      "name": "网络代理 (ubuntu-22.04)",
+      "startedAt": "2026-11-05T05:03:59Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:08:13Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674896/job/127061146773",
+      "name": "网络代理 (macos-14)",
+      "startedAt": "2026-11-05T05:06:47Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:05:32Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971616448/job/127060963720",
+      "name": "网络代理 (macos-14)",
+      "startedAt": "2026-11-05T05:03:59Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:12:34Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971674896/job/127061146830",
+      "name": "网络代理 (windows-latest)",
+      "startedAt": "2026-11-05T05:06:03Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-11-05T05:09:29Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/ShaoClean/Alune/actions/runs/41971616448/job/127060963602",
+      "name": "网络代理 (windows-latest)",
+      "startedAt": "2026-11-05T05:03:58Z",
+      "status": "COMPLETED",
+      "workflowName": "单元测试"
+    }
+  ],
+  "url": "https://github.com/ShaoClean/Alune/pull/264"
+}

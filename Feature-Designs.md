@@ -76,3 +76,5 @@
 - [Issue #251：P2 状态、凭据与网络基础实施](Issue-251)
 
 - [Issue #252：P3 仓库、文件与 Git 只读迁移及验收](Issue-252)
+
+- [Issue #253：P4 Git、文件与 Worktree 写入迁移及验收](Issue-253)

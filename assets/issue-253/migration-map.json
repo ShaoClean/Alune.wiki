@@ -1,0 +1,350 @@
+[
+  {
+    "p0Id": "http:apps/server/src/file/file.controller.ts:POST /files/write",
+    "scenario": "P0-FILES-0214",
+    "legacy": "POST /files/write",
+    "rpc": "repositories.prepareWrite → repositories.write/writeFile"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/submodules",
+    "scenario": "P0-EXTENSIONS-0225",
+    "legacy": "POST /repositories/:id/submodules",
+    "rpc": "repositories.prepareWrite → repositories.write/submodules"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/interactive-rebase/preview",
+    "scenario": "P0-CONFLICTS-0227",
+    "legacy": "POST /repositories/:id/interactive-rebase/preview",
+    "rpc": "repositories.read/previewRebase"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/interactive-rebase",
+    "scenario": "P0-CONFLICTS-0229",
+    "legacy": "GET /repositories/:id/interactive-rebase",
+    "rpc": "repositories.read/rebaseState"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/interactive-rebase",
+    "scenario": "P0-CONFLICTS-0231",
+    "legacy": "POST /repositories/:id/interactive-rebase",
+    "rpc": "repositories.prepareWrite → repositories.write/startRebase"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/interactive-rebase/control",
+    "scenario": "P0-CONFLICTS-0233",
+    "legacy": "POST /repositories/:id/interactive-rebase/control",
+    "rpc": "repositories.prepareWrite → repositories.write/controlRebase"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/interactive-rebase/conflict",
+    "scenario": "P0-CONFLICTS-0235",
+    "legacy": "POST /repositories/:id/interactive-rebase/conflict",
+    "rpc": "repositories.read/rebaseConflict"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/interactive-rebase/resolve",
+    "scenario": "P0-CONFLICTS-0237",
+    "legacy": "POST /repositories/:id/interactive-rebase/resolve",
+    "rpc": "repositories.prepareWrite → repositories.write/resolveRebaseConflict"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/ignore-directory",
+    "scenario": "P0-FILES-0239",
+    "legacy": "POST /repositories/:id/ignore-directory",
+    "rpc": "repositories.prepareWrite → repositories.write/ignoreDirectory"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/partial-diff",
+    "scenario": "P0-DIFF-0241",
+    "legacy": "POST /repositories/:id/partial-diff",
+    "rpc": "repositories.prepareWrite → repositories.write/partialDiff"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stage",
+    "scenario": "P0-CHANGES-0243",
+    "legacy": "POST /repositories/:id/stage",
+    "rpc": "repositories.prepareWrite → repositories.write/stage"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/unstage",
+    "scenario": "P0-CHANGES-0245",
+    "legacy": "POST /repositories/:id/unstage",
+    "rpc": "repositories.prepareWrite → repositories.write/unstage"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/commit",
+    "scenario": "P0-CHANGES-0247",
+    "legacy": "POST /repositories/:id/commit",
+    "rpc": "repositories.prepareWrite → repositories.write/commit"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/push",
+    "scenario": "P0-REFS-0249",
+    "legacy": "POST /repositories/:id/push",
+    "rpc": "repositories.prepareWrite → repositories.write/push"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/pull",
+    "scenario": "P0-REFS-0251",
+    "legacy": "POST /repositories/:id/pull",
+    "rpc": "repositories.prepareWrite → repositories.write/pull"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/fetch",
+    "scenario": "P0-REFS-0253",
+    "legacy": "POST /repositories/:id/fetch",
+    "rpc": "repositories.prepareWrite → repositories.write/fetch"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/tags",
+    "scenario": "P0-REFS-0255",
+    "legacy": "GET /repositories/:id/tags",
+    "rpc": "repositories.read/tags"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/tags/remote",
+    "scenario": "P0-REFS-0257",
+    "legacy": "GET /repositories/:id/tags/remote",
+    "rpc": "repositories.read/tags"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/tags",
+    "scenario": "P0-REFS-0259",
+    "legacy": "POST /repositories/:id/tags",
+    "rpc": "repositories.prepareWrite → repositories.write/createTag"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/tags/delete",
+    "scenario": "P0-REFS-0261",
+    "legacy": "POST /repositories/:id/tags/delete",
+    "rpc": "repositories.prepareWrite → repositories.write/deleteTag"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/tags/push",
+    "scenario": "P0-REFS-0263",
+    "legacy": "POST /repositories/:id/tags/push",
+    "rpc": "repositories.prepareWrite → repositories.write/pushTag"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/tags/checkout",
+    "scenario": "P0-REFS-0265",
+    "legacy": "POST /repositories/:id/tags/checkout",
+    "rpc": "repositories.prepareWrite → repositories.write/checkoutTag"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/branch",
+    "scenario": "P0-REFS-0267",
+    "legacy": "POST /repositories/:id/branch",
+    "rpc": "repositories.prepareWrite → repositories.write/createBranch"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/switch",
+    "scenario": "P0-REFS-0269",
+    "legacy": "POST /repositories/:id/switch",
+    "rpc": "repositories.prepareWrite → repositories.write/switchBranch"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/branch/delete",
+    "scenario": "P0-REFS-0271",
+    "legacy": "POST /repositories/:id/branch/delete",
+    "rpc": "repositories.prepareWrite → repositories.write/deleteBranch"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/merge",
+    "scenario": "P0-CHANGES-0273",
+    "legacy": "POST /repositories/:id/merge",
+    "rpc": "repositories.prepareWrite → repositories.write/merge"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/rebase",
+    "scenario": "P0-CONFLICTS-0275",
+    "legacy": "POST /repositories/:id/rebase",
+    "rpc": "repositories.prepareWrite → repositories.write/rebase"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stash",
+    "scenario": "P0-REFS-0277",
+    "legacy": "POST /repositories/:id/stash",
+    "rpc": "repositories.prepareWrite → repositories.write/stash"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stash/pop",
+    "scenario": "P0-REFS-0279",
+    "legacy": "POST /repositories/:id/stash/pop",
+    "rpc": "repositories.prepareWrite → repositories.write/stashPop"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stash/apply",
+    "scenario": "P0-REFS-0281",
+    "legacy": "POST /repositories/:id/stash/apply",
+    "rpc": "repositories.prepareWrite → repositories.write/stashApply"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stash/drop",
+    "scenario": "P0-REFS-0283",
+    "legacy": "POST /repositories/:id/stash/drop",
+    "rpc": "repositories.prepareWrite → repositories.write/stashDrop"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/checkout",
+    "scenario": "P0-REFS-0285",
+    "legacy": "POST /repositories/:id/checkout",
+    "rpc": "repositories.prepareWrite → repositories.write/checkout"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/workspace-file/preview",
+    "scenario": "P0-FILES-0287",
+    "legacy": "POST /repositories/:id/workspace-file/preview",
+    "rpc": "repositories.read/previewWorkspaceFile"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/workspace-file",
+    "scenario": "P0-FILES-0289",
+    "legacy": "POST /repositories/:id/workspace-file",
+    "rpc": "repositories.prepareWrite → repositories.write/mutateWorkspaceFile"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/delete-new-file/preview",
+    "scenario": "P0-CHANGES-0291",
+    "legacy": "POST /repositories/:id/delete-new-file/preview",
+    "rpc": "repositories.read/previewNewFileDeletion"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/discard-changes/preview",
+    "scenario": "P0-CHANGES-0293",
+    "legacy": "POST /repositories/:id/discard-changes/preview",
+    "rpc": "repositories.read/previewDiscardChanges"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/discard-changes",
+    "scenario": "P0-CHANGES-0295",
+    "legacy": "POST /repositories/:id/discard-changes",
+    "rpc": "repositories.prepareWrite → repositories.write/discardChanges"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/delete-new-file",
+    "scenario": "P0-CHANGES-0297",
+    "legacy": "POST /repositories/:id/delete-new-file",
+    "rpc": "repositories.prepareWrite → repositories.write/deleteNewFile"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/reset",
+    "scenario": "P0-CONFLICTS-0299",
+    "legacy": "POST /repositories/:id/reset",
+    "rpc": "repositories.prepareWrite → repositories.write/reset"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/cherry-pick",
+    "scenario": "P0-CONFLICTS-0301",
+    "legacy": "POST /repositories/:id/cherry-pick",
+    "rpc": "repositories.prepareWrite → repositories.write/cherryPick"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/revert",
+    "scenario": "P0-CONFLICTS-0303",
+    "legacy": "POST /repositories/:id/revert",
+    "rpc": "repositories.prepareWrite → repositories.write/revert"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/conflicts/continue",
+    "scenario": "P0-CHANGES-0305",
+    "legacy": "POST /repositories/:id/conflicts/continue",
+    "rpc": "repositories.prepareWrite → repositories.write/continueOperation"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/conflicts/skip",
+    "scenario": "P0-CHANGES-0307",
+    "legacy": "POST /repositories/:id/conflicts/skip",
+    "rpc": "repositories.prepareWrite → repositories.write/skipOperation"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/conflicts/abort",
+    "scenario": "P0-CHANGES-0309",
+    "legacy": "POST /repositories/:id/conflicts/abort",
+    "rpc": "repositories.prepareWrite → repositories.write/abortOperation"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/conflicts/resolve-file",
+    "scenario": "P0-CONFLICTS-0311",
+    "legacy": "POST /repositories/:id/conflicts/resolve-file",
+    "rpc": "repositories.prepareWrite → repositories.write/resolveConflictFile"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/conflicts/resolve-block",
+    "scenario": "P0-CONFLICTS-0313",
+    "legacy": "POST /repositories/:id/conflicts/resolve-block",
+    "rpc": "repositories.prepareWrite → repositories.write/resolveConflictBlock"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/operation",
+    "scenario": "P0-REFS-0315",
+    "legacy": "GET /repositories/:id/operation",
+    "rpc": "repositories.operation"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/operation/cancel",
+    "scenario": "P0-REFS-0317",
+    "legacy": "POST /repositories/:id/operation/cancel",
+    "rpc": "repositories.cancelWrite"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/history/deepen",
+    "scenario": "P0-HISTORY-0319",
+    "legacy": "POST /repositories/:id/history/deepen",
+    "rpc": "repositories.prepareWrite → repositories.write/deepen"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/branch/rename",
+    "scenario": "P0-REFS-0321",
+    "legacy": "POST /repositories/:id/branch/rename",
+    "rpc": "repositories.prepareWrite → repositories.write/renameBranch"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stash/show",
+    "scenario": "P0-REFS-0323",
+    "legacy": "POST /repositories/:id/stash/show",
+    "rpc": "repositories.read/stashDiff"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/remotes",
+    "scenario": "P0-REFS-0325",
+    "legacy": "POST /repositories/:id/remotes",
+    "rpc": "repositories.prepareWrite → repositories.write/addRemote"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/signing",
+    "scenario": "P0-EXTENSIONS-0327",
+    "legacy": "GET /repositories/:id/signing",
+    "rpc": "repositories.read/signing"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/signing",
+    "scenario": "P0-EXTENSIONS-0329",
+    "legacy": "POST /repositories/:id/signing",
+    "rpc": "repositories.prepareWrite → repositories.write/saveSigningConfig"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/signatures",
+    "scenario": "P0-EXTENSIONS-0331",
+    "legacy": "POST /repositories/:id/signatures",
+    "rpc": "repositories.read/signatures"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/author",
+    "scenario": "P0-CHANGES-0333",
+    "legacy": "POST /repositories/:id/author",
+    "rpc": "repositories.prepareWrite → repositories.write/saveAuthor"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/worktrees/create",
+    "scenario": "P0-WORKTREES-0335",
+    "legacy": "POST /repositories/:id/worktrees/create",
+    "rpc": "repositories.prepareWrite → repositories.write/createWorktree"
+  },
+  {
+    "p0Id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/worktrees/remove",
+    "scenario": "P0-WORKTREES-0337",
+    "legacy": "POST /repositories/:id/worktrees/remove",
+    "rpc": "repositories.prepareWrite → repositories.write/removeWorktree"
+  }
+]

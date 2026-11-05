@@ -1,0 +1,1653 @@
+{
+  "schemaVersion": 1,
+  "sha": "18a7e6072c1f8880c14402a7f1f7c1e24e2f13dd",
+  "implementationSha": "18a7e6072c1f8880c14402a7f1f7c1e24e2f13dd",
+  "dirty": false,
+  "platform": "darwin",
+  "arch": "arm64",
+  "osRelease": "24.5.0",
+  "node": "v22.23.3",
+  "lfsVersion": "git-lfs/3.8.1 (GitHub; darwin arm64; go 1.27.3; git a662a6db)",
+  "samples": 20,
+  "methodology": {
+    "cold": "fresh application process; OS page cache NOT flushed",
+    "warm": "same process, one warm-up excluded",
+    "transport": "HTTP read bridge + production stdio Agent, loopback",
+    "caller": "node:http; fresh first-request socket, response decoding timed identically",
+    "sourceRoot": "current checkout",
+    "memory": "25ms sampled aggregate RSS of application worker and observed descendants; includes startup; may miss short-lived peaks",
+    "processes": "25ms observed descendants; remaining PIDs checked 100ms after exit; short-lived/orphan races can be missed",
+    "terminal": "input to receipt of 64 KiB output plus sentinel; includes Node command startup; 1ms polling",
+    "limitations": [
+      "No SSH performance measured",
+      "No OS-cold cache claim",
+      "No UI rendering timing"
+    ]
+  },
+  "results": [
+    {
+      "name": "small",
+      "files": 21,
+      "largeMiB": 0,
+      "commits": 61,
+      "cold": [
+        {
+          "rows": [
+            {
+              "status": 17.693624999999997,
+              "diff": 18.55374999999998,
+              "history": 31.81287500000002
+            }
+          ],
+          "nodeMaxRssKiB": 43504,
+          "peakRssKiB": 100080,
+          "peakProcesses": 6,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 20.98841600000003,
+              "diff": 17.024249999999995,
+              "history": 34.10050000000001
+            }
+          ],
+          "nodeMaxRssKiB": 43344,
+          "peakRssKiB": 100704,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 19.268708000000004,
+              "diff": 13.45904200000001,
+              "history": 32.71924999999999
+            }
+          ],
+          "nodeMaxRssKiB": 43728,
+          "peakRssKiB": 99840,
+          "peakProcesses": 6,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 16.829082999999997,
+              "diff": 13.825375000000008,
+              "history": 37.46975000000003
+            }
+          ],
+          "nodeMaxRssKiB": 43312,
+          "peakRssKiB": 98688,
+          "peakProcesses": 6,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 19.916541999999993,
+              "diff": 13.883207999999996,
+              "history": 32.434833000000026
+            }
+          ],
+          "nodeMaxRssKiB": 43584,
+          "peakRssKiB": 97872,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 19.68520799999999,
+              "diff": 13.922792000000015,
+              "history": 30.980250000000012
+            }
+          ],
+          "nodeMaxRssKiB": 43104,
+          "peakRssKiB": 97248,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 17.507416999999975,
+              "diff": 14.353749999999991,
+              "history": 34.776250000000005
+            }
+          ],
+          "nodeMaxRssKiB": 43120,
+          "peakRssKiB": 98672,
+          "peakProcesses": 6,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 18.938500000000005,
+              "diff": 14.30725000000001,
+              "history": 37.57408399999997
+            }
+          ],
+          "nodeMaxRssKiB": 43616,
+          "peakRssKiB": 95984,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 17.82004200000003,
+              "diff": 13.586500000000001,
+              "history": 28.357583000000034
+            }
+          ],
+          "nodeMaxRssKiB": 43536,
+          "peakRssKiB": 100720,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 16.946874999999977,
+              "diff": 13.436624999999992,
+              "history": 35.142750000000035
+            }
+          ],
+          "nodeMaxRssKiB": 43776,
+          "peakRssKiB": 97584,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 18.497415999999987,
+              "diff": 13.96954199999999,
+              "history": 36.249333000000036
+            }
+          ],
+          "nodeMaxRssKiB": 43488,
+          "peakRssKiB": 99808,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 26.303792000000016,
+              "diff": 21.51083399999999,
+              "history": 42.20491700000002
+            }
+          ],
+          "nodeMaxRssKiB": 43648,
+          "peakRssKiB": 97856,
+          "peakProcesses": 4,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 20.289917000000003,
+              "diff": 15.453291999999976,
+              "history": 34.853875000000016
+            }
+          ],
+          "nodeMaxRssKiB": 43712,
+          "peakRssKiB": 97424,
+          "peakProcesses": 2,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 18.057750000000027,
+              "diff": 13.401665999999977,
+              "history": 29.882417000000032
+            }
+          ],
+          "nodeMaxRssKiB": 44064,
+          "peakRssKiB": 99472,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 17.813625000000002,
+              "diff": 14.235708999999986,
+              "history": 40.95791699999995
+            }
+          ],
+          "nodeMaxRssKiB": 43328,
+          "peakRssKiB": 100448,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 20.512333000000012,
+              "diff": 16.662000000000035,
+              "history": 51.37058300000001
+            }
+          ],
+          "nodeMaxRssKiB": 43456,
+          "peakRssKiB": 96976,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 20.86737499999998,
+              "diff": 13.65116599999999,
+              "history": 38.413208
+            }
+          ],
+          "nodeMaxRssKiB": 43600,
+          "peakRssKiB": 100640,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 19.152541999999983,
+              "diff": 13.947708000000006,
+              "history": 32.73812499999997
+            }
+          ],
+          "nodeMaxRssKiB": 43328,
+          "peakRssKiB": 99584,
+          "peakProcesses": 6,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 19.747709000000015,
+              "diff": 14.040791999999954,
+              "history": 30.243583
+            }
+          ],
+          "nodeMaxRssKiB": 43808,
+          "peakRssKiB": 96736,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 17.43616700000001,
+              "diff": 13.605916000000036,
+              "history": 27.309792000000016
+            }
+          ],
+          "nodeMaxRssKiB": 43536,
+          "peakRssKiB": 96752,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        }
+      ],
+      "warm": {
+        "rows": [
+          {
+            "status": 9.25162499999999,
+            "diff": 13.378749999999968,
+            "history": 26.83766700000001
+          },
+          {
+            "status": 9.762292000000002,
+            "diff": 11.611208000000033,
+            "history": 29.351666000000023
+          },
+          {
+            "status": 9.391999999999996,
+            "diff": 12.033333999999968,
+            "history": 28.065292
+          },
+          {
+            "status": 17.903999999999996,
+            "diff": 15.14874999999995,
+            "history": 33.256624999999985
+          },
+          {
+            "status": 16.473292000000015,
+            "diff": 11.362792000000013,
+            "history": 32.36095799999998
+          },
+          {
+            "status": 18.046708999999964,
+            "diff": 13.908666999999923,
+            "history": 34.42212499999994
+          },
+          {
+            "status": 13.742250000000013,
+            "diff": 12.972250000000031,
+            "history": 36.30199999999991
+          },
+          {
+            "status": 12.99529199999995,
+            "diff": 12.554417000000058,
+            "history": 33.94145800000001
+          },
+          {
+            "status": 12.237374999999929,
+            "diff": 15.050958000000037,
+            "history": 41.88945799999999
+          },
+          {
+            "status": 11.528374999999983,
+            "diff": 11.82491600000003,
+            "history": 30.299082999999996
+          },
+          {
+            "status": 12.376792000000023,
+            "diff": 12.234625000000051,
+            "history": 33.500541999999996
+          },
+          {
+            "status": 12.665917000000036,
+            "diff": 12.440832999999998,
+            "history": 34.22083400000008
+          },
+          {
+            "status": 11.83137499999998,
+            "diff": 12.210042000000044,
+            "history": 31.614209000000074
+          },
+          {
+            "status": 11.15691599999991,
+            "diff": 12.647625000000062,
+            "history": 34.19312500000001
+          },
+          {
+            "status": 13.028792000000067,
+            "diff": 13.206208999999944,
+            "history": 35.12787500000013
+          },
+          {
+            "status": 11.117999999999938,
+            "diff": 12.616416999999956,
+            "history": 37.790958000000046
+          },
+          {
+            "status": 14.269583999999895,
+            "diff": 12.228207999999995,
+            "history": 29.480000000000018
+          },
+          {
+            "status": 11.889250000000175,
+            "diff": 11.95558300000016,
+            "history": 31.54495799999995
+          },
+          {
+            "status": 13.413000000000011,
+            "diff": 12.810249999999996,
+            "history": 49.5709589999999
+          },
+          {
+            "status": 12.48766599999999,
+            "diff": 11.760416999999961,
+            "history": 33.517040999999836
+          }
+        ],
+        "nodeMaxRssKiB": 50128,
+        "peakRssKiB": 124112,
+        "peakProcesses": 5,
+        "remainingProcesses": []
+      },
+      "summary": {
+        "cold": {
+          "status": {
+            "p50Ms": 18.938500000000005,
+            "p95Ms": 20.98841600000003
+          },
+          "diff": {
+            "p50Ms": 13.947708000000006,
+            "p95Ms": 18.55374999999998
+          },
+          "history": {
+            "p50Ms": 34.10050000000001,
+            "p95Ms": 42.20491700000002
+          }
+        },
+        "warm": {
+          "status": {
+            "p50Ms": 12.376792000000023,
+            "p95Ms": 17.903999999999996
+          },
+          "diff": {
+            "p50Ms": 12.440832999999998,
+            "p95Ms": 15.050958000000037
+          },
+          "history": {
+            "p50Ms": 33.500541999999996,
+            "p95Ms": 41.88945799999999
+          }
+        }
+      }
+    },
+    {
+      "name": "many-files",
+      "files": 5001,
+      "largeMiB": 0,
+      "commits": 61,
+      "cold": [
+        {
+          "rows": [
+            {
+              "status": 31.108542,
+              "diff": 16.99579200000005,
+              "history": 44.99112500000001
+            }
+          ],
+          "nodeMaxRssKiB": 44080,
+          "peakRssKiB": 101520,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 24.805041999999986,
+              "diff": 14.567583000000013,
+              "history": 39.58779199999998
+            }
+          ],
+          "nodeMaxRssKiB": 43664,
+          "peakRssKiB": 98624,
+          "peakProcesses": 4,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 31.272415999999993,
+              "diff": 17.96741700000001,
+              "history": 41.222959
+            }
+          ],
+          "nodeMaxRssKiB": 43968,
+          "peakRssKiB": 101072,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 25.449458999999962,
+              "diff": 15.030167000000006,
+              "history": 37.25458400000002
+            }
+          ],
+          "nodeMaxRssKiB": 43696,
+          "peakRssKiB": 98432,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 28.001291999999978,
+              "diff": 13.696667000000048,
+              "history": 37.18354199999999
+            }
+          ],
+          "nodeMaxRssKiB": 43728,
+          "peakRssKiB": 97152,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 25.615166999999985,
+              "diff": 14.65891700000003,
+              "history": 32.24000000000001
+            }
+          ],
+          "nodeMaxRssKiB": 42976,
+          "peakRssKiB": 96496,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 25.069375000000008,
+              "diff": 14.360749999999996,
+              "history": 36.69554099999999
+            }
+          ],
+          "nodeMaxRssKiB": 43440,
+          "peakRssKiB": 97968,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 26.56804200000002,
+              "diff": 14.330416000000014,
+              "history": 30.201000000000022
+            }
+          ],
+          "nodeMaxRssKiB": 43792,
+          "peakRssKiB": 97264,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 26.0505,
+              "diff": 14.495291000000009,
+              "history": 32.73554200000001
+            }
+          ],
+          "nodeMaxRssKiB": 43536,
+          "peakRssKiB": 100752,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 25.532208000000026,
+              "diff": 15.452374999999961,
+              "history": 34.3965
+            }
+          ],
+          "nodeMaxRssKiB": 43264,
+          "peakRssKiB": 98624,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 24.394374999999968,
+              "diff": 16.219333000000006,
+              "history": 36.67654199999998
+            }
+          ],
+          "nodeMaxRssKiB": 43888,
+          "peakRssKiB": 100624,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 24.793582999999984,
+              "diff": 14.45154199999996,
+              "history": 33.79554200000001
+            }
+          ],
+          "nodeMaxRssKiB": 43984,
+          "peakRssKiB": 99040,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 25.464042000000006,
+              "diff": 14.54804200000001,
+              "history": 33.469875
+            }
+          ],
+          "nodeMaxRssKiB": 43728,
+          "peakRssKiB": 98112,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 25.777208,
+              "diff": 14.393000000000029,
+              "history": 33.04287499999998
+            }
+          ],
+          "nodeMaxRssKiB": 43616,
+          "peakRssKiB": 100752,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 25.270542000000006,
+              "diff": 15.013999999999953,
+              "history": 46.05462499999999
+            }
+          ],
+          "nodeMaxRssKiB": 43440,
+          "peakRssKiB": 98608,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 28.593917000000005,
+              "diff": 14.773000000000025,
+              "history": 30.89745800000003
+            }
+          ],
+          "nodeMaxRssKiB": 43872,
+          "peakRssKiB": 97216,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 24.735499999999973,
+              "diff": 14.478000000000009,
+              "history": 32.45379200000002
+            }
+          ],
+          "nodeMaxRssKiB": 43648,
+          "peakRssKiB": 100176,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 26.222957999999977,
+              "diff": 17.497792000000004,
+              "history": 32.177625000000035
+            }
+          ],
+          "nodeMaxRssKiB": 43632,
+          "peakRssKiB": 97392,
+          "peakProcesses": 4,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 25.52770799999999,
+              "diff": 15.186916999999994,
+              "history": 32.679209000000014
+            }
+          ],
+          "nodeMaxRssKiB": 43568,
+          "peakRssKiB": 100208,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 25.223250000000007,
+              "diff": 15.969249999999988,
+              "history": 37.29162500000001
+            }
+          ],
+          "nodeMaxRssKiB": 43616,
+          "peakRssKiB": 96880,
+          "peakProcesses": 6,
+          "remainingProcesses": []
+        }
+      ],
+      "warm": {
+        "rows": [
+          {
+            "status": 20.792374999999993,
+            "diff": 17.141291000000024,
+            "history": 29.21220900000003
+          },
+          {
+            "status": 16.941917000000046,
+            "diff": 14.325791000000038,
+            "history": 30.376750000000015
+          },
+          {
+            "status": 17.777333,
+            "diff": 13.508832999999981,
+            "history": 29.431040999999993
+          },
+          {
+            "status": 16.652624999999944,
+            "diff": 15.150541999999973,
+            "history": 34.70354199999997
+          },
+          {
+            "status": 18.11466699999994,
+            "diff": 13.167124999999942,
+            "history": 31.37575000000004
+          },
+          {
+            "status": 16.981249999999932,
+            "diff": 14.012707999999975,
+            "history": 31.236666000000014
+          },
+          {
+            "status": 16.938916999999947,
+            "diff": 15.128375000000005,
+            "history": 30.317959000000087
+          },
+          {
+            "status": 17.336625000000026,
+            "diff": 12.902832999999987,
+            "history": 29.922707999999943
+          },
+          {
+            "status": 17.212999999999965,
+            "diff": 14.05458299999998,
+            "history": 28.631166000000007
+          },
+          {
+            "status": 17.07116700000006,
+            "diff": 13.498708000000079,
+            "history": 32.444208
+          },
+          {
+            "status": 19.31062499999996,
+            "diff": 12.259249999999952,
+            "history": 31.22787500000004
+          },
+          {
+            "status": 19.00754100000006,
+            "diff": 13.755832999999939,
+            "history": 32.724709000000075
+          },
+          {
+            "status": 18.788332999999966,
+            "diff": 13.360291000000188,
+            "history": 32.87579200000005
+          },
+          {
+            "status": 18.40908300000001,
+            "diff": 12.984667000000172,
+            "history": 33.40645799999993
+          },
+          {
+            "status": 17.015792000000147,
+            "diff": 13.29600000000005,
+            "history": 31.354708999999957
+          },
+          {
+            "status": 16.08741699999996,
+            "diff": 12.532458000000133,
+            "history": 30.41083300000014
+          },
+          {
+            "status": 16.225124999999935,
+            "diff": 14.302415999999994,
+            "history": 30.263083999999935
+          },
+          {
+            "status": 17.286708999999973,
+            "diff": 13.595749999999953,
+            "history": 37.24504100000013
+          },
+          {
+            "status": 17.47499999999991,
+            "diff": 13.968041000000085,
+            "history": 31.92295799999988
+          },
+          {
+            "status": 17.073917000000165,
+            "diff": 13.502791000000116,
+            "history": 34.06741599999987
+          }
+        ],
+        "nodeMaxRssKiB": 49680,
+        "peakRssKiB": 126880,
+        "peakProcesses": 6,
+        "remainingProcesses": []
+      },
+      "summary": {
+        "cold": {
+          "status": {
+            "p50Ms": 25.52770799999999,
+            "p95Ms": 31.108542
+          },
+          "diff": {
+            "p50Ms": 14.65891700000003,
+            "p95Ms": 17.497792000000004
+          },
+          "history": {
+            "p50Ms": 33.79554200000001,
+            "p95Ms": 44.99112500000001
+          }
+        },
+        "warm": {
+          "status": {
+            "p50Ms": 17.212999999999965,
+            "p95Ms": 19.31062499999996
+          },
+          "diff": {
+            "p50Ms": 13.508832999999981,
+            "p95Ms": 15.150541999999973
+          },
+          "history": {
+            "p50Ms": 31.236666000000014,
+            "p95Ms": 34.70354199999997
+          }
+        }
+      }
+    },
+    {
+      "name": "large-file",
+      "files": 22,
+      "largeMiB": 64,
+      "commits": 61,
+      "cold": [
+        {
+          "rows": [
+            {
+              "status": 159.442834,
+              "diff": 13.303290999999945,
+              "history": 28.364667000000054
+            }
+          ],
+          "nodeMaxRssKiB": 43472,
+          "peakRssKiB": 155376,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 161.19208400000002,
+              "diff": 13.913999999999987,
+              "history": 30.57233400000007
+            }
+          ],
+          "nodeMaxRssKiB": 43392,
+          "peakRssKiB": 162320,
+          "peakProcesses": 6,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 169.37079199999994,
+              "diff": 13.84841599999993,
+              "history": 31.720000000000027
+            }
+          ],
+          "nodeMaxRssKiB": 43680,
+          "peakRssKiB": 156848,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 164.12758399999996,
+              "diff": 15.83583299999998,
+              "history": 35.07229200000006
+            }
+          ],
+          "nodeMaxRssKiB": 43456,
+          "peakRssKiB": 161232,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 163.97900000000004,
+              "diff": 17.35520900000006,
+              "history": 31.27662500000008
+            }
+          ],
+          "nodeMaxRssKiB": 44240,
+          "peakRssKiB": 163792,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 158.70329100000004,
+              "diff": 13.310917000000018,
+              "history": 29.665833999999904
+            }
+          ],
+          "nodeMaxRssKiB": 43440,
+          "peakRssKiB": 162656,
+          "peakProcesses": 6,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 159.75745799999999,
+              "diff": 13.066583000000037,
+              "history": 29.909917000000064
+            }
+          ],
+          "nodeMaxRssKiB": 43440,
+          "peakRssKiB": 158912,
+          "peakProcesses": 4,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 162.46975000000003,
+              "diff": 13.921833000000106,
+              "history": 32.95754199999999
+            }
+          ],
+          "nodeMaxRssKiB": 43712,
+          "peakRssKiB": 161568,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 162.812459,
+              "diff": 15.875957999999969,
+              "history": 33.323334000000045
+            }
+          ],
+          "nodeMaxRssKiB": 43632,
+          "peakRssKiB": 159616,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 163.091459,
+              "diff": 13.576374999999985,
+              "history": 31.55099999999993
+            }
+          ],
+          "nodeMaxRssKiB": 43472,
+          "peakRssKiB": 157296,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 164.52937500000002,
+              "diff": 14.977208000000019,
+              "history": 33.605790999999954
+            }
+          ],
+          "nodeMaxRssKiB": 43792,
+          "peakRssKiB": 157392,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 162.361875,
+              "diff": 13.591082999999912,
+              "history": 32.18337500000007
+            }
+          ],
+          "nodeMaxRssKiB": 43968,
+          "peakRssKiB": 163120,
+          "peakProcesses": 6,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 161.743583,
+              "diff": 14.430375000000026,
+              "history": 33.5486249999999
+            }
+          ],
+          "nodeMaxRssKiB": 43248,
+          "peakRssKiB": 158208,
+          "peakProcesses": 4,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 172.07125000000002,
+              "diff": 14.335707999999954,
+              "history": 33.06791599999997
+            }
+          ],
+          "nodeMaxRssKiB": 43616,
+          "peakRssKiB": 156928,
+          "peakProcesses": 4,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 162.43900000000002,
+              "diff": 14.39241699999991,
+              "history": 36.75320799999997
+            }
+          ],
+          "nodeMaxRssKiB": 43184,
+          "peakRssKiB": 158400,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 172.58858300000003,
+              "diff": 15.050958000000037,
+              "history": 43.750291999999945
+            }
+          ],
+          "nodeMaxRssKiB": 43456,
+          "peakRssKiB": 157136,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 160.59041699999995,
+              "diff": 14.114334000000099,
+              "history": 34.568083
+            }
+          ],
+          "nodeMaxRssKiB": 43744,
+          "peakRssKiB": 161360,
+          "peakProcesses": 6,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 167.838167,
+              "diff": 14.900000000000091,
+              "history": 38.64187500000003
+            }
+          ],
+          "nodeMaxRssKiB": 43520,
+          "peakRssKiB": 159136,
+          "peakProcesses": 3,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 161.39266700000002,
+              "diff": 14.105374999999981,
+              "history": 32.09537499999999
+            }
+          ],
+          "nodeMaxRssKiB": 43344,
+          "peakRssKiB": 155360,
+          "peakProcesses": 6,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 162.50612500000005,
+              "diff": 14.06041700000003,
+              "history": 45.20454100000006
+            }
+          ],
+          "nodeMaxRssKiB": 43168,
+          "peakRssKiB": 159920,
+          "peakProcesses": 4,
+          "remainingProcesses": []
+        }
+      ],
+      "warm": {
+        "rows": [
+          {
+            "status": 152.78387500000008,
+            "diff": 13.025666999999999,
+            "history": 27.887959000000023
+          },
+          {
+            "status": 152.06887499999993,
+            "diff": 12.650666999999999,
+            "history": 29.302874999999972
+          },
+          {
+            "status": 149.539584,
+            "diff": 12.479250000000093,
+            "history": 27.070042000000058
+          },
+          {
+            "status": 152.000542,
+            "diff": 12.721958000000086,
+            "history": 28.81620799999996
+          },
+          {
+            "status": 153.24087499999996,
+            "diff": 13.503791999999976,
+            "history": 30.884291000000076
+          },
+          {
+            "status": 153.98137499999984,
+            "diff": 12.708499999999958,
+            "history": 39.60312500000009
+          },
+          {
+            "status": 159.040792,
+            "diff": 13.966791999999941,
+            "history": 38.307374999999865
+          },
+          {
+            "status": 155.58374999999978,
+            "diff": 13.04129200000034,
+            "history": 32.34445800000003
+          },
+          {
+            "status": 158.75483299999996,
+            "diff": 14.105999999999767,
+            "history": 41.20229199999994
+          },
+          {
+            "status": 158.53829200000018,
+            "diff": 13.105791999999838,
+            "history": 39.04020899999978
+          },
+          {
+            "status": 153.59645799999998,
+            "diff": 13.267041999999947,
+            "history": 31.123999999999796
+          },
+          {
+            "status": 154.02250000000004,
+            "diff": 12.68829199999982,
+            "history": 29.730499999999665
+          },
+          {
+            "status": 154.45337500000005,
+            "diff": 13.167249999999967,
+            "history": 32.93199999999979
+          },
+          {
+            "status": 153.9968329999997,
+            "diff": 13.739166999999725,
+            "history": 31.573832999999922
+          },
+          {
+            "status": 161.9853750000002,
+            "diff": 13.069667000000209,
+            "history": 30.988166999999976
+          },
+          {
+            "status": 153.36995799999977,
+            "diff": 12.651792000000114,
+            "history": 33.0786250000001
+          },
+          {
+            "status": 154.07074999999986,
+            "diff": 13.791083999999955,
+            "history": 27.692541999999776
+          },
+          {
+            "status": 154.18687500000033,
+            "diff": 13.553834000000279,
+            "history": 30.43987500000003
+          },
+          {
+            "status": 154.19795800000065,
+            "diff": 12.612624999999753,
+            "history": 29.764124999999694
+          },
+          {
+            "status": 157.24541599999975,
+            "diff": 12.6553329999997,
+            "history": 32.33562499999971
+          }
+        ],
+        "nodeMaxRssKiB": 50304,
+        "peakRssKiB": 187040,
+        "peakProcesses": 6,
+        "remainingProcesses": []
+      },
+      "summary": {
+        "cold": {
+          "status": {
+            "p50Ms": 162.46975000000003,
+            "p95Ms": 172.07125000000002
+          },
+          "diff": {
+            "p50Ms": 14.105374999999981,
+            "p95Ms": 15.875957999999969
+          },
+          "history": {
+            "p50Ms": 32.95754199999999,
+            "p95Ms": 43.750291999999945
+          }
+        },
+        "warm": {
+          "status": {
+            "p50Ms": 154.02250000000004,
+            "p95Ms": 159.040792
+          },
+          "diff": {
+            "p50Ms": 13.04129200000034,
+            "p95Ms": 13.966791999999941
+          },
+          "history": {
+            "p50Ms": 30.988166999999976,
+            "p95Ms": 39.60312500000009
+          }
+        }
+      }
+    },
+    {
+      "name": "lfs",
+      "files": 23,
+      "largeMiB": 64,
+      "commits": 61,
+      "cold": [
+        {
+          "rows": [
+            {
+              "status": 230.42249999999996,
+              "diff": 14.256375000000048,
+              "history": 36.569541999999956
+            }
+          ],
+          "nodeMaxRssKiB": 43632,
+          "peakRssKiB": 116144,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 200.16766600000005,
+              "diff": 14.188791999999921,
+              "history": 34.25887499999999
+            }
+          ],
+          "nodeMaxRssKiB": 43664,
+          "peakRssKiB": 116640,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 181.849292,
+              "diff": 15.01541700000007,
+              "history": 31.033500000000004
+            }
+          ],
+          "nodeMaxRssKiB": 43280,
+          "peakRssKiB": 116336,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 175.48145899999997,
+              "diff": 13.927999999999997,
+              "history": 31.950874999999996
+            }
+          ],
+          "nodeMaxRssKiB": 42976,
+          "peakRssKiB": 115280,
+          "peakProcesses": 6,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 166.34291599999995,
+              "diff": 14.764833000000067,
+              "history": 33.49883299999999
+            }
+          ],
+          "nodeMaxRssKiB": 43408,
+          "peakRssKiB": 116544,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 172.11104099999994,
+              "diff": 14.272624999999948,
+              "history": 38.127374999999915
+            }
+          ],
+          "nodeMaxRssKiB": 43328,
+          "peakRssKiB": 116000,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 168.06012499999997,
+              "diff": 14.417042000000038,
+              "history": 33.886249999999905
+            }
+          ],
+          "nodeMaxRssKiB": 43200,
+          "peakRssKiB": 116016,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 173.47400000000005,
+              "diff": 13.457458999999972,
+              "history": 32.11795899999993
+            }
+          ],
+          "nodeMaxRssKiB": 43424,
+          "peakRssKiB": 116288,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 176.13825000000003,
+              "diff": 16.813540999999987,
+              "history": 34.646208
+            }
+          ],
+          "nodeMaxRssKiB": 43904,
+          "peakRssKiB": 117216,
+          "peakProcesses": 6,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 167.82000000000005,
+              "diff": 14.636375000000044,
+              "history": 33.64754099999993
+            }
+          ],
+          "nodeMaxRssKiB": 43296,
+          "peakRssKiB": 116112,
+          "peakProcesses": 6,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 179.08216599999997,
+              "diff": 13.965874999999983,
+              "history": 33.622749999999996
+            }
+          ],
+          "nodeMaxRssKiB": 43744,
+          "peakRssKiB": 115520,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 172.328458,
+              "diff": 17.202666000000022,
+              "history": 34.006000000000085
+            }
+          ],
+          "nodeMaxRssKiB": 43728,
+          "peakRssKiB": 115952,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 167.15441700000002,
+              "diff": 15.807165999999938,
+              "history": 38.69516699999997
+            }
+          ],
+          "nodeMaxRssKiB": 43776,
+          "peakRssKiB": 115936,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 193.18316699999997,
+              "diff": 14.928749999999923,
+              "history": 35.747292000000016
+            }
+          ],
+          "nodeMaxRssKiB": 43536,
+          "peakRssKiB": 115344,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 169.49537499999997,
+              "diff": 13.47520899999995,
+              "history": 31.843500000000063
+            }
+          ],
+          "nodeMaxRssKiB": 43664,
+          "peakRssKiB": 116768,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 171.60283400000003,
+              "diff": 13.697000000000003,
+              "history": 44.83674999999994
+            }
+          ],
+          "nodeMaxRssKiB": 43712,
+          "peakRssKiB": 116048,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 167.275125,
+              "diff": 15.92795799999999,
+              "history": 36.837042
+            }
+          ],
+          "nodeMaxRssKiB": 44160,
+          "peakRssKiB": 115776,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 200.816083,
+              "diff": 14.452875000000063,
+              "history": 34.64741700000002
+            }
+          ],
+          "nodeMaxRssKiB": 43360,
+          "peakRssKiB": 115296,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 168.43158299999993,
+              "diff": 14.215124999999944,
+              "history": 36.85466699999995
+            }
+          ],
+          "nodeMaxRssKiB": 43264,
+          "peakRssKiB": 118464,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        },
+        {
+          "rows": [
+            {
+              "status": 172.93774999999994,
+              "diff": 13.746874999999932,
+              "history": 33.39783299999999
+            }
+          ],
+          "nodeMaxRssKiB": 43008,
+          "peakRssKiB": 115360,
+          "peakProcesses": 5,
+          "remainingProcesses": []
+        }
+      ],
+      "warm": {
+        "rows": [
+          {
+            "status": 191.298542,
+            "diff": 14.543000000000006,
+            "history": 29.65604099999996
+          },
+          {
+            "status": 184.97974999999997,
+            "diff": 13.870458000000099,
+            "history": 32.711667000000034
+          },
+          {
+            "status": 183.55425000000014,
+            "diff": 12.662874999999985,
+            "history": 30.604500000000144
+          },
+          {
+            "status": 191.95354099999986,
+            "diff": 12.658750000000055,
+            "history": 29.932624999999916
+          },
+          {
+            "status": 188.70383300000003,
+            "diff": 12.804541999999856,
+            "history": 28.20724999999993
+          },
+          {
+            "status": 185.63233300000002,
+            "diff": 13.045540999999957,
+            "history": 29.33379100000002
+          },
+          {
+            "status": 181.05220800000006,
+            "diff": 12.622165999999652,
+            "history": 31.69466599999987
+          },
+          {
+            "status": 187.8500829999998,
+            "diff": 13.816333000000213,
+            "history": 29.438083000000006
+          },
+          {
+            "status": 189.30541600000015,
+            "diff": 13.487083999999868,
+            "history": 29.02237500000001
+          },
+          {
+            "status": 191.61549999999988,
+            "diff": 12.91150000000016,
+            "history": 32.88974999999982
+          },
+          {
+            "status": 197.89029100000016,
+            "diff": 12.310542000000169,
+            "history": 35.44945800000005
+          },
+          {
+            "status": 183.79570799999965,
+            "diff": 13.710625000000164,
+            "history": 27.902874999999767
+          },
+          {
+            "status": 186.22112500000003,
+            "diff": 12.655291999999918,
+            "history": 30.751541999999972
+          },
+          {
+            "status": 201.61250000000018,
+            "diff": 13.563208999999915,
+            "history": 28.4760839999999
+          },
+          {
+            "status": 178.77075000000013,
+            "diff": 13.406875000000127,
+            "history": 32.48183400000016
+          },
+          {
+            "status": 157.84808300000077,
+            "diff": 13.297583000000486,
+            "history": 42.8412500000004
+          },
+          {
+            "status": 170.94983300000058,
+            "diff": 12.372542000000067,
+            "history": 28.517417000000023
+          },
+          {
+            "status": 181.02591699999994,
+            "diff": 13.471082999999453,
+            "history": 32.125207999999475
+          },
+          {
+            "status": 173.79412500000035,
+            "diff": 15.354041999999936,
+            "history": 34.551540999999816
+          },
+          {
+            "status": 164.60841700000037,
+            "diff": 13.541791999999987,
+            "history": 39.944249999999556
+          }
+        ],
+        "nodeMaxRssKiB": 50128,
+        "peakRssKiB": 140672,
+        "peakProcesses": 6,
+        "remainingProcesses": []
+      },
+      "summary": {
+        "cold": {
+          "status": {
+            "p50Ms": 172.328458,
+            "p95Ms": 200.816083
+          },
+          "diff": {
+            "p50Ms": 14.272624999999948,
+            "p95Ms": 16.813540999999987
+          },
+          "history": {
+            "p50Ms": 34.006000000000085,
+            "p95Ms": 38.69516699999997
+          }
+        },
+        "warm": {
+          "status": {
+            "p50Ms": 184.97974999999997,
+            "p95Ms": 197.89029100000016
+          },
+          "diff": {
+            "p50Ms": 13.297583000000486,
+            "p95Ms": 14.543000000000006
+          },
+          "history": {
+            "p50Ms": 30.604500000000144,
+            "p95Ms": 39.944249999999556
+          }
+        }
+      }
+    }
+  ]
+}
