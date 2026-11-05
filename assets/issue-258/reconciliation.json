@@ -2508,7 +2508,16 @@
           "repositories.read/rebaseState": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "interactive-rebase",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.startRebase",
@@ -2921,7 +2930,16 @@
           "repositories.read/tags/local": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "tags",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.remoteTags",
@@ -2952,7 +2970,16 @@
           "repositories.read/tags/local": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "remote annotated refs",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.createTag",
@@ -3430,7 +3457,16 @@
           "repositories.read/previewWorkspaceFile": 3
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "file mutation preview",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.mutateWorkspaceFile",
@@ -4060,7 +4096,16 @@
           "repositories.read/signing": 2
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "signing",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.saveSigningConfig",
@@ -4123,7 +4168,16 @@
           "repositories.read/signatures": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "signatures",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.saveAuthor",
@@ -6831,7 +6885,16 @@
           "repositories.read/submodules": 3
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "submodules",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.lfs",
@@ -6861,7 +6924,16 @@
           "repositories.read/lfs": 3
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "lfs",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.openSubmodule",
@@ -7009,7 +7081,16 @@
           "repositories.read/context": 4
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "context",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.list",
@@ -7155,7 +7236,16 @@
           "repositories.read/status": 5
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "status",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getWorktrees",
@@ -7185,7 +7275,16 @@
           "repositories.read/worktrees": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "worktrees",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.openWorktree",
@@ -7243,7 +7342,23 @@
           "repositories.read/log": 6
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "commit page",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        },
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "stale history pagination",
+          "assertion": "error meaning consumed by the UI, not transport envelope",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getCommitFiles",
@@ -7273,7 +7388,16 @@
           "repositories.read/commitFiles": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "commit file list",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getDiff",
@@ -7303,7 +7427,44 @@
           "repositories.read/diff": 2
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "diff {\"file\":\"src/中 [x].txt\"}",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        },
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "diff {\"file\":\"src/中 [x].txt\",\"staged\":true}",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        },
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "diff {\"file\":\"src/中 [x].txt\",\"fullFile\":true}",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        },
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "diff {\"file\":\"src/中 [x].txt\",\"editable\":true}",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        },
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "diff {\"file\":\"src/中 [x].txt\",\"commit\":\"7ea083c317dde9b8fa601671521ec238c0b19a7f\"}",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getDiffImage",
@@ -7333,7 +7494,30 @@
           "repositories.read/diffImage": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "PNG image before",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        },
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "PNG image after",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        },
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "missing before-side image",
+          "assertion": "error meaning consumed by the UI, not transport envelope",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getTree",
@@ -7363,7 +7547,23 @@
           "repositories.read/tree": 2
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "tree root",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        },
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "tree src",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getFile",
@@ -7393,7 +7593,37 @@
           "repositories.read/file": 11
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "file src/中 [x].txt",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        },
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "file asset.png",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        },
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "file untracked",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        },
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "missing working file",
+          "assertion": "error meaning consumed by the UI, not transport envelope",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getBlame",
@@ -7423,7 +7653,16 @@
           "repositories.read/blame": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "blame",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getBlameCommit",
@@ -7453,7 +7692,16 @@
           "repositories.read/blameCommit": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "blame commit",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.readFiles",
@@ -7492,7 +7740,16 @@
           "repositories.read/branches": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "branches",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getStashes",
@@ -7522,7 +7779,16 @@
           "repositories.read/stashes": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "stashes",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.getRemotes",
@@ -7552,7 +7818,16 @@
           "repositories.read/remotes": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+          "target": "darwin-arm64",
+          "scenario": "remotes",
+          "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json"
+        }
+      ]
     },
     {
       "id": "source:apps/server/src/repository/repository.module.ts:apps/server/src/repository/repository.module.ts",
@@ -10609,7 +10884,15 @@
       "scenario": "UI-005:section.onKeyDown:179",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "keyboard branch picker: Escape preserves HEAD, then filtered Enter switches both ways and Git confirms each branch",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/BranchPicker.tsx:Input.onChange:200",
@@ -10618,7 +10901,15 @@
       "scenario": "UI-005:Input.onChange:200",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "keyboard branch picker: Escape preserves HEAD, then filtered Enter switches both ways and Git confirms each branch",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/BranchPicker.tsx:Input.onKeyDown:201",
@@ -10627,7 +10918,15 @@
       "scenario": "UI-005:Input.onKeyDown:201",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "keyboard branch picker: Escape preserves HEAD, then filtered Enter switches both ways and Git confirms each branch",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/BranchPicker.tsx:button.onClick:260",
@@ -10654,7 +10953,15 @@
       "scenario": "UI-005:ToolbarButton.onKeyDown:295",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "keyboard branch picker: Escape preserves HEAD, then filtered Enter switches both ways and Git confirms each branch",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/BranchPicker.tsx:NewBranchDialog.onChange:315",
@@ -11276,6 +11583,14 @@
           "scenario": "resolve an actual Git merge hunk, stage the chosen side, continue and verify both parents and committed bytes",
           "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
           "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744"
+        }
+      ],
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "clear a line selection, stage only one of two adjacent additions, cancel then confirm discarding the other; verify HEAD, index and working bytes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
         }
       ]
     },
@@ -15703,7 +16018,21 @@
         255
       ],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "public repository list opens the same request title and selects the matching file diff",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        },
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "public repository list opens the same request title and selects the matching file diff",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/PullRequestDetails.tsx:PullRequestPatch.onSelect:407",
@@ -15747,7 +16076,21 @@
         255
       ],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "review tabs respond to End/Home and Return restores the request list",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        },
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "review tabs respond to End/Home and Return restores the request list",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:737",
@@ -15791,7 +16134,21 @@
         255
       ],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "public repository list opens the same request title and selects the matching file diff",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        },
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "public repository list opens the same request title and selects the matching file diff",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:866",
@@ -15824,7 +16181,21 @@
         255
       ],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "review tabs respond to End/Home and Return restores the request list",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        },
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "review tabs respond to End/Home and Return restores the request list",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Select.onChange:952",
@@ -15868,7 +16239,21 @@
         255
       ],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "review tabs respond to End/Home and Return restores the request list",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        },
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "review tabs respond to End/Home and Return restores the request list",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "source:apps/web/src/components/PullRequestPresentation.tsx:apps/web/src/components/PullRequestPresentation.tsx",
@@ -15945,7 +16330,33 @@
         255
       ],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "public repository list opens the same request title and selects the matching file diff",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        },
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "cross-repository center searches by the same public request number and opens its matching detail; Git state unchanged",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        },
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "public repository list opens the same request title and selects the matching file diff",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        },
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "cross-repository center searches by the same public request number and opens its matching detail; Git state unchanged",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestDetails.onOpen:293",
@@ -15967,7 +16378,21 @@
         255
       ],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "review tabs respond to End/Home and Return restores the request list",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        },
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "review tabs respond to End/Home and Return restores the request list",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestDetails.onChanged:298",
@@ -16187,7 +16612,21 @@
         255
       ],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "public repository list opens the same request title and selects the matching file diff",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        },
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "public repository list opens the same request title and selects the matching file diff",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:589",
@@ -18863,7 +19302,21 @@
       "scenario": "UI-048:Dropdown.onOpenChange:162",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "mouse file menu: invalid name cannot submit; stale rename preserves both versions; reread then rename moves only working bytes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        },
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "Shift+F10 file menu: cancel preserves the file; acknowledging deletes the working file and preserves the original staged blob",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:WorkspaceFileDialog.onRetry:249",
@@ -18872,7 +19325,15 @@
       "scenario": "UI-048:WorkspaceFileDialog.onRetry:249",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "mouse file menu: invalid name cannot submit; stale rename preserves both versions; reread then rename moves only working bytes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:WorkspaceFileDialog.onChanged:250",
@@ -18881,7 +19342,21 @@
       "scenario": "UI-048:WorkspaceFileDialog.onChanged:250",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "mouse file menu: invalid name cannot submit; stale rename preserves both versions; reread then rename moves only working bytes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        },
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "Shift+F10 file menu: cancel preserves the file; acknowledging deletes the working file and preserves the original staged blob",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:WorkspaceFileDialog.onClose:251",
@@ -18890,7 +19365,15 @@
       "scenario": "UI-048:WorkspaceFileDialog.onClose:251",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "Shift+F10 file menu: cancel preserves the file; acknowledging deletes the working file and preserves the original staged blob",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:AluneModal.onCancel:349",
@@ -18899,7 +19382,15 @@
       "scenario": "UI-048:AluneModal.onCancel:349",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "Shift+F10 file menu: cancel preserves the file; acknowledging deletes the working file and preserves the original staged blob",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:AluneModal.onOk:354",
@@ -18908,7 +19399,21 @@
       "scenario": "UI-048:AluneModal.onOk:354",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "mouse file menu: invalid name cannot submit; stale rename preserves both versions; reread then rename moves only working bytes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        },
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "Shift+F10 file menu: cancel preserves the file; acknowledging deletes the working file and preserves the original staged blob",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:Button.onClick:366",
@@ -18917,7 +19422,15 @@
       "scenario": "UI-048:Button.onClick:366",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "mouse file menu: invalid name cannot submit; stale rename preserves both versions; reread then rename moves only working bytes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:Input.onFocus:399",
@@ -18935,7 +19448,15 @@
       "scenario": "UI-048:Input.onChange:400",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "mouse file menu: invalid name cannot submit; stale rename preserves both versions; reread then rename moves only working bytes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "source:apps/web/src/components/WorkspaceHeader.tsx:apps/web/src/components/WorkspaceHeader.tsx",
@@ -22423,7 +22944,15 @@
       "scenario": "UI-063:input.onChange:148",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "clear a line selection, stage only one of two adjacent additions, cancel then confirm discarding the other; verify HEAD, index and working bytes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/usePartialDiff.tsx:input.onKeyDown:149",
@@ -22459,7 +22988,15 @@
       "scenario": "UI-063:Button.onClick:195",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "clear a line selection, stage only one of two adjacent additions, cancel then confirm discarding the other; verify HEAD, index and working bytes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:231",
@@ -22468,7 +23005,15 @@
       "scenario": "UI-063:Button.onClick:231",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "clear a line selection, stage only one of two adjacent additions, cancel then confirm discarding the other; verify HEAD, index and working bytes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:239",
@@ -22477,7 +23022,15 @@
       "scenario": "UI-063:Button.onClick:239",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "clear a line selection, stage only one of two adjacent additions, cancel then confirm discarding the other; verify HEAD, index and working bytes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:245",
@@ -22486,7 +23039,15 @@
       "scenario": "UI-063:Button.onClick:245",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "clear a line selection, stage only one of two adjacent additions, cancel then confirm discarding the other; verify HEAD, index and working bytes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:301",
@@ -22504,7 +23065,15 @@
       "scenario": "UI-063:div.onKeyDown:320",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "clear a line selection, stage only one of two adjacent additions, cancel then confirm discarding the other; verify HEAD, index and working bytes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:335",
@@ -22522,7 +23091,15 @@
       "scenario": "UI-063:Button.onClick:338",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "clear a line selection, stage only one of two adjacent additions, cancel then confirm discarding the other; verify HEAD, index and working bytes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "source:apps/web/src/hooks/useBranchSwitch.tsx:apps/web/src/hooks/useBranchSwitch.tsx",
@@ -23021,7 +23598,15 @@
       "scenario": "UI-068:button.onClick:322",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "log window: pause queues a host entry, resume delivers it once, search and level filters compose, clearing the view preserves history on reload",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Select.onChange:336",
@@ -23039,7 +23624,15 @@
       "scenario": "UI-068:Input.onChange:351",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "log window: pause queues a host entry, resume delivers it once, search and level filters compose, clearing the view preserves history on reload",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Button.onClick:360",
@@ -23048,7 +23641,15 @@
       "scenario": "UI-068:Button.onClick:360",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "log window: pause queues a host entry, resume delivers it once, search and level filters compose, clearing the view preserves history on reload",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Button.onClick:369",
@@ -23057,7 +23658,15 @@
       "scenario": "UI-068:Button.onClick:369",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "log window: pause queues a host entry, resume delivers it once, search and level filters compose, clearing the view preserves history on reload",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Button.onClick:378",
@@ -23364,7 +23973,21 @@
         255
       ],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "cross-repository center searches by the same public request number and opens its matching detail; Git state unchanged",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        },
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "cross-repository center searches by the same public request number and opens its matching detail; Git state unchanged",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Select.onChange:462",
@@ -23551,7 +24174,21 @@
         255
       ],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "cross-repository center searches by the same public request number and opens its matching detail; Git state unchanged",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        },
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "cross-repository center searches by the same public request number and opens its matching detail; Git state unchanged",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:646",
@@ -32741,7 +33378,15 @@
       "scenario": "UI-048:onContextMenu:120",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "mouse file menu: invalid name cannot submit; stale rename preserves both versions; reread then rename moves only working bytes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-object-handler:apps/web/src/components/WorkspaceFileMenu.tsx:onKeyDown:121",
@@ -32750,7 +33395,15 @@
       "scenario": "UI-048:onKeyDown:121",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "Shift+F10 file menu: cancel preserves the file; acknowledging deletes the working file and preserves the original staged blob",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-object-handler:apps/web/src/components/WorkspaceFileMenu.tsx:onClick:216",
@@ -32759,7 +33412,21 @@
       "scenario": "UI-048:onClick:216",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "focusedAssertions": [
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "mouse file menu: invalid name cannot submit; stale rename preserves both versions; reread then rename moves only working bytes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        },
+        {
+          "sha": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+          "target": "darwin-arm64",
+          "scenario": "Shift+F10 file menu: cancel preserves the file; acknowledging deletes the working file and preserves the original staged blob",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json"
+        }
+      ]
     },
     {
       "id": "ui-object-handler:apps/web/src/components/WorkspaceFileMenu.tsx:onKeyDown:223",
@@ -32975,5 +33642,6 @@
     }
   ],
   "latestCandidate": "ecf4b27d3cfd80f08054c4447009015445e57328",
-  "latestCiTree": "7d11e8e07e21f7d290c092f7e6613399e27151cb"
+  "latestCiTree": "7d11e8e07e21f7d290c092f7e6613399e27151cb",
+  "latestFocusedCandidate": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec"
 }

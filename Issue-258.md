@@ -77,3 +77,13 @@ PR 头 f479aba，CI 合并树 c0954eab9f8e8689a6d04a07cb74fd60d11c2d69。安装�
 复验时在已构建的候选 checkout 使用 Node 22、现有测试 TypeScript loader 和[只采集枚举的客户端记录器](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/trace-rpc.cjs)：`ALUNE_TRACE_RUN=新临时目录 node --import ./apps/web/tests/resolve-ts.mjs --require /path/trace-rpc.cjs --test /path/git-edge-actions.test.cjs`。代理/SSH 复验另设 `ALUNE_VERIFIED_BUNDLE` 指向经过独立校验的本机运行包。回退保留原始发布包和迁移前数据，尚未合并、发 tag 或删除源实现。
 
 最终候选性能复测：HEAD `ecf4b27d3cfd80f08054c4447009015445e57328`、干净工作树（dirty=false），使用该 SHA 的已验证自带 Node 包与冻结旧构建，在同机交替测量。small/many-files/large-file/LFS 均使用 20 个冷样本和 20 个预热后热样本，80/80 项达标。[完整样本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/head-performance.json) · [逐项阈值/结果](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/head-performance-comparison.json)。此结果仅对应运输层到真实 Git/PTY 的既定基线，不当作 888 个界面回调的验收证明。
+
+## 冻结版与候选的仓库读取对照（fe8182b，2026-11-05）
+
+以前的 127 个路由映射证明候选方法实际能被调用。这一轮在 macOS arm64、同一个中文路径的真实仓库中，直接比较 **P0 冻结版 HTTP 响应**和**候选 Agent 经前端 API 返回的结果**。冻结版来自 `git archive 3c05f640fcc1a04c864e47bfc2880483ad48c984`，按其锁文件安装、构建 shared/ssh-client/server；候选包清单须与干净的 [fe8182b](https://github.com/ShaoClean/Alune/commit/fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec) 完全相同。夹具包含两个提交、两个 Worktree、分支/标签、stash、临时 bare 远端、图片、忽略文件和不同的暂存/工作区内容。
+
+- [原始对照结果](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json)：涉及 22 个原 HTTP 路由，30 组成功响应完整值相等，另 3 组负向对照的界面语义一致：阅读历史分页期间引用变化，原版 HTTP 409 和 Agent conflict 均包含 HISTORY_CHANGED；文件消失、图片无旧版本都是缺失。所有场景结束后 HEAD、索引条目、工作区字节与 Git 状态不变。每个成功条目的哈希用于核对该次结果，不承诺不同临时仓库的原始路径或提交 ID 一致。
+- 测试引出了两处用户可见的迁移差异。设置对话框原先把远端签名误报为本机；现在读、保存时都按实际执行主机显示，本机与 [SSH 真实往返](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-ssh-signing.log)验证了实际 Git 配置，即使表单传入相反来源也不能改变展示。历史变化、图片一侧缺失、文件树的缺失/权限判断现在也识别 Agent 的结构化错误，不再只依赖旧 HTTP 客户端。
+- [对照驱动](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/compare-repository-reads.cjs)，使用 Node 22 从候选检出执行 `node --import ./apps/web/tests/resolve-ts.mjs <驱动> <已构建的冻结检出> <JSON输出>`；[SSH 签名驱动](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/check-ssh-signing-ui.mjs) 使用已暂存的独立运行包及回环 SSH 测试端点。本机前端 327/327，独立 Web 网关与工作区两项集成测试通过，另有最新候选本机 Electron 工作区回放通过。
+- [22 个原始台账 ID 的逐场景回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-receipts.json)已进入[逐入口核对表](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/reconciliation.json)。这是当前夹具上已验证的一部分，不是全部 127 个路由的所有输入等价，也不是全量 P0 放行。
+- [本提交的桌面作业](https://github.com/ShaoClean/Alune/actions/runs/42043400666)。先前 41ae1de 的 macOS arm64 安装作业在原版 v0.11.0 渲染请求上超时，另有 Intel macOS 打包依赖下载返回 504；未将这两个作业算为通过。旧的 80/80 性能对照和完整四平台安装结果保留原代码 SHA。

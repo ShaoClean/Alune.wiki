@@ -1,0 +1,370 @@
+{
+  "stage": "before-retirement",
+  "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "runs": [
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "context",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/context"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "status",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/status"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "branches",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/branches"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "stashes",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/stashes"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "remotes",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/remotes"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "submodules",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/submodules"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "lfs",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/lfs"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "worktrees",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/worktrees"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "signing",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/signing"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "interactive-rebase",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/interactive-rebase"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "tags",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/tags"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "remote annotated refs",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/tags/remote"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "commit page",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/log"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "commit file list",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/commit-files"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "diff {\"file\":\"src/中 [x].txt\"}",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "diff {\"file\":\"src/中 [x].txt\",\"staged\":true}",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "diff {\"file\":\"src/中 [x].txt\",\"fullFile\":true}",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "diff {\"file\":\"src/中 [x].txt\",\"editable\":true}",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "diff {\"file\":\"src/中 [x].txt\",\"commit\":\"7ea083c317dde9b8fa601671521ec238c0b19a7f\"}",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "PNG image before",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff-image"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "PNG image after",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff-image"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "tree root",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/tree"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "tree src",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/tree"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "file src/中 [x].txt",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/file"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "file asset.png",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/file"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "file untracked",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/file"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "blame",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/blame"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "blame commit",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/blame-commit"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "signatures",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/signatures"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "file mutation preview",
+      "assertion": "Frozen HTTP response and candidate UI facade return deep-equal JSON for this fixture.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/workspace-file/preview"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "stale history pagination",
+      "assertion": "error meaning consumed by the UI, not transport envelope",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/log"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "missing working file",
+      "assertion": "error meaning consumed by the UI, not transport envelope",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/file"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    },
+    {
+      "sha": "fe8182b51c73d14b67ad1e5fb64cbfdb987d53ec",
+      "target": "darwin-arm64",
+      "scenario": "missing before-side image",
+      "assertion": "error meaning consumed by the UI, not transport envelope",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff-image"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/fe8182b-read-parity.json",
+      "result": "passed"
+    }
+  ]
+}
