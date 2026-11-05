@@ -89,3 +89,9 @@ acd7380 的四平台[桌面写入与重启恢复作业](https://github.com/ShaoC
 **1498fe2 复核：**[264 条四平台桌面回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1498fe2-ui-receipts.json)关联 346 个不同的原回调，325 个在四个平台均执行，542 个未关联。[逐回调结果](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1498fe2-ui-summary.json)。后续 83ed72c 的本机真实窗口另测布局尺寸、面板显隐、Diff 模式、重开和恢复默认；这些本机操作不计入 1498fe2 的四平台覆盖数。
 
 **源码与优化构建的区别。**分别从冻结 P0 与候选 83ed72c 的清洁检出使用各自的 Vite 配置构建，注入同一回调标记。解析全部输出 JS 块（含异步块）的字符串字面量：[两个优化包都含相同的 873/888 个标记](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/83ed72c-ui-bundle-parity.json)。剩余 15 个来自未挂载的旧弹窗（LayoutSettings 8、UpdatePanel 7）；两个版本的设置中心使用对应的 Content 组件，不能借其操作为旧弹窗补报执行。1498fe2 实际执行的 346 个都包含在这 873 个中。故其 542 个未关联回调中，527 个进入两个包但缺实际场景证据，15 个在两个包中均未出现。保留全部 888 行，不因静态检查而变绿。[复现工具](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/audit-ui-bundle.mjs)。
+
+## 8bb46a0：侧栏仓库操作、已暂存文件与选中状态
+
+从侧栏切换实际 Git 仓库、折叠并重新打开分组、搜索与清除、键盘和拖动排序、取消拖动、按 Escape 关闭菜单并返回触发按钮；分别验证登记、原生会话和工作树。新增的临时仓库有不同的 HEAD、暂存区和工作文件内容。取消移除后仍为活动登记；确认移除后登记与标签消失，Git 三份内容均保留。[本机五个场景的实际回调](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/8bb46a0-sidebar-local.json)，仅 macOS arm64，不计作四平台通过。
+
+旧版在确认移除当前仓库后立即选中其他仓库时，删除完成会把界面切回旧的相邻标签。改为只在当前 URL 的登记被删除时才跳转，并从删除后保留下来的真实会话取目标；同组原生窗口操作在修改前失败，修改后通过。另补了 Git 状态读和写入正好重叠的取消回归：读已被仓库变更事件取消时重新查询相同执行端，不重放写操作；用户主动取消和后端错误仍正常返回。[当前桌面作业](https://github.com/ShaoClean/Alune/actions/runs/42104177919)。

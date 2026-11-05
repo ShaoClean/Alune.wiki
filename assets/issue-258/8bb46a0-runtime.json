@@ -1,0 +1,67 @@
+{
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "candidate": "8bb46a0651f55d248aac67180bd0b916aecec102",
+  "target": "darwin-arm64",
+  "scope": "frozen HTTP and Socket.IO against packaged Agent readiness, real Git cancellation and desktop PTY impact; compares stated effects and session identity, not wire envelopes",
+  "rows": [
+    {
+      "scenario": "authenticated application readiness",
+      "route": "GET /",
+      "result": "equal",
+      "projection": {
+        "ready": true,
+        "scope": "readiness only: legacy text response and negotiated Agent health are distinct wire formats"
+      },
+      "observedFrozenMethods": [
+        "method:apps/server/src/app.service.ts:AppService.getHello"
+      ]
+    },
+    {
+      "scenario": "cancel a pending Git fetch without changing refs or index",
+      "route": "POST /repositories/:id/operation/cancel",
+      "result": "equal",
+      "projection": {
+        "started": true,
+        "cancelled": true,
+        "remoteConnectionClosed": true,
+        "stateUnchanged": true
+      },
+      "observedFrozenMethods": [
+        "export:apps/server/src/logging/logger.ts:errorContext",
+        "export:apps/server/src/logging/logger.ts:logStore",
+        "export:apps/server/src/logging/redact.ts:redactContext",
+        "export:apps/server/src/logging/redact.ts:redactText",
+        "export:packages/ssh-client/src/repository-transport.ts:runGit",
+        "method:apps/server/src/git/git.service.ts:GitService.cancel",
+        "method:apps/server/src/git/git.service.ts:GitService.checked",
+        "method:apps/server/src/git/git.service.ts:GitService.operation",
+        "method:apps/server/src/git/git.service.ts:GitService.write",
+        "method:apps/server/src/logging/log-store.ts:LogStore.enabled",
+        "method:apps/server/src/logging/log-store.ts:LogStore.write"
+      ]
+    },
+    {
+      "scenario": "desktop impact includes the actual running local shell and empties after confirmed close",
+      "route": "GET /terminals/impact",
+      "result": "equal",
+      "projection": {
+        "location": "本机",
+        "source": "local",
+        "running": 1,
+        "afterClose": 0
+      },
+      "observedFrozenMethods": [
+        "method:apps/server/src/logging/log-store.ts:LogStore.append",
+        "method:apps/server/src/logging/log-store.ts:LogStore.flush",
+        "method:apps/server/src/logging/log-store.ts:LogStore.target",
+        "method:apps/server/src/terminal/terminal-registry.ts:TerminalRegistry.impact",
+        "method:apps/server/src/terminal/terminal-registry.ts:TerminalRegistry.matching",
+        "method:apps/server/src/terminal/terminal.gateway.ts:TerminalGateway.reply",
+        "method:apps/server/src/terminal/terminal.service.ts:TerminalService.close",
+        "method:apps/server/src/terminal/terminal.service.ts:TerminalService.dispose",
+        "method:apps/server/src/terminal/terminal.service.ts:TerminalService.owned",
+        "method:apps/server/src/terminal/terminal.service.ts:TerminalService.remove"
+      ]
+    }
+  ]
+}

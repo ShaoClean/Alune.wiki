@@ -1,0 +1,373 @@
+{
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "candidate": "8bb46a0651f55d248aac67180bd0b916aecec102",
+  "target": "darwin-arm64",
+  "scope": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+  "rows": [
+    {
+      "scenario": "create isolated host profile",
+      "route": "POST /connections",
+      "result": "equal",
+      "projection": {
+        "name": "temporary label",
+        "host": "127.0.0.1",
+        "port": 23452,
+        "username": "parity",
+        "authType": "sshAgent"
+      },
+      "observedFrozenMethods": [
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.create"
+      ]
+    },
+    {
+      "scenario": "list host with auth presence and status",
+      "route": "GET /connections",
+      "result": "equal",
+      "projection": [
+        {
+          "name": "temporary label",
+          "host": "127.0.0.1",
+          "port": 23452,
+          "username": "parity",
+          "authType": "sshAgent",
+          "hasAuth": false,
+          "status": "unknown"
+        }
+      ],
+      "observedFrozenMethods": [
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.getStatus",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.list"
+      ]
+    },
+    {
+      "scenario": "get host with auth presence and status",
+      "route": "GET /connections/:id",
+      "result": "equal",
+      "projection": {
+        "name": "temporary label",
+        "host": "127.0.0.1",
+        "port": 23452,
+        "username": "parity",
+        "authType": "sshAgent",
+        "hasAuth": false,
+        "status": "unknown"
+      },
+      "observedFrozenMethods": [
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.get",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.getStatus"
+      ]
+    },
+    {
+      "scenario": "stored password appears as presence only",
+      "route": "GET /connections/:id",
+      "result": "equal",
+      "projection": {
+        "name": "second fixture profile",
+        "host": "127.0.0.1",
+        "port": 23452,
+        "username": "parity",
+        "authType": "password",
+        "hasAuth": true,
+        "status": "unknown"
+      },
+      "observedFrozenMethods": [
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.get",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.getStatus"
+      ]
+    },
+    {
+      "scenario": "read proxy settings",
+      "route": "GET /network-proxy",
+      "result": "equal",
+      "projection": {
+        "enabled": false,
+        "protocol": "http",
+        "host": "",
+        "port": 8080,
+        "authEnabled": false,
+        "hasCredentials": false
+      },
+      "observedFrozenMethods": [
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.read"
+      ]
+    },
+    {
+      "scenario": "save local proxy address",
+      "route": "PUT /network-proxy",
+      "result": "equal",
+      "projection": {
+        "enabled": true,
+        "protocol": "http",
+        "host": "127.0.0.1",
+        "port": 19361,
+        "authEnabled": false,
+        "hasCredentials": false
+      },
+      "observedFrozenMethods": [
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.assertRevision",
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.read",
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.save"
+      ]
+    },
+    {
+      "scenario": "offline proxy route summary",
+      "route": "GET /network-proxy/connections",
+      "result": "equal",
+      "projection": [
+        {
+          "name": "temporary label",
+          "connected": false,
+          "connecting": false,
+          "pendingReconnect": false,
+          "activeTasks": 0,
+          "forwarding": "disconnected"
+        }
+      ],
+      "observedFrozenMethods": [
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.list",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.proxyStatuses",
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.read",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnectionPool.getConnection"
+      ]
+    },
+    {
+      "scenario": "empty names and associations",
+      "route": "GET /access-tokens",
+      "result": "equal",
+      "projection": [],
+      "observedFrozenMethods": [
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.list",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.revision"
+      ]
+    },
+    {
+      "scenario": "save named token without leaking it",
+      "route": "POST /access-tokens",
+      "result": "equal",
+      "projection": [
+        {
+          "name": "read tests",
+          "scope": null,
+          "associations": []
+        }
+      ],
+      "observedFrozenMethods": [
+        "export:apps/server/src/access-tokens/access-tokens.service.ts:tokenValue",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.bump",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.changed",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.list",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.mutate",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.revision",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.save"
+      ]
+    },
+    {
+      "scenario": "rename named token without changing secret",
+      "route": "PUT /access-tokens/:id",
+      "result": "equal",
+      "projection": [
+        {
+          "name": "renamed token",
+          "scope": null,
+          "associations": []
+        }
+      ],
+      "observedFrozenMethods": [
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.bump",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.changed",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.list",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.mutate",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.revision",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.row",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.save"
+      ]
+    },
+    {
+      "scenario": "delete named token",
+      "route": "DELETE /access-tokens/:id",
+      "result": "equal",
+      "projection": [],
+      "observedFrozenMethods": [
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.bump",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.changed",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.delete",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.list",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.mutate",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.revision",
+        "method:apps/server/src/access-tokens/access-tokens.service.ts:AccessTokensService.row"
+      ]
+    },
+    {
+      "scenario": "read default logging preferences",
+      "route": "GET /logs/settings",
+      "result": "equal",
+      "projection": {
+        "level": "INFO",
+        "retentionDays": 14,
+        "maxTotalMB": 200,
+        "customDirectory": null
+      },
+      "observedFrozenMethods": [
+        "export:apps/server/src/logging/logger.ts:logStore",
+        "method:apps/server/src/logging/log-store.ts:LogStore.settings"
+      ]
+    },
+    {
+      "scenario": "save log limits",
+      "route": "PUT /logs/settings",
+      "result": "equal",
+      "projection": {
+        "level": "DEBUG",
+        "retentionDays": 9,
+        "maxTotalMB": 24,
+        "customDirectory": null
+      },
+      "observedFrozenMethods": [
+        "export:apps/server/src/logging/log-store.ts:validateLoggingSettings",
+        "export:apps/server/src/logging/logger.ts:logStore",
+        "export:apps/server/src/logging/redact.ts:redactContext",
+        "export:apps/server/src/logging/redact.ts:redactText",
+        "method:apps/server/src/logging/log-store.ts:LogStore.cleanup",
+        "method:apps/server/src/logging/log-store.ts:LogStore.enabled",
+        "method:apps/server/src/logging/log-store.ts:LogStore.flush",
+        "method:apps/server/src/logging/log-store.ts:LogStore.resolveDirectory",
+        "method:apps/server/src/logging/log-store.ts:LogStore.settings",
+        "method:apps/server/src/logging/log-store.ts:LogStore.update",
+        "method:apps/server/src/logging/log-store.ts:LogStore.write"
+      ]
+    },
+    {
+      "scenario": "report renderer diagnostic",
+      "route": "POST /logs/client",
+      "result": "equal",
+      "projection": true,
+      "observedFrozenMethods": [
+        "export:apps/server/src/logging/logger.ts:logStore",
+        "export:apps/server/src/logging/redact.ts:redactContext",
+        "export:apps/server/src/logging/redact.ts:redactText",
+        "method:apps/server/src/logging/log-store.ts:LogStore.enabled",
+        "method:apps/server/src/logging/log-store.ts:LogStore.write"
+      ]
+    },
+    {
+      "scenario": "read actual diagnostic from history",
+      "route": "GET /logs/recent",
+      "result": "equal",
+      "projection": {
+        "level": "WARN",
+        "message": "P0 synthetic diagnostic",
+        "source": "web"
+      },
+      "observedFrozenMethods": [
+        "export:apps/server/src/logging/logger.ts:logStore",
+        "method:apps/server/src/logging/log-store.ts:LogStore.recent"
+      ]
+    },
+    {
+      "scenario": "read AI commit defaults",
+      "route": "GET /ai/settings",
+      "result": "equal",
+      "projection": {
+        "providerId": null,
+        "modelId": null,
+        "language": "zh-CN",
+        "format": "conventional",
+        "prompt": ""
+      },
+      "observedFrozenMethods": [
+        "method:apps/server/src/ai/ai-settings.ts:AiSettingsStore.assertReadable",
+        "method:apps/server/src/ai/ai-settings.ts:AiSettingsStore.read"
+      ]
+    },
+    {
+      "scenario": "save provider without sending a network request",
+      "route": "POST /ai/providers",
+      "result": "equal",
+      "projection": {
+        "name": "local fixture",
+        "enabled": true,
+        "protocol": "openai",
+        "baseUrl": "http://127.0.0.1:9/v1",
+        "models": [
+          {
+            "id": "fake",
+            "name": "fixture model",
+            "enabled": true
+          }
+        ],
+        "hasApiKey": true
+      },
+      "observedFrozenMethods": [
+        "export:apps/server/src/ai/ai-settings.ts:validateModels",
+        "method:apps/server/src/ai/ai-settings.ts:AiSettingsStore.assertReadable",
+        "method:apps/server/src/ai/ai-settings.ts:AiSettingsStore.assertRevision",
+        "method:apps/server/src/ai/ai-settings.ts:AiSettingsStore.persist",
+        "method:apps/server/src/ai/ai-settings.ts:AiSettingsStore.read",
+        "method:apps/server/src/ai/ai-settings.ts:AiSettingsStore.saveProvider"
+      ]
+    },
+    {
+      "scenario": "update model display name",
+      "route": "PUT /ai/providers/:id",
+      "result": "equal",
+      "projection": {
+        "name": "local fixture",
+        "enabled": true,
+        "protocol": "openai",
+        "baseUrl": "http://127.0.0.1:9/v1",
+        "models": [
+          {
+            "id": "fake",
+            "name": "updated fixture",
+            "enabled": true
+          }
+        ],
+        "hasApiKey": true
+      },
+      "observedFrozenMethods": [
+        "export:apps/server/src/ai/ai-settings.ts:validateModels",
+        "method:apps/server/src/ai/ai-settings.ts:AiSettingsStore.assertReadable",
+        "method:apps/server/src/ai/ai-settings.ts:AiSettingsStore.assertRevision",
+        "method:apps/server/src/ai/ai-settings.ts:AiSettingsStore.persist",
+        "method:apps/server/src/ai/ai-settings.ts:AiSettingsStore.read",
+        "method:apps/server/src/ai/ai-settings.ts:AiSettingsStore.saveProvider"
+      ]
+    },
+    {
+      "scenario": "select model for commit drafts",
+      "route": "PUT /ai/commit-settings",
+      "result": "equal",
+      "projection": {
+        "providerId": "<selected provider>",
+        "modelId": "fake",
+        "language": "en",
+        "format": "natural",
+        "prompt": "fixture prompt"
+      },
+      "observedFrozenMethods": [
+        "method:apps/server/src/ai/ai-settings.ts:AiSettingsStore.assertReadable",
+        "method:apps/server/src/ai/ai-settings.ts:AiSettingsStore.assertRevision",
+        "method:apps/server/src/ai/ai-settings.ts:AiSettingsStore.persist",
+        "method:apps/server/src/ai/ai-settings.ts:AiSettingsStore.provider",
+        "method:apps/server/src/ai/ai-settings.ts:AiSettingsStore.read",
+        "method:apps/server/src/ai/ai-settings.ts:AiSettingsStore.saveCommit"
+      ]
+    },
+    {
+      "scenario": "remove offline SSH profile",
+      "route": "DELETE /connections/:id",
+      "result": "equal",
+      "projection": {
+        "remaining": 0
+      },
+      "observedFrozenMethods": [
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.delete",
+        "method:apps/server/src/terminal/terminal-registry.ts:TerminalRegistry.assertRemovable",
+        "method:apps/server/src/terminal/terminal-registry.ts:TerminalRegistry.impact",
+        "method:apps/server/src/terminal/terminal-registry.ts:TerminalRegistry.matching",
+        "method:apps/server/src/terminal/terminal-registry.ts:TerminalRegistry.remove",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnectionPool.removeConnection"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "source": "8bb46a0651f55d248aac67180bd0b916aecec102",
+  "officialSignedChecksums": {
+    "source": "https://nodejs.org/dist/v22.22.0/SHASUMS256.txt.sig",
+    "keyringCommit": "481637f813e912c4aa3622d7964ab426c97b8e8d",
+    "fingerprint": "cc68f5a3106ff448322e48ed27f5e38d5b0a215f",
+    "signingKeyId": "27f5e38d5b0a215f",
+    "verified": true
+  },
+  "sumsSha256": "782c13291346fa7b5ac3ce3d6f0a466a1c9c317a30471a3f65f9ab7f6f7156c0",
+  "pins": {
+    "version": "22.22.0",
+    "targets": {
+      "darwin-arm64": {
+        "archive": "node-v22.22.0-darwin-arm64.tar.gz",
+        "archiveSha256": "5ed4db0fcf1eaf84d91ad12462631d73bf4576c1377e192d222e48026a902640",
+        "executableSha256": "913b144fdb40638b1acef7974ab3c33fbd527cc0974cb5da467ab1e6ac51b4d4",
+        "executableBytes": 111673840,
+        "licenseSha256": "e991d81497a85bb24fc6bffae0a3637a6accd6c6bc5ce1f2c5698bd555cf9d49",
+        "licenseBytes": 143299
+      },
+      "darwin-x64": {
+        "archive": "node-v22.22.0-darwin-x64.tar.gz",
+        "archiveSha256": "5ea50c9d6dea3dfa3abb66b2656f7a4e1c8cef23432b558d45fb538c7b5dedce",
+        "executableSha256": "bf0e0ff20d4e5a16436d1ec372e47161e52be8e487db8070ae3f06b01efbba0c",
+        "executableBytes": 114160768,
+        "licenseSha256": "e991d81497a85bb24fc6bffae0a3637a6accd6c6bc5ce1f2c5698bd555cf9d49",
+        "licenseBytes": 143299
+      },
+      "linux-x64": {
+        "archive": "node-v22.22.0-linux-x64.tar.gz",
+        "archiveSha256": "c33c39ed9c80deddde77c960d00119918b9e352426fd604ba41638d6526a4744",
+        "executableSha256": "1bec56ef7cfa9a76f3e0b7c0a87f220eb73f23102b9c0b4c7529a3f7c3ce7c31",
+        "executableBytes": 123405064,
+        "licenseSha256": "e991d81497a85bb24fc6bffae0a3637a6accd6c6bc5ce1f2c5698bd555cf9d49",
+        "licenseBytes": 143299
+      },
+      "win32-x64": {
+        "archive": "node-v22.22.0-win-x64.zip",
+        "archiveSha256": "c97fa376d2becdc8863fcd3ca2dd9a83a9f3468ee7ccf7a6d076ec66a645c77a",
+        "executableSha256": "bae898add4643fcf890a83ad8ae56e20dce7e781cab161a53991ceba70c99ffb",
+        "executableBytes": 85804032,
+        "licenseSha256": "339c50294da6a84322dcbe7285b57b248123bd4d9e37a2f72d68d5abf2574783",
+        "licenseBytes": 145965
+      }
+    }
+  },
+  "localDarwinArm64": {
+    "archiveVsInstalledPackageManifestByteIdentical": true,
+    "negativeArchiveTest": "one changed byte in the real tarball was rejected before installing a runtime",
+    "networkDisabledWithMatchingInstalledDistribution": true,
+    "cleanPackage": {
+      "target": "darwin-arm64",
+      "sourceSha": "8bb46a0651f55d248aac67180bd0b916aecec102",
+      "filesVerified": 1813,
+      "protocol": "initialize/health/version/capabilities/subscription/tasks/EOF/restart identity passed",
+      "native": {
+        "sqlite": true,
+        "pty": true
+      },
+      "secretAdapter": "temporary-keychain",
+      "state": "configuration revision and mutation receipt survived restart",
+      "recovery": "encrypted CLI capsule restored identity and public configuration",
+      "terminals": "real repository PTY, independent renderer ACK, input/resize/exit/close passed",
+      "repositories": "packaged registration/status/diff/log/file passed without ssh-client",
+      "node": "v22.22.0",
+      "electron": "not resolvable"
+    },
+    "isolatedSSH": [
+      {
+        "target": "darwin-arm64",
+        "protocol": {
+          "major": 1,
+          "minor": 6
+        },
+        "sourceSha": "8bb46a0651f55d248aac67180bd0b916aecec102",
+        "version": "0.11.0",
+        "sha256": "0e0f6ec44f1519393a06fe7ef2af875f7afc3c099a0963ee1c34591720727216",
+        "manifestSha256": "d16df1d5ff49cebdcb3dd6b1430ae185044fb3ed9479b4e8158897216075f583"
+      },
+      {
+        "target": "darwin-arm64",
+        "owner": "ec4a0577-362c-4b94-aa19-740f5acdff30",
+        "verified": [
+          "SSH pin",
+          "install",
+          "Agent parity",
+          "worktree safeguards",
+          "PTY ACK",
+          "proxy fetch",
+          "submodule sync/update",
+          "cancel",
+          "interrupted write not replayed",
+          "unknown version and damaged upgrade",
+          "offline catalog",
+          "reconnect receipt",
+          "damaged archive refused"
+        ]
+      }
+    ],
+    "suites": {
+      "protocol": [
+        "# pass 13",
+        "# fail 0",
+        "# skipped 0"
+      ],
+      "sdk": [
+        "# pass 11",
+        "# fail 0",
+        "# skipped 0"
+      ],
+      "agent": [
+        "# pass 107",
+        "# fail 0",
+        "# skipped 3"
+      ],
+      "web": [
+        "# pass 333",
+        "# fail 0",
+        "# skipped 0"
+      ],
+      "gateway": [
+        "# pass 2",
+        "# fail 0",
+        "# skipped 0"
+      ],
+      "download": [
+        "# pass 4",
+        "# fail 0",
+        "# skipped 0"
+      ]
+    }
+  }
+}

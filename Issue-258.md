@@ -161,3 +161,9 @@ acd7380 的[176 个冻结共享导出](https://raw.githubusercontent.com/wiki/Sh
 83ed72c 从全新检出重建并核验[1,813 个文件和包内 SSH 原生能力](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/83ed72c-sparse-local.json)。[与冻结旧版的 159 个场景](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/83ed72c-http-receipts.json)再次关联 124/127 个不同 HTTP 入口；[已登记/未登记 SFTP 范围对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/83ed72c-ssh-scope.json)明确三个未放行的接口。对照工具可传入 ALUNE_BENCH_PACKAGE，仍验证源提交和 clean 标记，无需覆盖常规桌面构建。平台写入使用隔离的回环测试服务。
 
 **83ed72c 性能：**同机 macOS arm64、官方 Node 22.22.0、冻结旧版和本次从干净检出打包的 Agent，small、5,000 文件、64 MiB 和 LFS 四组仓库各取冷/热 20 次。[交替采样原始数据](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/83ed72c-performance.json) · [80/80 个阈值单元通过](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/83ed72c-performance-comparison.json)。仍保留前一候选 94c38ca 首轮的超限记录，不将本机结果外推到其他 CPU、网络和 UI 绘制。
+
+## 83ed72c 与 8bb46a0：校验官方运行时与区分验收失败原因
+
+83ed72c 的[四份独立源码安装器](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/83ed72c-native-release-cycle.json)均完成安装、升级、原生更新和回退；该次桌面 UI 不能算四平台通过。Intel macOS 的[桌面回放](https://github.com/ShaoClean/Alune/actions/runs/42101196234/job/127504126001)在变基期间收到“无法读取仓库状态 / Task cancelled”。[另一项独立打包作业](https://github.com/ShaoClean/Alune/actions/runs/42101196194/job/127504125999)在 Web 和网关测试通过后，下载 Node 官方校验清单三次连接超时。Linux 此轮已通过此前崩溃的真实网关测试；没有证据确认上次 SIGSEGV 的根因。
+
+8bb46a0 使用 Node 官方发布密钥验证了 22.22.0 的签名清单，核对四份原始归档，并固定每个平台的可执行文件及许可证的长度、SHA-256。构建机仅在两份文件均匹配时复用；否则下载官方归档，再验证归档和提取后的两份文件。本机拒绝单字节篡改；断开下载仍能用已核验的发行包构建，两种输入生成相同清单。[签名密钥、四个平台指纹与本机稀疏检出实测](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/8bb46a0-runtime-inputs.json)。本机独立包核验 1,813 个文件；Web 单测 333 项通过，包内 SSH/PTY/代理通过。[冻结版 159 个对照场景](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/8bb46a0-http-receipts.json)仍覆盖 124/127 个 HTTP 操作；跨未登记目录三项的权限边界没有变更。

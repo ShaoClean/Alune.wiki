@@ -1,0 +1,120 @@
+{
+  "head": "83ed72c2057f63648abed3b2fa1509fa8b465b05",
+  "ciCommit": "f0d96004fa3b228236bb819bd4a2aeba0addabfd",
+  "tree": "420e2c18a288b3d81eea47b73903c54a687f7b24",
+  "run": 42101196234,
+  "platforms": [
+    {
+      "sourceIsolatedBeforeAndAfterInstall": true,
+      "job": 127504125535,
+      "os": "macos-15",
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42101196234/job/127504125535",
+      "installerArtifact": {
+        "id": 13449789259,
+        "name": "reviewed-candidate-macos-15",
+        "digest": "sha256:6b745750571cd8a2a059dde68f8872023e9e85001f70d798446ec4f292777b95",
+        "expires": "2026-11-12T20:18:49Z"
+      },
+      "runs": [
+        {
+          "nativeUpdate": "check/download/restart/relaunch",
+          "stable": "0.11.0",
+          "platform": "darwin"
+        },
+        {
+          "platform": "mac-arm64.dmg",
+          "old": "0.11.0",
+          "candidate": "0.11.0-rc.1",
+          "oldSha256": "c12e18d92c1b901645f274ef7e73dd052249a0f1f64f26faf5f59cf98761a554",
+          "candidateSha256": "5d98eeb7e08a41e09846510314262df7c85d0ce891b883f31193588f17e09b95",
+          "upgrade": true,
+          "rollback": true
+        }
+      ]
+    },
+    {
+      "sourceIsolatedBeforeAndAfterInstall": true,
+      "job": 127504126181,
+      "os": "ubuntu-22.04",
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42101196234/job/127504126181",
+      "installerArtifact": {
+        "id": 13449837494,
+        "name": "reviewed-candidate-ubuntu-22.04",
+        "digest": "sha256:12e9c71e75910d96199acbad23778d191e94189b05e9fdc88410bb75b3ecc381",
+        "expires": "2026-11-12T20:17:25Z"
+      },
+      "runs": [
+        {
+          "nativeUpdate": "check/download/restart/relaunch",
+          "stable": "0.11.0",
+          "platform": "linux"
+        },
+        {
+          "platform": "linux-x86_64.AppImage",
+          "old": "0.11.0",
+          "candidate": "0.11.0-rc.1",
+          "oldSha256": "ce7bde35208c8858626ae2f0f5e90ce91e6beec6f137064c48469efaaa0c7eda",
+          "candidateSha256": "c1bb1bb975c0d36232a0561e2c0d0e70194f4a9c16cc43f4deaa2fd748e1ab79",
+          "upgrade": true,
+          "rollback": true
+        }
+      ]
+    },
+    {
+      "sourceIsolatedBeforeAndAfterInstall": true,
+      "job": 127504126267,
+      "os": "windows-latest",
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42101196234/job/127504126267",
+      "installerArtifact": {
+        "id": 13448454542,
+        "name": "reviewed-candidate-windows-latest",
+        "digest": "sha256:b33f753737d34e6a7dc423826d2e2e49ac37643adb242ac4764d9da2d5bfec74",
+        "expires": "2026-11-12T20:22:40Z"
+      },
+      "runs": [
+        {
+          "nativeUpdate": "check/download/restart/relaunch",
+          "stable": "0.11.0",
+          "platform": "win32"
+        },
+        {
+          "platform": "win-x64.exe",
+          "old": "0.11.0",
+          "candidate": "0.11.0-rc.1",
+          "oldSha256": "b52d01869ee8a5e6bc03f22dea72069ec28ee820458ed3515ea3a08b362fc3ee",
+          "candidateSha256": "cb8091a4035fe35d0e526546abc459b7eb77c0e975f44efd1ae8da422ece3de3",
+          "upgrade": true,
+          "rollback": true
+        }
+      ]
+    },
+    {
+      "sourceIsolatedBeforeAndAfterInstall": true,
+      "job": 127504126497,
+      "os": "macos-15-intel",
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42101196234/job/127504126497",
+      "installerArtifact": {
+        "id": 13450213491,
+        "name": "reviewed-candidate-macos-15-intel",
+        "digest": "sha256:59f6f81b5b9a6a8f3680ff52536af83a61bf7356374682ae4f699c7d21821bfe",
+        "expires": "2026-11-12T20:26:22Z"
+      },
+      "runs": [
+        {
+          "nativeUpdate": "check/download/restart/relaunch",
+          "stable": "0.11.0",
+          "platform": "darwin"
+        },
+        {
+          "platform": "mac-x64.dmg",
+          "old": "0.11.0",
+          "candidate": "0.11.0-rc.1",
+          "oldSha256": "8f4e3d63c29b2cafabc94ca92c5bac0e34bfeaea20a024ac85a37ed3728b21cd",
+          "candidateSha256": "47aff53ae6d6718a0594f15d8d6e94a94435c1eb400709d6b59110c6928618e7",
+          "upgrade": true,
+          "rollback": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "source": "8bb46a0651f55d248aac67180bd0b916aecec102",
+  "scope": "Local macOS arm64 Electron packaged test renderer, real native repository state; not a four-platform result.",
+  "uniqueTreeAndActionMarkers": 18,
+  "scenarios": [
+    {
+      "ui": [
+        "UI-051",
+        "UI-025"
+      ],
+      "scenario": "switch repositories from the tree; a folded local group survives reload, temporarily expands for a worktree search and returns to its saved fold after clearing",
+      "executed": [
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:div.onClickCapture:240",
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:button.onClick:339",
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:button.onClick:284"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-051"
+      ],
+      "scenario": "Alt+Up reorders actual repository rows and persists through reload without altering the tab strip or the selected worktree",
+      "executed": [
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:div.onClickCapture:240",
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:button.onClick:213",
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:button.onKeyDown:214"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-051"
+      ],
+      "scenario": "cancel a tree drag, then drop below a sibling; suppress the trailing click, verify the persisted order, active repository and unchanged Git worktree",
+      "executed": [
+        "ui-listener:apps/web/src/components/WorkspaceTree.tsx:document.addEventListener:96",
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:div.onClickCapture:240",
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:button.onDragStart:211",
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:div.onDragOverCapture:233",
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:div.onDragOver:326",
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:div.onDragLeave:234",
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:button.onDragEnd:212",
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:div.onDrop:327"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-049",
+        "UI-051",
+        "UI-002"
+      ],
+      "scenario": "Escape dismisses the actions menu and returns focus; cancelling sidebar removal preserves the active registration, staged blob and working file",
+      "executed": [
+        "ui-listener:apps/web/src/components/WorkspaceTree.tsx:document.addEventListener:96",
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:div.onClickCapture:240",
+        "ui-handler:apps/web/src/components/WorkspaceRepositoryActions.tsx:Popover.onOpenChange:41",
+        "ui-handler:apps/web/src/components/WorkspaceRepositoryActions.tsx:button.onClick:95",
+        "ui-listener:apps/web/src/components/WorkspaceRepositoryActions.tsx:document.addEventListener:32",
+        "ui-handler:apps/web/src/components/WorkspaceRepositoryActions.tsx:RemoveRepositoryConfirm.onOpenChange:73"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-049",
+        "UI-051",
+        "UI-002",
+        "UI-025"
+      ],
+      "scenario": "confirm sidebar removal and reload: the registration and tab are gone, other registrations retain their order, HEAD, staged blob and working bytes are unchanged",
+      "executed": [
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:div.onClickCapture:240",
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:button.onClick:339",
+        "ui-handler:apps/web/src/components/WorkspaceRepositoryActions.tsx:RemoveRepositoryConfirm.onOpenChange:73",
+        "ui-handler:apps/web/src/components/WorkspaceRepositoryActions.tsx:RemoveRepositoryConfirm.onConfirm:74",
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:WorkspaceRepositoryActions.onRemove:350"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    }
+  ]
+}
