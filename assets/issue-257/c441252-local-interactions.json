@@ -1,0 +1,158 @@
+{
+  "sha": "c4412526391058a152ae5fb5425295ef90c531cb",
+  "platform": "darwin-arm64",
+  "scope": "local instrumented Electron; independent packaged Agent; disposable real Git and PTYs",
+  "cases": [
+    {
+      "scenario": "file search: matches correspond to actual source ranges, whole-word and case filters compose, previous/next wrap, invalid regex preserves ranges, closing clears highlights",
+      "ui": [
+        "UI-018"
+      ],
+      "matched": [
+        "ui-handler:apps/web/src/components/FindWidget.tsx:input.onChange:123",
+        "ui-handler:apps/web/src/components/FindWidget.tsx:button.onClick:139",
+        "ui-handler:apps/web/src/components/FindWidget.tsx:button.onClick:164",
+        "ui-handler:apps/web/src/components/FindWidget.tsx:button.onClick:154",
+        "ui-handler:apps/web/src/components/FindWidget.tsx:input.onKeyDown:124",
+        "ui-handler:apps/web/src/components/FindWidget.tsx:button.onClick:173",
+        "ui-handler:apps/web/src/components/FindWidget.tsx:FindWidget.onClose:238"
+      ],
+      "observed": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RebaseOperationNotice.onManagedChange:736",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:ToolbarButton.onClick:243",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onSelect:688",
+        "ui-handler:apps/web/src/components/FilesView.tsx:div.onClick:596",
+        "ui-handler:apps/web/src/components/FilesView.tsx:TreeItem.onOpen:503",
+        "ui-handler:apps/web/src/components/FindWidget.tsx:input.onChange:123",
+        "ui-handler:apps/web/src/components/FindWidget.tsx:button.onClick:139",
+        "ui-handler:apps/web/src/components/FindWidget.tsx:button.onClick:164",
+        "ui-handler:apps/web/src/components/FindWidget.tsx:button.onClick:154",
+        "ui-handler:apps/web/src/components/FindWidget.tsx:input.onKeyDown:124",
+        "ui-handler:apps/web/src/components/FindWidget.tsx:button.onClick:173",
+        "ui-handler:apps/web/src/components/FindWidget.tsx:FindWidget.onClose:238"
+      ]
+    },
+    {
+      "scenario": "Blame follows a changed line to its actual parent commit, returns and opens the matching committed file in history",
+      "ui": [
+        "UI-004",
+        "UI-022",
+        "UI-017",
+        "UI-072"
+      ],
+      "matched": [
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:806",
+        "ui-handler:apps/web/src/components/FilesView.tsx:BlameView.onVersionChange:829",
+        "ui-handler:apps/web/src/components/BlameView.tsx:button.onClick:160",
+        "ui-handler:apps/web/src/components/BlameView.tsx:BlameBlock.onPrevious:315",
+        "ui-handler:apps/web/src/components/BlameView.tsx:Button.onClick:258",
+        "ui-handler:apps/web/src/components/BlameView.tsx:button.onClick:136",
+        "ui-handler:apps/web/src/components/BlameView.tsx:BlameBlock.onSelectCommit:314",
+        "ui-handler:apps/web/src/components/FilesView.tsx:BlameView.onSelectCommit:830",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onSelectCommit:532",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:FilesView.onSelectCommit:635",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:button.onClick:343"
+      ],
+      "observed": [
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:806",
+        "ui-handler:apps/web/src/components/FilesView.tsx:BlameView.onVersionChange:829",
+        "ui-handler:apps/web/src/components/BlameView.tsx:button.onClick:160",
+        "ui-handler:apps/web/src/components/BlameView.tsx:BlameBlock.onPrevious:315",
+        "ui-handler:apps/web/src/components/BlameView.tsx:Button.onClick:258",
+        "ui-handler:apps/web/src/components/BlameView.tsx:button.onClick:136",
+        "ui-handler:apps/web/src/components/BlameView.tsx:BlameBlock.onSelectCommit:314",
+        "ui-handler:apps/web/src/components/FilesView.tsx:BlameView.onSelectCommit:830",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onSelectCommit:532",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:FilesView.onSelectCommit:635",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:button.onClick:343"
+      ]
+    },
+    {
+      "scenario": "fullscreen history Diff navigates between the two real changed blocks then returns to the same detail",
+      "ui": [
+        "UI-015",
+        "UI-062"
+      ],
+      "matched": [
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:618",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:dialog.onClose:516",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:580",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:558"
+      ],
+      "observed": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:618",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:dialog.onClose:516",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:580",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:558"
+      ]
+    },
+    {
+      "scenario": "filter the Git graph by actual commit hash, clear filters and restore the parent commit row",
+      "ui": [
+        "UI-020",
+        "UI-021",
+        "UI-022"
+      ],
+      "matched": [
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:Button.onClick:282",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onChange:69",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onChange:113",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Button.onClick:139"
+      ],
+      "observed": [
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:Button.onClick:282",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onChange:69",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onChange:113",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Button.onClick:139"
+      ]
+    },
+    {
+      "scenario": "real terminal renders file bytes from its registered Git directory; maximize, restore and collapse retain the session output",
+      "ui": [
+        "UI-046"
+      ],
+      "matched": [
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:442",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:450"
+      ],
+      "observed": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RebaseOperationNotice.onManagedChange:736",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:ToolbarButton.onClick:290",
+        "ui-listener:apps/web/src/stores/terminalStore.ts:terminal.onResize:160",
+        "ui-listener:apps/web/src/stores/terminalStore.ts:terminal.onResize:167",
+        "ui-listener:apps/web/src/stores/terminalStore.ts:terminal.onData:162",
+        "ui-listener:apps/web/src/stores/terminalStore.ts:terminal.attachCustomKeyEventHandler:174",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:442",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:450"
+      ]
+    },
+    {
+      "scenario": "two PTYs have distinct output; Home/End and all-sessions switch ownership; cancel preserves both and explicit acknowledgement closes each separately",
+      "ui": [
+        "UI-046"
+      ],
+      "matched": [
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:div.onKeyDown:461",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:434",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:button.onClick:166",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:button.onClick:506",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:TerminalPanel.onClose:148"
+      ],
+      "observed": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-listener:apps/web/src/stores/terminalStore.ts:terminal.onResize:160",
+        "ui-listener:apps/web/src/stores/terminalStore.ts:terminal.onResize:167",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:div.onKeyDown:461",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:434",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:button.onClick:166",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:button.onClick:506",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:TerminalPanel.onClose:148"
+      ]
+    }
+  ]
+}

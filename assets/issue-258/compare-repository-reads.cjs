@@ -29,7 +29,7 @@ const git = (...a) =>
   }).trimEnd();
 const body = (f, s) => fs.writeFileSync(p.join(repo, f), s);
 const results = [];
-let old, host, client;
+let old, host, client, trace;
 (async () => {
   assert.ok(report && frozen);
   fs.mkdirSync(repo);
@@ -119,7 +119,9 @@ let old, host, client;
     p.join(root, "packages/agent-client/dist/node"),
   );
   const bundle = p.join(root, "apps/desktop/dist/agent-runtime");
-  const manifest = JSON.parse(fs.readFileSync(p.join(bundle, "manifest.json"), "utf8"));
+  const manifest = JSON.parse(
+    fs.readFileSync(p.join(bundle, "manifest.json"), "utf8"),
+  );
   assert.equal(manifest.sourceSha, commits.candidate);
   assert.equal(manifest.dirty, false);
   host = await superviseUiAgent(
@@ -138,19 +140,53 @@ let old, host, client;
   );
   await installWorkspaceAgent(client);
   const { id } = await r.addLocal(repo);
+  trace = await require("./frozen-method-trace.cjs")(
+    frozen,
+    process.env.ALUNE_P0_LEDGER,
+  );
   async function compare(label, suffix, params, fn, payload) {
     const method = payload === undefined ? "GET" : "POST";
     try {
+      await trace.begin();
+      const started = Date.now();
       const a = asJson(
           await http("/repositories/" + oid + "/" + suffix, params, payload),
         ),
+        methods = await trace.finish(),
         b = asJson(await fn());
+      let comparison;
+      if (label === "blame") {
+        // Working-tree blame uses the time of the Git invocation for the
+        // all-zero pseudo-commit. Verify each timestamp separately, including
+        // the one-second granularity; compare every other field exactly.
+        const zero = "0".repeat(40),
+          finished = Date.now();
+        const timestamps = [a, b].map((x) => x.commits[zero].date);
+        for (const time of timestamps)
+          assert.ok(
+            Date.parse(time) >= Math.floor(started / 1000) * 1000 &&
+              Date.parse(time) <= finished,
+          );
+        for (const value of [a, b])
+          value.commits[zero].date = "<Git invocation time>";
+        comparison = {
+          comparison:
+            "working Blame: both uncommitted timestamps fall within the observed Git call interval; every other field is deep-equal",
+          timestamps,
+          started,
+          finished,
+        };
+      }
       assert.deepEqual(b, a);
       results.push({
         scenario: label,
         route: method + " /repositories/:id/" + suffix,
         result: "equal",
         sha256: hash(a),
+        ...(process.env.ALUNE_P0_LEDGER
+          ? { observedFrozenMethods: methods }
+          : {}),
+        ...comparison,
       });
     } catch (e) {
       results.push({
@@ -212,6 +248,12 @@ let old, host, client;
   await compare("blame", "blame", { path: file }, () =>
     r.blame(id, { path: file }),
   );
+  await compare(
+    "committed blame",
+    "blame",
+    { path: file, revision: head },
+    () => r.blame(id, { path: file, revision: head }),
+  );
   await compare("blame commit", "blame-commit", { commit: head }, () =>
     r.blameCommit(id, head),
   );
@@ -238,7 +280,9 @@ let old, host, client;
         () => null,
         (e) => e,
       );
+    await trace.begin();
     const a = await fail(http("/repositories/" + oid + "/" + route, params)),
+      methods = await trace.finish(),
       b = await fail(fn());
     const ok = !!a && !!b && legacyCheck(a) && agentCheck(b);
     results.push({
@@ -247,6 +291,9 @@ let old, host, client;
       result: ok ? "equal" : "not-equal",
       comparison: "error meaning consumed by the UI, not transport envelope",
       httpStatus: a?.status,
+      ...(process.env.ALUNE_P0_LEDGER
+        ? { observedFrozenMethods: methods }
+        : {}),
       agentKind: b?.kind,
       ...(a?.details?.code ? { httpCode: a.details.code } : {}),
       ...(b?.details?.code ? { agentCode: b.details.code } : {}),
@@ -323,6 +370,7 @@ let old, host, client;
     process.exitCode = 1;
   })
   .finally(async () => {
+    await trace?.close();
     client?.close();
     await host?.close();
     await old?.close();

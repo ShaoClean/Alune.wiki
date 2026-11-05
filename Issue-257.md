@@ -45,3 +45,11 @@ CI 的界面追踪只用于验收构建，不进入独立候选的正式 Web 资
 - 公开 PR/MR：从仓库列表打开 [GitHub #269](https://github.com/ShaoClean/Alune/pull/269) 与 [GitLab !268402](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/268402)，核对标题、选择另一个文件并核对实际 Diff，按 End/Home 切换概览与文件，返回列表，再从跨仓库中心按编号打开相同请求；未登录或提交任何评论/合并。[重现驱动](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/public-review-runner.mjs)和[断言](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/public-review-ui.cjs)置于同目录，在已构建、启用 UI 追踪的候选检出中以 Node 22 运行驱动，设置 ALUNE_PUBLIC_PROVIDER=github 或 gitlab，ALUNE_CANDIDATE_EVIDENCE 指向临时目录。GitLab 的实时列表可能包含没有可展示文件的 MR，驱动先用匿名 GET 选择有公开 Diff 的条目。早先对无文件的 MR 未通过文件断言，未计入。
 - 修复了“过期文件仍可能已执行”的错误提示。独立 Agent 返回 conflict / not-started，持久回执为 failed / not-started；旧 HTTP 保留 409。在 f3bc3fb 上 Agent 回执已修复，但旧 HTTP 用例实际得到 400；41ae1de 保留了旧入口的冲突语义。6 项 Agent 写入测试及 3 项原版 HTTP 文件操作测试在本机通过。只有操作之前的预览检查可以报告未开始，不将写入中断或真正失联也改成此结论。
 - 同一提交的[打包 SSH 测试](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/ssh-stale-preview.mjs)通过固定主机密钥的回环 SSH 夹具连接真实独立 Agent，远程读取预览、模拟外部修改、确认删除：协议结果和远端持久回执同为未开始，工作区和暂存区的不同字节均保留。原 SSH 回归其余断言也执行完毕，见[运行输出](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-ssh-stale.log)。此轮使用受控 SSH peer；系统 OpenSSH 的前轮实测另列。
+
+## 查找、Blame、历史与多终端（c441252，2026-11-05）
+
+[提交](https://github.com/ShaoClean/Alune/commit/c4412526391058a152ae5fb5425295ef90c531cb) · [四平台桌面作业](https://github.com/ShaoClean/Alune/actions/runs/42050131683)。本机在隔离仓库内创建两个版本、两处相隔较远的改动。真实 Electron renderer 经 Agent 读取磁盘与 Git，验证查找的高亮字符范围、大小写/全字/正则、无效正则与清理；Blame 跳到实际父提交再打开提交文件；全屏 Diff 可跳两个变更块，按哈希和文件组合筛选提交图后可以恢复。终端使用两个真实 PTY；从磁盘读出未出现在命令中的随机标记，另一终端不能看到，收起/还原和 Home/End 切换后输出仍归原会话。取消关闭会保留两者，逐一确认后才移除。[六条本机断言与匹配的 33 个 P0 回调](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/c441252-local-interactions.json)。
+
+终端现在区分本机、独立 Web 所在服务主机以及 SSH 的连接名/用户名/主机。SSH 回环测试通过真实加密连接启动两个打包 Agent 的 PTY，拒绝无确认的移除，并核对两个会话 ID 和关闭影响清单中准确的 SSH 身份；其他路由不接收它们的输出。[打包 SSH 原始输出](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/c441252-ssh-terminal.log)。关闭后到达的解析确认不再给已关闭的终端弹错误，也不会恢复会话；仍在运行的会话保留确认错误。
+
+中间提交的实际失败单列：Linux SSH 夹具在主动关闭后仍等待旧输出确认；Intel macOS 历史筛选首次未得到预期空列表；Windows 原版反馈夹具在模态框打开后才激活窗口，返回焦点有一次不是拉取按钮。当前驱动先实际聚焦再提交输入/打开反馈框，仍断言同一空列表、恢复焦点和关闭结果，不能把这几次失败计入通过。macOS 更新附件也遇到过 HTTP 504；仅 GET/HEAD 在尚未收到有效响应内容时对 502/503/504 最多重试两次，保留取消、重定向限制、字节数与 SHA-256 校验。
