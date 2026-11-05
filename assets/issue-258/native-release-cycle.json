@@ -1,0 +1,83 @@
+{
+  "head": "f479abacb6cfd0070662bd9d70ee9d4058b72ca7",
+  "ciCommit": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+  "run": 42020401956,
+  "platforms": [
+    {
+      "job": 127221420100,
+      "runs": [
+        {
+          "nativeUpdate": "check/download/restart/relaunch",
+          "stable": "0.11.0",
+          "platform": "linux"
+        },
+        {
+          "platform": "linux-x86_64.AppImage",
+          "old": "0.11.0",
+          "candidate": "0.11.0-rc.1",
+          "oldSha256": "ce7bde35208c8858626ae2f0f5e90ce91e6beec6f137064c48469efaaa0c7eda",
+          "candidateSha256": "a189d210de9a924e5d1872e34ece62267fde4d4a61319ad242dd5afac7c3fc2b",
+          "upgrade": true,
+          "rollback": true
+        }
+      ]
+    },
+    {
+      "job": 127221420128,
+      "runs": [
+        {
+          "nativeUpdate": "check/download/restart/relaunch",
+          "stable": "0.11.0",
+          "platform": "darwin"
+        },
+        {
+          "platform": "mac-arm64.dmg",
+          "old": "0.11.0",
+          "candidate": "0.11.0-rc.1",
+          "oldSha256": "c12e18d92c1b901645f274ef7e73dd052249a0f1f64f26faf5f59cf98761a554",
+          "candidateSha256": "d2a38cb2730e03a4abab6889c16c6405b018958913e93610eb85ed7033a87280",
+          "upgrade": true,
+          "rollback": true
+        }
+      ]
+    },
+    {
+      "job": 127221420347,
+      "runs": [
+        {
+          "nativeUpdate": "check/download/restart/relaunch",
+          "stable": "0.11.0",
+          "platform": "darwin"
+        },
+        {
+          "platform": "mac-x64.dmg",
+          "old": "0.11.0",
+          "candidate": "0.11.0-rc.1",
+          "oldSha256": "8f4e3d63c29b2cafabc94ca92c5bac0e34bfeaea20a024ac85a37ed3728b21cd",
+          "candidateSha256": "b5c8521e1d9b02fae6e6aba8f44b0b89b941c9be879b4f37b821a5ff38c2c23e",
+          "upgrade": true,
+          "rollback": true
+        }
+      ]
+    },
+    {
+      "job": 127221420153,
+      "runs": [
+        {
+          "nativeUpdate": "check/download/restart/relaunch",
+          "stable": "0.11.0",
+          "platform": "win32"
+        },
+        {
+          "platform": "win-x64.exe",
+          "old": "0.11.0",
+          "candidate": "0.11.0-rc.1",
+          "oldSha256": "b52d01869ee8a5e6bc03f22dea72069ec28ee820458ed3515ea3a08b362fc3ee",
+          "candidateSha256": "2f0e73e910ea98b7a96f1c65f3b6522c698d14d514676db8745b46bae2c1e881",
+          "upgrade": true,
+          "rollback": true
+        }
+      ]
+    }
+  ]
+}

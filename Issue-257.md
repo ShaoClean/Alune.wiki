@@ -22,3 +22,8 @@
 恢复：退出候选并启动原版，保留原数据库/偏好/密钥和 Agent 数据目录；Git 或平台的副作用不因切换执行器撤销。遇到 unknown 结果须核对任务回执与真实 Git 状态。完整放行前不要删除兼容入口或源数据。
 
 Windows 取消提交钩子的旧回归最初超出 12 秒；用 Toolhelp 进程快照结合 MSYS 逻辑父进程，兼容包先构建 Agent 原生辅助程序。原断言在 [Windows push 作业](https://github.com/ShaoClean/Alune/actions/runs/42011326173/job/127190815962) 和 [PR 作业](https://github.com/ShaoClean/Alune/actions/runs/42011330981/job/127190832552) 均通过。Linux 首轮已发布旧 AppImage -> 候选安装包的迁移、暂存和重启通过，但回退驱动硬编码的数目不含新测试仓库；此轮完整安装演练未通过。macOS 曾在未修改的原版内置焦点测试中失败。后续改由独立驱动对已安装原版实际创建数据并核对恢复，不把测试脚本的退出本身视为业务成功。
+
+
+候选工作区另以无凭据方式[实读 GitHub 与 GitLab](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/public-review-reads.jsonl)：真实列表各 30 项、详情与变更文件均成功；没有向外部项目发布测试评论、创建 MR 或合并。P6 的受权平台写入证明仍单列在 [P6](Issue-255)，不冒充本次重新写入。
+
+f479aba 的已打包候选在四个平台运行真实仓库列表/总览统计、Markdown 相对链接到源码、Blame、提交/文件历史、创建及切换分支、暂存 Diff 全文件切换，以及设置/布局/键盘和外观重启。[四平台桌面作业](https://github.com/ShaoClean/Alune/actions/runs/42020401956) 含 workbench.json 和实际 UI 截图。macOS 两种架构的另一项 stdio 订阅者退出断言曾间歇失败，不记为全 CI 通过。

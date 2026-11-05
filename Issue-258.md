@@ -18,3 +18,19 @@
 [最终原始数据](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/paired-final.json)：macOS arm64、Git LFS、small/many-files/large-file/LFS 四种规模，64 个延迟单元、8 个最大聚合 RSS 单元、8 个退出后残留进程单元全部达到 P0 标准。采样时为工作树（原始 JSON 保留 dirty），对应改动已提交为 [43e875c](https://github.com/ShaoClean/Alune/commit/43e875c07dfff647d7163421b8a9d112a34a620f)。延迟计时不含浏览器绘制，不能推广到公网或其他 CPU 性能。
 
 独立二进制实测：P2 的 1.1 SDK/Agent 与候选双向协商；P3 的 1.2 SDK/Agent 与候选双向协商，旧协议不能调用新写入能力。与冻结 P3 的 Git service 对照暂存、提交、分支、stash、检出、标签与重置，共 15 个操作步骤；每一步均核对 HEAD、refs、索引记录、porcelain 状态与文件字节。使用 [P3 二进制脚本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-252/binary-compatibility.cjs) 及 [P4 冻结执行器对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-253/compare-frozen.cjs)，传入候选 checkout 和已构建的冻结 checkout。
+
+
+## 四平台真实安装、更新与回退
+
+PR 头 f479aba，CI 合并树 c0954eab9f8e8689a6d04a07cb74fd60d11c2d69。安装器在临时 hosted runner 中实际安装公开 v0.11.0，使用其真实渲染进程写入测试仓库、标签、代理设置和可用时的受保护令牌。关闭后导入候选、暂存真实文件、重启，再恢复旧数据库/偏好副本并用原版检查，核对 Git 索引与工作区没有被回退。候选安装器通过专用构建产生，Electron 进程没有旧 server/SSH client/SQLite/PTY。
+
+为使真实更新源存在可升级版本，**只在一次性 CI 检出中**给候选使用 0.11.0-rc.1 版本号。生产更新器检查、下载已发布的 v0.11.0、执行重启安装，最后核对新启动的已打包稳定程序写出的版本日志。这不是发布 RC 或挂起待安装的模拟状态。
+
+| 平台 | 安装、数据升级/恢复、真实更新重启 |
+| --- | --- |
+| Linux x64 AppImage | [通过](https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420100) |
+| macOS arm64 DMG | [通过](https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420128) |
+| macOS x64 DMG | [通过](https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420347) |
+| Windows x64 NSIS | [通过](https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420153) |
+
+[各安装器 SHA-256、源提交及作业编号](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/native-release-cycle.json)。首轮 Windows 强制停止旧应用时，持久密钥描述符未就绪，导入拒绝解密并保留旧数据；改为正常退出并检查 Chromium Local State。早期 macOS 遇到公开 REST 限流；受限时改用公开 Release 标签端点，下载仍校验同一 SHA-256。Windows 保留用户选择的安装目录，测试只操作已校验发布安装器的向导。此前失败记录不计为通过。四个平台的安装放行并不替代总功能台账。

@@ -1,9 +1,9 @@
 # Issue #248：统一 Agent 核心与本地/远程架构重构
 
 - 类型：架构优化
-- 状态：P0 / P1 / P2 / P3 已完成阶段验收；P4～P9 未开始；默认入口未切换。
+- 状态：P0～P7 已完成阶段验收；P8/P9 在 PR #269 验收独立候选包，尚未切换常规构建默认入口或退役原执行器。
 - Issue：https://github.com/ShaoClean/Alune/issues/248
-- PR：分阶段交付；P3 为 [#263](https://github.com/ShaoClean/Alune/pull/263)。
+- PR：分阶段交付；当前候选 [#269](https://github.com/ShaoClean/Alune/pull/269)，基于 [P7 #268](https://github.com/ShaoClean/Alune/pull/268)。
 - 最近更新：2026-11-05（北京时间）
 - 代码基线：development / 3c05f640fcc1a04c864e47bfc2880483ad48c984
 
@@ -13,7 +13,7 @@
 
 将 Alune 重构为独立运行的统一 Agent 核心：Git、仓库、文件、Worktree、终端、AI、PR/MR、配置、任务与状态管理均由 Agent 提供；桌面端负责界面和系统集成，本机和远程使用相同业务实现与协议。
 
-登记日期：2026-11-04（北京时间）。**登记时只完成规划；当前 P0～P3 已放行，P4～P9 待实施。**
+登记日期：2026-11-04（北京时间）。**登记时只完成规划；当前 P0～P7 已放行；P8、P9 候选验收见 [P8](Issue-257) 和 [P9](Issue-258)。**
 
 代码调研基线：[`development@3c05f640`](https://github.com/ShaoClean/Alune/tree/3c05f640fcc1a04c864e47bfc2880483ad48c984)，登记时本地与远端一致。实施开始前重新确认基线，期间新合入功能须追加到迁移台账。
 
