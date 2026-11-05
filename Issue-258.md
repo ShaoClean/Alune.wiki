@@ -113,3 +113,5 @@ c441252 同机性能重测：冻结 P0 真实 HTTP/Socket.IO 对照候选 IPC/Ag
 复现时在 Wiki 同目录保存[设置驱动](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/compare-settings.cjs)、[协作驱动](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/compare-hosted-workflows.cjs)及前述冻结方法追踪模块；命令与读写对照相同。各组依据文件中的 scope 和 assertion 核对，不能将投影字段相等解释成协议所有字段完全相同。
 
 eee0857 的干净包再次与冻结 P0 在同机对照，四种规模、每种各 20 个冷/热样本，80/80 指标达标。[原始样本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-performance.json) · [逐项阈值](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-performance-comparison.json)。不含图形绘制、真实 WAN 和 Windows/Linux 的性能结论。
+
+eee0857 最终[PR 检查快照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-pr-checks.json)：50 通过，1 项官网部署按 PR 策略跳过。Windows x64、macOS arm64/x64、Linux x64 均在独立 runner 中由原版 0.11.0 创建测试数据，升级候选、重启、回退数据与程序，随后从测试 RC 实际下载、安装、重启并核实稳定版；[四份安装器 SHA-256、作业、回执及限时产物 ID](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-native-release-cycle.json)。测试 RC 未作为公开版本发布。安装回退、性能和 CI 通过不等于全量台账逐项完成；保留旧入口与删旧后的复验门禁。

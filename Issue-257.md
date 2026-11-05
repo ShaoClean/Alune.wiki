@@ -55,3 +55,5 @@ CI 的界面追踪只用于验收构建，不进入独立候选的正式 Web 资
 中间提交的实际失败单列：Linux SSH 夹具在主动关闭后仍等待旧输出确认；Intel macOS 历史筛选首次未得到预期空列表；Windows 原版反馈夹具在模态框打开后才激活窗口，返回焦点有一次不是拉取按钮。当前驱动先实际聚焦再提交输入/打开反馈框，仍断言同一空列表、恢复焦点和关闭结果，不能把这几次失败计入通过。macOS 更新附件也遇到过 HTTP 504；仅 GET/HEAD 在尚未收到有效响应内容时对 502/503/504 最多重试两次，保留取消、重定向限制、字节数与 SHA-256 校验。
 
 eee0857 修复了 Intel macOS 复现的组合筛选问题：Git 2.55.0 的 `--no-walk` 会把并未改动所选路径的提交当作哈希匹配返回。用同版 Git 在本机重现原始失败；候选在有路径条件时用只包含该提交的 revision range。Git 2.43.1/2.55.0 的工作区集成都验证了“存在路径显示、不相关路径隐藏”，Git 2.55.0 的真实 Electron 工作区回放也已通过。Windows 终端启动目录由执行 Agent 按其本机文件系统规范化，保留原版可复制的反斜杠路径。其他修复与对照范围见 [P9](Issue-258)。
+
+eee0857 的[全部四平台候选界面作业](https://github.com/ShaoClean/Alune/actions/runs/42053436455)已通过，包括此前可复现失败的 Intel macOS 历史筛选以及 Windows 终端路径。四份产物共 [112 条有业务断言的场景回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ui-receipts.json)，严格匹配 158 个 P0 界面回调、39 个行为组；888 个回调中还有 730 个未与本提交的四平台断言关联。回执内为 GitHub 的 PR 验证提交 1690701，和源提交 eee0857 的 Git tree 均为 ef9c52300a23459bb4dbf8a86aa454026d88dd4b。
