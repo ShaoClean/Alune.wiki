@@ -1,0 +1,112 @@
+{
+  "head": "acd7380ca7edacef8e72d29ff09af69b48aa9a1a",
+  "ciCommit": "6ed845ded6a2cc19bfae6dd73d172035b01d4700",
+  "tree": "a4d97d2ba6fa1eeb505855e3167155941abd3013",
+  "run": 42066430062,
+  "platforms": [
+    {
+      "job": 127381655525,
+      "os": "windows-latest",
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42066430062/job/127381655525",
+      "installerArtifact": {
+        "id": 13435455161,
+        "name": "reviewed-candidate-windows-latest",
+        "expires": "2026-11-12T16:48:34Z"
+      },
+      "runs": [
+        {
+          "nativeUpdate": "check/download/restart/relaunch",
+          "stable": "0.11.0",
+          "platform": "win32"
+        },
+        {
+          "platform": "win-x64.exe",
+          "old": "0.11.0",
+          "candidate": "0.11.0-rc.1",
+          "oldSha256": "b52d01869ee8a5e6bc03f22dea72069ec28ee820458ed3515ea3a08b362fc3ee",
+          "candidateSha256": "5758d1b4d4c7c3d021453ae41851cabd1d46ff2e91d6b09286cd9103124bfd71",
+          "upgrade": true,
+          "rollback": true
+        }
+      ]
+    },
+    {
+      "job": 127381655577,
+      "os": "macos-15-intel",
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42066430062/job/127381655577",
+      "installerArtifact": {
+        "id": 13434864297,
+        "name": "reviewed-candidate-macos-15-intel",
+        "expires": "2026-11-12T16:44:59Z"
+      },
+      "runs": [
+        {
+          "nativeUpdate": "check/download/restart/relaunch",
+          "stable": "0.11.0",
+          "platform": "darwin"
+        },
+        {
+          "platform": "mac-x64.dmg",
+          "old": "0.11.0",
+          "candidate": "0.11.0-rc.1",
+          "oldSha256": "8f4e3d63c29b2cafabc94ca92c5bac0e34bfeaea20a024ac85a37ed3728b21cd",
+          "candidateSha256": "1b4f0ddc9d5c6db32b1eb5c9fbe72b84706644485ca855de7a6dc39c4697e100",
+          "upgrade": true,
+          "rollback": true
+        }
+      ]
+    },
+    {
+      "job": 127381655880,
+      "os": "macos-15",
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42066430062/job/127381655880",
+      "installerArtifact": {
+        "id": 13434688472,
+        "name": "reviewed-candidate-macos-15",
+        "expires": "2026-11-12T16:47:26Z"
+      },
+      "runs": [
+        {
+          "nativeUpdate": "check/download/restart/relaunch",
+          "stable": "0.11.0",
+          "platform": "darwin"
+        },
+        {
+          "platform": "mac-arm64.dmg",
+          "old": "0.11.0",
+          "candidate": "0.11.0-rc.1",
+          "oldSha256": "c12e18d92c1b901645f274ef7e73dd052249a0f1f64f26faf5f59cf98761a554",
+          "candidateSha256": "eeef8071df55ae1d418e89edb0a9dbfe5bd88c4d036bd2bafd55d746cf4c3180",
+          "upgrade": true,
+          "rollback": true
+        }
+      ]
+    },
+    {
+      "job": 127381655279,
+      "os": "ubuntu-22.04",
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42066430062/job/127381655279",
+      "installerArtifact": {
+        "id": 13434472967,
+        "name": "reviewed-candidate-ubuntu-22.04",
+        "expires": "2026-11-12T16:41:30Z"
+      },
+      "runs": [
+        {
+          "nativeUpdate": "check/download/restart/relaunch",
+          "stable": "0.11.0",
+          "platform": "linux"
+        },
+        {
+          "platform": "linux-x86_64.AppImage",
+          "old": "0.11.0",
+          "candidate": "0.11.0-rc.1",
+          "oldSha256": "ce7bde35208c8858626ae2f0f5e90ce91e6beec6f137064c48469efaaa0c7eda",
+          "candidateSha256": "b8fe920e902be6012f4fac8a775a54a297777f8880c45d7e9df3b3be39d1e70d",
+          "upgrade": true,
+          "rollback": true
+        }
+      ]
+    }
+  ]
+}

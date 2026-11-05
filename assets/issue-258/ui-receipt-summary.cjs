@@ -9,6 +9,7 @@ const load = (f) => JSON.parse(fs.readFileSync(f, "utf8")),
   s = load(sourceMap);
 assert.equal(p.sha, r.baseline);
 assert.equal(p.sha, s.baseline);
+assert.ok(s.source === r.sha || s.verifiedCiCommit === r.sha, 'Source map and CI must describe the verified tree');
 const targets = ["darwin-arm64", "darwin-x64", "linux-x64", "win32-x64"],
   executed = new Map(targets.map((k) => [k, new Set()])),
   mapped = new Set(s.matched);
