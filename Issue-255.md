@@ -2,7 +2,7 @@
 
 [执行 Issue #255](https://github.com/ShaoClean/Alune/issues/255) · [总计划 #248](Issue-248) · [P5](Issue-254)。状态：实现完成，真实测试账号写入尚未验收；不放行默认入口。2026-11-05（北京时间）。
 
-代码：基于 `cad0347` 的 `codex/agent-p6-collaboration`，提交 `a0be5e7b99f5ea733b93d04aa0dc1d3e0b6aea0e`。[代码 PR #266](https://github.com/ShaoClean/Alune/pull/266) 目标为 P5；四平台 CI 已触发。
+代码：基于 `cad0347` 的 `codex/agent-p6-collaboration`，提交 `a0be5e7b99f5ea733b93d04aa0dc1d3e0b6aea0e`。[代码 PR #266](https://github.com/ShaoClean/Alune/pull/266) 目标为 P5；[最终提交 4317c62](https://github.com/ShaoClean/Alune/commit/4317c62093b182f51430f844f737483674604d57) 的四平台 CI 已通过。
 
 ## 行为与边界
 
@@ -30,7 +30,7 @@
 
 ![隔离页面通过 Agent 生成的可撤销草稿](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-255/generated-draft.png)
 
-未验证：没有获准的真实测试账户/仓库，因此没有在托管平台执行创建、评论/审阅、合并或关闭，也未完成 GitLab 登录后讨论读取。夹具通过不代替这些项目。P6 新提交的 Windows、Linux 和 macOS x64 原生验证状态取决于其自己的 CI，不能沿用 P5。P0 性能场景没有 AI 模型或协作平台耗时，不据此声明提速。
+未验证：没有获准的真实测试账户/仓库，因此没有在托管平台执行创建、评论/审阅、合并或关闭，也未完成 GitLab 登录后讨论读取。夹具通过不代替这些项目。四平台自动化验证的实际范围见下文。P0 性能场景没有 AI 模型或协作平台耗时，不据此声明提速。
 
 ### 远端发现的性能对照
 
@@ -48,3 +48,12 @@
 桌面构建 10/10、桌面单元 47/47。两次全新临时数据的 Electron 冒烟均通过 AI API/系统凭据、390px 设置页、仓库、Diff 与反馈场景，随后在 L2 弹窗再次打开时失败：预期安全的取消按钮，实际焦点为关闭按钮；restore 阶段未执行。[P0 记录](Issue-249-Validation)已有相同断言失败。该首轮实现未修改 desktop 或共享 UI；同期运行已打包 P5 对照时在更早的 feedback 弹窗消失等待处停止，没有到达同一 L2 断言，因此不能据此判定根因，也未将桌面完整冒烟计为通过。
 
 **补充复验（4317c62）**：同一构建的临时对照只在每次打开确认框前调用已有的原生窗口激活函数，未直接聚焦任何按钮、未改变断言，完整 write/restore 通过。将该前置条件移到正式测试驱动的每次打开动作后，重新运行 `npm run desktop:build` 与 `npm run desktop:test`：构建 10/10、单元 47/47、Electron write/restore 均通过。实际核对了系统保护的命名令牌、仓库选择和 AI 配置/密钥在重启后恢复，以及侧栏跨端口恢复。首轮的两次失败仍保留；此补丁只涉及测试驱动。分支最新提交 `4317c62093b182f51430f844f737483674604d57`，Agent 的实现与独立包验收版本 `a0be5e7` 相同。
+
+### GitHub 四平台验收（4317c62）
+
+- [独立 Agent 运行包](https://github.com/ShaoClean/Alune/actions/runs/41986933737)：macOS arm64/x64、Linux x64、Windows x64 全部通过。每个平台在本机 runner 打包，并运行包内协议、资源分组、远端发现、Git、PTY、重启与恢复检查。
+- [桌面 write/restore](https://github.com/ShaoClean/Alune/actions/runs/41986933717) · [终端与原生包](https://github.com/ShaoClean/Alune/actions/runs/41986933815) · [单元与本地 Git](https://github.com/ShaoClean/Alune/actions/runs/41986933683)。
+- [Windows 本地 Git 首轮](https://github.com/ShaoClean/Alune/actions/runs/41986933683/job/127109769398) 在目录忽略用例中调用 Git status 返回非零，stderr 为空。P6 未修改该实现或断言；[同提交的 push 检查](https://github.com/ShaoClean/Alune/actions/runs/41986900527/job/127109661393)通过。[原任务复验](https://github.com/ShaoClean/Alune/actions/runs/41986933683/job/127113745497)未更改代码、未跳过断言。
+- [Intel Mac 桌面首轮](https://github.com/ShaoClean/Alune/actions/runs/41986933717/job/127109769381) 已通过实际 AI 连接、OS 凭据、390px 设置与仓库界面，后续反馈复制场景从系统剪贴板读到空串，未到达 restore。[复验](https://github.com/ShaoClean/Alune/actions/runs/41986933717/job/127115096290)保留相同的系统剪贴板断言。
+
+最终 [PR #266 的 44 项检查](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-255/pr-266-checks.json) 全部通过，包括四平台独立 Agent、终端原生包与桌面 write/restore。两项复验均使用原提交并通过。该结果不替代登录后真实托管平台读写验收；#255 保持开放。
