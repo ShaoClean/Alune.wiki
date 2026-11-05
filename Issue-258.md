@@ -131,3 +131,15 @@ acd7380 的[176 个冻结共享导出](https://raw.githubusercontent.com/wiki/Sh
 [本提交的四个安装器 SHA-256、作业和回退回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/acd7380-native-release-cycle.json)已逐份核对。Windows x64、macOS arm64/x64 和 Linux x64 均完成真实旧版→私有测试 RC、旧数据恢复以及生产更新器下载→安装→重启稳定版。正式版本未发布，常规默认入口未改，删旧后的第二轮验收尚未开始。
 
 三条未等价文件路由的具体用户示例、两种产品选择以及各自的放行条件见[SSH 仓库外文件范围](Issue-258-File-Scope)；该项仍待决定。
+
+## 94c38ca：当前候选与退役前边界
+
+[PR 检查快照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/94c38ca-pr-checks.json)：50 项通过、1 项官网部署按 PR 策略跳过。[所有平台的安装器、作业、哈希及升级/回退实测](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/94c38ca-native-release-cycle.json)：原版 0.11.0、仅测试构建的 RC、真实更新安装/重启均按作业核对，不是公开发布。Windows、Intel macOS 等上轮暴露过旧查询取消的无效提示，94c38ca 四个平台真实写入和恢复已通过。官方 Node 打包下载的暂时性网关/连接错误现在可在同一截止时间内有限重试，不绕过哈希、大小或取消检查。
+
+同一干净提交的[159 个成对场景](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/94c38ca-http-receipts.json)覆盖 124/127 个冻结 HTTP 路由；三个文件接口的[仓库外行为](Issue-258-File-Scope)仍未决。另有[旧共享 API 类型兼容及运行时样例](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/94c38ca-model-parity.json)、[本机两阶段回放](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/94c38ca-local-workbench.json)和[逐条台账](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/reconciliation.json)。
+
+为准备删旧，已盘点[旧工作区以外 35 个文件的 95 处直接模块/清单引用](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/94c38ca-retirement-imports.json)：53 处指向 apps/server、39 处指向 packages/ssh-client、3 处指向 packages/shared。apps/web/src 和 Agent/SDK/domain/protocol 的 src 没有这些直接依赖。这里包括普通桌面暂存的 ./server/ 别名和旧测试；不把静态引用当作运行证据。正式清理还需核对普通桌面 main 的 fallback、stage 的打包复制、Web 默认开发网关与 HTTP/Socket.IO 回退、依赖锁和 CI 命令；独立 Agent 的 SSH 打包验收目前还使用旧工作区下的测试对端。删旧前保留这些入口、历史对照与恢复能力，不能只靠删除测试让构建变绿。
+
+性能首轮 79/80。[原始数据](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/94c38ca-performance-first.json) · [阈值](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/94c38ca-performance-first-comparison.json)。small 热态终端 64 KiB 输出 p95 为 65.06 ms，冻结版 51.29 ms，上限 61.55 ms。其他 79 项均通过。预先固定数量的[三轮专项诊断](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/94c38ca-warm-diagnosis.json)，沿用同份 worker、夹具和 20 冷/20 热样本，仅在中间一轮调换新旧热进程的顺序：候选 p95 分别为 48.43、41.47、45.33 ms，均低于各轮门槛。专项不取代完整矩阵，也未删掉首轮慢样本。
+
+专项结束后按原条件重新执行四种仓库的完整成对测量，各 20 冷/20 热。[完整复核样本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/94c38ca-performance-confirm.json) · [80/80 阈值结果](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/94c38ca-performance-confirm-comparison.json)。small 热态终端输出 p95 为 42.25 ms，冻结版 45.01 ms，上限 55.01 ms；未改变实现或阈值。结论为“首轮一项越线，三轮专项与完整复核未复现”，不是所有轮次全部通过。范围为 macOS arm64 本机执行与传输，仍不含 Chromium 绘制与广域网。

@@ -1,0 +1,262 @@
+{
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "candidate": "94c38ca8d35a92a033dc25eaefc2996d9f695a2b",
+  "target": "darwin-arm64",
+  "scope": "loopback HTTP proxy, isolated SSH endpoints and same actual filesystem: success and resulting connections, file bytes and Git index",
+  "rows": [
+    {
+      "scenario": "scan identifies actual repository",
+      "route": "GET /repositories/scan",
+      "result": "equal",
+      "projection": {
+        "registeredPathFound": true
+      },
+      "observedFrozenMethods": [
+        "export:apps/server/src/logging/logger.ts:logStore",
+        "export:apps/server/src/logging/redact.ts:redactContext",
+        "export:apps/server/src/logging/redact.ts:redactText",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService._logStatus",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService._setStatus",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.ensureConnected",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.get",
+        "method:apps/server/src/events/events.gateway.ts:EventsGateway.emitConnectionStatus",
+        "method:apps/server/src/logging/log-store.ts:LogStore.enabled",
+        "method:apps/server/src/logging/log-store.ts:LogStore.write",
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.read",
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.snapshot",
+        "method:apps/server/src/repository/repository.service.ts:RepositoryService._buildUnixScanCommand",
+        "method:apps/server/src/repository/repository.service.ts:RepositoryService._buildWindowsScanCommand",
+        "method:apps/server/src/repository/repository.service.ts:RepositoryService._powershellEncoded",
+        "method:apps/server/src/repository/repository.service.ts:RepositoryService._quoteDouble",
+        "method:apps/server/src/repository/repository.service.ts:RepositoryService._stripGitDirectory",
+        "method:apps/server/src/repository/repository.service.ts:RepositoryService.scan",
+        "method:packages/ssh-client/src/channel-queue.ts:SSHChannelQueue.open",
+        "method:packages/ssh-client/src/channel-queue.ts:SSHChannelQueue.pump",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._buildConnectConfig",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._cancelReconnect",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._ensureConnected",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._exec",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.connect",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.execCommand",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnectionPool.createConnection",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnectionPool.getConnection"
+      ]
+    },
+    {
+      "scenario": "verify live SSH connection",
+      "route": "POST /connections/:id/test",
+      "result": "equal",
+      "projection": {
+        "connected": true
+      },
+      "observedFrozenMethods": [
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.ensureConnected",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.get",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.getStatus",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.test",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnectionPool.getConnection"
+      ]
+    },
+    {
+      "scenario": "reconnect using newly saved proxy route",
+      "route": "POST /network-proxy/connections/:id/reconnect",
+      "result": "equal",
+      "projection": {
+        "connected": true,
+        "pendingReconnect": false,
+        "tunnelObserved": true
+      },
+      "observedFrozenMethods": [
+        "export:apps/server/src/logging/logger.ts:logStore",
+        "export:apps/server/src/logging/redact.ts:redactContext",
+        "export:apps/server/src/logging/redact.ts:redactText",
+        "export:packages/ssh-client/src/proxy-transport.ts:connectProxySocket",
+        "export:packages/ssh-client/src/proxy-transport.ts:createProxyBridge",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService._logStatus",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService._setStatus",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.ensureConnected",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.get",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.list",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.proxyStatuses",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.reconnectProxy",
+        "method:apps/server/src/events/events.gateway.ts:EventsGateway.emitConnectionStatus",
+        "method:apps/server/src/logging/log-store.ts:LogStore.enabled",
+        "method:apps/server/src/logging/log-store.ts:LogStore.write",
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.assertRevision",
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.read",
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.snapshot",
+        "method:packages/ssh-client/src/channel-queue.ts:SSHChannelQueue.close",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._buildConnectConfig",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._cancelReconnect",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._ensureConnected",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.clearForwarding",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.connect",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.disconnect",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.prepareGitProxy",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnectionPool.createConnection",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnectionPool.getConnection",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnectionPool.removeConnection"
+      ]
+    },
+    {
+      "scenario": "http probe reaches its test endpoint",
+      "route": "POST /network-proxy/test",
+      "result": "equal",
+      "projection": {
+        "success": true,
+        "upstreamObserved": true
+      },
+      "observedFrozenMethods": [
+        "export:packages/ssh-client/src/proxy-transport.ts:connectProxySocket",
+        "export:packages/ssh-client/src/proxy-transport.ts:createProxyDispatcher",
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.assertRevision",
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.read",
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.snapshot"
+      ]
+    },
+    {
+      "scenario": "ssh probe reaches its test endpoint",
+      "route": "POST /network-proxy/test",
+      "result": "equal",
+      "projection": {
+        "success": true,
+        "upstreamObserved": true
+      },
+      "observedFrozenMethods": [
+        "export:packages/ssh-client/src/proxy-transport.ts:connectProxySocket",
+        "export:packages/ssh-client/src/proxy-transport.ts:createProxyBridge",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.get",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.testSavedProxy",
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.assertRevision",
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.read",
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.snapshot",
+        "method:packages/ssh-client/src/channel-queue.ts:SSHChannelQueue.close",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._buildConnectConfig",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._cancelReconnect",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._ensureConnected",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.clearForwarding",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.connect",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.disconnect",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.prepareGitProxy"
+      ]
+    },
+    {
+      "scenario": "git probe reaches its test endpoint",
+      "route": "POST /network-proxy/test",
+      "result": "equal",
+      "projection": {
+        "success": true,
+        "upstreamObserved": true
+      },
+      "observedFrozenMethods": [
+        "export:packages/ssh-client/src/git-shell.ts:gitFileCommand",
+        "export:packages/ssh-client/src/git-shell.ts:isWindowsPath",
+        "export:packages/ssh-client/src/git-shell.ts:quotePosixArgument",
+        "export:packages/ssh-client/src/proxy-git.ts:isLoopbackAddress",
+        "export:packages/ssh-client/src/proxy-git.ts:proxyGitArguments",
+        "export:packages/ssh-client/src/proxy-git.ts:sshProxyCommand",
+        "export:packages/ssh-client/src/proxy-transport.ts:connectProxySocket",
+        "export:packages/ssh-client/src/repository-transport.ts:runGit",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.ensureConnected",
+        "method:apps/server/src/logging/log-store.ts:LogStore.append",
+        "method:apps/server/src/logging/log-store.ts:LogStore.flush",
+        "method:apps/server/src/logging/log-store.ts:LogStore.target",
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.assertRevision",
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.read",
+        "method:apps/server/src/repository/repository.service.ts:RepositoryService.fromRow",
+        "method:apps/server/src/repository/repository.service.ts:RepositoryService.get",
+        "method:packages/ssh-client/src/channel-queue.ts:SSHChannelQueue.open",
+        "method:packages/ssh-client/src/channel-queue.ts:SSHChannelQueue.pump",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._ensureConnected",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._exec",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.execCommand",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.execGit",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.holdTask",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.prepareGitProxy",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnectionPool.getConnection",
+        "method:packages/ssh-client/src/git-commands.ts:GitCommands.remoteList"
+      ]
+    }
+  ],
+  "registeredFileCases": [
+    {
+      "scenario": "list a registered remote repository",
+      "route": "GET /files/list",
+      "result": "equal",
+      "projection": {
+        "ordinaryFilePresent": true
+      },
+      "observedFrozenMethods": [
+        "export:apps/server/src/logging/logger.ts:logStore",
+        "export:apps/server/src/logging/redact.ts:redactContext",
+        "export:apps/server/src/logging/redact.ts:redactText",
+        "export:packages/ssh-client/src/proxy-transport.ts:connectProxySocket",
+        "export:packages/ssh-client/src/proxy-transport.ts:createProxyBridge",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService._logStatus",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService._setStatus",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.ensureConnected",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.get",
+        "method:apps/server/src/events/events.gateway.ts:EventsGateway.emitConnectionStatus",
+        "method:apps/server/src/file/file.service.ts:FileService.listDirectory",
+        "method:apps/server/src/logging/log-store.ts:LogStore.enabled",
+        "method:apps/server/src/logging/log-store.ts:LogStore.write",
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.read",
+        "method:apps/server/src/proxy/proxy-settings.ts:ProxySettingsStore.snapshot",
+        "method:packages/ssh-client/src/channel-queue.ts:SSHChannelQueue.open",
+        "method:packages/ssh-client/src/channel-queue.ts:SSHChannelQueue.pump",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._buildConnectConfig",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._cancelReconnect",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._ensureConnected",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._sftp",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.clearForwarding",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.connect",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.prepareGitProxy",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.readDir",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.withSftp",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnectionPool.createConnection",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnectionPool.getConnection"
+      ]
+    },
+    {
+      "scenario": "read bytes in registered remote repository",
+      "route": "GET /files/read",
+      "result": "equal",
+      "projection": {
+        "content": "original\n"
+      },
+      "observedFrozenMethods": [
+        "export:packages/ssh-client/src/sftp-file.ts:readSftpChunks",
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.ensureConnected",
+        "method:apps/server/src/file/file.service.ts:FileService.readFile",
+        "method:packages/ssh-client/src/channel-queue.ts:SSHChannelQueue.open",
+        "method:packages/ssh-client/src/channel-queue.ts:SSHChannelQueue.pump",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._ensureConnected",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._sftp",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.readFile",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.withSftp",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnectionPool.getConnection"
+      ]
+    },
+    {
+      "scenario": "write only working bytes in registered remote repository",
+      "route": "POST /files/write",
+      "result": "equal",
+      "projection": {
+        "work": "replacement",
+        "index": "original"
+      },
+      "observedFrozenMethods": [
+        "method:apps/server/src/connection/connection.service.ts:ConnectionService.ensureConnected",
+        "method:apps/server/src/file/file.service.ts:FileService.writeFile",
+        "method:packages/ssh-client/src/channel-queue.ts:SSHChannelQueue.open",
+        "method:packages/ssh-client/src/channel-queue.ts:SSHChannelQueue.pump",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._ensureConnected",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection._sftp",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.withSftp",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.writeFile",
+        "method:packages/ssh-client/src/connection-manager.ts:SSHConnectionPool.getConnection"
+      ]
+    }
+  ],
+  "unregisteredFiles": "all three HTTP endpoints accepted outside registration; candidate rejected all three and preserved bytes. Registered successes excluded from parity gate pending product decision. List assertion checks ordinary file presence, not raw stat/name or metadata field equivalence."
+}

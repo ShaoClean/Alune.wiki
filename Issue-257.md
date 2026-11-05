@@ -68,3 +68,14 @@ eee0857 的[全部四平台候选界面作业](https://github.com/ShaoClean/Alun
 - 复现：将[HTTPS 夹具](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/controlled-review.mjs)、[界面断言](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/controlled-review-ui.cjs)与[原生驱动](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/public-review-runner.mjs)放在同目录。从已构建验收 Web 和独立 Agent 的候选检出，以 Node 22 执行 `node <HTTPS夹具> <已构建的冻结P0检出> <新输出目录>`。夹具利用冻结版已存在的服务商响应，仅在临时目录生成 Git 仓库、密钥与应用数据，用完后关闭与回收。
 
 acd7380 的四平台[桌面写入与重启恢复作业](https://github.com/ShaoClean/Alune/actions/runs/42066430062)全部通过。四份原始产物产生 [136 条业务场景回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/acd7380-ui-receipts.json)，按冻结回调匹配：**200/888** 在至少一个平台有断言，**186/888** 在四个平台上都有断言。分平台为 macOS arm64 195、macOS x64 199、Linux x64 196、Windows x64 190；41 个行为组有至少一条回执。[逐行为组、未关联 ID 与部分平台明细](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/acd7380-ui-matrix.json)。尚有 688 个回调在本提交的四平台矩阵中没有匹配断言，不能计为通过；另外 14 个仅有部分平台回执。本机独立的受控 HTTPS MR 补验不混入这些数字。源与 CI 验证提交的 Git tree 均为 a4d97d2ba6fa1eeb505855e3167155941abd3013。
+
+## 94c38ca：四平台的变基、审阅、令牌和仓库统计
+
+[代码](https://github.com/ShaoClean/Alune/commit/94c38ca8d35a92a033dc25eaefc2996d9f695a2b) · [四个平台的真实桌面与安装作业](https://github.com/ShaoClean/Alune/actions/runs/42082970564)。本次不再仅在本机补验自建 GitLab 界面。测试为每次运行生成仅限回环地址的短期证书，以 HTTPS 接入正常发布包中的 Agent；证书只交给测试子进程，不改系统信任。验收脚本独立核对平台收到的写入、代理实际收到的 CONNECT/HEAD、Git 状态和凭据更新后的请求。没有向真实托管项目发评论或创建 MR。
+
+- **审阅**：自建 GitLab 选择、临时令牌、列表和文件导航、详情侧栏、取消合并和关闭、跨两行的评论、普通评论、迟到预览下的手工草稿、跨仓库中心的来源与筛选，以及宽/窄布局下打开/返回。模拟 GitLab 只收到预期的三次写入，核对评论内容、变更文件、起止行、提交哈希、草稿标题/描述及源/目标分支。
+- **代理与令牌**：以两种无已存密码的 SSH 配置实际保存并查看连接；丢弃未存代理修改，在保存并重新加载后用代理访问专用探测端点，再移除配置。重启阶段只在原本没有凭据的合成目录中初始化隔离的文件密钥库。令牌表单覆盖遮罩、筛选、关联详情、改名保持原值、换值生效、取消删除及确认删除；前后两个值由测试服务真实收到，临时库及日志中检查不到测试令牌明文。系统密钥库本身的验证仍属于真实升级作业。
+- **交互式变基**：从提交图选择真实基准，拖放/键盘/按钮调整计划，改写信息，预览、返回及执行。两次冲突分别编辑结果和采用传入版本，核对暂存对象和最终父提交；取消/确认跳过与中止，未确认不能重写已发布到隔离 bare 远端的提交。中止后原始 HEAD、索引、工作区字节和远端引用均保持。仓库变更废弃已发出的历史/签名读取时只重读该查询；真实验证错误、调用方取消及分页历史变更仍可区分，不重放写操作。
+- **数据总览**：用真实 UTC Git 时间戳比较 7/30/90 天提交数，核对总数与活跃、日期、状态、来源、语言、排行的明细与打开的仓库。统计和筛选不改变仓库字节或提交历史。
+
+[228 条完整四平台界面回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/94c38ca-ui-receipts.json)：344 个原回调被观察，**309/888** 在至少一个平台与业务断言匹配，**290/888** 在四个平台全部匹配。分平台：macOS arm64 305、macOS x64 308、Linux x64 306、Windows x64 293，50 个行为组有至少一条回执。仍有 **579 个没有匹配断言**，另有 19 个仅部分平台有回执。[各组和每个缺口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/94c38ca-ui-matrix.json)。源提交与 CI 提交 b2fa6e1 的 Git tree 均为 ea81f895096030ecf46b3483d6d04679de6211b7。

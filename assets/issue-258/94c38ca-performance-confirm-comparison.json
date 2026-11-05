@@ -1,0 +1,728 @@
+{
+  "sha": "94c38ca8d35a92a033dc25eaefc2996d9f695a2b",
+  "dirty": false,
+  "passed": 80,
+  "total": 80,
+  "cells": [
+    {
+      "profile": "small",
+      "mode": "cold",
+      "measure": "status.p50Ms",
+      "baseline": 21.289791000000037,
+      "candidate": 8.883624999999995,
+      "limit": 31.289791000000037,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "cold",
+      "measure": "status.p95Ms",
+      "baseline": 26.887625000000014,
+      "candidate": 11.499207999999982,
+      "limit": 36.887625000000014,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "cold",
+      "measure": "diff.p50Ms",
+      "baseline": 23.15500000000003,
+      "candidate": 12.375083999999987,
+      "limit": 33.15500000000003,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "cold",
+      "measure": "diff.p95Ms",
+      "baseline": 25.595042000000035,
+      "candidate": 13.41229199999998,
+      "limit": 35.595042000000035,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "cold",
+      "measure": "history.p50Ms",
+      "baseline": 45.924125000000004,
+      "candidate": 30.007166000000012,
+      "limit": 55.924125000000004,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "cold",
+      "measure": "history.p95Ms",
+      "baseline": 51.79275000000001,
+      "candidate": 35.661,
+      "limit": 62.15130000000001,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "cold",
+      "measure": "terminalOutput.p50Ms",
+      "baseline": 46.36754099999996,
+      "candidate": 39.899125000000026,
+      "limit": 56.36754099999996,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "cold",
+      "measure": "terminalOutput.p95Ms",
+      "baseline": 54.881875000000036,
+      "candidate": 42.81408399999998,
+      "limit": 65.85825000000004,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "cold",
+      "measure": "peakRssKiB",
+      "baseline": 153504,
+      "candidate": 156944,
+      "limit": 184204.8,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "cold",
+      "measure": "remainingProcesses",
+      "baseline": 0,
+      "candidate": 0,
+      "limit": 0,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "warm",
+      "measure": "status.p50Ms",
+      "baseline": 15.587167000000022,
+      "candidate": 7.409042000000227,
+      "limit": 25.587167000000022,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "warm",
+      "measure": "status.p95Ms",
+      "baseline": 22.694500000000062,
+      "candidate": 9.584666000000198,
+      "limit": 32.69450000000006,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "warm",
+      "measure": "diff.p50Ms",
+      "baseline": 21.217791000000034,
+      "candidate": 11.424624999999992,
+      "limit": 31.217791000000034,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "warm",
+      "measure": "diff.p95Ms",
+      "baseline": 22.823916999999938,
+      "candidate": 12.622833000000128,
+      "limit": 32.82391699999994,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "warm",
+      "measure": "history.p50Ms",
+      "baseline": 40.5825420000001,
+      "candidate": 24.985207999999943,
+      "limit": 50.5825420000001,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "warm",
+      "measure": "history.p95Ms",
+      "baseline": 47.59283299999993,
+      "candidate": 30.177915999999982,
+      "limit": 57.59283299999993,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "warm",
+      "measure": "terminalOutput.p50Ms",
+      "baseline": 42.555124999999975,
+      "candidate": 39.90487499999995,
+      "limit": 52.555124999999975,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "warm",
+      "measure": "terminalOutput.p95Ms",
+      "baseline": 45.01362499999959,
+      "candidate": 42.25241700000015,
+      "limit": 55.01362499999959,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "warm",
+      "measure": "peakRssKiB",
+      "baseline": 175056,
+      "candidate": 174336,
+      "limit": 210067.19999999998,
+      "passed": true
+    },
+    {
+      "profile": "small",
+      "mode": "warm",
+      "measure": "remainingProcesses",
+      "baseline": 0,
+      "candidate": 0,
+      "limit": 0,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "cold",
+      "measure": "status.p50Ms",
+      "baseline": 27.965250000000026,
+      "candidate": 17.475459,
+      "limit": 37.965250000000026,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "cold",
+      "measure": "status.p95Ms",
+      "baseline": 30.886708,
+      "candidate": 18.82887500000001,
+      "limit": 40.886708,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "cold",
+      "measure": "diff.p50Ms",
+      "baseline": 24.05962500000004,
+      "candidate": 13.316458000000011,
+      "limit": 34.05962500000004,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "cold",
+      "measure": "diff.p95Ms",
+      "baseline": 25.814917000000037,
+      "candidate": 14.051749999999998,
+      "limit": 35.81491700000004,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "cold",
+      "measure": "history.p50Ms",
+      "baseline": 47.30204199999997,
+      "candidate": 28.42879099999999,
+      "limit": 57.30204199999997,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "cold",
+      "measure": "history.p95Ms",
+      "baseline": 56.80012499999998,
+      "candidate": 34.328374999999994,
+      "limit": 68.16014999999997,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "cold",
+      "measure": "terminalOutput.p50Ms",
+      "baseline": 45.639875000000075,
+      "candidate": 40.023833000000025,
+      "limit": 55.639875000000075,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "cold",
+      "measure": "terminalOutput.p95Ms",
+      "baseline": 48.97662500000001,
+      "candidate": 43.154874999999976,
+      "limit": 58.97662500000001,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "cold",
+      "measure": "peakRssKiB",
+      "baseline": 153264,
+      "candidate": 156400,
+      "limit": 183916.8,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "cold",
+      "measure": "remainingProcesses",
+      "baseline": 0,
+      "candidate": 0,
+      "limit": 0,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "warm",
+      "measure": "status.p50Ms",
+      "baseline": 22.445042000000058,
+      "candidate": 16.088750000000005,
+      "limit": 32.44504200000006,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "warm",
+      "measure": "status.p95Ms",
+      "baseline": 25.269667000000027,
+      "candidate": 17.928125000000364,
+      "limit": 35.26966700000003,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "warm",
+      "measure": "diff.p50Ms",
+      "baseline": 22.389999999999986,
+      "candidate": 12.804959000000053,
+      "limit": 32.389999999999986,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "warm",
+      "measure": "diff.p95Ms",
+      "baseline": 24.517624999999953,
+      "candidate": 14.241250000000036,
+      "limit": 34.51762499999995,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "warm",
+      "measure": "history.p50Ms",
+      "baseline": 43.16924999999992,
+      "candidate": 27.088666999999987,
+      "limit": 53.16924999999992,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "warm",
+      "measure": "history.p95Ms",
+      "baseline": 50.34904099999994,
+      "candidate": 31.334957999999915,
+      "limit": 60.418849199999926,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "warm",
+      "measure": "terminalOutput.p50Ms",
+      "baseline": 42.920208999999886,
+      "candidate": 40.57445899999993,
+      "limit": 52.920208999999886,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "warm",
+      "measure": "terminalOutput.p95Ms",
+      "baseline": 45.97291700000005,
+      "candidate": 45.824791000000005,
+      "limit": 55.97291700000005,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "warm",
+      "measure": "peakRssKiB",
+      "baseline": 181184,
+      "candidate": 169584,
+      "limit": 217420.8,
+      "passed": true
+    },
+    {
+      "profile": "many-files",
+      "mode": "warm",
+      "measure": "remainingProcesses",
+      "baseline": 0,
+      "candidate": 0,
+      "limit": 0,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "cold",
+      "measure": "status.p50Ms",
+      "baseline": 165.989375,
+      "candidate": 156.38925,
+      "limit": 199.18724999999998,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "cold",
+      "measure": "status.p95Ms",
+      "baseline": 170.0412500000001,
+      "candidate": 162.221,
+      "limit": 204.0495000000001,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "cold",
+      "measure": "diff.p50Ms",
+      "baseline": 23.775207999999907,
+      "candidate": 12.874000000000024,
+      "limit": 33.77520799999991,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "cold",
+      "measure": "diff.p95Ms",
+      "baseline": 27.345291999999972,
+      "candidate": 15.41420800000003,
+      "limit": 37.34529199999997,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "cold",
+      "measure": "history.p50Ms",
+      "baseline": 46.59937500000001,
+      "candidate": 29.864750000000015,
+      "limit": 56.59937500000001,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "cold",
+      "measure": "history.p95Ms",
+      "baseline": 56.906124999999975,
+      "candidate": 34.850458,
+      "limit": 68.28734999999996,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "cold",
+      "measure": "terminalOutput.p50Ms",
+      "baseline": 45.950874999999996,
+      "candidate": 40.31624999999997,
+      "limit": 55.950874999999996,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "cold",
+      "measure": "terminalOutput.p95Ms",
+      "baseline": 52.39274999999998,
+      "candidate": 47.041624999999954,
+      "limit": 62.87129999999997,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "cold",
+      "measure": "peakRssKiB",
+      "baseline": 180608,
+      "candidate": 181408,
+      "limit": 216729.6,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "cold",
+      "measure": "remainingProcesses",
+      "baseline": 0,
+      "candidate": 0,
+      "limit": 0,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "warm",
+      "measure": "status.p50Ms",
+      "baseline": 160.66220799999974,
+      "candidate": 154.80704200000037,
+      "limit": 192.79464959999967,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "warm",
+      "measure": "status.p95Ms",
+      "baseline": 164.56837500000006,
+      "candidate": 158.54329099999995,
+      "limit": 197.48205000000007,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "warm",
+      "measure": "diff.p50Ms",
+      "baseline": 22.182542000000012,
+      "candidate": 11.987999999999374,
+      "limit": 32.18254200000001,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "warm",
+      "measure": "diff.p95Ms",
+      "baseline": 23.603083000000197,
+      "candidate": 13.309750000000122,
+      "limit": 33.6030830000002,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "warm",
+      "measure": "history.p50Ms",
+      "baseline": 45.228917000000365,
+      "candidate": 26.725374999999985,
+      "limit": 55.228917000000365,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "warm",
+      "measure": "history.p95Ms",
+      "baseline": 57.54079200000024,
+      "candidate": 31.96404100000018,
+      "limit": 69.04895040000028,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "warm",
+      "measure": "terminalOutput.p50Ms",
+      "baseline": 42.949583000000075,
+      "candidate": 40.68370899999991,
+      "limit": 52.949583000000075,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "warm",
+      "measure": "terminalOutput.p95Ms",
+      "baseline": 49.90216700000019,
+      "candidate": 48.151958999999806,
+      "limit": 59.90216700000019,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "warm",
+      "measure": "peakRssKiB",
+      "baseline": 205856,
+      "candidate": 199296,
+      "limit": 247027.19999999998,
+      "passed": true
+    },
+    {
+      "profile": "large-file",
+      "mode": "warm",
+      "measure": "remainingProcesses",
+      "baseline": 0,
+      "candidate": 0,
+      "limit": 0,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "cold",
+      "measure": "status.p50Ms",
+      "baseline": 180.96674999999993,
+      "candidate": 173.61833300000006,
+      "limit": 217.16009999999991,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "cold",
+      "measure": "status.p95Ms",
+      "baseline": 212.9967919999999,
+      "candidate": 218.385833,
+      "limit": 255.59615039999989,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "cold",
+      "measure": "diff.p50Ms",
+      "baseline": 23.89604200000008,
+      "candidate": 13.152041999999938,
+      "limit": 33.89604200000008,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "cold",
+      "measure": "diff.p95Ms",
+      "baseline": 26.576584000000025,
+      "candidate": 14.67820800000004,
+      "limit": 36.576584000000025,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "cold",
+      "measure": "history.p50Ms",
+      "baseline": 47.11683300000004,
+      "candidate": 31.671416000000022,
+      "limit": 57.11683300000004,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "cold",
+      "measure": "history.p95Ms",
+      "baseline": 53.49712499999998,
+      "candidate": 43.94799999999998,
+      "limit": 64.19654999999997,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "cold",
+      "measure": "terminalOutput.p50Ms",
+      "baseline": 44.665707999999995,
+      "candidate": 40.60270800000001,
+      "limit": 54.665707999999995,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "cold",
+      "measure": "terminalOutput.p95Ms",
+      "baseline": 48.867209,
+      "candidate": 46.547166999999945,
+      "limit": 58.867209,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "cold",
+      "measure": "peakRssKiB",
+      "baseline": 154256,
+      "candidate": 156800,
+      "limit": 185107.19999999998,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "cold",
+      "measure": "remainingProcesses",
+      "baseline": 0,
+      "candidate": 0,
+      "limit": 0,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "warm",
+      "measure": "status.p50Ms",
+      "baseline": 181.61362499999996,
+      "candidate": 170.854292,
+      "limit": 217.93634999999995,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "warm",
+      "measure": "status.p95Ms",
+      "baseline": 198.369375,
+      "candidate": 191.52937500000007,
+      "limit": 238.04324999999997,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "warm",
+      "measure": "diff.p50Ms",
+      "baseline": 22.510874999999942,
+      "candidate": 11.903332999999293,
+      "limit": 32.51087499999994,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "warm",
+      "measure": "diff.p95Ms",
+      "baseline": 27.963666999999987,
+      "candidate": 15.616250000000036,
+      "limit": 37.96366699999999,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "warm",
+      "measure": "history.p50Ms",
+      "baseline": 46.42441599999984,
+      "candidate": 26.930041999999958,
+      "limit": 56.42441599999984,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "warm",
+      "measure": "history.p95Ms",
+      "baseline": 56.79970899999989,
+      "candidate": 30.57054100000005,
+      "limit": 68.15965079999987,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "warm",
+      "measure": "terminalOutput.p50Ms",
+      "baseline": 43.363000000000284,
+      "candidate": 40.55312499999991,
+      "limit": 53.363000000000284,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "warm",
+      "measure": "terminalOutput.p95Ms",
+      "baseline": 46.714542000000165,
+      "candidate": 45.63916700000027,
+      "limit": 56.714542000000165,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "warm",
+      "measure": "peakRssKiB",
+      "baseline": 177056,
+      "candidate": 171984,
+      "limit": 212467.19999999998,
+      "passed": true
+    },
+    {
+      "profile": "lfs",
+      "mode": "warm",
+      "measure": "remainingProcesses",
+      "baseline": 0,
+      "candidate": 0,
+      "limit": 0,
+      "passed": true
+    }
+  ]
+}
