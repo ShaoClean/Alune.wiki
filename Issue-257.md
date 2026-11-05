@@ -20,3 +20,5 @@
 首轮真实 UI 发现通配符订阅导致任务状态合并、反复触发 resync 并取消正常状态读取；改为只订阅 UI 所需主题后原场景通过。首轮 .app 暴露 electron-builder 默认过滤额外目录下 node_modules；改用签名前复制完整运行包并逐文件校验，在该 .app 上重新完成写入/重启。
 
 恢复：退出候选并启动原版，保留原数据库/偏好/密钥和 Agent 数据目录；Git 或平台的副作用不因切换执行器撤销。遇到 unknown 结果须核对任务回执与真实 Git 状态。完整放行前不要删除兼容入口或源数据。
+
+Windows 取消提交钩子的旧回归最初超出 12 秒；用 Toolhelp 进程快照结合 MSYS 逻辑父进程，兼容包先构建 Agent 原生辅助程序。原断言在 [Windows push 作业](https://github.com/ShaoClean/Alune/actions/runs/42011326173/job/127190815962) 和 [PR 作业](https://github.com/ShaoClean/Alune/actions/runs/42011330981/job/127190832552) 均通过。Linux 首轮已发布旧 AppImage -> 候选安装包的迁移、暂存和重启通过，但回退驱动硬编码的数目不含新测试仓库；此轮完整安装演练未通过。macOS 曾在未修改的原版内置焦点测试中失败。后续改由独立驱动对已安装原版实际创建数据并核对恢复，不把测试脚本的退出本身视为业务成功。

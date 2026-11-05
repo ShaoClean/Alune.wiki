@@ -10,3 +10,11 @@
 首轮[旧版](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/frozen-legacy.json)和[候选](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/first-ui.json)：延迟达标，6 个 RSS 单元超限。POSIX PTY 改用原生守护程序取代额外 Node worker；正常退出与强制中止 Agent 后的前台进程清理均实测。第一轮[打包程序交替对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/paired-first.json)：80 个延迟、RSS 与残留进程单元中仍有 5 项超过冻结阈值，此轮不能作为退役放行。
 
 保留原始失败记录；后续复验注明 SHA、平台、实际安装版本和测量边界。P0 所有能力逐项通过、四平台升级和回退、签名/LFS/SSH/代理/协作/更新回归前，不切换默认入口。
+
+## 性能复验
+
+在同一个 Node 22.22.0 上运行冻结旧服务与候选测试客户端，候选业务由独立包内 Node 执行。相同仓库中交替运行各 20 个冷进程；分别预热后取 20 个同进程热样本。[中间测量](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/paired-intermediate.json) 的 LFS 热状态、PTY 输出 p95 仍超限。使用同一次 rev-parse 的结果读取 Worktree 状态与当前操作，终端在不延迟首个字符的情况下合并已排队的小分块，继续限制包大小并等待解析确认。
+
+[最终原始数据](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/paired-final.json)：macOS arm64、Git LFS、small/many-files/large-file/LFS 四种规模，64 个延迟单元、8 个最大聚合 RSS 单元、8 个退出后残留进程单元全部达到 P0 标准。采样时为工作树（原始 JSON 保留 dirty），对应改动已提交为 [43e875c](https://github.com/ShaoClean/Alune/commit/43e875c07dfff647d7163421b8a9d112a34a620f)。延迟计时不含浏览器绘制，不能推广到公网或其他 CPU 性能。
+
+独立二进制实测：P2 的 1.1 SDK/Agent 与候选双向协商；P3 的 1.2 SDK/Agent 与候选双向协商，旧协议不能调用新写入能力。与冻结 P3 的 Git service 对照暂存、提交、分支、stash、检出、标签与重置，共 15 个操作步骤；每一步均核对 HEAD、refs、索引记录、porcelain 状态与文件字节。使用 [P3 二进制脚本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-252/binary-compatibility.cjs) 及 [P4 冻结执行器对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-253/compare-frozen.cjs)，传入候选 checkout 和已构建的冻结 checkout。
