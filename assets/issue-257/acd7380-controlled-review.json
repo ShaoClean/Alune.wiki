@@ -1,0 +1,147 @@
+{
+  "source": "acd7380ca7edacef8e72d29ff09af69b48aa9a1a",
+  "scope": "disposable loopback HTTPS, test CA only in child, real Electron and packaged Agent, no external project writes",
+  "target": "darwin-arm64",
+  "writes": [
+    {
+      "method": "POST",
+      "path": "/api/v4/projects/team%2Fsub%2Falune/merge_requests/98/notes",
+      "status": 200,
+      "authenticated": true,
+      "body": {
+        "body": "A local-only UI acceptance comment"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/v4/projects/team%2Fsub%2Falune/merge_requests",
+      "status": 201,
+      "authenticated": true,
+      "body": {
+        "title": "Draft: Controlled draft from UI",
+        "description": "Only sent to the disposable HTTPS peer.",
+        "source_branch": "feature/create-pr",
+        "target_branch": "main",
+        "assignee_ids": [],
+        "reviewer_ids": [],
+        "labels": ""
+      }
+    }
+  ],
+  "gitUnchanged": true,
+  "cases": [
+    {
+      "ui": [
+        "UI-032",
+        "UI-031"
+      ],
+      "scenario": "select the self-hosted GitLab platform, apply a one-session token, open the selected MR and load its real file Diff",
+      "observed": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RebaseOperationNotice.onManagedChange:736",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/components/Layout.tsx:Button.onClick:464",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:Input.onChange:141",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:Button.onClick:151",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:AluneModal.onOk:104",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:OpenLocalRepository.onClose:427",
+        "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:ToolbarButton.onClick:243",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onSelect:688",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Select.onChange:373",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:409",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Input.Password.onChange:453",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:form.onSubmit:443",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:button.onClick:53",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestRow.onOpen:573"
+      ],
+      "matched": [
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Select.onChange:373",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:409",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Input.Password.onChange:453",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:form.onSubmit:443",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:button.onClick:53",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestRow.onOpen:573"
+      ]
+    },
+    {
+      "ui": [
+        "UI-030",
+        "UI-031"
+      ],
+      "scenario": "post a comment through the discussion composer and see the same text in the resulting thread",
+      "observed": [
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:737",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:DetailContent.onTabChange:998",
+        "ui-handler:apps/web/src/components/PullRequestActions.tsx:Input.TextArea.onChange:516",
+        "ui-handler:apps/web/src/components/PullRequestActions.tsx:form.onSubmit:488",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:DetailContent.onChanged:990",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestDetails.onChanged:298"
+      ],
+      "matched": [
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:737",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:DetailContent.onTabChange:998",
+        "ui-handler:apps/web/src/components/PullRequestActions.tsx:Input.TextArea.onChange:516",
+        "ui-handler:apps/web/src/components/PullRequestActions.tsx:form.onSubmit:488",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:DetailContent.onChanged:990"
+      ]
+    },
+    {
+      "ui": [
+        "UI-012",
+        "UI-031",
+        "UI-032"
+      ],
+      "scenario": "create a draft MR for the previewed source branch and open the returned request",
+      "observed": [
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:944",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestDetails.onBack:294",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:535",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Input.onChange:276",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Input.TextArea.onChange:286",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:input.onChange:343",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:AluneModal.onOk:184",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:CreatePullRequestDialog.onCreated:323"
+      ],
+      "matched": [
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:944",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestDetails.onBack:294",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:535",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Input.onChange:276",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Input.TextArea.onChange:286",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:input.onChange:343",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:AluneModal.onOk:184",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:CreatePullRequestDialog.onCreated:323"
+      ]
+    },
+    {
+      "ui": [
+        "UI-069",
+        "UI-032",
+        "UI-031"
+      ],
+      "scenario": "cross-repository center discovers saved source, composes platform and search filters, opens the exact new MR and returns to its filtered list",
+      "observed": [
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:button.onClick:53",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:546",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:62",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:CenterDrawer.onClose:683",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:dialog.onClick:53",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Select.onChange:469",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Input.onChange:454",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:PullRequestRow.onOpen:618",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:233"
+      ],
+      "matched": [
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:button.onClick:53",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:546",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:62",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:CenterDrawer.onClose:683",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:dialog.onClick:53",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Select.onChange:469",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Input.onChange:454",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:PullRequestRow.onOpen:618",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:233"
+      ]
+    }
+  ]
+}

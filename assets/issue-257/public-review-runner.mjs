@@ -6,7 +6,12 @@ import { execFileSync } from "node:child_process";
 import { createRequire } from "node:module";
 import { pathToFileURL, fileURLToPath } from "node:url";
 const testPath = fileURLToPath(
-  new URL("./public-review-ui.cjs", import.meta.url),
+  new URL(
+    process.argv[3] === "controlled"
+      ? "./controlled-review-ui.cjs"
+      : "./public-review-ui.cjs",
+    import.meta.url,
+  ),
 );
 const root = process.cwd(),
   desktop = path.join(root, "apps/desktop"),

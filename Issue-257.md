@@ -57,3 +57,12 @@ CI 的界面追踪只用于验收构建，不进入独立候选的正式 Web 资
 eee0857 修复了 Intel macOS 复现的组合筛选问题：Git 2.55.0 的 `--no-walk` 会把并未改动所选路径的提交当作哈希匹配返回。用同版 Git 在本机重现原始失败；候选在有路径条件时用只包含该提交的 revision range。Git 2.43.1/2.55.0 的工作区集成都验证了“存在路径显示、不相关路径隐藏”，Git 2.55.0 的真实 Electron 工作区回放也已通过。Windows 终端启动目录由执行 Agent 按其本机文件系统规范化，保留原版可复制的反斜杠路径。其他修复与对照范围见 [P9](Issue-258)。
 
 eee0857 的[全部四平台候选界面作业](https://github.com/ShaoClean/Alune/actions/runs/42053436455)已通过，包括此前可复现失败的 Intel macOS 历史筛选以及 Windows 终端路径。四份产物共 [112 条有业务断言的场景回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ui-receipts.json)，严格匹配 158 个 P0 界面回调、39 个行为组；888 个回调中还有 730 个未与本提交的四平台断言关联。回执内为 GitHub 的 PR 验证提交 1690701，和源提交 eee0857 的 Git tree 均为 ef9c52300a23459bb4dbf8a86aa454026d88dd4b。
+
+## 查找未记账的回调与真实表单写入（acd7380，2026-11-06）
+
+[候选提交](https://github.com/ShaoClean/Alune/commit/acd7380ca7edacef8e72d29ff09af69b48aa9a1a) · [当前四平台作业](https://github.com/ShaoClean/Alune/actions/runs/42066430062)。
+
+- 旧验收构建静态上最多能识别 794 个原回调。相同回调文本、相同名称的监听器或移除监听器时的身份约束，都会让实操无法记录到对应条目。新工具以文件、成员、源码 token、相邻语法和完整声明位置作唯一匹配；保留两个已逐段核对的回调替代关系。普通调用不计为 DOM 事件，共享或逃逸的监听器没有可证实的配对时不包装。测试覆盖注册后尚未执行、按实际事件区分两个共用函数的监听器、正常销毁和重复源码不能冒领。[静态定位清单](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/acd7380-static-ui-map.json)是 **888/888 可追踪**，不代表 888 个都执行或通过。
+- 候选界面在隔离工作区创建和编辑自定义模型、保存配置、筛选并重载；通过真实回环 AI HTTP 服务验证模型发现、主动取消请求、再次测试、选择提交模型及格式/语言、仅发送暂存内容、生成后撤销并恢复原来的两项手稿。删除默认模型后偏好正确保留，日志目录和保留限制在重载后仍可用。未设置 API Key 原来可能发出非法的 undefined；现在省略表示保留，null 仍表示清除。仓库状态尚未载入时不触发错误的“没有已暂存改动”判断。
+- 独立的桌面 UI 与仅绑定 127.0.0.1 的 HTTPS GitLab 测试端点通过真实打包 Agent 通信。连接只信任该测试子进程临时增加的回环证书，未向真实项目写入。验证临时令牌、列表→Diff→讨论、普通评论、创建草稿 MR，以及跨仓库中心来源抽屉/平台和关键字筛选/打开同一请求并返回。普通评论原先会发送未定义的行位置而被协议拒绝；现在仅在验证受支持字段后省略未定义键，仍拒绝额外字段。还故意阻塞创建预览直到手动输入完成，断言迟到的模板不会覆盖编辑；测试端点只收到一条评论和一个草稿，核对标题、描述、源/目标及 Git 状态。[本机行为及服务端收到的两次写入](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/acd7380-controlled-review.json)。该组为 macOS arm64 补验，不计作四平台回执。
+- 复现：将[HTTPS 夹具](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/controlled-review.mjs)、[界面断言](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/controlled-review-ui.cjs)与[原生驱动](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/public-review-runner.mjs)放在同目录。从已构建验收 Web 和独立 Agent 的候选检出，以 Node 22 执行 `node <HTTPS夹具> <已构建的冻结P0检出> <新输出目录>`。夹具利用冻结版已存在的服务商响应，仅在临时目录生成 Git 仓库、密钥与应用数据，用完后关闭与回收。
