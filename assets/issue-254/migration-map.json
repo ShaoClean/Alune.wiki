@@ -1,0 +1,848 @@
+{
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "implementation": "P5 #254 / PR #265",
+  "entryCount": 119,
+  "entries": [
+    {
+      "id": "channel:apps/desktop/src/main.cjs:ipcMain.on:terminal:shutdown-response:545",
+      "scenario": "P0-BOOTSTRAP-0015",
+      "oldEntry": "ipcMain.on:terminal:shutdown-response:545",
+      "kind": "channel",
+      "target": "桌面确认 IPC；共享注册表 impact/remove"
+    },
+    {
+      "id": "channel:apps/desktop/src/main.cjs:target.webContents.send:terminal:shutdown-request:548",
+      "scenario": "P0-BOOTSTRAP-0016",
+      "oldEntry": "target.webContents.send:terminal:shutdown-request:548",
+      "kind": "channel",
+      "target": "桌面确认 IPC；共享注册表 impact/remove"
+    },
+    {
+      "id": "channel:apps/desktop/src/preload.cjs:ipcRenderer.on:terminal:shutdown-request:6",
+      "scenario": "P0-SHELL-0018",
+      "oldEntry": "ipcRenderer.on:terminal:shutdown-request:6",
+      "kind": "channel",
+      "target": "桌面确认 IPC；共享注册表 impact/remove"
+    },
+    {
+      "id": "channel:apps/desktop/src/preload.cjs:ipcRenderer.send:terminal:shutdown-response:10",
+      "scenario": "P0-SHELL-0019",
+      "oldEntry": "ipcRenderer.send:terminal:shutdown-response:10",
+      "kind": "channel",
+      "target": "桌面确认 IPC；共享注册表 impact/remove"
+    },
+    {
+      "id": "method:apps/server/src/repository/repository.service.ts:RepositoryService.withoutTerminals",
+      "scenario": "P0-TERMINALS-0659",
+      "oldEntry": "RepositoryService.withoutTerminals",
+      "kind": "method",
+      "target": "modules/terminals/registry；Worktree 移除期间阻止创建"
+    },
+    {
+      "id": "source:apps/server/src/terminal/terminal-registry.ts:apps/server/src/terminal/terminal-registry.ts",
+      "scenario": "P0-TERMINALS-0685",
+      "oldEntry": "apps/server/src/terminal/terminal-registry.ts",
+      "kind": "source",
+      "target": "modules/terminals/registry；Worktree 移除期间阻止创建"
+    },
+    {
+      "id": "export:apps/server/src/terminal/terminal-registry.ts:TerminalScope",
+      "scenario": "P0-TERMINALS-0686",
+      "oldEntry": "TerminalScope",
+      "kind": "export",
+      "target": "modules/terminals/registry；Worktree 移除期间阻止创建"
+    },
+    {
+      "id": "export:apps/server/src/terminal/terminal-registry.ts:TerminalRegistry",
+      "scenario": "P0-TERMINALS-0687",
+      "oldEntry": "TerminalRegistry",
+      "kind": "export",
+      "target": "modules/terminals/registry；Worktree 移除期间阻止创建"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal-registry.ts:TerminalRegistry.assertAvailable",
+      "scenario": "P0-TERMINALS-0688",
+      "oldEntry": "TerminalRegistry.assertAvailable",
+      "kind": "method",
+      "target": "modules/terminals/registry；Worktree 移除期间阻止创建"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal-registry.ts:TerminalRegistry.withoutTerminals",
+      "scenario": "P0-TERMINALS-0689",
+      "oldEntry": "TerminalRegistry.withoutTerminals",
+      "kind": "method",
+      "target": "modules/terminals/registry；Worktree 移除期间阻止创建"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal-registry.ts:TerminalRegistry.matching",
+      "scenario": "P0-TERMINALS-0690",
+      "oldEntry": "TerminalRegistry.matching",
+      "kind": "method",
+      "target": "modules/terminals/registry；Worktree 移除期间阻止创建"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal-registry.ts:TerminalRegistry.impact",
+      "scenario": "P0-TERMINALS-0691",
+      "oldEntry": "TerminalRegistry.impact",
+      "kind": "method",
+      "target": "modules/terminals/registry；Worktree 移除期间阻止创建"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal-registry.ts:TerminalRegistry.assertRemovable",
+      "scenario": "P0-TERMINALS-0692",
+      "oldEntry": "TerminalRegistry.assertRemovable",
+      "kind": "method",
+      "target": "modules/terminals/registry；Worktree 移除期间阻止创建"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal-registry.ts:TerminalRegistry.remove",
+      "scenario": "P0-TERMINALS-0693",
+      "oldEntry": "TerminalRegistry.remove",
+      "kind": "method",
+      "target": "modules/terminals/registry；Worktree 移除期间阻止创建"
+    },
+    {
+      "id": "export:apps/server/src/terminal/terminal-registry.ts:TerminalRegistryModule",
+      "scenario": "P0-TERMINALS-0694",
+      "oldEntry": "TerminalRegistryModule",
+      "kind": "export",
+      "target": "modules/terminals/registry；Worktree 移除期间阻止创建"
+    },
+    {
+      "id": "source:apps/server/src/terminal/terminal-transport.ts:apps/server/src/terminal/terminal-transport.ts",
+      "scenario": "P0-TERMINALS-0695",
+      "oldEntry": "apps/server/src/terminal/terminal-transport.ts",
+      "kind": "source",
+      "target": "ports/terminal、adapters/pty、兼容 SSH channel"
+    },
+    {
+      "id": "export:apps/server/src/terminal/terminal-transport.ts:TerminalTransport",
+      "scenario": "P0-TERMINALS-0696",
+      "oldEntry": "TerminalTransport",
+      "kind": "export",
+      "target": "ports/terminal、adapters/pty、兼容 SSH channel"
+    },
+    {
+      "id": "export:apps/server/src/terminal/terminal-transport.ts:TerminalCallbacks",
+      "scenario": "P0-TERMINALS-0697",
+      "oldEntry": "TerminalCallbacks",
+      "kind": "export",
+      "target": "ports/terminal、adapters/pty、兼容 SSH channel"
+    },
+    {
+      "id": "export:apps/server/src/terminal/terminal-transport.ts:localTerminal",
+      "scenario": "P0-TERMINALS-0698",
+      "oldEntry": "localTerminal",
+      "kind": "export",
+      "target": "ports/terminal、adapters/pty、兼容 SSH channel"
+    },
+    {
+      "id": "export:apps/server/src/terminal/terminal-transport.ts:sshTerminal",
+      "scenario": "P0-TERMINALS-0699",
+      "oldEntry": "sshTerminal",
+      "kind": "export",
+      "target": "ports/terminal、adapters/pty、兼容 SSH channel"
+    },
+    {
+      "id": "source:apps/server/src/terminal/terminal.gateway.ts:apps/server/src/terminal/terminal.gateway.ts",
+      "scenario": "P0-TERMINALS-0700",
+      "oldEntry": "apps/server/src/terminal/terminal.gateway.ts",
+      "kind": "source",
+      "target": "已认证 Socket.IO 兼容层/每窗口 AgentSession；terminalHandlers"
+    },
+    {
+      "id": "export:apps/server/src/terminal/terminal.gateway.ts:TerminalGateway",
+      "scenario": "P0-TERMINALS-0701",
+      "oldEntry": "TerminalGateway",
+      "kind": "export",
+      "target": "已认证 Socket.IO 兼容层/每窗口 AgentSession；terminalHandlers"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.gateway.ts:TerminalGateway.afterInit",
+      "scenario": "P0-TERMINALS-0702",
+      "oldEntry": "TerminalGateway.afterInit",
+      "kind": "method",
+      "target": "已认证 Socket.IO 兼容层/每窗口 AgentSession；terminalHandlers"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.gateway.ts:TerminalGateway.handleDisconnect",
+      "scenario": "P0-TERMINALS-0703",
+      "oldEntry": "TerminalGateway.handleDisconnect",
+      "kind": "method",
+      "target": "已认证 Socket.IO 兼容层/每窗口 AgentSession；terminalHandlers"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.gateway.ts:TerminalGateway.reply",
+      "scenario": "P0-TERMINALS-0704",
+      "oldEntry": "TerminalGateway.reply",
+      "kind": "method",
+      "target": "已认证 Socket.IO 兼容层/每窗口 AgentSession；terminalHandlers"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.gateway.ts:TerminalGateway.create",
+      "scenario": "P0-TERMINALS-0705",
+      "oldEntry": "TerminalGateway.create",
+      "kind": "method",
+      "target": "已认证 Socket.IO 兼容层/每窗口 AgentSession；terminalHandlers"
+    },
+    {
+      "id": "socket-handler:apps/server/src/terminal/terminal.gateway.ts:terminal:create",
+      "scenario": "P0-TERMINALS-0706",
+      "oldEntry": "terminal:create",
+      "kind": "socket-handler",
+      "target": "terminals.create"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.gateway.ts:TerminalGateway.input",
+      "scenario": "P0-TERMINALS-0707",
+      "oldEntry": "TerminalGateway.input",
+      "kind": "method",
+      "target": "已认证 Socket.IO 兼容层/每窗口 AgentSession；terminalHandlers"
+    },
+    {
+      "id": "socket-handler:apps/server/src/terminal/terminal.gateway.ts:terminal:input",
+      "scenario": "P0-TERMINALS-0708",
+      "oldEntry": "terminal:input",
+      "kind": "socket-handler",
+      "target": "terminals.input"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.gateway.ts:TerminalGateway.resize",
+      "scenario": "P0-TERMINALS-0709",
+      "oldEntry": "TerminalGateway.resize",
+      "kind": "method",
+      "target": "已认证 Socket.IO 兼容层/每窗口 AgentSession；terminalHandlers"
+    },
+    {
+      "id": "socket-handler:apps/server/src/terminal/terminal.gateway.ts:terminal:resize",
+      "scenario": "P0-TERMINALS-0710",
+      "oldEntry": "terminal:resize",
+      "kind": "socket-handler",
+      "target": "terminals.resize"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.gateway.ts:TerminalGateway.ack",
+      "scenario": "P0-TERMINALS-0711",
+      "oldEntry": "TerminalGateway.ack",
+      "kind": "method",
+      "target": "已认证 Socket.IO 兼容层/每窗口 AgentSession；terminalHandlers"
+    },
+    {
+      "id": "socket-handler:apps/server/src/terminal/terminal.gateway.ts:terminal:ack",
+      "scenario": "P0-TERMINALS-0712",
+      "oldEntry": "terminal:ack",
+      "kind": "socket-handler",
+      "target": "terminals.ack"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.gateway.ts:TerminalGateway.close",
+      "scenario": "P0-TERMINALS-0713",
+      "oldEntry": "TerminalGateway.close",
+      "kind": "method",
+      "target": "已认证 Socket.IO 兼容层/每窗口 AgentSession；terminalHandlers"
+    },
+    {
+      "id": "socket-handler:apps/server/src/terminal/terminal.gateway.ts:terminal:close",
+      "scenario": "P0-TERMINALS-0714",
+      "oldEntry": "terminal:close",
+      "kind": "socket-handler",
+      "target": "terminals.close"
+    },
+    {
+      "id": "source:apps/server/src/terminal/terminal.module.ts:apps/server/src/terminal/terminal.module.ts",
+      "scenario": "P0-TERMINALS-0715",
+      "oldEntry": "apps/server/src/terminal/terminal.module.ts",
+      "kind": "source",
+      "target": "兼容 HTTP impact 与共享 registry；独立会话使用 terminals.list"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.module.ts:TerminalController.impact",
+      "scenario": "P0-TERMINALS-0716",
+      "oldEntry": "TerminalController.impact",
+      "kind": "method",
+      "target": "兼容 HTTP impact 与共享 registry；独立会话使用 terminals.list"
+    },
+    {
+      "id": "http:apps/server/src/terminal/terminal.module.ts:GET /terminals/impact",
+      "scenario": "P0-TERMINALS-0717",
+      "oldEntry": "GET /terminals/impact",
+      "kind": "http",
+      "target": "兼容 HTTP impact 与共享 registry；独立会话使用 terminals.list"
+    },
+    {
+      "id": "export:apps/server/src/terminal/terminal.module.ts:TerminalModule",
+      "scenario": "P0-TERMINALS-0718",
+      "oldEntry": "TerminalModule",
+      "kind": "export",
+      "target": "兼容 HTTP impact 与共享 registry；独立会话使用 terminals.list"
+    },
+    {
+      "id": "source:apps/server/src/terminal/terminal.service.ts:apps/server/src/terminal/terminal.service.ts",
+      "scenario": "P0-TERMINALS-0719",
+      "oldEntry": "apps/server/src/terminal/terminal.service.ts",
+      "kind": "source",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "export:apps/server/src/terminal/terminal.service.ts:TerminalOwner",
+      "scenario": "P0-TERMINALS-0720",
+      "oldEntry": "TerminalOwner",
+      "kind": "export",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "export:apps/server/src/terminal/terminal.service.ts:validTerminalId",
+      "scenario": "P0-TERMINALS-0721",
+      "oldEntry": "validTerminalId",
+      "kind": "export",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "export:apps/server/src/terminal/terminal.service.ts:TerminalService",
+      "scenario": "P0-TERMINALS-0722",
+      "oldEntry": "TerminalService",
+      "kind": "export",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.create",
+      "scenario": "P0-TERMINALS-0723",
+      "oldEntry": "TerminalService.create",
+      "kind": "method",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.start",
+      "scenario": "P0-TERMINALS-0724",
+      "oldEntry": "TerminalService.start",
+      "kind": "method",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.state",
+      "scenario": "P0-TERMINALS-0725",
+      "oldEntry": "TerminalService.state",
+      "kind": "method",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.output",
+      "scenario": "P0-TERMINALS-0726",
+      "oldEntry": "TerminalService.output",
+      "kind": "method",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.pump",
+      "scenario": "P0-TERMINALS-0727",
+      "oldEntry": "TerminalService.pump",
+      "kind": "method",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.ack",
+      "scenario": "P0-TERMINALS-0728",
+      "oldEntry": "TerminalService.ack",
+      "kind": "method",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.input",
+      "scenario": "P0-TERMINALS-0729",
+      "oldEntry": "TerminalService.input",
+      "kind": "method",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.resize",
+      "scenario": "P0-TERMINALS-0730",
+      "oldEntry": "TerminalService.resize",
+      "kind": "method",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.close",
+      "scenario": "P0-TERMINALS-0731",
+      "oldEntry": "TerminalService.close",
+      "kind": "method",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.owned",
+      "scenario": "P0-TERMINALS-0732",
+      "oldEntry": "TerminalService.owned",
+      "kind": "method",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.finish",
+      "scenario": "P0-TERMINALS-0733",
+      "oldEntry": "TerminalService.finish",
+      "kind": "method",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.remove",
+      "scenario": "P0-TERMINALS-0734",
+      "oldEntry": "TerminalService.remove",
+      "kind": "method",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.disconnect",
+      "scenario": "P0-TERMINALS-0735",
+      "oldEntry": "TerminalService.disconnect",
+      "kind": "method",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.dispose",
+      "scenario": "P0-TERMINALS-0736",
+      "oldEntry": "TerminalService.dispose",
+      "kind": "method",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.onModuleDestroy",
+      "scenario": "P0-TERMINALS-0737",
+      "oldEntry": "TerminalService.onModuleDestroy",
+      "kind": "method",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "channel:apps/server/src/terminal/terminal.service.ts:entry.owner.emit:terminal:state:184",
+      "scenario": "P0-TERMINALS-0738",
+      "oldEntry": "entry.owner.emit:terminal:state:184",
+      "kind": "channel",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "channel:apps/server/src/terminal/terminal.service.ts:entry.owner.emit:terminal:output:234",
+      "scenario": "P0-TERMINALS-0739",
+      "oldEntry": "entry.owner.emit:terminal:output:234",
+      "kind": "channel",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "channel:apps/server/src/terminal/terminal.service.ts:entry.owner.emit:terminal:removed:316",
+      "scenario": "P0-TERMINALS-0740",
+      "oldEntry": "entry.owner.emit:terminal:removed:316",
+      "kind": "channel",
+      "target": "modules/terminals/sessions；从可信宿主获取仓库和传输适配器"
+    },
+    {
+      "id": "source:apps/web/src/components/TerminalWorkspace.tsx:apps/web/src/components/TerminalWorkspace.tsx",
+      "scenario": "P0-TERMINALS-1528",
+      "oldEntry": "apps/web/src/components/TerminalWorkspace.tsx",
+      "kind": "source",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "export:apps/web/src/components/TerminalWorkspace.tsx:TerminalWorkspace",
+      "scenario": "P0-TERMINALS-1529",
+      "oldEntry": "TerminalWorkspace",
+      "kind": "export",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:TerminalPanel.onClose:148",
+      "scenario": "P0-TERMINALS-1530",
+      "oldEntry": "TerminalPanel.onClose:148",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:AluneModal.onCancel:155",
+      "scenario": "P0-TERMINALS-1531",
+      "oldEntry": "AluneModal.onCancel:155",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:button.onClick:166",
+      "scenario": "P0-TERMINALS-1532",
+      "oldEntry": "button.onClick:166",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:193",
+      "scenario": "P0-TERMINALS-1533",
+      "oldEntry": "Button.onClick:193",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:div.onKeyDown:349",
+      "scenario": "P0-TERMINALS-1534",
+      "oldEntry": "div.onKeyDown:349",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:div.onPointerDown:360",
+      "scenario": "P0-TERMINALS-1535",
+      "oldEntry": "div.onPointerDown:360",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:div.onPointerMove:364",
+      "scenario": "P0-TERMINALS-1536",
+      "oldEntry": "div.onPointerMove:364",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:div.onPointerUp:369",
+      "scenario": "P0-TERMINALS-1537",
+      "oldEntry": "div.onPointerUp:369",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:423",
+      "scenario": "P0-TERMINALS-1538",
+      "oldEntry": "Button.onClick:423",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:434",
+      "scenario": "P0-TERMINALS-1539",
+      "oldEntry": "Button.onClick:434",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:442",
+      "scenario": "P0-TERMINALS-1540",
+      "oldEntry": "Button.onClick:442",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:450",
+      "scenario": "P0-TERMINALS-1541",
+      "oldEntry": "Button.onClick:450",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:div.onKeyDown:461",
+      "scenario": "P0-TERMINALS-1542",
+      "oldEntry": "div.onKeyDown:461",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:button.onClick:490",
+      "scenario": "P0-TERMINALS-1543",
+      "oldEntry": "button.onClick:490",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:button.onClick:506",
+      "scenario": "P0-TERMINALS-1544",
+      "oldEntry": "button.onClick:506",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:536",
+      "scenario": "P0-TERMINALS-1545",
+      "oldEntry": "Button.onClick:536",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:562",
+      "scenario": "P0-TERMINALS-1546",
+      "oldEntry": "Button.onClick:562",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:button.onClick:573",
+      "scenario": "P0-TERMINALS-1547",
+      "oldEntry": "button.onClick:573",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:button.onClick:583",
+      "scenario": "P0-TERMINALS-1548",
+      "oldEntry": "button.onClick:583",
+      "kind": "ui-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "source:apps/web/src/stores/terminalHistory.ts:apps/web/src/stores/terminalHistory.ts",
+      "scenario": "P0-TERMINALS-2183",
+      "oldEntry": "apps/web/src/stores/terminalHistory.ts",
+      "kind": "source",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "export:apps/web/src/stores/terminalHistory.ts:retainedTerminalLines",
+      "scenario": "P0-TERMINALS-2184",
+      "oldEntry": "retainedTerminalLines",
+      "kind": "export",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "source:apps/web/src/stores/terminalRemoval.ts:apps/web/src/stores/terminalRemoval.ts",
+      "scenario": "P0-TERMINALS-2185",
+      "oldEntry": "apps/web/src/stores/terminalRemoval.ts",
+      "kind": "source",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "export:apps/web/src/stores/terminalRemoval.ts:registerTerminalRemovalConfirmation",
+      "scenario": "P0-TERMINALS-2186",
+      "oldEntry": "registerTerminalRemovalConfirmation",
+      "kind": "export",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "export:apps/web/src/stores/terminalRemoval.ts:confirmTerminalRemoval",
+      "scenario": "P0-TERMINALS-2187",
+      "oldEntry": "confirmTerminalRemoval",
+      "kind": "export",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "source:apps/web/src/stores/terminalState.ts:apps/web/src/stores/terminalState.ts",
+      "scenario": "P0-TERMINALS-2188",
+      "oldEntry": "apps/web/src/stores/terminalState.ts",
+      "kind": "source",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "export:apps/web/src/stores/terminalState.ts:ViewSession",
+      "scenario": "P0-TERMINALS-2189",
+      "oldEntry": "ViewSession",
+      "kind": "export",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "export:apps/web/src/stores/terminalState.ts:useTerminalStore",
+      "scenario": "P0-TERMINALS-2190",
+      "oldEntry": "useTerminalStore",
+      "kind": "export",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "export:apps/web/src/stores/terminalState.ts:terminalStateLabel",
+      "scenario": "P0-TERMINALS-2191",
+      "oldEntry": "terminalStateLabel",
+      "kind": "export",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "source:apps/web/src/stores/terminalStore.ts:apps/web/src/stores/terminalStore.ts",
+      "scenario": "P0-TERMINALS-2192",
+      "oldEntry": "apps/web/src/stores/terminalStore.ts",
+      "kind": "source",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "export:apps/web/src/stores/terminalStore.ts:connectTerminals",
+      "scenario": "P0-TERMINALS-2193",
+      "oldEntry": "connectTerminals",
+      "kind": "export",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "channel:apps/web/src/stores/terminalStore.ts:socket.on:terminal:state:64",
+      "scenario": "P0-TERMINALS-2194",
+      "oldEntry": "socket.on:terminal:state:64",
+      "kind": "channel",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "channel:apps/web/src/stores/terminalStore.ts:socket.on:terminal:removed:72",
+      "scenario": "P0-TERMINALS-2195",
+      "oldEntry": "socket.on:terminal:removed:72",
+      "kind": "channel",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "channel:apps/web/src/stores/terminalStore.ts:socket.on:terminal:output:73",
+      "scenario": "P0-TERMINALS-2196",
+      "oldEntry": "socket.on:terminal:output:73",
+      "kind": "channel",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "channel:apps/web/src/stores/terminalStore.ts:transport.emit:terminal:ack:111",
+      "scenario": "P0-TERMINALS-2197",
+      "oldEntry": "transport.emit:terminal:ack:111",
+      "kind": "channel",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "export:apps/web/src/stores/terminalStore.ts:setTerminalPasteConfirmation",
+      "scenario": "P0-TERMINALS-2198",
+      "oldEntry": "setTerminalPasteConfirmation",
+      "kind": "export",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "export:apps/web/src/stores/terminalStore.ts:pasteTerminal",
+      "scenario": "P0-TERMINALS-2199",
+      "oldEntry": "pasteTerminal",
+      "kind": "export",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "export:apps/web/src/stores/terminalStore.ts:getTerminalRuntime",
+      "scenario": "P0-TERMINALS-2200",
+      "oldEntry": "getTerminalRuntime",
+      "kind": "export",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "export:apps/web/src/stores/terminalStore.ts:fitTerminal",
+      "scenario": "P0-TERMINALS-2201",
+      "oldEntry": "fitTerminal",
+      "kind": "export",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "export:apps/web/src/stores/terminalStore.ts:createTerminal",
+      "scenario": "P0-TERMINALS-2202",
+      "oldEntry": "createTerminal",
+      "kind": "export",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "channel:apps/web/src/stores/terminalStore.ts:socket.emit:terminal:close:300",
+      "scenario": "P0-TERMINALS-2203",
+      "oldEntry": "socket.emit:terminal:close:300",
+      "kind": "channel",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "export:apps/web/src/stores/terminalStore.ts:closeTerminal",
+      "scenario": "P0-TERMINALS-2204",
+      "oldEntry": "closeTerminal",
+      "kind": "export",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "source:apps/web/src/types/terminal.d.ts:apps/web/src/types/terminal.d.ts",
+      "scenario": "P0-TERMINALS-2236",
+      "oldEntry": "apps/web/src/types/terminal.d.ts",
+      "kind": "source",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "source:packages/ssh-client/src/terminal-shell.ts:packages/ssh-client/src/terminal-shell.ts",
+      "scenario": "P0-TERMINALS-2676",
+      "oldEntry": "packages/ssh-client/src/terminal-shell.ts",
+      "kind": "source",
+      "target": "保留原 SSH shell；远端 Agent 归 P7"
+    },
+    {
+      "id": "export:packages/ssh-client/src/terminal-shell.ts:terminalShellCommands",
+      "scenario": "P0-TERMINALS-2677",
+      "oldEntry": "terminalShellCommands",
+      "kind": "export",
+      "target": "保留原 SSH shell；远端 Agent 归 P7"
+    },
+    {
+      "id": "ui-listener:apps/web/src/components/TerminalWorkspace.tsx:window.addEventListener:115",
+      "scenario": "UI-046:window.addEventListener:115",
+      "oldEntry": "window.addEventListener:115",
+      "kind": "ui-listener",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-listener:apps/web/src/components/TerminalWorkspace.tsx:window.addEventListener:117",
+      "scenario": "UI-046:window.addEventListener:117",
+      "oldEntry": "window.addEventListener:117",
+      "kind": "ui-listener",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-object-handler:apps/web/src/components/TerminalWorkspace.tsx:onClick:385",
+      "scenario": "UI-046:onClick:385",
+      "oldEntry": "onClick:385",
+      "kind": "ui-object-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-object-handler:apps/web/src/components/TerminalWorkspace.tsx:onClick:391",
+      "scenario": "UI-046:onClick:391",
+      "oldEntry": "onClick:391",
+      "kind": "ui-object-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-object-handler:apps/web/src/components/TerminalWorkspace.tsx:onClick:400",
+      "scenario": "UI-046:onClick:400",
+      "oldEntry": "onClick:400",
+      "kind": "ui-object-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-object-handler:apps/web/src/components/TerminalWorkspace.tsx:onClick:407",
+      "scenario": "UI-046:onClick:407",
+      "oldEntry": "onClick:407",
+      "kind": "ui-object-handler",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-listener:apps/web/src/stores/terminalStore.ts:terminal.onResize:160",
+      "scenario": "UI-074:terminal.onResize:160",
+      "oldEntry": "terminal.onResize:160",
+      "kind": "ui-listener",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-listener:apps/web/src/stores/terminalStore.ts:terminal.onData:162",
+      "scenario": "UI-074:terminal.onData:162",
+      "oldEntry": "terminal.onData:162",
+      "kind": "ui-listener",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-listener:apps/web/src/stores/terminalStore.ts:terminal.onResize:167",
+      "scenario": "UI-074:terminal.onResize:167",
+      "oldEntry": "terminal.onResize:167",
+      "kind": "ui-listener",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-listener:apps/web/src/stores/terminalStore.ts:terminal.attachCustomKeyEventHandler:174",
+      "scenario": "UI-074:terminal.attachCustomKeyEventHandler:174",
+      "oldEntry": "terminal.attachCustomKeyEventHandler:174",
+      "kind": "ui-listener",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-listener:apps/web/src/stores/terminalStore.ts:element.addEventListener:202",
+      "scenario": "UI-074:element.addEventListener:202",
+      "oldEntry": "element.addEventListener:202",
+      "kind": "ui-listener",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    },
+    {
+      "id": "ui-listener:apps/web/src/stores/terminalStore.ts:element.addEventListener:205",
+      "scenario": "UI-074:element.addEventListener:205",
+      "oldEntry": "element.addEventListener:205",
+      "kind": "ui-listener",
+      "target": "渲染器、xterm 与确认；terminalStore 订阅 terminal:* 并发送 terminals.*"
+    }
+  ],
+  "uiBehaviorIds": [
+    "UI-042",
+    "UI-046",
+    "UI-049",
+    "UI-050",
+    "UI-067",
+    "UI-074"
+  ]
+}
