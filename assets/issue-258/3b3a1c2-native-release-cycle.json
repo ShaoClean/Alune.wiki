@@ -1,0 +1,116 @@
+{
+  "head": "3b3a1c2f64428f5903f81b392572e337474b7015",
+  "ciCommit": "118995357c0289f55d50f68fc5903bedec171af9",
+  "tree": "b901cf67f7352d4ad3d33075abfb39d554cbb651",
+  "run": 42095347833,
+  "platforms": [
+    {
+      "job": 127483783142,
+      "os": "windows-latest",
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42095347833/job/127483783142",
+      "installerArtifact": {
+        "id": 13447319162,
+        "name": "reviewed-candidate-windows-latest",
+        "digest": "sha256:bc36dac7683891e8d8ed818dc1deb756893c5dffdcaa5a195eb9d2cfbd7dcb4c",
+        "expires": "2026-11-12T19:47:01Z"
+      },
+      "runs": [
+        {
+          "nativeUpdate": "check/download/restart/relaunch",
+          "stable": "0.11.0",
+          "platform": "win32"
+        },
+        {
+          "platform": "win-x64.exe",
+          "old": "0.11.0",
+          "candidate": "0.11.0-rc.1",
+          "oldSha256": "b52d01869ee8a5e6bc03f22dea72069ec28ee820458ed3515ea3a08b362fc3ee",
+          "candidateSha256": "91c60caa92aa8e0104e712a8ea2a76303807b5d80ded2eb425dd198620f9c550",
+          "upgrade": true,
+          "rollback": true
+        }
+      ]
+    },
+    {
+      "job": 127483783435,
+      "os": "macos-15-intel",
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42095347833/job/127483783435",
+      "installerArtifact": {
+        "id": 13446944585,
+        "name": "reviewed-candidate-macos-15-intel",
+        "digest": "sha256:f3fba11e1d1897c7d59f5815dbfc937abd794f4ce60a885646d64a5a90817190",
+        "expires": "2026-11-12T19:47:04Z"
+      },
+      "runs": [
+        {
+          "nativeUpdate": "check/download/restart/relaunch",
+          "stable": "0.11.0",
+          "platform": "darwin"
+        },
+        {
+          "platform": "mac-x64.dmg",
+          "old": "0.11.0",
+          "candidate": "0.11.0-rc.1",
+          "oldSha256": "8f4e3d63c29b2cafabc94ca92c5bac0e34bfeaea20a024ac85a37ed3728b21cd",
+          "candidateSha256": "a0f22a101a54353b64f07e6c482ecc4711384e6ae051aa396e32ee20b51df2d0",
+          "upgrade": true,
+          "rollback": true
+        }
+      ]
+    },
+    {
+      "job": 127483783552,
+      "os": "macos-15",
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42095347833/job/127483783552",
+      "installerArtifact": {
+        "id": 13448410039,
+        "name": "reviewed-candidate-macos-15",
+        "digest": "sha256:4eba7b22b5507a62250caffeb5e37c1cd7075eac9521097f1814efd0479b47ab",
+        "expires": "2026-11-12T19:49:52Z"
+      },
+      "runs": [
+        {
+          "nativeUpdate": "check/download/restart/relaunch",
+          "stable": "0.11.0",
+          "platform": "darwin"
+        },
+        {
+          "platform": "mac-arm64.dmg",
+          "old": "0.11.0",
+          "candidate": "0.11.0-rc.1",
+          "oldSha256": "c12e18d92c1b901645f274ef7e73dd052249a0f1f64f26faf5f59cf98761a554",
+          "candidateSha256": "abb80bc005e1b10bbe359a468c8a4676584e85c483fc3352cc74641380bdfca2",
+          "upgrade": true,
+          "rollback": true
+        }
+      ]
+    },
+    {
+      "job": 127483783684,
+      "os": "ubuntu-22.04",
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42095347833/job/127483783684",
+      "installerArtifact": {
+        "id": 13447262834,
+        "name": "reviewed-candidate-ubuntu-22.04",
+        "digest": "sha256:96b5559cfa7fa7429a6373424980e10de255a511f7f8ef2ba1831c11764b76ef",
+        "expires": "2026-11-12T19:39:19Z"
+      },
+      "runs": [
+        {
+          "nativeUpdate": "check/download/restart/relaunch",
+          "stable": "0.11.0",
+          "platform": "linux"
+        },
+        {
+          "platform": "linux-x86_64.AppImage",
+          "old": "0.11.0",
+          "candidate": "0.11.0-rc.1",
+          "oldSha256": "ce7bde35208c8858626ae2f0f5e90ce91e6beec6f137064c48469efaaa0c7eda",
+          "candidateSha256": "5674d119878f2a65e047df8838ea640f4dd8694fb3782c9981aa75cab3b2e443",
+          "upgrade": true,
+          "rollback": true
+        }
+      ]
+    }
+  ]
+}

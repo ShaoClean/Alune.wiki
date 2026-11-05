@@ -143,3 +143,11 @@ acd7380 的[176 个冻结共享导出](https://raw.githubusercontent.com/wiki/Sh
 性能首轮 79/80。[原始数据](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/94c38ca-performance-first.json) · [阈值](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/94c38ca-performance-first-comparison.json)。small 热态终端 64 KiB 输出 p95 为 65.06 ms，冻结版 51.29 ms，上限 61.55 ms。其他 79 项均通过。预先固定数量的[三轮专项诊断](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/94c38ca-warm-diagnosis.json)，沿用同份 worker、夹具和 20 冷/20 热样本，仅在中间一轮调换新旧热进程的顺序：候选 p95 分别为 48.43、41.47、45.33 ms，均低于各轮门槛。专项不取代完整矩阵，也未删掉首轮慢样本。
 
 专项结束后按原条件重新执行四种仓库的完整成对测量，各 20 冷/20 热。[完整复核样本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/94c38ca-performance-confirm.json) · [80/80 阈值结果](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/94c38ca-performance-confirm-comparison.json)。small 热态终端输出 p95 为 42.25 ms，冻结版 45.01 ms，上限 55.01 ms；未改变实现或阈值。结论为“首轮一项越线，三轮专项与完整复核未复现”，不是所有轮次全部通过。范围为 macOS arm64 本机执行与传输，仍不含 Chromium 绘制与广域网。
+
+## 3b3a1c2：退役前的无旧源码构建
+
+[独立检出实测](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/3b3a1c2-local-clean-build.json)：macOS arm64 从零安装候选依赖，不检出旧 server、shared 或 ssh-client；独立 Agent 打包后核验 1,813 个文件，用包内 Node/SDK 在独立目录通过 SSH 部署、代理、PTY、断线、不重放写入与重连。Web 全部 332 个单测通过；另一份包含 Electron 打包工具的干净检出构建候选 DMG 和 ZIP。无旧源码的本机打包和四平台安装演练是不同证据。
+
+[四平台安装、升级和回退](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/3b3a1c2-native-release-cycle.json)全部通过，核对真实安装器哈希和应用内下载/重启；该次托管安装器仍从完整检出构建。[1498fe2 的安装器作业](https://github.com/ShaoClean/Alune/actions/runs/42098256878)开始强制使用无旧源码检出。[旧依赖审计](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/3b3a1c2-retirement-imports.json)由 35 个文件 95 处降到 24 个文件 54 处：53 处旧 server、1 处旧 SSH、0 处旧 shared；计数只含静态引用和清单，不包含动态拼接。保留正式旧入口和历史回归。Windows 独立作业在原生依赖编译、Agent 测试后停在既有 Web 弹窗守卫测试的 Windows 盘符拼接错误；后续提交修正原测试，未跳过断言。macOS 单测 14 运行器被托管平台拒绝配置，改为受支持的 15 arm64。
+
+[实际界面台账](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/3b3a1c2-ui-summary.json)：264 条场景回执，346/888 个原回调已关联，324 个四平台均有回执，542 个尚未关联。冻结旧版 3 个跨登记目录的文件操作仍待决定，未变更授权边界、普通默认入口或发布配置。本轮不作为删除旧代码后的第二轮验收。

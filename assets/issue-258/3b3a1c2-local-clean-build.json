@@ -1,0 +1,101 @@
+{
+  "package": {
+    "target": "darwin-arm64",
+    "sourceSha": "3b3a1c2f64428f5903f81b392572e337474b7015",
+    "filesVerified": 1813,
+    "protocol": "initialize/health/version/capabilities/subscription/tasks/EOF/restart identity passed",
+    "native": {
+      "sqlite": true,
+      "pty": true
+    },
+    "secretAdapter": "temporary-keychain",
+    "state": "configuration revision and mutation receipt survived restart",
+    "recovery": "encrypted CLI capsule restored identity and public configuration",
+    "terminals": "real repository PTY, independent renderer ACK, input/resize/exit/close passed",
+    "repositories": "packaged registration/status/diff/log/file passed without ssh-client",
+    "node": "v22.22.0",
+    "electron": "not resolvable"
+  },
+  "ssh": [
+    {
+      "target": "darwin-arm64",
+      "protocol": {
+        "major": 1,
+        "minor": 6
+      },
+      "sourceSha": "3b3a1c2f64428f5903f81b392572e337474b7015",
+      "version": "0.11.0",
+      "sha256": "59d95abd25b1bd3d7fab7d68cd535b06842f9caf1a2c5e53066c711f9d36166d",
+      "manifestSha256": "294fbc3f62e9df23d54eeadf076dab8aa52e719b45ac665d71b0e1d91aa7ff4c"
+    },
+    {
+      "target": "darwin-arm64",
+      "owner": "3a77fe48-9b10-40f7-b63f-1e71a095dd00",
+      "verified": [
+        "SSH pin",
+        "install",
+        "Agent parity",
+        "worktree safeguards",
+        "PTY ACK",
+        "proxy fetch",
+        "submodule sync/update",
+        "cancel",
+        "interrupted write not replayed",
+        "unknown version and damaged upgrade",
+        "offline catalog",
+        "reconnect receipt",
+        "damaged archive refused"
+      ]
+    }
+  ],
+  "suites": {
+    "protocol": [
+      "# pass 13",
+      "# fail 0",
+      "# skipped 0"
+    ],
+    "sdk": [
+      "# pass 11",
+      "# fail 0",
+      "# skipped 0"
+    ],
+    "agent": [
+      "# pass 107",
+      "# fail 0",
+      "# skipped 3"
+    ],
+    "web": [
+      "# pass 332",
+      "# fail 0",
+      "# skipped 0"
+    ],
+    "gateway": [
+      "# pass 2",
+      "# fail 0",
+      "# skipped 0"
+    ]
+  },
+  "candidateInstaller": {
+    "source": "3b3a1c2f64428f5903f81b392572e337474b7015",
+    "file": "Alune-0.11.0-mac-arm64.dmg",
+    "size": 207718996,
+    "sha256": "b0a3c90e3adf826653b5ba4c6256b7f626f352792aaa773b10e088e8dbefa66c",
+    "legacySources": [
+      [
+        "apps/server",
+        false
+      ],
+      [
+        "packages/shared",
+        false
+      ],
+      [
+        "packages/ssh-client",
+        false
+      ]
+    ]
+  },
+  "scope": "local macOS arm64; installer assembled but not installed on the development machine",
+  "workingTreeChangesAfterBuild": "",
+  "workingTreeChangesAfterInstaller": ""
+}

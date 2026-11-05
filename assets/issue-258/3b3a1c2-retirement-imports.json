@@ -1,0 +1,390 @@
+{
+  "sha": "3b3a1c2f64428f5903f81b392572e337474b7015",
+  "scope": "direct literal imports/exports/require/require.resolve/import() and manifest dependencies from outside the three legacy workspaces, including the regular desktop staging alias ./server/; dynamic path concatenation, shell commands and copied assets require a separate audit",
+  "references": 54,
+  "files": 24,
+  "counts": {
+    "apps/server": 53,
+    "packages/ssh-client": 1
+  },
+  "rows": [
+    {
+      "file": "apps/desktop/package.json",
+      "line": 1,
+      "specifier": "server",
+      "target": "apps/server",
+      "kind": "devDependencies"
+    },
+    {
+      "file": "apps/desktop/src/access-tokens-smoke.cjs",
+      "line": 7,
+      "specifier": "./server/access-tokens/access-tokens.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/desktop/src/access-tokens-smoke.cjs",
+      "line": 8,
+      "specifier": "./server/repository/pull-requests.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/desktop/src/ai-smoke.cjs",
+      "line": 7,
+      "specifier": "./server/ai/ai.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/desktop/src/diff-smoke.cjs",
+      "line": 5,
+      "specifier": "./server/connection/connection.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/desktop/src/diff-smoke.cjs",
+      "line": 6,
+      "specifier": "./server/repository/repository.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/desktop/src/history-smoke.cjs",
+      "line": 4,
+      "specifier": "./server/connection/connection.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/desktop/src/history-smoke.cjs",
+      "line": 5,
+      "specifier": "./server/repository/repository.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/desktop/src/legacy-backend.cjs",
+      "line": 19,
+      "specifier": "./server/bootstrap.js",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/desktop/src/legacy-backend.cjs",
+      "line": 27,
+      "specifier": "./server/secrets/secret-storage",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/desktop/src/legacy-backend.cjs",
+      "line": 30,
+      "specifier": "./server/access-tokens/access-token-migration",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/desktop/src/legacy-backend.cjs",
+      "line": 62,
+      "specifier": "./server/proxy/proxy.service.js",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/desktop/src/legacy-backend.cjs",
+      "line": 68,
+      "specifier": "./server/terminal/terminal-registry.js",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/desktop/src/legacy-backend.cjs",
+      "line": 73,
+      "specifier": "./server/logging/logger.js",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/desktop/src/legacy-backend.cjs",
+      "line": 74,
+      "specifier": "./server/logging/redact.js",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/desktop/src/repository-loading-smoke.cjs",
+      "line": 4,
+      "specifier": "./server/connection/connection.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/desktop/src/terminal-smoke.cjs",
+      "line": 168,
+      "specifier": "./server/terminal/terminal-registry.js",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/blame-fixture.cjs",
+      "line": 12,
+      "specifier": "../../server/dist/bootstrap",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/blame-fixture.cjs",
+      "line": 13,
+      "specifier": "../../server/dist/connection/connection.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/blame-fixture.cjs",
+      "line": 14,
+      "specifier": "../../server/dist/repository/repository.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/change-entries-fixture.cjs",
+      "line": 13,
+      "specifier": "../../server/dist/bootstrap",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/change-entries-fixture.cjs",
+      "line": 14,
+      "specifier": "../../server/dist/repository/repository.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/diff-theme-server.cjs",
+      "line": 11,
+      "specifier": "../../server/dist/bootstrap",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/discard-changes-fixture.cjs",
+      "line": 15,
+      "specifier": "../../server/dist/bootstrap",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/discard-changes-fixture.cjs",
+      "line": 16,
+      "specifier": "../../server/dist/repository/repository.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/discard-changes-fixture.cjs",
+      "line": 17,
+      "specifier": "../../server/dist/git/git.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/discard-changes-fixture.cjs",
+      "line": 18,
+      "specifier": "@alune/ssh-client",
+      "target": "packages/ssh-client",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/files-status-fixture.cjs",
+      "line": 14,
+      "specifier": "../../server/dist/bootstrap",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/files-status-fixture.cjs",
+      "line": 15,
+      "specifier": "../../server/dist/connection/connection.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/files-status-fixture.cjs",
+      "line": 16,
+      "specifier": "../../server/dist/repository/repository.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/history-filter-fixture.cjs",
+      "line": 17,
+      "specifier": "../../server/dist/bootstrap",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/history-filter-fixture.cjs",
+      "line": 18,
+      "specifier": "../../server/dist/connection/connection.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/history-filter-fixture.cjs",
+      "line": 19,
+      "specifier": "../../server/dist/repository/repository.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/markdown-preview-fixture.cjs",
+      "line": 16,
+      "specifier": "../../server/dist/bootstrap",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/markdown-preview-fixture.cjs",
+      "line": 17,
+      "specifier": "../../server/dist/connection/connection.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/markdown-preview-fixture.cjs",
+      "line": 18,
+      "specifier": "../../server/dist/repository/repository.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/new-file-deletion-fixture.cjs",
+      "line": 10,
+      "specifier": "../../server/dist/git/git.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/partial-diff-fixture.cjs",
+      "line": 14,
+      "specifier": "../../server/dist/bootstrap",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/partial-diff-fixture.cjs",
+      "line": 15,
+      "specifier": "../../server/dist/repository/repository.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/pull-request-center.integration.cjs",
+      "line": 4,
+      "specifier": "../../server/dist/repository/repository.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/pull-request-creation-fixture.cjs",
+      "line": 2,
+      "specifier": "../../server/dist/repository/repository.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/pull-request-creation-fixture.cjs",
+      "line": 3,
+      "specifier": "../../server/dist/ai/ai.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/pull-requests-fixture.cjs",
+      "line": 9,
+      "specifier": "../../server/dist/bootstrap",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/pull-requests-fixture.cjs",
+      "line": 10,
+      "specifier": "../../server/dist/connection/connection.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/pull-requests-fixture.cjs",
+      "line": 11,
+      "specifier": "../../server/dist/repository/repository.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/repository-loading-fixture.cjs",
+      "line": 10,
+      "specifier": "../../server/dist/repository/repository.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/signing-fixture.cjs",
+      "line": 38,
+      "specifier": "../../server/dist/bootstrap",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/signing-fixture.cjs",
+      "line": 39,
+      "specifier": "../../server/dist/repository/repository.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/signing-fixture.cjs",
+      "line": 40,
+      "specifier": "../../server/dist/connection/connection.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/worktrees-fixture.cjs",
+      "line": 23,
+      "specifier": "../../server/dist/bootstrap",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/worktrees-fixture.cjs",
+      "line": 24,
+      "specifier": "../../server/dist/connection/connection.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "apps/web/tests/worktrees-fixture.cjs",
+      "line": 25,
+      "specifier": "../../server/dist/repository/repository.service",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "scripts/agent/browser-reads-fixture.mjs",
+      "line": 46,
+      "specifier": "../../apps/server/dist/bootstrap",
+      "target": "apps/server",
+      "kind": "require"
+    },
+    {
+      "file": "scripts/agent/browser-reads-fixture.mjs",
+      "line": 47,
+      "specifier": "../../apps/server/dist/repository/repository.service",
+      "target": "apps/server",
+      "kind": "require"
+    }
+  ]
+}
