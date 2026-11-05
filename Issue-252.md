@@ -1,7 +1,7 @@
 # Issue #252：P3 仓库、文件与 Git 只读能力
 
 - 类型：架构重构
-- 状态：已实现，性能验收通过，最终四平台 CI 进行中；尚未放行
+- 状态：P3 已完成阶段验收；默认入口未切换，代码尚未合并。
 - Issue：https://github.com/ShaoClean/Alune/issues/252
 - PR：https://github.com/ShaoClean/Alune/pull/263（基于 P2 PR #262）
 - 日期：2026-11-05（北京时间）
@@ -76,6 +76,18 @@ macOS arm64 / Node 22：旧服务 372 项、Web 325 项、SSH/Git 269 项通过�
 
 补充回归：规范化部分 Diff 快照根目录，保证路径别名/Windows 路径拼写下旧写入口与新预览使用同一修订；统计失败缓存保留错误标记，失效后不恢复旧数据；目录结果绑定请求资源。冻结旧版验证还复现了 Diff 修订可被 Git 当作输出选项的问题，现共享读取模块及 RPC 双重拒绝，测试确认查询不再写出文件。Web 源码测试改为引用迁移后的纯解析器，干净检出不再依赖预先生成 Agent dist。
 
-## 当前放行状态
+## 冻结提交的 CI 与交接
 
-当前性能、真实本地/SSH读取、Browser SDK 与旧写路径交互已验收；最终四平台 CI 正在执行，完成后补齐本节并放行 P3。独立 Agent/终端/桌面在前一候选已通过四平台，但不将前一提交结果冒充当前提交。原型包不等同于正式安装/升级发布，P7/P8/P9 继续承担各自门槛。
+`f171a798953dc61a8f6d367658630aa777ecb828` 的 6 个 GitHub Actions 工作流全部成功：28 个任务通过，官网部署 1 项按 PR 策略跳过。[逐任务 CI 记录](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-252/ci-final.json)。
+
+| 验收 | 实际结果 |
+| --- | --- |
+| [独立 Agent](https://github.com/ShaoClean/Alune/actions/runs/41959699711) | Windows x64、Linux x64、macOS arm64/x64 均通过。包内 Node/SQLite/PTY、协议、登记/状态/Diff/历史/文件读取、EOF/恢复均实测；包内不能解析 Electron 或旧 ssh-client。 |
+| [单元、Git 与代理](https://github.com/ShaoClean/Alune/actions/runs/41959699743) | 15/15 个任务通过，包含三平台本地 Git 与代理、旧 SSH、Agent、SDK、协议、桌面、UI、Web 和服务端。Web 325/325；服务端 372/372。Linux 独立 Agent 单元任务为 93 通过、4 跳过，跳过不计为已验收。 |
+| [桌面写入/恢复](https://github.com/ShaoClean/Alune/actions/runs/41959699710) | 四平台均通过，原默认入口仍可操作。 |
+| [终端与原生包](https://github.com/ShaoClean/Alune/actions/runs/41959699749) | Windows、Linux、macOS 均通过；没有将 P5 终端迁移计入 P3。 |
+| 新旧构建的进程互通 | 使用冻结检出的 SDK 和实际 CLI 子进程。P2 SDK → P3 Agent、P3 SDK → P2 Agent 均协商 1.1；健康、配置写入与存储查询通过，不暴露 1.2 RPC；双方正常退出。[复验脚本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-252/binary-compatibility.cjs)。 |
+| 路径与空仓库 | 冻结提交实际进程验证发现深度、目录链接不跟随、同仓库别名复用 ID、未出生分支 inspect/log/snapshot；注销登记保留 Worktree 文件。 |
+| UI 与副作用 | 首轮真实浏览器截图与场景见上。冻结头另经源码 Web 测试、本地/SSH Diff/部分改动和四平台桌面回归；桌面原有 Diff 全屏滚动/焦点恢复断言保留。修订参数不能创建输出文件。 |
+
+**P3 放行，可以交接 P4 和 P5；本次工作停在 P3。** PR #263 仍基于 P2 分支，未合并、未发布。P7 负责实际 SSH Agent 路由；P8 负责默认 UI 切换；P9 负责正式安装升级和旧架构退役。真实 SSH 基线通过不等于已完成 P7，原型包通过不等于正式发行。

@@ -1,0 +1,332 @@
+{
+  "sha": "f171a798953dc61a8f6d367658630aa777ecb828",
+  "success": 28,
+  "skipped": 1,
+  "workflows": [
+    {
+      "name": "Commit messages",
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699952",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "commitlint",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699952/job/127022870900",
+          "steps": []
+        }
+      ]
+    },
+    {
+      "name": "Website",
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699734",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699734/job/127022870863",
+          "steps": []
+        },
+        {
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "skipped",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699734/job/127023250000"
+        }
+      ]
+    },
+    {
+      "name": "独立 Agent",
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699711",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "Agent / Node / SQLite / PTY (win32-x64)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699711/job/127022870687",
+          "steps": [
+            {
+              "name": "打包含官方 Node 的独立 Agent",
+              "conclusion": "success"
+            },
+            {
+              "name": "验证包内协议与生命周期",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "name": "Agent / Node / SQLite / PTY (linux-x64)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699711/job/127022870896",
+          "steps": [
+            {
+              "name": "打包含官方 Node 的独立 Agent",
+              "conclusion": "success"
+            },
+            {
+              "name": "验证包内协议与生命周期",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "name": "Agent / Node / SQLite / PTY (darwin-arm64)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699711/job/127022870940",
+          "steps": [
+            {
+              "name": "打包含官方 Node 的独立 Agent",
+              "conclusion": "success"
+            },
+            {
+              "name": "验证包内协议与生命周期",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "name": "Agent / Node / SQLite / PTY (darwin-x64)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699711/job/127022871162",
+          "steps": [
+            {
+              "name": "打包含官方 Node 的独立 Agent",
+              "conclusion": "success"
+            },
+            {
+              "name": "验证包内协议与生命周期",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "单元测试",
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699743",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "网络代理 (ubuntu-22.04)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699743/job/127022871041",
+          "steps": []
+        },
+        {
+          "name": "网络代理 (windows-latest)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699743/job/127022871176",
+          "steps": []
+        },
+        {
+          "name": "本地 Git (macos-14)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699743/job/127022871181",
+          "steps": []
+        },
+        {
+          "name": "本地 Git (windows-latest)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699743/job/127022871263",
+          "steps": []
+        },
+        {
+          "name": "单元测试 (desktop)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699743/job/127022871299",
+          "steps": [
+            {
+              "name": "运行单元测试",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "name": "网络代理 (macos-14)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699743/job/127022871307",
+          "steps": []
+        },
+        {
+          "name": "本地 Git (ubuntu-22.04)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699743/job/127022871318",
+          "steps": []
+        },
+        {
+          "name": "单元测试 (web)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699743/job/127022871351",
+          "steps": [
+            {
+              "name": "运行单元测试",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "name": "单元测试 (ui)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699743/job/127022871366",
+          "steps": [
+            {
+              "name": "运行单元测试",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "name": "单元测试 (agent)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699743/job/127022871387",
+          "steps": [
+            {
+              "name": "运行单元测试",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "name": "单元测试 (ssh-client)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699743/job/127022871427",
+          "steps": [
+            {
+              "name": "运行单元测试",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "name": "单元测试 (server)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699743/job/127022871494",
+          "steps": [
+            {
+              "name": "运行单元测试",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "name": "单元测试 (protocol)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699743/job/127022871511",
+          "steps": [
+            {
+              "name": "运行单元测试",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "name": "单元测试 (domain)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699743/job/127022871542",
+          "steps": [
+            {
+              "name": "运行单元测试",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "name": "单元测试 (agent-client)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699743/job/127022871546",
+          "steps": [
+            {
+              "name": "运行单元测试",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "桌面界面回归",
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699710",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "桌面 write/restore (macos-15)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699710/job/127022870681",
+          "steps": []
+        },
+        {
+          "name": "桌面 write/restore (windows-latest)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699710/job/127022870901",
+          "steps": []
+        },
+        {
+          "name": "桌面 write/restore (macos-15-intel)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699710/job/127022871044",
+          "steps": []
+        },
+        {
+          "name": "桌面 write/restore (ubuntu-22.04)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699710/job/127022871155",
+          "steps": []
+        }
+      ]
+    },
+    {
+      "name": "仓库终端",
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699749",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "PTY 与原生包 (ubuntu-22.04)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699749/job/127022955604",
+          "steps": []
+        },
+        {
+          "name": "PTY 与原生包 (macos-14)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699749/job/127022955748",
+          "steps": []
+        },
+        {
+          "name": "PTY 与原生包 (windows-latest)",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/ShaoClean/Alune/actions/runs/41959699749/job/127022955884",
+          "steps": []
+        }
+      ]
+    }
+  ]
+}
