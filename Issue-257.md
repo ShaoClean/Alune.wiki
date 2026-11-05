@@ -34,3 +34,14 @@ f479aba 的已打包候选在四个平台运行真实仓库列表/总览统计�
 [实现](https://github.com/ShaoClean/Alune/commit/ecf4b27d3cfd80f08054c4447009015445e57328) · [完整桌面与真实更新作业](https://github.com/ShaoClean/Alune/actions/runs/42032478744)。四平台安装、升级旧数据、应用内真实下载/重启与恢复旧版均通过，见 [P9](Issue-258)。macOS arm64 的一次原生 DMG 单元测试因 hdiutil 返回 Resource temporarily unavailable 失败；原提交单作业重跑通过，断言未改。此前另有订阅者退出和异步 UI 按钮动作时序问题，已增加管道排空、前台进程组就绪信号、同一渲染任务检查后单次点击及最终 Git 状态检查。[最新 PR 检查快照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/pr-269-checks.json)：50 个成功，1 个网站部署按策略跳过。
 
 CI 的界面追踪只用于验收构建，不进入独立候选的正式 Web 资源。四平台共导出 68 条带事实断言的[场景回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/ui-receipts.json)；回调触发后，须与该场景声明的 P0 行为组一致才纳入自动关联。四个平台合并后观察到 115 个不同回调 ID，其中 100 个匹配业务断言范围，覆盖 31 个界面行为组。这不是 888 个 UI 回调全部通过，图片或源码映射不补足缺少的回执。
+
+## 工作区文件、日志与公开审阅（41ae1de，2026-11-05）
+
+[候选提交](https://github.com/ShaoClean/Alune/commit/41ae1de8b71ea863a14be35e53cb8907fbdf7250) · [本次四平台 CI](https://github.com/ShaoClean/Alune/actions/runs/42040764819)。macOS arm64 在独立 Node 22.22.0 运行包、真实 Electron、临时 Git 仓库和独立用户目录中重放。下列 [11 条本机回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-local-ui.json) 中只有 37 个 P0 回调同时满足“实际触发”和“属于断言行为组”；36 个不在上轮四平台的 100 个中。不同提交、平台的数量不合并为同一版本的通过数。
+
+- 文件右键：名称为 `.git` 时不能提交；预览后的外部改写使重命名被拒，盘上新字节和旧暂存对象保持不变。重新读取并确认后只移动工作区文件。Shift+F10 打开删除菜单，取消保留文件；勾选确认后删除工作区文件，旧索引仍可提交。
+- 部分 Diff：相邻的两个新增行中只暂存一行，取消放弃后字节不变，明确确认仅放弃另一行；分别核对 HEAD、索引和工作区。分支选择器用 Escape 关闭不切换，用筛选及 Enter 切换两次，实际 Git 分支与界面一致。
+- 独立日志窗口：暂停时新记录进入队列，恢复后只显示一次。关键字与等级过滤可叠加，清屏后重载能重新读取原记录。
+- 公开 PR/MR：从仓库列表打开 [GitHub #269](https://github.com/ShaoClean/Alune/pull/269) 与 [GitLab !268402](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/268402)，核对标题、选择另一个文件并核对实际 Diff，按 End/Home 切换概览与文件，返回列表，再从跨仓库中心按编号打开相同请求；未登录或提交任何评论/合并。[重现驱动](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/public-review-runner.mjs)和[断言](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/public-review-ui.cjs)置于同目录，在已构建、启用 UI 追踪的候选检出中以 Node 22 运行驱动，设置 ALUNE_PUBLIC_PROVIDER=github 或 gitlab，ALUNE_CANDIDATE_EVIDENCE 指向临时目录。GitLab 的实时列表可能包含没有可展示文件的 MR，驱动先用匿名 GET 选择有公开 Diff 的条目。早先对无文件的 MR 未通过文件断言，未计入。
+- 修复了“过期文件仍可能已执行”的错误提示。独立 Agent 返回 conflict / not-started，持久回执为 failed / not-started；旧 HTTP 保留 409。在 f3bc3fb 上 Agent 回执已修复，但旧 HTTP 用例实际得到 400；41ae1de 保留了旧入口的冲突语义。6 项 Agent 写入测试及 3 项原版 HTTP 文件操作测试在本机通过。只有操作之前的预览检查可以报告未开始，不将写入中断或真正失联也改成此结论。
+- 同一提交的[打包 SSH 测试](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/ssh-stale-preview.mjs)通过固定主机密钥的回环 SSH 夹具连接真实独立 Agent，远程读取预览、模拟外部修改、确认删除：协议结果和远端持久回执同为未开始，工作区和暂存区的不同字节均保留。原 SSH 回归其余断言也执行完毕，见[运行输出](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/41ae1de-ssh-stale.log)。此轮使用受控 SSH peer；系统 OpenSSH 的前轮实测另列。

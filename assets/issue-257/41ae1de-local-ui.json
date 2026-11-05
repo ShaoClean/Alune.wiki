@@ -1,0 +1,291 @@
+{
+  "source": "41ae1de8b71ea863a14be35e53cb8907fbdf7250",
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "platform": "darwin-arm64",
+  "runtime": "bundled Node 22.22.0, real Electron, isolated Git repository and migrated workspace, acceptance-only renderer counters",
+  "scope": "focused execution before retirement; not a four-platform release pass; no hosted writes",
+  "cases": [
+    {
+      "scenario": "mouse file menu: invalid name cannot submit; stale rename preserves both versions; reread then rename moves only working bytes",
+      "ui": [
+        "UI-048"
+      ],
+      "executed": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:ToolbarButton.onClick:300",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onRefresh:691",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:ConflictOperationBar.onBusyChange:777",
+        "ui-object-handler:apps/web/src/components/WorkspaceFileMenu.tsx:onContextMenu:120",
+        "ui-object-handler:apps/web/src/components/WorkspaceFileMenu.tsx:onClick:216",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:Dropdown.onOpenChange:162",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:Input.onChange:400",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:AluneModal.onOk:354",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:WorkspaceFileDialog.onChanged:250",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ChangesView.onFileChanged:613",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:Button.onClick:366",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:WorkspaceFileDialog.onRetry:249"
+      ],
+      "correlated": [
+        "ui-object-handler:apps/web/src/components/WorkspaceFileMenu.tsx:onContextMenu:120",
+        "ui-object-handler:apps/web/src/components/WorkspaceFileMenu.tsx:onClick:216",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:Dropdown.onOpenChange:162",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:Input.onChange:400",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:AluneModal.onOk:354",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:WorkspaceFileDialog.onChanged:250",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:Button.onClick:366",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:WorkspaceFileDialog.onRetry:249"
+      ]
+    },
+    {
+      "scenario": "Shift+F10 file menu: cancel preserves the file; acknowledging deletes the working file and preserves the original staged blob",
+      "ui": [
+        "UI-048"
+      ],
+      "executed": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-object-handler:apps/web/src/components/WorkspaceFileMenu.tsx:onClick:216",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:Dropdown.onOpenChange:162",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:AluneModal.onOk:354",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:WorkspaceFileDialog.onChanged:250",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ChangesView.onFileChanged:613",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:WorkspaceFileDialog.onClose:251",
+        "ui-object-handler:apps/web/src/components/WorkspaceFileMenu.tsx:onKeyDown:121",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:AluneModal.onCancel:349"
+      ],
+      "correlated": [
+        "ui-object-handler:apps/web/src/components/WorkspaceFileMenu.tsx:onClick:216",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:Dropdown.onOpenChange:162",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:AluneModal.onOk:354",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:WorkspaceFileDialog.onChanged:250",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:WorkspaceFileDialog.onClose:251",
+        "ui-object-handler:apps/web/src/components/WorkspaceFileMenu.tsx:onKeyDown:121",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:AluneModal.onCancel:349"
+      ]
+    },
+    {
+      "scenario": "clear a line selection, stage only one of two adjacent additions, cancel then confirm discarding the other; verify HEAD, index and working bytes",
+      "ui": [
+        "UI-063",
+        "UI-007"
+      ],
+      "executed": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:380",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ChangesView.onSelectFile:610",
+        "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:ToolbarButton.onClick:300",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onRefresh:691",
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:WorkspaceFileDialog.onClose:251",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:195",
+        "ui-object-handler:apps/web/src/pages/RepositoryDetailPage.tsx:onEnable:917",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:input.onChange:148",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:245",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:231",
+        "ui-object-handler:apps/web/src/pages/RepositoryDetailPage.tsx:onChanged:922",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:239",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:div.onKeyDown:320",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:338"
+      ],
+      "correlated": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:380",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:195",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:input.onChange:148",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:245",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:231",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:239",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:div.onKeyDown:320",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:338"
+      ]
+    },
+    {
+      "scenario": "keyboard branch picker: Escape preserves HEAD, then filtered Enter switches both ways and Git confirms each branch",
+      "ui": [
+        "UI-005"
+      ],
+      "executed": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:ToolbarButton.onClick:300",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onRefresh:691",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:454",
+        "ui-handler:apps/web/src/components/BranchPicker.tsx:ToolbarButton.onKeyDown:295",
+        "ui-handler:apps/web/src/components/BranchPicker.tsx:Input.onKeyDown:201",
+        "ui-handler:apps/web/src/components/BranchPicker.tsx:section.onKeyDown:179",
+        "ui-handler:apps/web/src/components/BranchPicker.tsx:Input.onChange:200",
+        "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:BranchPicker.onSwitched:259",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onBranchSwitched:692"
+      ],
+      "correlated": [
+        "ui-handler:apps/web/src/components/BranchPicker.tsx:ToolbarButton.onKeyDown:295",
+        "ui-handler:apps/web/src/components/BranchPicker.tsx:Input.onKeyDown:201",
+        "ui-handler:apps/web/src/components/BranchPicker.tsx:section.onKeyDown:179",
+        "ui-handler:apps/web/src/components/BranchPicker.tsx:Input.onChange:200"
+      ]
+    },
+    {
+      "scenario": "log window: pause queues a host entry, resume delivers it once, search and level filters compose, clearing the view preserves history on reload",
+      "ui": [
+        "UI-068"
+      ],
+      "executed": [
+        "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Button.onClick:360",
+        "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Button.onClick:369",
+        "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Input.onChange:351",
+        "ui-handler:apps/web/src/pages/LogViewerPage.tsx:button.onClick:322"
+      ],
+      "correlated": [
+        "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Button.onClick:360",
+        "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Button.onClick:369",
+        "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Input.onChange:351",
+        "ui-handler:apps/web/src/pages/LogViewerPage.tsx:button.onClick:322"
+      ]
+    },
+    {
+      "scenario": "public repository list opens the same request title and selects the matching file diff",
+      "ui": [
+        "UI-031",
+        "UI-032"
+      ],
+      "executed": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RebaseOperationNotice.onManagedChange:736",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:button.onClick:53",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestRow.onOpen:573",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:button.onClick:354",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Files.onFileChange:795"
+      ],
+      "correlated": [
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:button.onClick:53",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestRow.onOpen:573",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:button.onClick:354",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Files.onFileChange:795"
+      ],
+      "observation": {
+        "title": "refactor(agent): 桌面与 Web 共用独立 Agent 的候选入口和跨平台验收",
+        "link": "https://github.com/ShaoClean/Alune/pull/269",
+        "available": 30,
+        "picked": ".github/workflows/desktop-smoke.yml"
+      }
+    },
+    {
+      "scenario": "review tabs respond to End/Home and Return restores the request list",
+      "ui": [
+        "UI-031",
+        "UI-032"
+      ],
+      "executed": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:nav.onKeyDown:704",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:DetailContent.onTabChange:998",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:944",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestDetails.onBack:294"
+      ],
+      "correlated": [
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:nav.onKeyDown:704",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:DetailContent.onTabChange:998",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:944",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestDetails.onBack:294"
+      ],
+      "observation": {
+        "title": "refactor(agent): 桌面与 Web 共用独立 Agent 的候选入口和跨平台验收",
+        "link": "https://github.com/ShaoClean/Alune/pull/269"
+      }
+    },
+    {
+      "scenario": "cross-repository center searches by the same public request number and opens its matching detail; Git state unchanged",
+      "ui": [
+        "UI-069",
+        "UI-032"
+      ],
+      "executed": [
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:button.onClick:53",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Input.onChange:454",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:PullRequestRow.onOpen:618"
+      ],
+      "correlated": [
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:button.onClick:53",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Input.onChange:454",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:PullRequestRow.onOpen:618"
+      ],
+      "observation": {
+        "title": "refactor(agent): 桌面与 Web 共用独立 Agent 的候选入口和跨平台验收",
+        "link": "https://github.com/ShaoClean/Alune/pull/269"
+      }
+    },
+    {
+      "scenario": "public repository list opens the same request title and selects the matching file diff",
+      "ui": [
+        "UI-031",
+        "UI-032"
+      ],
+      "executed": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RebaseOperationNotice.onManagedChange:736",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:button.onClick:53",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestRow.onOpen:573",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:button.onClick:354",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Files.onFileChange:795"
+      ],
+      "correlated": [
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:button.onClick:53",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestRow.onOpen:573",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:button.onClick:354",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Files.onFileChange:795"
+      ],
+      "observation": {
+        "title": "Remove the duo_usage_attribution_for_indirect_members flag",
+        "link": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/268402",
+        "available": 3,
+        "picked": "ee/config/feature_flags/gitlab_com_derisk/duo_usage_attribution_for_indirect_members.yml"
+      }
+    },
+    {
+      "scenario": "review tabs respond to End/Home and Return restores the request list",
+      "ui": [
+        "UI-031",
+        "UI-032"
+      ],
+      "executed": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:nav.onKeyDown:704",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:DetailContent.onTabChange:998",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:944",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestDetails.onBack:294"
+      ],
+      "correlated": [
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:nav.onKeyDown:704",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:DetailContent.onTabChange:998",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:944",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestDetails.onBack:294"
+      ],
+      "observation": {
+        "title": "Remove the duo_usage_attribution_for_indirect_members flag",
+        "link": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/268402"
+      }
+    },
+    {
+      "scenario": "cross-repository center searches by the same public request number and opens its matching detail; Git state unchanged",
+      "ui": [
+        "UI-069",
+        "UI-032"
+      ],
+      "executed": [
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:button.onClick:53",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Input.onChange:454",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:PullRequestRow.onOpen:618"
+      ],
+      "correlated": [
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:button.onClick:53",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Input.onChange:454",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:PullRequestRow.onOpen:618"
+      ],
+      "observation": {
+        "title": "Remove the duo_usage_attribution_for_indirect_members flag",
+        "link": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/268402"
+      }
+    }
+  ]
+}
