@@ -34,3 +34,10 @@ PR 头 f479aba，CI 合并树 c0954eab9f8e8689a6d04a07cb74fd60d11c2d69。安装�
 | Windows x64 NSIS | [通过](https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420153) |
 
 [各安装器 SHA-256、源提交及作业编号](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/native-release-cycle.json)。首轮 Windows 强制停止旧应用时，持久密钥描述符未就绪，导入拒绝解密并保留旧数据；改为正常退出并检查 Chromium Local State。早期 macOS 遇到公开 REST 限流；受限时改用公开 Release 标签端点，下载仍校验同一 SHA-256。Windows 保留用户选择的安装目录，测试只操作已校验发布安装器的向导。此前失败记录不计为通过。四个平台的安装放行并不替代总功能台账。
+
+
+## 逐入口核对（未完）
+
+[P0 全表的核对视图](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/reconciliation.json) 保留 2,758 个原始 ID、目标模块、场景、可用的前期映射及当前逐条关联的候选执行回执。首批[机器可读回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/pre-gate-sample.json) 手工核对了 31 个 UI 回调；其它行仍需核对，不能以模块有测试或包可启动推断通过。这里的 31 是已关联的逐条回执数，不代表只通过了 31 项测试。
+
+在仓库根目录运行 `node scripts/agent/check-release-evidence.mjs ledger.json pre-gate-sample.json missing.json` 可以显示未录入的 ID 和门槛。该样本预期返回非零。只有完整的删旧前及删旧后两份记录均验证通过，才可宣称最终退役；暂时保持阶段 Issue 开放。

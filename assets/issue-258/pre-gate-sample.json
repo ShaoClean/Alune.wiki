@@ -1,0 +1,427 @@
+{
+  "stage": "before-retirement",
+  "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "runs": [
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "linux-x64",
+      "gate": "installed-upgrade-rollback",
+      "scenario": "stable v0.11.0 to candidate and back",
+      "assertion": "Prior executable registers the dirty repository and saves settings; both executables reopen the registration after taking/restoring the source copy. Git index and working bytes remain unchanged by application rollback.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420100",
+      "result": "passed",
+      "entries": []
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "linux-x64",
+      "gate": "native-update",
+      "scenario": "trusted packaged renderer checks, downloads, installs and relaunches production release",
+      "assertion": "Actual public release download and install handoff; stable packaged process produced a new startup log with correct version after candidate exit.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420100",
+      "result": "passed",
+      "entries": []
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "linux-x64",
+      "gate": "clean-checkout",
+      "scenario": "standalone candidate desktop from a new checkout",
+      "assertion": "Build and install without embedded server, old workspace packages or an Electron ABI SQLite/PTY tree.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420100",
+      "result": "passed",
+      "entries": []
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "linux-x64",
+      "gate": "",
+      "scenario": "native workbench — collections and analytics",
+      "assertion": "List uses the real repository table; overview collection reports 1/1, then switching back renders the card.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420134",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:19",
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:28",
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:38",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Button.onClick:266"
+      ]
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "linux-x64",
+      "gate": "",
+      "scenario": "native workbench — files, Markdown and Blame",
+      "assertion": "Open README preview, follow its relative link to tracked source, display Blame and return to syntax highlighted source.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420134",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/FilesView.tsx:TreeItem.onOpen:503",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onMarkdownModeChange:537",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onOpenFile:538",
+        "ui-handler:apps/web/src/components/FilesView.tsx:div.onClick:596",
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:794",
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:806",
+        "ui-handler:apps/web/src/components/MarkdownPreview.tsx:a.onClick:171"
+      ]
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "linux-x64",
+      "gate": "",
+      "scenario": "native workbench — history, refs, changes and diff",
+      "assertion": "Select a real commit, create and switch branches against Git facts, stage a file, open the staged diff, toggle full-file mode and close.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420134",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/HistoryView.tsx:div.onClick:398",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:HistoryView.onSelectCommit:193",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onOk:72",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Input.onChange:100",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:284",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:331",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onChange:418",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onCreate:419",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:380",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:466",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:546",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:626"
+      ]
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "linux-x64",
+      "gate": "",
+      "scenario": "native protected dialog cancel and appearance restart",
+      "assertion": "Leave L2 discard without modifying Git, check focus/confirmation, import code theme, modify font/size and restore stored theme on restart.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420134",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:602",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:DiscardChangesDialog.onClose:742",
+        "ui-handler:apps/web/src/components/settings/AppearanceSettings.tsx:Radio.Group.onChange:19",
+        "ui-handler:apps/web/src/components/settings/AppearanceSettings.tsx:Switch.onChange:31",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Select.onChange:109",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Input.onChange:146",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:InputNumber.onChange:174",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:input.onChange:219"
+      ]
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "darwin-arm64",
+      "gate": "installed-upgrade-rollback",
+      "scenario": "stable v0.11.0 to candidate and back",
+      "assertion": "Prior executable registers the dirty repository and saves settings; both executables reopen the registration after taking/restoring the source copy. Git index and working bytes remain unchanged by application rollback.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420128",
+      "result": "passed",
+      "entries": []
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "darwin-arm64",
+      "gate": "native-update",
+      "scenario": "trusted packaged renderer checks, downloads, installs and relaunches production release",
+      "assertion": "Actual public release download and install handoff; stable packaged process produced a new startup log with correct version after candidate exit.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420128",
+      "result": "passed",
+      "entries": []
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "darwin-arm64",
+      "gate": "clean-checkout",
+      "scenario": "standalone candidate desktop from a new checkout",
+      "assertion": "Build and install without embedded server, old workspace packages or an Electron ABI SQLite/PTY tree.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420128",
+      "result": "passed",
+      "entries": []
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "darwin-arm64",
+      "gate": "",
+      "scenario": "native workbench — collections and analytics",
+      "assertion": "List uses the real repository table; overview collection reports 1/1, then switching back renders the card.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420064",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:19",
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:28",
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:38",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Button.onClick:266"
+      ]
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "darwin-arm64",
+      "gate": "",
+      "scenario": "native workbench — files, Markdown and Blame",
+      "assertion": "Open README preview, follow its relative link to tracked source, display Blame and return to syntax highlighted source.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420064",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/FilesView.tsx:TreeItem.onOpen:503",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onMarkdownModeChange:537",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onOpenFile:538",
+        "ui-handler:apps/web/src/components/FilesView.tsx:div.onClick:596",
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:794",
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:806",
+        "ui-handler:apps/web/src/components/MarkdownPreview.tsx:a.onClick:171"
+      ]
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "darwin-arm64",
+      "gate": "",
+      "scenario": "native workbench — history, refs, changes and diff",
+      "assertion": "Select a real commit, create and switch branches against Git facts, stage a file, open the staged diff, toggle full-file mode and close.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420064",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/HistoryView.tsx:div.onClick:398",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:HistoryView.onSelectCommit:193",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onOk:72",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Input.onChange:100",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:284",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:331",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onChange:418",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onCreate:419",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:380",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:466",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:546",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:626"
+      ]
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "darwin-arm64",
+      "gate": "",
+      "scenario": "native protected dialog cancel and appearance restart",
+      "assertion": "Leave L2 discard without modifying Git, check focus/confirmation, import code theme, modify font/size and restore stored theme on restart.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420064",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:602",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:DiscardChangesDialog.onClose:742",
+        "ui-handler:apps/web/src/components/settings/AppearanceSettings.tsx:Radio.Group.onChange:19",
+        "ui-handler:apps/web/src/components/settings/AppearanceSettings.tsx:Switch.onChange:31",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Select.onChange:109",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Input.onChange:146",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:InputNumber.onChange:174",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:input.onChange:219"
+      ]
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "darwin-x64",
+      "gate": "installed-upgrade-rollback",
+      "scenario": "stable v0.11.0 to candidate and back",
+      "assertion": "Prior executable registers the dirty repository and saves settings; both executables reopen the registration after taking/restoring the source copy. Git index and working bytes remain unchanged by application rollback.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420347",
+      "result": "passed",
+      "entries": []
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "darwin-x64",
+      "gate": "native-update",
+      "scenario": "trusted packaged renderer checks, downloads, installs and relaunches production release",
+      "assertion": "Actual public release download and install handoff; stable packaged process produced a new startup log with correct version after candidate exit.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420347",
+      "result": "passed",
+      "entries": []
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "darwin-x64",
+      "gate": "clean-checkout",
+      "scenario": "standalone candidate desktop from a new checkout",
+      "assertion": "Build and install without embedded server, old workspace packages or an Electron ABI SQLite/PTY tree.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420347",
+      "result": "passed",
+      "entries": []
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "darwin-x64",
+      "gate": "",
+      "scenario": "native workbench — collections and analytics",
+      "assertion": "List uses the real repository table; overview collection reports 1/1, then switching back renders the card.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221419654",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:19",
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:28",
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:38",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Button.onClick:266"
+      ]
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "darwin-x64",
+      "gate": "",
+      "scenario": "native workbench — files, Markdown and Blame",
+      "assertion": "Open README preview, follow its relative link to tracked source, display Blame and return to syntax highlighted source.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221419654",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/FilesView.tsx:TreeItem.onOpen:503",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onMarkdownModeChange:537",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onOpenFile:538",
+        "ui-handler:apps/web/src/components/FilesView.tsx:div.onClick:596",
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:794",
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:806",
+        "ui-handler:apps/web/src/components/MarkdownPreview.tsx:a.onClick:171"
+      ]
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "darwin-x64",
+      "gate": "",
+      "scenario": "native workbench — history, refs, changes and diff",
+      "assertion": "Select a real commit, create and switch branches against Git facts, stage a file, open the staged diff, toggle full-file mode and close.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221419654",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/HistoryView.tsx:div.onClick:398",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:HistoryView.onSelectCommit:193",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onOk:72",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Input.onChange:100",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:284",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:331",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onChange:418",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onCreate:419",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:380",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:466",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:546",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:626"
+      ]
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "darwin-x64",
+      "gate": "",
+      "scenario": "native protected dialog cancel and appearance restart",
+      "assertion": "Leave L2 discard without modifying Git, check focus/confirmation, import code theme, modify font/size and restore stored theme on restart.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221419654",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:602",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:DiscardChangesDialog.onClose:742",
+        "ui-handler:apps/web/src/components/settings/AppearanceSettings.tsx:Radio.Group.onChange:19",
+        "ui-handler:apps/web/src/components/settings/AppearanceSettings.tsx:Switch.onChange:31",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Select.onChange:109",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Input.onChange:146",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:InputNumber.onChange:174",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:input.onChange:219"
+      ]
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "win32-x64",
+      "gate": "installed-upgrade-rollback",
+      "scenario": "stable v0.11.0 to candidate and back",
+      "assertion": "Prior executable registers the dirty repository and saves settings; both executables reopen the registration after taking/restoring the source copy. Git index and working bytes remain unchanged by application rollback.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420153",
+      "result": "passed",
+      "entries": []
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "win32-x64",
+      "gate": "native-update",
+      "scenario": "trusted packaged renderer checks, downloads, installs and relaunches production release",
+      "assertion": "Actual public release download and install handoff; stable packaged process produced a new startup log with correct version after candidate exit.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420153",
+      "result": "passed",
+      "entries": []
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "win32-x64",
+      "gate": "clean-checkout",
+      "scenario": "standalone candidate desktop from a new checkout",
+      "assertion": "Build and install without embedded server, old workspace packages or an Electron ABI SQLite/PTY tree.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420153",
+      "result": "passed",
+      "entries": []
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "win32-x64",
+      "gate": "",
+      "scenario": "native workbench — collections and analytics",
+      "assertion": "List uses the real repository table; overview collection reports 1/1, then switching back renders the card.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420106",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:19",
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:28",
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:38",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Button.onClick:266"
+      ]
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "win32-x64",
+      "gate": "",
+      "scenario": "native workbench — files, Markdown and Blame",
+      "assertion": "Open README preview, follow its relative link to tracked source, display Blame and return to syntax highlighted source.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420106",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/FilesView.tsx:TreeItem.onOpen:503",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onMarkdownModeChange:537",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onOpenFile:538",
+        "ui-handler:apps/web/src/components/FilesView.tsx:div.onClick:596",
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:794",
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:806",
+        "ui-handler:apps/web/src/components/MarkdownPreview.tsx:a.onClick:171"
+      ]
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "win32-x64",
+      "gate": "",
+      "scenario": "native workbench — history, refs, changes and diff",
+      "assertion": "Select a real commit, create and switch branches against Git facts, stage a file, open the staged diff, toggle full-file mode and close.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420106",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/HistoryView.tsx:div.onClick:398",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:HistoryView.onSelectCommit:193",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onOk:72",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Input.onChange:100",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:284",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:331",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onChange:418",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onCreate:419",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:380",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:466",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:546",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:626"
+      ]
+    },
+    {
+      "sha": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+      "target": "win32-x64",
+      "gate": "",
+      "scenario": "native protected dialog cancel and appearance restart",
+      "assertion": "Leave L2 discard without modifying Git, check focus/confirmation, import code theme, modify font/size and restore stored theme on restart.",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42020401956/job/127221420106",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:602",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:DiscardChangesDialog.onClose:742",
+        "ui-handler:apps/web/src/components/settings/AppearanceSettings.tsx:Radio.Group.onChange:19",
+        "ui-handler:apps/web/src/components/settings/AppearanceSettings.tsx:Switch.onChange:31",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Select.onChange:109",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Input.onChange:146",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:InputNumber.onChange:174",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:input.onChange:219"
+      ]
+    }
+  ]
+}
