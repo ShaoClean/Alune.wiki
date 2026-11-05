@@ -1,0 +1,77 @@
+{
+  "scope": "marker presence in optimized Vite JS from two audit builds; not execution, reachability through every route, approval or feature removal",
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "candidate": "83ed72c2057f63648abed3b2fa1509fa8b465b05",
+  "uiReceiptCommit": "5166f38b8e806659aacc6d8a023a9de531b6382d",
+  "originalCallbacks": 888,
+  "markedInBothBundles": 873,
+  "absentFromBothBundles": [
+    "ui-handler:apps/web/src/components/LayoutSettings.tsx:AluneModal.onCancel:22",
+    "ui-handler:apps/web/src/components/LayoutSettings.tsx:Button.onClick:30",
+    "ui-handler:apps/web/src/components/LayoutSettings.tsx:Button.onClick:33",
+    "ui-handler:apps/web/src/components/LayoutSettings.tsx:Switch.onChange:53",
+    "ui-handler:apps/web/src/components/LayoutSettings.tsx:Switch.onChange:66",
+    "ui-handler:apps/web/src/components/LayoutSettings.tsx:input.onChange:85",
+    "ui-handler:apps/web/src/components/LayoutSettings.tsx:input.onChange:98",
+    "ui-handler:apps/web/src/components/LayoutSettings.tsx:Segmented.onChange:113",
+    "ui-handler:apps/web/src/components/UpdatePanel.tsx:AluneModal.onCancel:133",
+    "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:151",
+    "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:156",
+    "ui-handler:apps/web/src/components/UpdatePanel.tsx:OrbButton.onClick:165",
+    "ui-handler:apps/web/src/components/UpdatePanel.tsx:OrbButton.onClick:171",
+    "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:177",
+    "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:187"
+  ],
+  "onlyInFrozen": [],
+  "onlyInCandidate": [],
+  "observedInPriorNativeReceipts": 346,
+  "inBundleWithoutPriorReceipt": 527,
+  "sources": [
+    {
+      "kind": "frozen",
+      "vite": "8.0.11",
+      "source": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+      "chunks": [
+        {
+          "file": "assets/appearance-init.js",
+          "sha256": "369f21c4c5bc85017324f2e46ee8b5a2d816a2906cb35beb594b5353124b3f89"
+        },
+        {
+          "file": "assets/index-BUgjuyEo.js",
+          "sha256": "e5f7bab7f77791d41e995318a4bf9cc9295b530d58e2eb14bde33b0ae3344113"
+        },
+        {
+          "file": "assets/syntax-highlight-t-e_peYj.js",
+          "sha256": "168a13b1297bf4219af2a7dce616d29eb72b1fe0de26c94bd46ac6dec6054318"
+        },
+        {
+          "file": "assets/workerBundle-BbKNoVQh.js",
+          "sha256": "d5cea1a7a33dc58550716fb2b47521546e3a4631f5192ce08a0437303ae07b63"
+        }
+      ]
+    },
+    {
+      "kind": "candidate",
+      "vite": "8.0.11",
+      "source": "83ed72c2057f63648abed3b2fa1509fa8b465b05",
+      "chunks": [
+        {
+          "file": "assets/appearance-init.js",
+          "sha256": "3f5843b792e3aa14ee49a11651b7e0e36b35b056eac8c689b4d0d8c9addf2a78"
+        },
+        {
+          "file": "assets/index-DBrmHztH.js",
+          "sha256": "97a2faa8945a98e237e31c7d8267de7b9984465bc8b847b177de127d43bf7b8d"
+        },
+        {
+          "file": "assets/syntax-highlight-B-ghdEug.js",
+          "sha256": "10cf2f4fda2cbb9dc0f473d53305afc476ba050fa13dce6e9b07f8ee6cff06e6"
+        },
+        {
+          "file": "assets/workerBundle-BbKNoVQh.js",
+          "sha256": "d5cea1a7a33dc58550716fb2b47521546e3a4631f5192ce08a0437303ae07b63"
+        }
+      ]
+    }
+  ]
+}
