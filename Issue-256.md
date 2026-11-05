@@ -2,6 +2,8 @@
 
 [执行 Issue #256](https://github.com/ShaoClean/Alune/issues/256) · [总计划 #248](Issue-248) · [P6](Issue-255) · [PR #268](https://github.com/ShaoClean/Alune/pull/268)。2026-11-05（北京时间）。
 
+**状态：P7 验收完成。** [最终代码 e9adc33](https://github.com/ShaoClean/Alune/commit/e9adc33ad87637ef0d9f4b19f7b4e4957ca163eb) 的四平台独立包及实际 SSH 场景全部通过；PR 保持未合并，未切换默认入口。
+
 P7 新增显式远程执行器。基线为 P6 的 `4317c62`；独立分支 `codex/agent-p7-ssh-routing` 以 P6 为合并目标。桌面和 Web 的默认入口仍由 P8 切换，不发布安装包、不淘汰原有 SSH 入口。
 
 ## 路径、身份与数据归属
@@ -50,4 +52,21 @@ Windows 首轮通过独立包/DPAPI/ConPTY 和恢复测试后，SSH 部署归档
 
 复验：在代码检出的根目录运行 Node 22；构建并通过 `scripts/agent/test-packaged.mjs` 后运行 `node scripts/agent/test-ssh-packaged.mjs PACKAGED_AGENT`。额外的 macOS 故障、双构建升级以及 LFS/签名复验脚本可下载： [faults.cjs](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-256/faults.cjs)、[upgrade.cjs](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-256/upgrade.cjs) 或 [lfs-remote.cjs](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-256/lfs-remote.cjs)，传入独立包目录（升级测试传入前后两个包）。LFS 测试将 git-lfs 加入 PATH，使用隔离的 Git 配置。性能复验用 [http-measure.cjs](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-256/http-measure.cjs)，设置 ALUNE_BASELINE_SOURCE_ROOT 指向已构建的冻结旧版，传入 P7 独立包。夹具只打开回环端口。
 
-当前平台验收：见 [a12bfc7 四平台 CI](https://github.com/ShaoClean/Alune/actions/runs/42001006841)。修复后的 Windows 原生结果待回填；不提前放行。
+当前平台验收：见 [a12bfc7 四平台 CI](https://github.com/ShaoClean/Alune/actions/runs/42001006841)。该轮 Linux x64、macOS arm64 / x64 通过，Windows 成功生成归档，随后在非交互 PowerShell 上传校验处失败。
+
+Windows 细分引导测试 [bd00052 作业](https://github.com/ShaoClean/Alune/actions/runs/42002689317/job/127161598674) 定位错误为 Get-FileHash 不可用。修复 [e9adc33](https://github.com/ShaoClean/Alune/commit/e9adc33ad87637ef0d9f4b19f7b4e4957ca163eb) 使用 .NET 流式 SHA-256 校验、原生 tar 解包，在端到端 SSH 之前执行独立的二进制上传与 stdio 往返测试。[复验矩阵](https://github.com/ShaoClean/Alune/actions/runs/42003114492)。
+
+旧登记补验：通过真实 P2 导入器迁入旧 SSH 连接、已有 linked Worktree、收藏和命名令牌。经 P7 重新打开后读取文件成功，仍使用原仓库 ID、原收藏和原令牌绑定，无重复本机别名；目标机令牌清单为空。[复验脚本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-256/import-binding.cjs)。
+
+## 最终四平台验收
+
+[独立 Agent 工作流](https://github.com/ShaoClean/Alune/actions/runs/42003114492) 的四个原生 runner 均使用 Node 22.22.0 校验独立包，并实际通过 SSH 上传、校验、启动目标和运行业务；Windows 运行原生 cmd / PowerShell / ConPTY，无 POSIX 跳过替代。CI 检出 PR 测试合并提交，具体包来源见[逐平台作业证据](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-256/standalone-ci.json)。
+
+| 目标平台 | 包内文件摘要 | 原生引导、独立包、两个 SSH 目标与写入故障场景 |
+| --- | ---: | --- |
+| darwin-arm64 | 1,784 | [全部通过](https://github.com/ShaoClean/Alune/actions/runs/42003114492/job/127163676061) |
+| linux-x64 | 1,789 | [全部通过](https://github.com/ShaoClean/Alune/actions/runs/42003114492/job/127163676490) |
+| darwin-x64 | 1,783 | [全部通过](https://github.com/ShaoClean/Alune/actions/runs/42003114492/job/127163676547) |
+| win32-x64 | 1,806 | [全部通过](https://github.com/ShaoClean/Alune/actions/runs/42003114492/job/127163676639) |
+
+[PR 检查快照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-256/pr-268-checks.json)：45 项通过，1 项网站部署按条件跳过。仓库终端和桌面回归通过。P8 可在此基线上处理 UI 默认切换；P7 本身没有合并、发布或替换默认入口。

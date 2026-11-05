@@ -194,3 +194,5 @@ P0 已开始，尚未放行；P1～P9 未实施。[逐入口台账](Issue-249)�
 ### P7 实施与验收（2026-11-05）
 
 [P7 实施与证据](Issue-256) · [PR #268](https://github.com/ShaoClean/Alune/pull/268)。协议 1.6 新增 SSH 远程同款 Agent、跨主机目录、本机账户的远端仓库快照与受控升级。实际结果、平台差异与复验入口见阶段页。默认入口尚未切换，总计划保持开放。
+
+P7 已以 [e9adc33](https://github.com/ShaoClean/Alune/commit/e9adc33ad87637ef0d9f4b19f7b4e4957ca163eb) 通过[四平台独立包及真实 SSH 验收](https://github.com/ShaoClean/Alune/actions/runs/42003114492)。细节、修正过程与回退见 [Issue-256](Issue-256)。
