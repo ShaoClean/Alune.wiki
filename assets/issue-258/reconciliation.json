@@ -2327,7 +2327,17 @@
           "agent.health": 4104
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "authenticated application readiness",
+          "assertion": "frozen HTTP and Socket.IO against packaged Agent readiness, real Git cancellation and desktop PTY impact; compares stated effects and session identity, not wire envelopes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json"
+        }
+      ]
     },
     {
       "id": "source:apps/server/src/app.module.ts:apps/server/src/app.module.ts",
@@ -2381,7 +2391,18 @@
       "scenario": "P0-BOOTSTRAP-0140",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "authenticated application readiness"
+          ]
+        }
+      ]
     },
     {
       "id": "source:apps/server/src/bootstrap.ts:apps/server/src/bootstrap.ts",
@@ -2627,7 +2648,17 @@
           "agent.health": 4104
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "verify live SSH connection",
+          "assertion": "loopback HTTP proxy, isolated SSH endpoints and same actual filesystem: success and resulting connections, file bytes and Git index",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json"
+        }
+      ]
     },
     {
       "id": "source:apps/server/src/connection/connection.module.ts:apps/server/src/connection/connection.module.ts",
@@ -2682,6 +2713,16 @@
           "scenarios": [
             "discover registered remotes"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "reconnect using newly saved proxy route"
+          ]
         }
       ]
     },
@@ -2701,6 +2742,16 @@
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-hosted.json",
           "scenarios": [
             "discover registered remotes"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "reconnect using newly saved proxy route"
           ]
         }
       ]
@@ -2723,6 +2774,15 @@
             "list host with auth presence and status",
             "get host with auth presence and status",
             "stored password appears as presence only"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "verify live SSH connection"
           ]
         }
       ]
@@ -2792,6 +2852,15 @@
           "scenarios": [
             "discover registered remotes"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "reconnect using newly saved proxy route"
+          ]
         }
       ]
     },
@@ -2821,6 +2890,18 @@
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-hosted.json",
           "scenarios": [
             "discover registered remotes"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "verify live SSH connection",
+            "reconnect using newly saved proxy route",
+            "ssh probe reaches its test endpoint"
           ]
         }
       ]
@@ -2852,7 +2933,18 @@
       "scenario": "P0-HOSTS-0170",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "verify live SSH connection"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/connection/connection.service.ts:ConnectionService.proxyStatuses",
@@ -2871,6 +2963,15 @@
           "scenarios": [
             "offline proxy route summary"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "reconnect using newly saved proxy route"
+          ]
         }
       ]
     },
@@ -2881,7 +2982,18 @@
       "scenario": "P0-HOSTS-0172",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "reconnect using newly saved proxy route"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/connection/connection.service.ts:ConnectionService.testSavedProxy",
@@ -2890,7 +3002,18 @@
       "scenario": "P0-HOSTS-0173",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "ssh probe reaches its test endpoint"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/connection/connection.service.ts:ConnectionService.getConnection",
@@ -2918,6 +3041,18 @@
           "scenarios": [
             "discover registered remotes",
             "cross-repo deduplicated project list"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "verify live SSH connection",
+            "reconnect using newly saved proxy route",
+            "git probe reaches its test endpoint"
           ]
         }
       ]
@@ -3118,6 +3253,16 @@
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-hosted.json",
           "scenarios": [
             "discover registered remotes"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "reconnect using newly saved proxy route"
           ]
         }
       ]
@@ -3429,7 +3574,17 @@
           "repositories.write/submodules": 2
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "initialize deinitialized submodule at pinned commit",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.previewRebase",
@@ -3459,7 +3614,17 @@
           "repositories.read/previewRebase": 2
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "preview two commits for interactive reordering",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.rebaseState",
@@ -3546,7 +3711,17 @@
           "repositories.write/startRebase": 2
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "start interactive rebase and stop at first conflict",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.controlRebase",
@@ -3578,7 +3753,25 @@
           "repositories.write/controlRebase": 2
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "continue reordered rebase to next conflicting commit",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "complete reordered rebase and preserve upstream branch",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.rebaseConflict",
@@ -3608,7 +3801,25 @@
           "repositories.read/rebaseConflict": 2
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "read first managed conflict snapshot",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "read second managed conflict snapshot",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.resolveRebaseConflict",
@@ -3640,7 +3851,25 @@
           "repositories.write/resolveRebaseConflict": 2
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "resolve first managed conflict with explicit content",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "resolve second managed conflict using incoming version",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.ignoreDirectory",
@@ -3672,7 +3901,17 @@
           "repositories.write/ignoreDirectory": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "ignore nested directory while retaining data",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.partialDiff",
@@ -3704,7 +3943,17 @@
           "repositories.write/partialDiff": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "stage only first of two distant hunks",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.stage",
@@ -3767,6 +4016,14 @@
           "target": "darwin-arm64",
           "paired": true,
           "scenario": "stage before commit",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "stage real conflict result",
           "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
         }
@@ -5379,7 +5636,17 @@
           "repositories.write/continueOperation": 2
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "continue resolved merge and preserve both parents",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.skipOperation",
@@ -5411,7 +5678,17 @@
           "repositories.write/skipOperation": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "skip pending conflicted rebase patch",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.abortOperation",
@@ -5443,7 +5720,25 @@
           "repositories.write/abortOperation": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "abort restores HEAD, index and current bytes",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "abort after resolution preserves original committed state",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.resolveConflictFile",
@@ -5475,7 +5770,17 @@
           "repositories.write/resolveConflictFile": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "choose incoming whole-file conflict version",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.resolveConflictBlock",
@@ -5507,7 +5812,17 @@
           "repositories.write/resolveConflictBlock": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "resolve selected marker block only",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.operation",
@@ -5577,7 +5892,17 @@
           "repositories.cancelWrite": 2
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "cancel a pending Git fetch without changing refs or index",
+          "assertion": "frozen HTTP and Socket.IO against packaged Agent readiness, real Git cancellation and desktop PTY impact; compares stated effects and session identity, not wire envelopes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.deepen",
@@ -5609,7 +5934,17 @@
           "repositories.write/deepen": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "deepen registered shallow clone through local remote",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.controller.ts:GitController.renameBranch",
@@ -6247,7 +6582,26 @@
             "preview untracked file deletion",
             "delete only previewed new file",
             "preview discard scope",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "choose incoming whole-file conflict version",
+            "abort after resolution preserves original committed state",
+            "resolve selected marker block only",
+            "stage real conflict result",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "preview two commits for interactive reordering",
+            "start interactive rebase and stop at first conflict",
+            "read first managed conflict snapshot",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "read second managed conflict snapshot",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "stage only first of two distant hunks",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit"
           ]
         }
       ]
@@ -6346,7 +6700,32 @@
             "remove linked worktree and registration",
             "rename only working bytes",
             "delete only previewed new file",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "choose incoming whole-file conflict version",
+            "abort after resolution preserves original committed state",
+            "resolve selected marker block only",
+            "stage real conflict result",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "start interactive rebase and stop at first conflict",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "stage only first of two distant hunks",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "cancel a pending Git fetch without changing refs or index"
           ]
         }
       ]
@@ -6445,7 +6824,22 @@
             "remove linked worktree and registration",
             "rename only working bytes",
             "delete only previewed new file",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "choose incoming whole-file conflict version",
+            "abort after resolution preserves original committed state",
+            "stage real conflict result",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "start interactive rebase and stop at first conflict",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "stage only first of two distant hunks",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit"
           ]
         }
       ]
@@ -6467,6 +6861,15 @@
           "scenarios": [
             "read idle operation state"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "cancel a pending Git fetch without changing refs or index"
+          ]
         }
       ]
     },
@@ -6477,7 +6880,18 @@
       "scenario": "P0-REFS-0347",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "cancel a pending Git fetch without changing refs or index"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.service.ts:GitService.value",
@@ -6529,7 +6943,8 @@
             "cherry-pick other change",
             "pull a new upstream commit",
             "rebase divergent branch onto main",
-            "create a linked worktree and registration"
+            "create a linked worktree and registration",
+            "deepen registered shallow clone through local remote"
           ]
         }
       ]
@@ -6564,7 +6979,10 @@
             "stage literal filename",
             "unstage preserves worktree",
             "stage before commit",
-            "restore tracked path"
+            "restore tracked path",
+            "choose incoming whole-file conflict version",
+            "resolve selected marker block only",
+            "stage real conflict result"
           ]
         }
       ]
@@ -6670,7 +7088,17 @@
             "pull a new upstream commit",
             "rebase divergent branch onto main",
             "create a linked worktree and registration",
-            "remove linked worktree and registration"
+            "remove linked worktree and registration",
+            "deepen registered shallow clone through local remote"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "cancel a pending Git fetch without changing refs or index"
           ]
         }
       ]
@@ -6701,6 +7129,17 @@
           "scenarios": [
             "interactive-rebase"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "preview two commits for interactive reordering",
+            "read first managed conflict snapshot",
+            "read second managed conflict snapshot"
+          ]
         }
       ]
     },
@@ -6711,7 +7150,18 @@
       "scenario": "P0-CONFLICTS-0353",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "preview two commits for interactive reordering"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.service.ts:GitService.rebaseState",
@@ -6749,7 +7199,18 @@
       "scenario": "P0-CONFLICTS-0355",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "start interactive rebase and stop at first conflict"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.service.ts:GitService.controlRebase",
@@ -6758,7 +7219,19 @@
       "scenario": "P0-CONFLICTS-0356",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "continue reordered rebase to next conflicting commit",
+            "complete reordered rebase and preserve upstream branch"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.service.ts:GitService.rebaseConflict",
@@ -6767,7 +7240,19 @@
       "scenario": "P0-CONFLICTS-0357",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "read first managed conflict snapshot",
+            "read second managed conflict snapshot"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.service.ts:GitService.resolveRebaseConflict",
@@ -6776,7 +7261,19 @@
       "scenario": "P0-CONFLICTS-0358",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "resolve first managed conflict with explicit content",
+            "resolve second managed conflict using incoming version"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.service.ts:GitService.branch",
@@ -6929,7 +7426,18 @@
       "scenario": "P0-DIFF-0363",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "stage only first of two distant hunks"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.service.ts:GitService.stage",
@@ -6957,7 +7465,8 @@
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
           "scenarios": [
             "stage literal filename",
-            "stage before commit"
+            "stage before commit",
+            "stage real conflict result"
           ]
         }
       ]
@@ -7029,7 +7538,18 @@
       "scenario": "P0-EXTENSIONS-0367",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "initialize deinitialized submodule at pinned commit"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.service.ts:GitService.push",
@@ -7125,7 +7645,18 @@
       "scenario": "P0-HISTORY-0371",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "deepen registered shallow clone through local remote"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.service.ts:GitService.tags",
@@ -7633,7 +8164,18 @@
       "scenario": "P0-FILES-0389",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "ignore nested directory while retaining data"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.service.ts:GitService.previewDiscardChanges",
@@ -7787,7 +8329,23 @@
       "scenario": "P0-CONFLICTS-0395",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "abort restores HEAD, index and current bytes",
+            "choose incoming whole-file conflict version",
+            "abort after resolution preserves original committed state",
+            "resolve selected marker block only",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.service.ts:GitService.continueOperation",
@@ -7796,7 +8354,18 @@
       "scenario": "P0-CHANGES-0396",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "continue resolved merge and preserve both parents"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.service.ts:GitService.skipOperation",
@@ -7805,7 +8374,18 @@
       "scenario": "P0-CHANGES-0397",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "skip pending conflicted rebase patch"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.service.ts:GitService.abortOperation",
@@ -7814,7 +8394,19 @@
       "scenario": "P0-CHANGES-0398",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "abort restores HEAD, index and current bytes",
+            "abort after resolution preserves original committed state"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.service.ts:GitService.controlConflictOperation",
@@ -7823,7 +8415,21 @@
       "scenario": "P0-CONFLICTS-0399",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "abort restores HEAD, index and current bytes",
+            "abort after resolution preserves original committed state",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.service.ts:GitService.resolveConflictFile",
@@ -7832,7 +8438,18 @@
       "scenario": "P0-CONFLICTS-0400",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "choose incoming whole-file conflict version"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.service.ts:GitService.resolveConflictBlock",
@@ -7841,7 +8458,18 @@
       "scenario": "P0-CONFLICTS-0401",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "resolve selected marker block only"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/git/git.service.ts:GitService.addRemote",
@@ -8257,7 +8885,23 @@
             "remove linked worktree and registration",
             "rename only working bytes",
             "delete only previewed new file",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "choose incoming whole-file conflict version",
+            "abort after resolution preserves original committed state",
+            "resolve selected marker block only",
+            "stage real conflict result",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "start interactive rebase and stop at first conflict",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "stage only first of two distant hunks",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit"
           ]
         },
         {
@@ -8301,6 +8945,25 @@
             "gitlab preview creation",
             "gitlab AI review draft",
             "gitlab create draft on controlled hosting"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "cancel a pending Git fetch without changing refs or index"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "reconnect using newly saved proxy route"
           ]
         }
       ]
@@ -8399,7 +9062,23 @@
             "remove linked worktree and registration",
             "rename only working bytes",
             "delete only previewed new file",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "choose incoming whole-file conflict version",
+            "abort after resolution preserves original committed state",
+            "resolve selected marker block only",
+            "stage real conflict result",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "start interactive rebase and stop at first conflict",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "stage only first of two distant hunks",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit"
           ]
         },
         {
@@ -8443,6 +9122,25 @@
             "gitlab preview creation",
             "gitlab AI review draft",
             "gitlab create draft on controlled hosting"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "cancel a pending Git fetch without changing refs or index"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "reconnect using newly saved proxy route"
           ]
         }
       ]
@@ -8521,27 +9219,29 @@
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
           "scenarios": [
             "set repository signing key",
-            "unstage preserves worktree",
-            "commit staged blob and description",
-            "amend same parent",
-            "rename checked-out branch",
-            "merge local branch",
+            "stage before commit",
+            "create and switch branch",
+            "switch back to main",
             "tag actual commit",
             "delete local tag keeping remote tag",
-            "push branch to disposable bare remote",
             "fetch new remote tracking branch",
-            "read stash patch",
-            "pop stash and restore bytes",
-            "drop stash",
+            "apply stash without dropping",
+            "stash for drop",
             "hard reset specified commit",
             "pull a new upstream commit",
-            "rebase divergent branch onto main",
-            "check out tag as a new branch",
+            "create checkout target",
             "create a linked worktree and registration",
             "remove linked worktree and registration",
-            "rename only working bytes",
-            "delete only previewed new file",
-            "discard tracked only, preserve untracked"
+            "preview untracked file deletion",
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "abort after resolution preserves original committed state",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "preview two commits for interactive reordering",
+            "resolve first managed conflict with explicit content",
+            "read second managed conflict snapshot",
+            "initialize deinitialized submodule at pinned commit"
           ]
         },
         {
@@ -8563,6 +9263,15 @@
             "github AI review draft",
             "gitlab changed files",
             "gitlab AI review draft"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "git probe reaches its test endpoint"
           ]
         }
       ]
@@ -8621,27 +9330,29 @@
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
           "scenarios": [
             "set repository signing key",
-            "unstage preserves worktree",
-            "commit staged blob and description",
-            "amend same parent",
-            "rename checked-out branch",
-            "merge local branch",
+            "stage before commit",
+            "create and switch branch",
+            "switch back to main",
             "tag actual commit",
             "delete local tag keeping remote tag",
-            "push branch to disposable bare remote",
             "fetch new remote tracking branch",
-            "read stash patch",
-            "pop stash and restore bytes",
-            "drop stash",
+            "apply stash without dropping",
+            "stash for drop",
             "hard reset specified commit",
             "pull a new upstream commit",
-            "rebase divergent branch onto main",
-            "check out tag as a new branch",
+            "create checkout target",
             "create a linked worktree and registration",
             "remove linked worktree and registration",
-            "rename only working bytes",
-            "delete only previewed new file",
-            "discard tracked only, preserve untracked"
+            "preview untracked file deletion",
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "abort after resolution preserves original committed state",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "preview two commits for interactive reordering",
+            "resolve first managed conflict with explicit content",
+            "read second managed conflict snapshot",
+            "initialize deinitialized submodule at pinned commit"
           ]
         },
         {
@@ -8654,6 +9365,15 @@
             "github AI review draft",
             "gitlab changed files",
             "gitlab AI review draft"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "git probe reaches its test endpoint"
           ]
         }
       ]
@@ -8703,27 +9423,29 @@
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
           "scenarios": [
             "set repository signing key",
-            "unstage preserves worktree",
-            "commit staged blob and description",
-            "amend same parent",
-            "rename checked-out branch",
-            "merge local branch",
+            "stage before commit",
+            "create and switch branch",
+            "switch back to main",
             "tag actual commit",
             "delete local tag keeping remote tag",
-            "push branch to disposable bare remote",
             "fetch new remote tracking branch",
-            "read stash patch",
-            "pop stash and restore bytes",
-            "drop stash",
+            "apply stash without dropping",
+            "stash for drop",
             "hard reset specified commit",
             "pull a new upstream commit",
-            "rebase divergent branch onto main",
-            "check out tag as a new branch",
+            "create checkout target",
             "create a linked worktree and registration",
             "remove linked worktree and registration",
-            "rename only working bytes",
-            "delete only previewed new file",
-            "discard tracked only, preserve untracked"
+            "preview untracked file deletion",
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "abort after resolution preserves original committed state",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "preview two commits for interactive reordering",
+            "resolve first managed conflict with explicit content",
+            "read second managed conflict snapshot",
+            "initialize deinitialized submodule at pinned commit"
           ]
         },
         {
@@ -8736,6 +9458,15 @@
             "github AI review draft",
             "gitlab changed files",
             "gitlab AI review draft"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "git probe reaches its test endpoint"
           ]
         }
       ]
@@ -8881,7 +9612,23 @@
             "remove linked worktree and registration",
             "rename only working bytes",
             "delete only previewed new file",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "choose incoming whole-file conflict version",
+            "abort after resolution preserves original committed state",
+            "resolve selected marker block only",
+            "stage real conflict result",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "start interactive rebase and stop at first conflict",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "stage only first of two distant hunks",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit"
           ]
         },
         {
@@ -8928,6 +9675,25 @@
             "gitlab AI review draft",
             "gitlab create draft on controlled hosting"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "cancel a pending Git fetch without changing refs or index"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "reconnect using newly saved proxy route"
+          ]
         }
       ]
     },
@@ -8956,7 +9722,18 @@
       "scenario": "P0-DIAGNOSTICS-0432",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "cancel a pending Git fetch without changing refs or index"
+          ]
+        }
+      ]
     },
     {
       "id": "export:apps/server/src/logging/logger.ts:traceHttp",
@@ -9395,7 +10172,23 @@
             "remove linked worktree and registration",
             "rename only working bytes",
             "delete only previewed new file",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "choose incoming whole-file conflict version",
+            "abort after resolution preserves original committed state",
+            "resolve selected marker block only",
+            "stage real conflict result",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "start interactive rebase and stop at first conflict",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "stage only first of two distant hunks",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit"
           ]
         },
         {
@@ -9439,6 +10232,25 @@
             "gitlab preview creation",
             "gitlab AI review draft",
             "gitlab create draft on controlled hosting"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "cancel a pending Git fetch without changing refs or index"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "reconnect using newly saved proxy route"
           ]
         }
       ]
@@ -9537,7 +10349,23 @@
             "remove linked worktree and registration",
             "rename only working bytes",
             "delete only previewed new file",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "choose incoming whole-file conflict version",
+            "abort after resolution preserves original committed state",
+            "resolve selected marker block only",
+            "stage real conflict result",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "start interactive rebase and stop at first conflict",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "stage only first of two distant hunks",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit"
           ]
         },
         {
@@ -9581,6 +10409,25 @@
             "gitlab preview creation",
             "gitlab AI review draft",
             "gitlab create draft on controlled hosting"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "cancel a pending Git fetch without changing refs or index"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "reconnect using newly saved proxy route"
           ]
         }
       ]
@@ -9660,7 +10507,9 @@
             "push tag to disposable bare remote",
             "push branch to disposable bare remote",
             "fetch new remote tracking branch",
-            "pull a new upstream commit"
+            "pull a new upstream commit",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit"
           ]
         },
         {
@@ -9687,6 +10536,19 @@
             "github AI review draft",
             "gitlab AI review draft"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "reconnect using newly saved proxy route",
+            "http probe reaches its test endpoint",
+            "ssh probe reaches its test endpoint",
+            "git probe reaches its test endpoint"
+          ]
         }
       ]
     },
@@ -9706,6 +10568,18 @@
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-settings.json",
           "scenarios": [
             "save local proxy address"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "reconnect using newly saved proxy route",
+            "http probe reaches its test endpoint",
+            "ssh probe reaches its test endpoint",
+            "git probe reaches its test endpoint"
           ]
         }
       ]
@@ -9758,7 +10632,9 @@
             "push tag to disposable bare remote",
             "push branch to disposable bare remote",
             "fetch new remote tracking branch",
-            "pull a new upstream commit"
+            "pull a new upstream commit",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit"
           ]
         },
         {
@@ -9773,6 +10649,18 @@
             "generate from staged bytes only",
             "github AI review draft",
             "gitlab AI review draft"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "reconnect using newly saved proxy route",
+            "http probe reaches its test endpoint",
+            "ssh probe reaches its test endpoint"
           ]
         }
       ]
@@ -9955,7 +10843,17 @@
           "hosts.open": 6
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "reconnect using newly saved proxy route",
+          "assertion": "loopback HTTP proxy, isolated SSH endpoints and same actual filesystem: success and resulting connections, file bytes and Git index",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/proxy/proxy.controller.ts:ProxyController.test",
@@ -9987,7 +10885,33 @@
           "network.testProxy/git": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "http probe reaches its test endpoint",
+          "assertion": "loopback HTTP proxy, isolated SSH endpoints and same actual filesystem: success and resulting connections, file bytes and Git index",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json"
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "ssh probe reaches its test endpoint",
+          "assertion": "loopback HTTP proxy, isolated SSH endpoints and same actual filesystem: success and resulting connections, file bytes and Git index",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json"
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "git probe reaches its test endpoint",
+          "assertion": "loopback HTTP proxy, isolated SSH endpoints and same actual filesystem: success and resulting connections, file bytes and Git index",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json"
+        }
+      ]
     },
     {
       "id": "source:apps/server/src/proxy/proxy.module.ts:apps/server/src/proxy/proxy.module.ts",
@@ -12263,7 +13187,17 @@
           "repositories.openRelated/submodule": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "open initialized submodule as repository",
+          "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.scan",
@@ -12293,7 +13227,17 @@
           "repositories.discover": 1
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "scan identifies actual repository",
+          "assertion": "loopback HTTP proxy, isolated SSH endpoints and same actual filesystem: success and resulting connections, file bytes and Git index",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json"
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.controller.ts:RepositoryController.add",
@@ -13784,7 +14728,18 @@
       "scenario": "P0-EXTENSIONS-0638",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "open initialized submodule as repository"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.service.ts:RepositoryService.getWorktrees",
@@ -14036,7 +14991,27 @@
             "preview untracked file deletion",
             "delete only previewed new file",
             "preview discard scope",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "choose incoming whole-file conflict version",
+            "abort after resolution preserves original committed state",
+            "resolve selected marker block only",
+            "stage real conflict result",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "preview two commits for interactive reordering",
+            "start interactive rebase and stop at first conflict",
+            "read first managed conflict snapshot",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "read second managed conflict snapshot",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "stage only first of two distant hunks",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit",
+            "open initialized submodule as repository"
           ]
         },
         {
@@ -14070,6 +15045,15 @@
             "gitlab preview creation",
             "gitlab AI review draft",
             "gitlab create draft on controlled hosting"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "git probe reaches its test endpoint"
           ]
         }
       ]
@@ -14161,6 +15145,15 @@
           "sha": "eee0857cb30443e4963049c55c444522424d2393",
           "target": "darwin-arm64",
           "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "open initialized submodule as repository"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-hosted.json",
           "scenarios": [
             "remote detection",
@@ -14226,7 +15219,8 @@
           "paired": true,
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
           "scenarios": [
-            "create a linked worktree and registration"
+            "create a linked worktree and registration",
+            "open initialized submodule as repository"
           ]
         }
       ]
@@ -14265,7 +15259,8 @@
           "paired": true,
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
           "scenarios": [
-            "create a linked worktree and registration"
+            "create a linked worktree and registration",
+            "open initialized submodule as repository"
           ]
         }
       ]
@@ -14344,7 +15339,8 @@
           "paired": true,
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
           "scenarios": [
-            "create a linked worktree and registration"
+            "create a linked worktree and registration",
+            "open initialized submodule as repository"
           ]
         }
       ]
@@ -14356,7 +15352,18 @@
       "scenario": "P0-REPOSITORIES-0648",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.service.ts:RepositoryService._powershellEncoded",
@@ -14365,7 +15372,18 @@
       "scenario": "P0-REPOSITORIES-0649",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.service.ts:RepositoryService._buildWindowsScanCommand",
@@ -14374,7 +15392,18 @@
       "scenario": "P0-REPOSITORIES-0650",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.service.ts:RepositoryService._buildUnixScanCommand",
@@ -14383,7 +15412,18 @@
       "scenario": "P0-REPOSITORIES-0651",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.service.ts:RepositoryService._stripGitDirectory",
@@ -14392,7 +15432,18 @@
       "scenario": "P0-REPOSITORIES-0652",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.service.ts:RepositoryService.scan",
@@ -14401,7 +15452,18 @@
       "scenario": "P0-REPOSITORIES-0653",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/repository/repository.service.ts:RepositoryService._repoName",
@@ -14438,7 +15500,8 @@
           "paired": true,
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
           "scenarios": [
-            "create a linked worktree and registration"
+            "create a linked worktree and registration",
+            "open initialized submodule as repository"
           ]
         }
       ]
@@ -14690,7 +15753,27 @@
             "preview untracked file deletion",
             "delete only previewed new file",
             "preview discard scope",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "choose incoming whole-file conflict version",
+            "abort after resolution preserves original committed state",
+            "resolve selected marker block only",
+            "stage real conflict result",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "preview two commits for interactive reordering",
+            "start interactive rebase and stop at first conflict",
+            "read first managed conflict snapshot",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "read second managed conflict snapshot",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "stage only first of two distant hunks",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit",
+            "open initialized submodule as repository"
           ]
         },
         {
@@ -14724,6 +15807,15 @@
             "gitlab preview creation",
             "gitlab AI review draft",
             "gitlab create draft on controlled hosting"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "git probe reaches its test endpoint"
           ]
         }
       ]
@@ -15584,6 +16676,15 @@
           "scenarios": [
             "remove offline SSH profile"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "desktop impact includes the actual running local shell and empties after confirmed close"
+          ]
         }
       ]
     },
@@ -15632,6 +16733,15 @@
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-settings.json",
           "scenarios": [
             "remove offline SSH profile"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "desktop impact includes the actual running local shell and empties after confirmed close"
           ]
         }
       ]
@@ -15853,7 +16963,18 @@
         254
       ],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "desktop impact includes the actual running local shell and empties after confirmed close"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/terminal/terminal.gateway.ts:TerminalGateway.create",
@@ -16008,7 +17129,17 @@
           "terminals.list": 8
         },
         "proof": "assets/issue-258/rpc-outcomes.json"
-      }
+      },
+      "focusedAssertions": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "scenario": "desktop impact includes the actual running local shell and empties after confirmed close",
+          "assertion": "frozen HTTP and Socket.IO against packaged Agent readiness, real Git cancellation and desktop PTY impact; compares stated effects and session identity, not wire envelopes",
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json"
+        }
+      ]
     },
     {
       "id": "export:apps/server/src/terminal/terminal.module.ts:TerminalModule",
@@ -16162,7 +17293,18 @@
         254
       ],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "desktop impact includes the actual running local shell and empties after confirmed close"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.owned",
@@ -16173,7 +17315,18 @@
         254
       ],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "desktop impact includes the actual running local shell and empties after confirmed close"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.finish",
@@ -16195,7 +17348,18 @@
         254
       ],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "desktop impact includes the actual running local shell and empties after confirmed close"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.disconnect",
@@ -16217,7 +17381,18 @@
         254
       ],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "desktop impact includes the actual running local shell and empties after confirmed close"
+          ]
+        }
+      ]
     },
     {
       "id": "method:apps/server/src/terminal/terminal.service.ts:TerminalService.onModuleDestroy",
@@ -38475,7 +39650,18 @@
         ],
         "runtimeSamples": 5,
         "proof": "assets/issue-258/model-parity.json"
-      }
+      },
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "resolve selected marker block only"
+          ]
+        }
+      ]
     },
     {
       "id": "export:packages/shared/src/merge-conflicts.ts:conflictBlocks",
@@ -38515,7 +39701,18 @@
         ],
         "runtimeSamples": 6,
         "proof": "assets/issue-258/model-parity.json"
-      }
+      },
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "resolve selected marker block only"
+          ]
+        }
+      ]
     },
     {
       "id": "source:packages/shared/src/partial-diff.ts:packages/shared/src/partial-diff.ts",
@@ -38682,6 +39879,15 @@
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-reads.json",
           "scenarios": [
             "diff {\"file\":\"src/中 [x].txt\",\"editable\":true}"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "stage only first of two distant hunks"
           ]
         }
       ]
@@ -40592,7 +41798,18 @@
         ],
         "runtimeSamples": 6,
         "proof": "assets/issue-258/model-parity.json"
-      }
+      },
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "start interactive rebase and stop at first conflict"
+          ]
+        }
+      ]
     },
     {
       "id": "source:packages/shared/src/types/repository-analytics.ts:packages/shared/src/types/repository-analytics.ts",
@@ -42069,7 +43286,8 @@
           "paired": true,
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
           "scenarios": [
-            "create a linked worktree and registration"
+            "create a linked worktree and registration",
+            "open initialized submodule as repository"
           ]
         }
       ]
@@ -42102,7 +43320,8 @@
           "scenarios": [
             "stage literal filename",
             "stage before commit",
-            "restore tracked path"
+            "restore tracked path",
+            "stage real conflict result"
           ]
         }
       ]
@@ -42114,7 +43333,18 @@
       "scenario": "P0-CHANGES-2439",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "ignore nested directory while retaining data"
+          ]
+        }
+      ]
     },
     {
       "id": "source:packages/ssh-client/src/channel-queue.ts:packages/ssh-client/src/channel-queue.ts",
@@ -42152,6 +43382,16 @@
             "discover registered remotes",
             "cross-repo deduplicated project list"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "git probe reaches its test endpoint"
+          ]
         }
       ]
     },
@@ -42162,7 +43402,19 @@
       "scenario": "P0-HOSTS-2443",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "reconnect using newly saved proxy route",
+            "ssh probe reaches its test endpoint"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/channel-queue.ts:SSHChannelQueue.pump",
@@ -42181,6 +43433,16 @@
           "scenarios": [
             "discover registered remotes",
             "cross-repo deduplicated project list"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "git probe reaches its test endpoint"
           ]
         }
       ]
@@ -42238,6 +43500,18 @@
           "scenarios": [
             "status"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "abort restores HEAD, index and current bytes",
+            "abort after resolution preserves original committed state",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch"
+          ]
         }
       ]
     },
@@ -42248,7 +43522,19 @@
       "scenario": "P0-CONFLICTS-2449",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "choose incoming whole-file conflict version",
+            "continue resolved merge and preserve both parents"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/conflict-resolution.ts:ConflictResolution.resolveFile",
@@ -42257,7 +43543,18 @@
       "scenario": "P0-CONFLICTS-2450",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "choose incoming whole-file conflict version"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/conflict-resolution.ts:ConflictResolution.resolveBlock",
@@ -42266,7 +43563,18 @@
       "scenario": "P0-CONFLICTS-2451",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "resolve selected marker block only"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/conflict-resolution.ts:ConflictResolution.continue",
@@ -42275,7 +43583,18 @@
       "scenario": "P0-CONFLICTS-2452",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "continue resolved merge and preserve both parents"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/conflict-resolution.ts:ConflictResolution.skip",
@@ -42284,7 +43603,18 @@
       "scenario": "P0-CONFLICTS-2453",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "skip pending conflicted rebase patch"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/conflict-resolution.ts:ConflictResolution.abort",
@@ -42293,7 +43623,19 @@
       "scenario": "P0-CONFLICTS-2454",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "abort restores HEAD, index and current bytes",
+            "abort after resolution preserves original committed state"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/conflict-resolution.ts:ConflictResolution.required",
@@ -42302,7 +43644,21 @@
       "scenario": "P0-CONFLICTS-2455",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "abort restores HEAD, index and current bytes",
+            "abort after resolution preserves original committed state",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/conflict-resolution.ts:ConflictResolution.step",
@@ -42311,7 +43667,19 @@
       "scenario": "P0-CONFLICTS-2456",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch"
+          ]
+        }
+      ]
     },
     {
       "id": "source:packages/ssh-client/src/connection-manager.ts:packages/ssh-client/src/connection-manager.ts",
@@ -42374,7 +43742,18 @@
       "scenario": "P0-HOSTS-2463",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "git probe reaches its test endpoint"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.connect",
@@ -42393,6 +43772,17 @@
           "scenarios": [
             "discover registered remotes"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "reconnect using newly saved proxy route",
+            "ssh probe reaches its test endpoint"
+          ]
         }
       ]
     },
@@ -42403,7 +43793,19 @@
       "scenario": "P0-HOSTS-2465",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "reconnect using newly saved proxy route",
+            "ssh probe reaches its test endpoint"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.clearForwarding",
@@ -42412,7 +43814,19 @@
       "scenario": "P0-HOSTS-2466",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "reconnect using newly saved proxy route",
+            "ssh probe reaches its test endpoint"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.prepareGitProxy",
@@ -42421,7 +43835,20 @@
       "scenario": "P0-HOSTS-2467",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "reconnect using newly saved proxy route",
+            "ssh probe reaches its test endpoint",
+            "git probe reaches its test endpoint"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/connection-manager.ts:SSHConnection.execGit",
@@ -42440,6 +43867,15 @@
           "scenarios": [
             "discover registered remotes",
             "cross-repo deduplicated project list"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "git probe reaches its test endpoint"
           ]
         }
       ]
@@ -42461,6 +43897,16 @@
           "scenarios": [
             "discover registered remotes",
             "cross-repo deduplicated project list"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "git probe reaches its test endpoint"
           ]
         }
       ]
@@ -42546,6 +43992,16 @@
             "discover registered remotes",
             "cross-repo deduplicated project list"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "git probe reaches its test endpoint"
+          ]
         }
       ]
     },
@@ -42575,6 +44031,17 @@
           "scenarios": [
             "discover registered remotes"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "reconnect using newly saved proxy route",
+            "ssh probe reaches its test endpoint"
+          ]
         }
       ]
     },
@@ -42595,6 +44062,18 @@
           "scenarios": [
             "discover registered remotes",
             "cross-repo deduplicated project list"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "reconnect using newly saved proxy route",
+            "ssh probe reaches its test endpoint",
+            "git probe reaches its test endpoint"
           ]
         }
       ]
@@ -42625,6 +44104,17 @@
           "scenarios": [
             "discover registered remotes"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "reconnect using newly saved proxy route",
+            "ssh probe reaches its test endpoint"
+          ]
         }
       ]
     },
@@ -42653,6 +44143,16 @@
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-hosted.json",
           "scenarios": [
             "discover registered remotes"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "reconnect using newly saved proxy route"
           ]
         }
       ]
@@ -42684,6 +44184,18 @@
             "discover registered remotes",
             "cross-repo deduplicated project list"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "scan identifies actual repository",
+            "verify live SSH connection",
+            "reconnect using newly saved proxy route",
+            "git probe reaches its test endpoint"
+          ]
         }
       ]
     },
@@ -42703,6 +44215,15 @@
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-settings.json",
           "scenarios": [
             "remove offline SSH profile"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "reconnect using newly saved proxy route"
           ]
         }
       ]
@@ -43561,7 +45082,8 @@
           "paired": true,
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
           "scenarios": [
-            "create a linked worktree and registration"
+            "create a linked worktree and registration",
+            "open initialized submodule as repository"
           ]
         }
       ]
@@ -43693,7 +45215,8 @@
           "scenarios": [
             "stage literal filename",
             "unstage preserves worktree",
-            "stage before commit"
+            "stage before commit",
+            "stage real conflict result"
           ]
         }
       ]
@@ -43724,7 +45247,8 @@
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
           "scenarios": [
             "stage literal filename",
-            "stage before commit"
+            "stage before commit",
+            "stage real conflict result"
           ]
         }
       ]
@@ -43817,7 +45341,8 @@
           "scenarios": [
             "stage literal filename",
             "unstage preserves worktree",
-            "stage before commit"
+            "stage before commit",
+            "stage real conflict result"
           ]
         }
       ]
@@ -43956,7 +45481,8 @@
           "paired": true,
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
           "scenarios": [
-            "create a linked worktree and registration"
+            "create a linked worktree and registration",
+            "open initialized submodule as repository"
           ]
         },
         {
@@ -43989,6 +45515,15 @@
             "gitlab preview creation",
             "gitlab AI review draft",
             "gitlab create draft on controlled hosting"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "git probe reaches its test endpoint"
           ]
         }
       ]
@@ -44059,7 +45594,8 @@
             "pull a new upstream commit",
             "rebase divergent branch onto main",
             "create a linked worktree and registration",
-            "remove linked worktree and registration"
+            "remove linked worktree and registration",
+            "deepen registered shallow clone through local remote"
           ]
         }
       ]
@@ -44347,7 +45883,17 @@
             "preview untracked file deletion",
             "delete only previewed new file",
             "preview discard scope",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "choose incoming whole-file conflict version",
+            "resolve selected marker block only",
+            "stage real conflict result",
+            "read first managed conflict snapshot",
+            "resolve first managed conflict with explicit content",
+            "read second managed conflict snapshot",
+            "resolve second managed conflict using incoming version",
+            "stage only first of two distant hunks",
+            "ignore nested directory while retaining data",
+            "open initialized submodule as repository"
           ]
         },
         {
@@ -44358,6 +45904,15 @@
           "scenarios": [
             "discover registered remotes",
             "cross-repo deduplicated project list"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "git probe reaches its test endpoint"
           ]
         }
       ]
@@ -44375,10 +45930,30 @@
           "sha": "eee0857cb30443e4963049c55c444522424d2393",
           "target": "darwin-arm64",
           "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "start interactive rebase and stop at first conflict",
+            "continue reordered rebase to next conflicting commit",
+            "complete reordered rebase and preserve upstream branch"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-hosted.json",
           "scenarios": [
             "discover registered remotes",
             "cross-repo deduplicated project list"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "git probe reaches its test endpoint"
           ]
         }
       ]
@@ -44400,6 +45975,15 @@
           "scenarios": [
             "discover registered remotes",
             "cross-repo deduplicated project list"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "git probe reaches its test endpoint"
           ]
         }
       ]
@@ -44685,7 +46269,9 @@
             "preview untracked file deletion",
             "delete only previewed new file",
             "preview discard scope",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "ignore nested directory while retaining data",
+            "open initialized submodule as repository"
           ]
         }
       ]
@@ -45189,7 +46775,22 @@
             "remove linked worktree and registration",
             "rename only working bytes",
             "delete only previewed new file",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "abort after resolution preserves original committed state",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "preview two commits for interactive reordering",
+            "start interactive rebase and stop at first conflict",
+            "read first managed conflict snapshot",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "read second managed conflict snapshot",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit"
           ]
         }
       ]
@@ -45300,7 +46901,22 @@
             "remove linked worktree and registration",
             "rename only working bytes",
             "delete only previewed new file",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "abort after resolution preserves original committed state",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "preview two commits for interactive reordering",
+            "start interactive rebase and stop at first conflict",
+            "read first managed conflict snapshot",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "read second managed conflict snapshot",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit"
           ]
         }
       ]
@@ -45411,7 +47027,21 @@
             "remove linked worktree and registration",
             "rename only working bytes",
             "delete only previewed new file",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "abort after resolution preserves original committed state",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "start interactive rebase and stop at first conflict",
+            "read first managed conflict snapshot",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "read second managed conflict snapshot",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit"
           ]
         }
       ]
@@ -45522,7 +47152,21 @@
             "remove linked worktree and registration",
             "rename only working bytes",
             "delete only previewed new file",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "abort after resolution preserves original committed state",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "start interactive rebase and stop at first conflict",
+            "read first managed conflict snapshot",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "read second managed conflict snapshot",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit"
           ]
         }
       ]
@@ -45534,7 +47178,19 @@
       "scenario": "P0-CONFLICTS-2584",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "preview two commits for interactive reordering",
+            "start interactive rebase and stop at first conflict"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/interactive-rebase.ts:InteractiveRebase.cleanup",
@@ -45543,7 +47199,18 @@
       "scenario": "P0-CONFLICTS-2585",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "complete reordered rebase and preserve upstream branch"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/interactive-rebase.ts:InteractiveRebase.environment",
@@ -45552,7 +47219,20 @@
       "scenario": "P0-CONFLICTS-2586",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "start interactive rebase and stop at first conflict",
+            "continue reordered rebase to next conflicting commit",
+            "complete reordered rebase and preserve upstream branch"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/interactive-rebase.ts:InteractiveRebase.execute",
@@ -45561,7 +47241,20 @@
       "scenario": "P0-CONFLICTS-2587",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "start interactive rebase and stop at first conflict",
+            "continue reordered rebase to next conflicting commit",
+            "complete reordered rebase and preserve upstream branch"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/interactive-rebase.ts:InteractiveRebase.start",
@@ -45570,7 +47263,18 @@
       "scenario": "P0-CONFLICTS-2588",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "start interactive rebase and stop at first conflict"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/interactive-rebase.ts:InteractiveRebase.control",
@@ -45579,7 +47283,19 @@
       "scenario": "P0-CONFLICTS-2589",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "continue reordered rebase to next conflicting commit",
+            "complete reordered rebase and preserve upstream branch"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/interactive-rebase.ts:InteractiveRebase.conflictSnapshot",
@@ -45588,7 +47304,21 @@
       "scenario": "P0-CONFLICTS-2590",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "read first managed conflict snapshot",
+            "resolve first managed conflict with explicit content",
+            "read second managed conflict snapshot",
+            "resolve second managed conflict using incoming version"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/interactive-rebase.ts:InteractiveRebase.conflict",
@@ -45597,7 +47327,19 @@
       "scenario": "P0-CONFLICTS-2591",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "read first managed conflict snapshot",
+            "read second managed conflict snapshot"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/interactive-rebase.ts:InteractiveRebase.resolve",
@@ -45606,7 +47348,19 @@
       "scenario": "P0-CONFLICTS-2592",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "resolve first managed conflict with explicit content",
+            "resolve second managed conflict using incoming version"
+          ]
+        }
+      ]
     },
     {
       "id": "source:packages/ssh-client/src/lfs.ts:packages/ssh-client/src/lfs.ts",
@@ -45805,7 +47559,24 @@
             "preview untracked file deletion",
             "delete only previewed new file",
             "preview discard scope",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "abort after resolution preserves original committed state",
+            "resolve selected marker block only",
+            "stage real conflict result",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "preview two commits for interactive reordering",
+            "start interactive rebase and stop at first conflict",
+            "read first managed conflict snapshot",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "read second managed conflict snapshot",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "stage only first of two distant hunks",
+            "ignore nested directory while retaining data",
+            "open initialized submodule as repository"
           ]
         }
       ]
@@ -45916,7 +47687,21 @@
             "remove linked worktree and registration",
             "rename only working bytes",
             "delete only previewed new file",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "abort after resolution preserves original committed state",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "start interactive rebase and stop at first conflict",
+            "read first managed conflict snapshot",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "read second managed conflict snapshot",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit"
           ]
         }
       ]
@@ -46101,7 +47886,26 @@
             "preview untracked file deletion",
             "delete only previewed new file",
             "preview discard scope",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "choose incoming whole-file conflict version",
+            "abort after resolution preserves original committed state",
+            "stage real conflict result",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "preview two commits for interactive reordering",
+            "start interactive rebase and stop at first conflict",
+            "read first managed conflict snapshot",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "read second managed conflict snapshot",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "stage only first of two distant hunks",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit",
+            "open initialized submodule as repository"
           ]
         },
         {
@@ -46319,7 +48123,26 @@
             "preview untracked file deletion",
             "delete only previewed new file",
             "preview discard scope",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "choose incoming whole-file conflict version",
+            "abort after resolution preserves original committed state",
+            "stage real conflict result",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "preview two commits for interactive reordering",
+            "start interactive rebase and stop at first conflict",
+            "read first managed conflict snapshot",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "read second managed conflict snapshot",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "stage only first of two distant hunks",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit",
+            "open initialized submodule as repository"
           ]
         },
         {
@@ -46642,7 +48465,18 @@
       "scenario": "P0-DIFF-2619",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "stage only first of two distant hunks"
+          ]
+        }
+      ]
     },
     {
       "id": "export:packages/ssh-client/src/partial-changes.ts:PartialChanges",
@@ -46679,6 +48513,15 @@
           "scenarios": [
             "diff {\"file\":\"src/中 [x].txt\",\"editable\":true}"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "stage only first of two distant hunks"
+          ]
         }
       ]
     },
@@ -46707,6 +48550,15 @@
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-reads.json",
           "scenarios": [
             "diff {\"file\":\"src/中 [x].txt\",\"editable\":true}"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "stage only first of two distant hunks"
           ]
         }
       ]
@@ -46737,6 +48589,15 @@
           "scenarios": [
             "diff {\"file\":\"src/中 [x].txt\",\"editable\":true}"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "stage only first of two distant hunks"
+          ]
         }
       ]
     },
@@ -46765,6 +48626,15 @@
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-reads.json",
           "scenarios": [
             "diff {\"file\":\"src/中 [x].txt\",\"editable\":true}"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "stage only first of two distant hunks"
           ]
         }
       ]
@@ -46795,6 +48665,15 @@
           "scenarios": [
             "diff {\"file\":\"src/中 [x].txt\",\"editable\":true}"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "stage only first of two distant hunks"
+          ]
         }
       ]
     },
@@ -46823,6 +48702,15 @@
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-reads.json",
           "scenarios": [
             "diff {\"file\":\"src/中 [x].txt\",\"editable\":true}"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "stage only first of two distant hunks"
           ]
         }
       ]
@@ -46863,7 +48751,18 @@
       "scenario": "P0-DIFF-2628",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "stage only first of two distant hunks"
+          ]
+        }
+      ]
     },
     {
       "id": "source:packages/ssh-client/src/proxy-git.ts:packages/ssh-client/src/proxy-git.ts",
@@ -46890,7 +48789,18 @@
       "scenario": "P0-PROXY-2631",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "git probe reaches its test endpoint"
+          ]
+        }
+      ]
     },
     {
       "id": "export:packages/ssh-client/src/proxy-git.ts:sshProxyCommand",
@@ -46899,7 +48809,18 @@
       "scenario": "P0-PROXY-2632",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "git probe reaches its test endpoint"
+          ]
+        }
+      ]
     },
     {
       "id": "export:packages/ssh-client/src/proxy-git.ts:proxyGitArguments",
@@ -46908,7 +48829,18 @@
       "scenario": "P0-PROXY-2633",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "git probe reaches its test endpoint"
+          ]
+        }
+      ]
     },
     {
       "id": "source:packages/ssh-client/src/proxy-transport.ts:packages/ssh-client/src/proxy-transport.ts",
@@ -46944,7 +48876,21 @@
       "scenario": "P0-PROXY-2637",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "reconnect using newly saved proxy route",
+            "http probe reaches its test endpoint",
+            "ssh probe reaches its test endpoint",
+            "git probe reaches its test endpoint"
+          ]
+        }
+      ]
     },
     {
       "id": "export:packages/ssh-client/src/proxy-transport.ts:createProxyDispatcher",
@@ -46953,7 +48899,18 @@
       "scenario": "P0-PROXY-2638",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "http probe reaches its test endpoint"
+          ]
+        }
+      ]
     },
     {
       "id": "export:packages/ssh-client/src/proxy-transport.ts:createProxyBridge",
@@ -46962,7 +48919,19 @@
       "scenario": "P0-PROXY-2639",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "reconnect using newly saved proxy route",
+            "ssh probe reaches its test endpoint"
+          ]
+        }
+      ]
     },
     {
       "id": "source:packages/ssh-client/src/repository-analytics.ts:packages/ssh-client/src/repository-analytics.ts",
@@ -47101,7 +49070,17 @@
             "stage before commit",
             "restore tracked path",
             "preview workspace file",
-            "rename only working bytes"
+            "rename only working bytes",
+            "choose incoming whole-file conflict version",
+            "resolve selected marker block only",
+            "stage real conflict result",
+            "read first managed conflict snapshot",
+            "resolve first managed conflict with explicit content",
+            "read second managed conflict snapshot",
+            "resolve second managed conflict using incoming version",
+            "stage only first of two distant hunks",
+            "ignore nested directory while retaining data",
+            "open initialized submodule as repository"
           ]
         }
       ]
@@ -47137,6 +49116,15 @@
             "file untracked",
             "blame",
             "committed blame"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "resolve selected marker block only"
           ]
         }
       ]
@@ -47180,6 +49168,16 @@
             "blame",
             "committed blame",
             "missing working file"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "resolve selected marker block only",
+            "open initialized submodule as repository"
           ]
         }
       ]
@@ -47537,7 +49535,26 @@
             "preview untracked file deletion",
             "delete only previewed new file",
             "preview discard scope",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "abort after resolution preserves original committed state",
+            "resolve selected marker block only",
+            "stage real conflict result",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "preview two commits for interactive reordering",
+            "start interactive rebase and stop at first conflict",
+            "read first managed conflict snapshot",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "read second managed conflict snapshot",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "stage only first of two distant hunks",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit",
+            "open initialized submodule as repository"
           ]
         }
       ]
@@ -47680,7 +49697,26 @@
             "preview untracked file deletion",
             "delete only previewed new file",
             "preview discard scope",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "abort after resolution preserves original committed state",
+            "resolve selected marker block only",
+            "stage real conflict result",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "preview two commits for interactive reordering",
+            "start interactive rebase and stop at first conflict",
+            "read first managed conflict snapshot",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "read second managed conflict snapshot",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "stage only first of two distant hunks",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit",
+            "open initialized submodule as repository"
           ]
         }
       ]
@@ -47892,7 +49928,26 @@
             "preview untracked file deletion",
             "delete only previewed new file",
             "preview discard scope",
-            "discard tracked only, preserve untracked"
+            "discard tracked only, preserve untracked",
+            "abort restores HEAD, index and current bytes",
+            "choose incoming whole-file conflict version",
+            "abort after resolution preserves original committed state",
+            "stage real conflict result",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "preview two commits for interactive reordering",
+            "start interactive rebase and stop at first conflict",
+            "read first managed conflict snapshot",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "read second managed conflict snapshot",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "stage only first of two distant hunks",
+            "ignore nested directory while retaining data",
+            "deepen registered shallow clone through local remote",
+            "initialize deinitialized submodule at pinned commit",
+            "open initialized submodule as repository"
           ]
         },
         {
@@ -47926,6 +49981,24 @@
             "gitlab preview creation",
             "gitlab AI review draft",
             "gitlab create draft on controlled hosting"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json",
+          "scenarios": [
+            "cancel a pending Git fetch without changing refs or index"
+          ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json",
+          "scenarios": [
+            "git probe reaches its test endpoint"
           ]
         }
       ]
@@ -47999,7 +50072,20 @@
             "preview workspace file",
             "rename only working bytes",
             "preview untracked file deletion",
-            "delete only previewed new file"
+            "delete only previewed new file",
+            "abort restores HEAD, index and current bytes",
+            "abort after resolution preserves original committed state",
+            "resolve selected marker block only",
+            "continue resolved merge and preserve both parents",
+            "skip pending conflicted rebase patch",
+            "start interactive rebase and stop at first conflict",
+            "read first managed conflict snapshot",
+            "resolve first managed conflict with explicit content",
+            "continue reordered rebase to next conflicting commit",
+            "read second managed conflict snapshot",
+            "resolve second managed conflict using incoming version",
+            "complete reordered rebase and preserve upstream branch",
+            "stage only first of two distant hunks"
           ]
         }
       ]
@@ -48164,6 +50250,15 @@
           "scenarios": [
             "submodules"
           ]
+        },
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "open initialized submodule as repository"
+          ]
         }
       ]
     },
@@ -48174,7 +50269,18 @@
       "scenario": "P0-EXTENSIONS-2674",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "initialize deinitialized submodule at pinned commit"
+          ]
+        }
+      ]
     },
     {
       "id": "method:packages/ssh-client/src/submodules.ts:GitSubmodules.resolve",
@@ -48183,7 +50289,18 @@
       "scenario": "P0-EXTENSIONS-2675",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "requires-reconciliation",
+      "observedInPairedCalls": [
+        {
+          "sha": "eee0857cb30443e4963049c55c444522424d2393",
+          "target": "darwin-arm64",
+          "paired": true,
+          "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
+          "scenarios": [
+            "open initialized submodule as repository"
+          ]
+        }
+      ]
     },
     {
       "id": "source:packages/ssh-client/src/terminal-shell.ts:packages/ssh-client/src/terminal-shell.ts",
@@ -48583,7 +50700,8 @@
           "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json",
           "scenarios": [
             "create a linked worktree and registration",
-            "remove linked worktree and registration"
+            "remove linked worktree and registration",
+            "open initialized submodule as repository"
           ]
         }
       ]

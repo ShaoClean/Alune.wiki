@@ -81,14 +81,22 @@ const result = {
   rows,
 };
 function snapshot() {
-  const files = fs
-    .readdirSync(repo)
-    .filter((n) => n !== ".git")
-    .sort()
-    .map((n) => [n, fs.readFileSync(path.join(repo, n), "base64")]);
+  function contents(directory, relative = "") {
+    return fs
+      .readdirSync(directory)
+      .filter((n) => n !== ".git")
+      .sort()
+      .flatMap((n) => {
+        const name = relative + n,
+          f = path.join(directory, n);
+        if (fs.lstatSync(f).isDirectory()) return contents(f, name + "/");
+        return [[name, fs.readFileSync(f, "base64")]];
+      });
+  }
+  const files = contents(repo);
   return {
     head: git("rev-parse", "HEAD"),
-    branch: git("symbolic-ref", "-q", "--short", "HEAD"),
+    branch: git("branch", "--show-current"),
     refs: git("for-each-ref", "--format=%(refname) %(objectname)"),
     index: git("ls-files", "--stage"),
     status: git("status", "--porcelain"),
@@ -117,7 +125,7 @@ async function run(kind) {
   const base = git("rev-parse", "HEAD");
   git("remote", "add", "origin", bare);
   git("push", "-qu", "origin", "main");
-  let actual, id;
+  let actual, id, repoApi;
   if (kind === "legacy") {
     const bearer = randomUUID();
     server = await require(
@@ -125,9 +133,9 @@ async function run(kind) {
     ).startServer({ port: 0, host: "127.0.0.1", token: bearer, webRoot: temp });
     const url =
       "http://127.0.0.1:" + server.getHttpServer().address().port + "/api";
-    actual = async (endpoint, body) => {
+    actual = async (endpoint, body, verb = "POST") => {
       const r = await fetch(url + endpoint, {
-          method: "POST",
+          method: verb,
           headers: {
             Authorization: "Bearer " + bearer,
             "content-type": "application/json",
@@ -168,20 +176,22 @@ async function run(kind) {
       pathToFileURL(path.join(cwd, "apps/web/src/api/index.ts"))
     );
     id = (await repositoryApi.addLocal(repo)).id;
-    actual = (api, args) => gitApi[api](id, ...args);
+    repoApi = repositoryApi;
+    actual = (api, args, target = id) =>
+      (api === "openSubmodule" ? repositoryApi : gitApi)[api](target, ...args);
   }
   if (kind === "legacy")
     trace = await require("./frozen-method-trace.cjs")(
       frozen,
       process.env.ALUNE_P0_LEDGER,
     );
-  const run = async (label, route, method, args, body, verify) => {
+  const run = async (label, route, method, args, body, verify, target = id) => {
     try {
       if (kind === "legacy") await trace.begin();
       const data =
         kind === "legacy"
-          ? await actual("/repositories/" + id + "/" + route, body)
-          : await actual(method, args);
+          ? await actual("/repositories/" + target + "/" + route, body)
+          : await actual(method, args, target);
       if (kind === "legacy") frozenMethods.set(label, await trace.finish());
       await verify(data);
       const state = snapshot();
@@ -614,6 +624,356 @@ async function run(kind) {
       assert.equal(bytes("untracked receipt.txt"), "keep me\n");
     },
   );
+  // Inputs for rejected or interrupted operations are manufactured locally;
+  // all operations with a receipt still travel through the original HTTP or new UI facade.
+  fs.unlinkSync(path.join(repo, "untracked receipt.txt"));
+  const checkedCommit = (file, value, message) => {
+    put(file, value);
+    git("add", "--", file);
+    git("commit", "-qm", message);
+    return git("rev-parse", "HEAD");
+  };
+  const mergeFile = "merge-state.txt";
+  checkedCommit(mergeFile, "base\n", "conflict starting point");
+  git("switch", "-qc", "incoming-side");
+  const incoming = checkedCommit(mergeFile, "incoming\n", "incoming commit");
+  git("switch", "-q", "main");
+  const mergeHead = checkedCommit(mergeFile, "current\n", "current commit");
+  function conflict() {
+    assert.throws(() => git("merge", "--no-edit", "incoming-side"));
+    assert.equal(git("rev-parse", "MERGE_HEAD"), incoming);
+    assert.ok(git("ls-files", "-u").includes(mergeFile));
+  }
+  conflict();
+  await run(
+    "abort restores HEAD, index and current bytes",
+    "conflicts/abort",
+    "abortOperation",
+    [],
+    {},
+    () => {
+      assert.equal(git("rev-parse", "HEAD"), mergeHead);
+      assert.equal(git("ls-files", "-u"), "");
+      assert.equal(bytes(mergeFile), "current\n");
+      assert(!fs.existsSync(path.join(repo, ".git", "MERGE_HEAD")));
+    },
+  );
+  conflict();
+  await run(
+    "choose incoming whole-file conflict version",
+    "conflicts/resolve-file",
+    "resolveConflictFile",
+    [mergeFile, "incoming"],
+    { file: mergeFile, side: "incoming" },
+    () => assert.equal(bytes(mergeFile), "incoming\n"),
+  );
+  await run(
+    "abort after resolution preserves original committed state",
+    "conflicts/abort",
+    "abortOperation",
+    [],
+    {},
+    () => assert.equal(bytes(mergeFile), "current\n"),
+  );
+  conflict();
+  const { conflictBlocks } = require(path.join(cwd, "packages/domain/dist"));
+  const block = conflictBlocks(bytes(mergeFile))[0];
+  await run(
+    "resolve selected marker block only",
+    "conflicts/resolve-block",
+    "resolveConflictBlock",
+    [mergeFile, block.index, "incoming", block.raw],
+    {
+      file: mergeFile,
+      index: block.index,
+      choice: "incoming",
+      expected: block.raw,
+    },
+    () => assert.equal(bytes(mergeFile), "incoming\n"),
+  );
+  await run(
+    "stage real conflict result",
+    "stage",
+    "stage",
+    [[mergeFile]],
+    { files: [mergeFile] },
+    () => assert.equal(git("ls-files", "-u"), ""),
+  );
+  await run(
+    "continue resolved merge and preserve both parents",
+    "conflicts/continue",
+    "continueOperation",
+    [],
+    {},
+    () => {
+      assert.equal(git("log", "-1", "--format=%P"), mergeHead + " " + incoming);
+      assert.equal(git("show", "HEAD:" + mergeFile), "incoming");
+    },
+  );
+  git("switch", "-qc", "skip-during-rebase");
+  checkedCommit(mergeFile, "skip patch\n", "skip this patch");
+  git("switch", "-q", "main");
+  const keep = checkedCommit(mergeFile, "keep upstream\n", "upstream wins");
+  git("switch", "-q", "skip-during-rebase");
+  assert.throws(() => git("rebase", "main"));
+  await run(
+    "skip pending conflicted rebase patch",
+    "conflicts/skip",
+    "skipOperation",
+    [],
+    {},
+    () => {
+      assert.equal(git("rev-parse", "HEAD"), keep);
+      assert.equal(bytes(mergeFile), "keep upstream\n");
+      assert.equal(git("ls-files", "-u"), "");
+    },
+  );
+  const one = checkedCommit(mergeFile, "one\n", "first patch"),
+    two = checkedCommit(mergeFile, "two\n", "second patch");
+  const plan = await run(
+    "preview two commits for interactive reordering",
+    "interactive-rebase/preview",
+    "previewRebase",
+    [keep],
+    { base: keep },
+    (v) => {
+      assert.ok(v.token);
+      assert.equal(git("rev-parse", "HEAD"), two);
+    },
+  );
+  const request = {
+    base: keep,
+    token: plan.token,
+    entries: [
+      { hash: two, action: "reword", message: "second first" },
+      { hash: one, action: "pick" },
+    ],
+    acknowledgePublished: false,
+  };
+  await run(
+    "start interactive rebase and stop at first conflict",
+    "interactive-rebase",
+    "startRebase",
+    [request],
+    request,
+    (v) => {
+      assert.deepEqual(v.state.conflicts, [mergeFile]);
+      assert.ok(git("ls-files", "-u").includes(mergeFile));
+    },
+  );
+  const inspectRebase = (label) =>
+    run(
+      label,
+      "interactive-rebase/conflict",
+      "rebaseConflict",
+      [mergeFile],
+      { path: mergeFile },
+      (v) => assert.ok(v.token),
+    );
+  const firstConflict = await inspectRebase(
+    "read first managed conflict snapshot",
+  );
+  const firstChoice = {
+    path: mergeFile,
+    token: firstConflict.token,
+    choice: "content",
+    content: "two\n",
+  };
+  await run(
+    "resolve first managed conflict with explicit content",
+    "interactive-rebase/resolve",
+    "resolveRebaseConflict",
+    [firstChoice],
+    firstChoice,
+    () => {
+      assert.equal(bytes(mergeFile), "two\n");
+      assert.equal(git("ls-files", "-u"), "");
+    },
+  );
+  await run(
+    "continue reordered rebase to next conflicting commit",
+    "interactive-rebase/control",
+    "controlRebase",
+    ["continue"],
+    { action: "continue" },
+    (v) => assert.deepEqual(v.state.conflicts, [mergeFile]),
+  );
+  const nextConflict = await inspectRebase(
+      "read second managed conflict snapshot",
+    ),
+    nextChoice = {
+      path: mergeFile,
+      token: nextConflict.token,
+      choice: "theirs",
+    };
+  await run(
+    "resolve second managed conflict using incoming version",
+    "interactive-rebase/resolve",
+    "resolveRebaseConflict",
+    [nextChoice],
+    nextChoice,
+    () => assert.equal(git("show", ":" + mergeFile), "one"),
+  );
+  await run(
+    "complete reordered rebase and preserve upstream branch",
+    "interactive-rebase/control",
+    "controlRebase",
+    ["continue"],
+    { action: "continue" },
+    (v) => {
+      assert.equal(v.state.active, false);
+      assert.equal(git("show", "HEAD:" + mergeFile), "one");
+      assert.equal(git("rev-parse", "main"), keep);
+      assert.equal(
+        git("log", "-2", "--format=%s"),
+        "first patch\nsecond first",
+      );
+    },
+  );
+  const diffName = "partial-range.txt",
+    baseLines = Array.from({ length: 26 }, (_, i) => "line " + i),
+    edited = [...baseLines];
+  checkedCommit(diffName, baseLines.join("\n") + "\n", "partial diff fixture");
+  edited[0] = "first selected";
+  edited[25] = "last stays outside";
+  put(diffName, edited.join("\n") + "\n");
+  const edit =
+    kind === "legacy"
+      ? await actual(
+          "/repositories/" +
+            id +
+            "/diff?" +
+            new URLSearchParams({ file: diffName, editable: "true" }),
+          undefined,
+          "GET",
+        )
+      : await repoApi.diff(id, { file: diffName, editable: true });
+  assert.ok(edit.revision);
+  const selection = {
+    file: diffName,
+    action: "stage",
+    revision: edit.revision,
+    selection: { hunks: [0] },
+  };
+  await run(
+    "stage only first of two distant hunks",
+    "partial-diff",
+    "partialDiff",
+    [selection],
+    selection,
+    () => {
+      const index = git("show", ":" + diffName);
+      assert(index.includes("first selected"));
+      assert(!index.includes("last stays outside"));
+      assert(bytes(diffName).includes("last stays outside"));
+    },
+  );
+  git("restore", "--staged", "--worktree", "--", diffName);
+  const nested = path.join(repo, "logs[local]");
+  fs.mkdirSync(nested);
+  call("git", ["init", "-qb", "main"], nested);
+  fs.writeFileSync(path.join(nested, "keep"), "not deleted");
+  call("git", ["add", "keep"], nested);
+  call(
+    "git",
+    [
+      "-c",
+      "user.name=Nested",
+      "-c",
+      "user.email=n@invalid",
+      "commit",
+      "-qm",
+      "nested",
+    ],
+    nested,
+  );
+  await run(
+    "ignore nested directory while retaining data",
+    "ignore-directory",
+    "ignoreDirectory",
+    ["logs[local]/"],
+    { path: "logs[local]/" },
+    () => {
+      assert.equal(git("check-ignore", "logs[local]/keep"), "logs[local]/keep");
+      assert.equal(
+        fs.readFileSync(path.join(nested, "keep"), "utf8"),
+        "not deleted",
+      );
+    },
+  );
+  fs.rmSync(nested, { recursive: true, force: true });
+  const shallow = path.join(temp, "shallow");
+  fs.rmSync(shallow, { recursive: true, force: true });
+  call(
+    "git",
+    [
+      "clone",
+      "-q",
+      "--depth",
+      "1",
+      "-b",
+      "main",
+      pathToFileURL(bare).href,
+      shallow,
+    ],
+    temp,
+  );
+  const sh = (...args) => call("git", args, shallow);
+  assert.equal(sh("rev-parse", "--is-shallow-repository"), "true");
+  const shallowId = (
+    kind === "legacy"
+      ? await actual("/repositories", { source: "local", path: shallow })
+      : await repoApi.addLocal(shallow)
+  ).id;
+  const shallowHead = sh("rev-parse", "HEAD");
+  await run(
+    "deepen registered shallow clone through local remote",
+    "history/deepen",
+    "deepen",
+    ["origin"],
+    { remote: "origin" },
+    () => {
+      assert.equal(sh("rev-parse", "--is-shallow-repository"), "false");
+      assert.equal(sh("rev-parse", "HEAD"), shallowHead);
+      assert.equal(
+        sh("rev-list", "--count", "HEAD"),
+        remote("rev-list", "--count", "main"),
+      );
+    },
+    shallowId,
+  );
+  git("submodule", "add", "-q", bare, "modules/demo");
+  git("commit", "-qm", "add submodule");
+  const sub = path.join(repo, "modules/demo"),
+    subHead = call("git", ["rev-parse", "HEAD"], sub);
+  git("submodule", "deinit", "-f", "--", "modules/demo");
+  assert(!fs.existsSync(path.join(sub, ".git")));
+  await run(
+    "initialize deinitialized submodule at pinned commit",
+    "submodules",
+    "submodules",
+    ["update"],
+    { action: "update" },
+    () => {
+      assert.equal(call("git", ["rev-parse", "HEAD"], sub), subHead);
+      assert.equal(
+        git("ls-files", "--stage", "modules/demo").split(" ")[1],
+        subHead,
+      );
+    },
+  );
+  await run(
+    "open initialized submodule as repository",
+    "submodules/open",
+    "openSubmodule",
+    ["modules/demo"],
+    { path: "modules/demo" },
+    (v) => {
+      assert.ok(v.id);
+      assert.equal(fs.realpathSync(v.path), sub);
+      assert.equal(call("git", ["rev-parse", "HEAD"], v.path), subHead);
+    },
+  );
   if (server) {
     await trace.close();
     trace = null;
@@ -632,6 +992,17 @@ async function run(kind) {
     GIT_MERGE_AUTOEDIT: "no",
     ALUNE_DATA_DIR: path.join(temp, "old"),
   });
+  call(
+    "git",
+    [
+      "config",
+      "--file",
+      process.env.GIT_CONFIG_GLOBAL,
+      "protocol.file.allow",
+      "always",
+    ],
+    temp,
+  );
   await run("legacy");
   await run("agent");
   assert.equal(rows.length, original.size);

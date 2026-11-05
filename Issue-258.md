@@ -115,3 +115,11 @@ c441252 同机性能重测：冻结 P0 真实 HTTP/Socket.IO 对照候选 IPC/Ag
 eee0857 的干净包再次与冻结 P0 在同机对照，四种规模、每种各 20 个冷/热样本，80/80 指标达标。[原始样本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-performance.json) · [逐项阈值](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-performance-comparison.json)。不含图形绘制、真实 WAN 和 Windows/Linux 的性能结论。
 
 eee0857 最终[PR 检查快照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-pr-checks.json)：50 通过，1 项官网部署按 PR 策略跳过。Windows x64、macOS arm64/x64、Linux x64 均在独立 runner 中由原版 0.11.0 创建测试数据，升级候选、重启、回退数据与程序，随后从测试 RC 实际下载、安装、重启并核实稳定版；[四份安装器 SHA-256、作业、回执及限时产物 ID](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-native-release-cycle.json)。测试 RC 未作为公开版本发布。安装回退、性能和 CI 通过不等于全量台账逐项完成；保留旧入口与删旧后的复验门禁。
+
+### 补齐中断、变基、SSH 与代理回执
+
+仍为 eee0857，同一代码树。新增 20 个 Git 对照场景（共 60 个），覆盖中止和继续合并、选择整文件/冲突块、跳过冲突提交、连续两次解决交互式变基冲突、子模块更新和打开、浅克隆补全及按块暂存；不只检查接口成功，还对比 Git 对象、索引和工作区的实际结果。[Git 逐步对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json)
+
+[运行时对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-runtime.json)以真实的未返回 Git HTTP 请求验证取消会断开上游且不改仓库；以真实 PTY 对比桌面关闭范围和确认后的清空。旧启动端点是文本，Agent 给出结构化健康与会话身份，此项核对业务就绪，不是 wire 格式相同。[SSH 对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-ssh-scope.json)经主机指纹固定的临时 SSH 端点验证连接、目录扫描、保存新代理后的重连，以及 HTTP/SSH/Git 三种真实代理探测。
+
+[当前对照回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-http-receipts.json)共 **159 个场景，124/127 个原 HTTP 路由**。403 个冻结方法或导出在这些请求执行期间被精确定位，属于观察记录。余下仅 GET /files/list、GET /files/read、POST /files/write：登记仓库内的普通文件能找到、内容相同，写入后仅工作区变化，暂存对象未被改动。仓库外三项均实测旧版放行，候选拒绝，未计入 124。旧版源码内查到这三个前端 API 的封装，未发现应用内调用者；这一点不能排除外部调用者。对应逐项政策仍待明确，不能因内置页面无需它们而悄然退役。复现使用同目录的 [SSH 驱动](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/compare-ssh-scope.cjs)、[运行时驱动](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/compare-runtime.cjs)与原有 Git 驱动。
