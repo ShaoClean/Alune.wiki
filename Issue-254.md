@@ -2,7 +2,7 @@
 
 [执行 Issue #254](https://github.com/ShaoClean/Alune/issues/254) · [总计划 #248](Issue-248) · [P4](Issue-253) · [代码 PR #265](https://github.com/ShaoClean/Alune/pull/265)
 
-2026-11-05（北京时间）。P5 基于 P4 的 `18a7e60`，提交 [0513847](https://github.com/ShaoClean/Alune/commit/05138473fb787816fb2f20e4ed6305247121a3c3)。本机实现及验收通过，远端矩阵在运行；未合并、未发布。
+2026-11-05（北京时间）。P5 基于 P4 的 `18a7e60`，提交 [0513847](https://github.com/ShaoClean/Alune/commit/05138473fb787816fb2f20e4ed6305247121a3c3)。首轮结果、Windows 修复及复验见下文。最终提交 [cad0347](https://github.com/ShaoClean/Alune/commit/cad03472365b8a9f86e5421fc3fcad3d9945b7e6) 已通过 P5 四平台验收；PR 未合并、未发布。
 
 ## 入口和生命周期
 
@@ -20,7 +20,7 @@
 | 兼容及 RPC 网关 | 同一真实 PTY 集成套件在两条入口分别运行。验证登记路径、窗口隔离、SSH 通道隔离、Ctrl+C、stty resize、删除确认、输出上限、关闭期间取消、前后台作业清理。Windows 特有 SSH 用例留给 Windows runner。 |
 | 独立发行包 | macOS arm64 自带官方 Node 22.22.0，1,229 个文件散列通过，包内真实 PTY 输入/resize/逐终端 ACK/退出/关闭通过；SQLite 与仓库读写、恢复回归通过。 |
 | 桌面打包 | 本地 macOS arm64 安装包真实 xterm 输入、12,000 行历史、面板隐藏/恢复、alternate screen、缩放、确认取消、exit 0/7、应用正常退出通过。早期冒烟发现主动断开 IPC 后未必触发子进程 close，改为分别等待进程退出及管道关闭后重测通过。 |
-| 四平台矩阵 | [独立 Agent 包](https://github.com/ShaoClean/Alune/actions/runs/41978365167)、[真实终端与桌面包](https://github.com/ShaoClean/Alune/actions/runs/41978365642)，结果待核对。 |
+| 四平台矩阵 | [独立 Agent 包](https://github.com/ShaoClean/Alune/actions/runs/41978365167)、[真实终端与桌面包](https://github.com/ShaoClean/Alune/actions/runs/41978365642)，首轮结果见下文。 |
 
 复验入口：[stdio 生命周期](https://github.com/ShaoClean/Alune/blob/05138473fb787816fb2f20e4ed6305247121a3c3/packages/agent/tests/terminals.test.cjs)、[双入口 SSH/PTY 集成](https://github.com/ShaoClean/Alune/blob/05138473fb787816fb2f20e4ed6305247121a3c3/apps/server/test/terminal.integration.cjs)、[桌面确认和历史](https://github.com/ShaoClean/Alune/blob/05138473fb787816fb2f20e4ed6305247121a3c3/apps/desktop/src/terminal-smoke.cjs)。
 
@@ -47,3 +47,14 @@
 该提交在本机另以真实 stdio Agent 同时打开同一新建 Worktree 的 8 个 PTY：第 9 个请求被拒；明确确认删除干净 Worktree 仍因活跃终端而被拒，目录和 Git 登记保留；确认关闭 8 个终端后，从主仓库删除该 Worktree 成功。
 
 为分离测试客户端是否与旧服务同进程的影响，另将相同旧 Socket.IO 客户端移入独立 Node 进程，保持相同仓库、命令、样本、RSS 采样及关闭逻辑。旧入口 8 组峰值为 178–210 MiB，新入口 162–197 MiB；以这种相同客户端进程边界对比，8 组 p50、p95 和 RSS 均在阈值内。此结果不替代上面的原始 P0 或同进程对照，也不代表每个终端额外进程没有开销。[独立客户端旧样本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-254/separate-client-legacy.json) · [基准脚本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-254/terminal-bench.cjs) · [拆分旧客户端脚本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-254/separate-client-bench.cjs)。运行时将 ALUNE_CHECKOUT 指向候选检出；旧路径另设 ALUNE_BASELINE_SOURCE_ROOT 指向已构建的冻结旧检出，stdio 路径使用 ALUNE_BASELINE_AGENT_READS=1。样本参数为 20。
+
+### 最终放行：cad0347（2026-11-05）
+
+| 目标 | 独立 Agent（官方 Node、SQLite、真实 PTY、EOF/强制结束和包内终端） | 桌面原生包（真实输入、历史和关闭/退出确认） |
+| --- | --- | --- |
+| Windows x64 / ConPTY | [通过](https://github.com/ShaoClean/Alune/actions/runs/41981206780/job/127091473273) | [通过](https://github.com/ShaoClean/Alune/actions/runs/41981206750/job/127091473639) |
+| macOS arm64 | [通过](https://github.com/ShaoClean/Alune/actions/runs/41981206780/job/127091473203) | [通过](https://github.com/ShaoClean/Alune/actions/runs/41981206750/job/127091473223) |
+| macOS x64 | [通过](https://github.com/ShaoClean/Alune/actions/runs/41981206780/job/127091472994) | [通过](https://github.com/ShaoClean/Alune/actions/runs/41981206750/job/127091473441) |
+| Linux x64 | [通过](https://github.com/ShaoClean/Alune/actions/runs/41981206780/job/127091473261) | [通过](https://github.com/ShaoClean/Alune/actions/runs/41981206750/job/127091473750) |
+
+两项 Windows 首轮失败均在修复提交上以相同断言通过。P5 的 F11 阶段放行；本阶段没有切换桌面默认入口、发布安装器或实施 P6/P7。跨 SSH 远端 Agent 仍属 P7；安装器的升级/恢复与旧架构退役属 P9。
