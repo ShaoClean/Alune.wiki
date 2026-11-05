@@ -1,9 +1,9 @@
-// From the Wiki checkout: node <this> <read JSON> <write JSON> <receipts JSON>.
+// From the Wiki checkout: node <this> <read JSON> <write JSON> <receipts JSON> [extra projection reports...].
 // A passed endpoint case is different from transitively executing a helper.
 const fs = require("node:fs"),
   p = require("node:path"),
   assert = require("node:assert/strict");
-const [readName, writeName, receiptName] = process.argv.slice(2),
+const [readName, writeName, receiptName, ...extras] = process.argv.slice(2),
   dir = __dirname,
   load = (f) => JSON.parse(fs.readFileSync(f, "utf8"));
 const reads = load(readName),
@@ -33,9 +33,17 @@ for (const e of rec.entries) {
       if (!e[field].length) delete e[field];
     }
 }
-for (const [cases, source, isWrite] of [
+for (const [cases, source, isWrite, projection] of [
   [reads.results, readName, false],
   [writes.rows, writeName, true],
+  ...extras.map((name) => {
+    const extra = load(name);
+    assert.equal(extra.candidate, sha);
+    assert.equal(extra.target, target);
+    assert.equal(extra.baseline, reads.baseline);
+    assert.ok(extra.rows.every((r) => r.result === "equal"));
+    return [extra.rows, name, false, extra.scope];
+  }),
 ]) {
   const proof =
     "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/" +
@@ -47,6 +55,7 @@ for (const [cases, source, isWrite] of [
     endpoints.add(id);
     const assertion =
       row.comparison ||
+      projection ||
       (isWrite
         ? "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs."
         : "Compared the complete observable HTTP response with the candidate workspace facade.");
@@ -66,9 +75,11 @@ for (const [cases, source, isWrite] of [
       assert(byId.has(method));
       observed.add(method);
       const grouped = (byId.get(method).observedInPairedCalls ??= []);
-      let batch = grouped.find(g => g.sha === sha && g.proof === proof && g.paired);
+      let batch = grouped.find(
+        (g) => g.sha === sha && g.proof === proof && g.paired,
+      );
       if (!batch) {
-        batch = {sha, target, paired: true, proof, scenarios: []};
+        batch = { sha, target, paired: true, proof, scenarios: [] };
         grouped.push(batch);
       }
       batch.scenarios.push(scenario);

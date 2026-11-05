@@ -98,3 +98,18 @@ PR 头 f479aba，CI 合并树 c0954eab9f8e8689a6d04a07cb74fd60d11c2d69。安装�
 - 复现：[读对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/compare-repository-reads.cjs)、[写对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/compare-git-writes.cjs)、[冻结版追踪](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/frozen-method-trace.cjs)。在候选检出中设置 ALUNE_P0_LEDGER 指向 Issue-249 的 ledger.json，以 Node 22 执行 `node --import ./apps/web/tests/resolve-ts.mjs <读或写驱动> <冻结版检出> <输出.json>`，脚本与追踪模块放在同一目录。驱动仅操作自己创建的临时目录。
 
 c441252 同机性能重测：冻结 P0 真实 HTTP/Socket.IO 对照候选 IPC/Agent，用候选包自带的 Node 22.22.0 启动测量，明确提供 Git LFS 3.8.1；small、many-files、large-file、LFS 四种规模，每种各 20 冷和 20 热样本。64 项 p50/p95、8 项峰值聚合 RSS 和 8 项进程残留均满足 P0 阈值，**80/80**。[完整样本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/c441252-performance.json) · [阈值及结果](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/c441252-performance-comparison.json) · [可复算的判定脚本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/compare-paired-performance.cjs)。脚本要求四个规模齐全、各 20 个样本及干净 SHA，缺一即拒绝。上次 PATH 未包含 LFS，只采了三个规模，未计作通过。范围仍是 macOS arm64 的本机执行与传输，不含 Chromium 绘制和广域网。
+
+## 更新：eee0857 的目录、设置和协作对照（2026-11-05）
+
+[候选提交](https://github.com/ShaoClean/Alune/commit/eee0857cb30443e4963049c55c444522424d2393) · [四平台桌面与安装作业](https://github.com/ShaoClean/Alune/actions/runs/42053436455)。同一提交、macOS arm64 的 **130 个对照场景覆盖 102/127 个原 HTTP 路由**。[逐场景回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-http-receipts.json)与[台账](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/reconciliation.json)分开记录业务断言和执行过的 333 个冻结方法或导出；后者不自动当作功能通过。
+
+| 场景 | 实际对照范围 |
+| --- | --- |
+| [43 项读取及目录操作](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-reads.json) | 原有 34 项加上登记、磁盘探测、列出和获取登记、置顶后的实际顺序、采集统计、打开已存在的 Worktree、空闲操作状态及移除登记后保留工作区字节。登记 UUID 不要求相同；旧列表并非始终返回 pinned 或 worktreeKind 字段，核对的是排序和真实 Git Worktree。 |
+| [40 项 Git 操作](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-writes.json) | 每步核对预期副作用及冻结版/候选的 Git 状态，覆盖 36 个路由。 |
+| [20 项设置操作](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-settings.json) | 原 HTTP 与工作区 IPC 下的 Agent：离线主机、有无已存认证、令牌增改删、代理配置和连接状态、日志配置与真实上报历史、AI 模型/提交偏好。两侧只使用隔离的合成凭据，检查返回数据不会泄露值；独立 Agent 在本组使用隔离文件凭据后端，系统密钥库迁移另测。连接详情现在与列表一致，查无登记返回错误。工作区日志保留原 `web` 来源，通用客户端仍为 `client`，请求方不能伪装成 native。 |
+| [27 项托管/AI 对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-hosted.json) | 真实 Git + 原 HTTP 或候选工作区 API/Agent；冻结夹具控制 GitHub/GitLab/AI 的 HTTP 响应，未匹配的非回环请求一律拒绝。两平台对照列表、详情、Diff、讨论、账号、可用动作、评论、创建预览与草稿。额外验证中心发现/查询、模型列表和测试、仅暂存内容生成草稿。旧版重发相同操作 ID 返回缓存结果，新版拒绝重发；两侧平台都只收到一条评论。此处不冒充对真实托管项目的写入。 |
+
+复现时在 Wiki 同目录保存[设置驱动](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/compare-settings.cjs)、[协作驱动](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/compare-hosted-workflows.cjs)及前述冻结方法追踪模块；命令与读写对照相同。各组依据文件中的 scope 和 assertion 核对，不能将投影字段相等解释成协议所有字段完全相同。
+
+eee0857 的干净包再次与冻结 P0 在同机对照，四种规模、每种各 20 个冷/热样本，80/80 指标达标。[原始样本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-performance.json) · [逐项阈值](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/eee0857-performance-comparison.json)。不含图形绘制、真实 WAN 和 Windows/Linux 的性能结论。

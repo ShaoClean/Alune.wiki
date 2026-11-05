@@ -9,7 +9,9 @@ const { execFileSync } = require("node:child_process"),
   { pathToFileURL } = require("node:url");
 const [frozen, report] = process.argv.slice(2),
   root = process.cwd(),
-  tmp = fs.mkdtempSync(p.join(os.tmpdir(), "alune-p0-equivalence-"));
+  tmp = fs.realpathSync.native(
+    fs.mkdtempSync(p.join(os.tmpdir(), "alune-p0-equivalence-")),
+  );
 const repo = p.join(tmp, "中文 fixture"),
   bare = p.join(tmp, "remote.git"),
   other = p.join(tmp, "linked");
@@ -84,12 +86,12 @@ let old, host, client, trace;
   old = await startServer({ port: 0, host: "127.0.0.1", token, webRoot: tmp });
   const base =
     "http://127.0.0.1:" + old.getHttpServer().address().port + "/api";
-  const http = async (route, params = {}, payload) => {
+  const http = async (route, params = {}, payload, verb) => {
     const url = new URL(base + route);
     for (const [k, v] of Object.entries(params))
       url.searchParams.set(k, String(v));
     const response = await fetch(url, {
-      method: payload === undefined ? "GET" : "POST",
+      method: verb || (payload === undefined ? "GET" : "POST"),
       headers: {
         Authorization: "Bearer " + token,
         "content-type": "application/json",
@@ -330,6 +332,167 @@ let old, host, client, trace;
     () => r.diffImage(id, missingImage),
     (e) => e.status === 404,
     (e) => repositoryFileStatus(e) === 404,
+  );
+  async function catalogCase(
+    scenario,
+    route,
+    legacyRequest,
+    candidateRequest,
+    pick,
+  ) {
+    await trace.begin();
+    const legacy = await legacyRequest(),
+      observedFrozenMethods = await trace.finish(),
+      candidate = await candidateRequest();
+    const oldValue = pick(legacy),
+      newValue = pick(candidate);
+    assert.deepEqual(newValue, oldValue, scenario);
+    results.push({
+      scenario,
+      route,
+      result: "equal",
+      comparison:
+        "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      sha256: hash(oldValue),
+      observedFrozenMethods,
+    });
+    return [legacy, candidate];
+  }
+  const publicRepo = (row) => {
+    assert.ok(row.id);
+    return {
+      name: row.name,
+      path: row.path,
+      source: row.source,
+      pinned: !!row.pinned,
+    };
+  };
+  const extra = p.join(tmp, "second registration");
+  fs.mkdirSync(extra);
+  execFileSync("git", ["-C", extra, "init", "-qb", "main"]);
+  fs.writeFileSync(p.join(extra, "keep.txt"), "not owned by registration");
+  const pair = await catalogCase(
+    "register existing Git directory",
+    "POST /repositories",
+    () => http("/repositories", {}, { source: "local", path: extra }),
+    () => r.addLocal(extra),
+    publicRepo,
+  );
+  const [left, right] = pair.map((v) => v.id);
+  await catalogCase(
+    "inspect local repository from disk",
+    "POST /repositories/local/inspect",
+    () => http("/repositories/local/inspect", {}, { path: repo }),
+    () => r.inspectLocal(repo),
+    (v) => {
+      assert.equal(v.status.branch, "feature");
+      return {
+        name: v.name,
+        path: v.path,
+        source: v.source,
+        branch: v.status.branch,
+        files: v.status.files,
+      };
+    },
+  );
+  await catalogCase(
+    "get registered repository",
+    "GET /repositories/:id",
+    () => http("/repositories/" + left),
+    () => r.get(right),
+    publicRepo,
+  );
+  await catalogCase(
+    "list both registrations",
+    "GET /repositories",
+    () => http("/repositories"),
+    () => r.list(),
+    (v) => {
+      assert.equal(v.length, 2);
+      return v.map(publicRepo).sort((a, b) => a.path.localeCompare(b.path));
+    },
+  );
+  await catalogCase(
+    "pin and reread registration",
+    "POST /repositories/:id/pin",
+    async () => {
+      await http("/repositories/" + left + "/pin", {}, { pinned: true });
+      return http("/repositories");
+    },
+    async () => {
+      await r.pin(right, true);
+      return r.list();
+    },
+    (v) => {
+      assert.equal(v[0].path, extra);
+      return v.map((row) => row.path);
+    },
+  );
+  await catalogCase(
+    "collect actual repository analytics",
+    "POST /repositories/analytics/summary",
+    () =>
+      http(
+        "/repositories/analytics/summary",
+        {},
+        { ids: [oid], collect: true, refresh: true },
+      ),
+    () => r.analytics([id], true, true),
+    (v) => {
+      assert.equal(v.length, 1);
+      assert.ok(!v[0].error);
+      const { collectedAt, ...stats } = v[0].data;
+      assert(Number.isFinite(collectedAt));
+      assert.equal(stats.daily.length, 180);
+      return stats;
+    },
+  );
+  await catalogCase(
+    "open existing linked worktree",
+    "POST /repositories/:id/worktrees/open",
+    () => http("/repositories/" + oid + "/worktrees/open", {}, { path: other }),
+    () => r.openWorktree(id, other),
+    (v) => {
+      assert.equal(v.path, other);
+      assert.match(fs.readFileSync(p.join(v.path, ".git"), "utf8"), /^gitdir:/);
+      assert.equal(
+        execFileSync("git", ["-C", v.path, "branch", "--show-current"], {
+          encoding: "utf8",
+        }).trim(),
+        "main",
+      );
+      return publicRepo(v);
+    },
+  );
+  await catalogCase(
+    "read idle operation state",
+    "GET /repositories/:id/operation",
+    () => http("/repositories/" + oid + "/operation"),
+    () => g.operation(id),
+    (v) => {
+      assert.ok(!v);
+      return "idle";
+    },
+  );
+  await catalogCase(
+    "unregister only, preserve worktree bytes",
+    "DELETE /repositories/:id",
+    async () => {
+      await http("/repositories/" + left, {}, undefined, "DELETE");
+      return http("/repositories");
+    },
+    async () => {
+      await r.delete(right);
+      return r.list();
+    },
+    (v) => {
+      assert(!v.some((x) => x.path === extra));
+      assert.equal(
+        fs.readFileSync(p.join(extra, "keep.txt"), "utf8"),
+        "not owned by registration",
+      );
+      return v.map(publicRepo).sort((a, b) => a.path.localeCompare(b.path));
+    },
   );
   assert.deepEqual(
     [
