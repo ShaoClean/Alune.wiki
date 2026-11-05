@@ -129,3 +129,5 @@ eee0857 最终[PR 检查快照](https://raw.githubusercontent.com/wiki/ShaoClean
 acd7380 的[176 个冻结共享导出](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/acd7380-model-parity.json)仍通过双向类型兼容检查，具运行时值的项另以常量或示例调用对照。macOS arm64 同机对照冻结 P0：四种仓库各 20 冷/20 热样本，[80/80 阈值通过](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/acd7380-performance-comparison.json) · [完整配对样本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/acd7380-performance.json)。仅为本机传输与执行路径测量，不含 Chromium 绘制和广域网络。
 
 [本提交的四个安装器 SHA-256、作业和回退回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/acd7380-native-release-cycle.json)已逐份核对。Windows x64、macOS arm64/x64 和 Linux x64 均完成真实旧版→私有测试 RC、旧数据恢复以及生产更新器下载→安装→重启稳定版。正式版本未发布，常规默认入口未改，删旧后的第二轮验收尚未开始。
+
+三条未等价文件路由的具体用户示例、两种产品选择以及各自的放行条件见[SSH 仓库外文件范围](Issue-258-File-Scope)；该项仍待决定。
