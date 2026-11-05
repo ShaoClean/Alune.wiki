@@ -50,3 +50,8 @@ PR 头 f479aba，CI 合并树 c0954eab9f8e8689a6d04a07cb74fd60d11c2d69。安装�
 旧 `/files/list`、`/files/read`、`/files/write` 只需要 SSH connectionId 与绝对路径。以冻结旧 HTTP 服务和实际回环 SFTP 通道，在临时未登记目录中列举、读取、写入测试文件成功。候选 Agent 在同一场景中对三个请求均拒绝，文件字节保持不变。当前 Web 展示未调用该通用 API，但 P0 将其列入既有能力。旧服务器仍在，因此没有删除这条路径。必须决定是引入显式授权的目录资源，还是明确接受仅在已登记仓库/Worktree 内操作；不开放无约束 RPC，也不把安全边界差异写成等价通过。
 
 [双入口复验脚本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/outside-registration.cjs)：在候选 checkout 以 Node 22 运行 `node --import ./apps/web/tests/resolve-ts.mjs outside-registration.cjs FROZEN_CHECKOUT`，传入已构建的冻结 P2 checkout。使用随机本机端口、临时 SSH 密码和临时文件；没有读取用户文件。清理原实现之前，目录访问范围需由维护者确认。
+
+
+### 纯模型兼容性
+
+在候选 checkout 以 Node 22 执行[冻结模型对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/check-model-parity.mjs)。从 Git 提取 P0 `packages/shared/src`，由同一 TypeScript 编译器对比原有公开符号与新 `domain` / `protocol` 归属。176/176 个导出双向可赋值；泛型使用泛型函数签名统一类型参数后比较。对于 31 个运行时导出，还用同一个冻结实现作为对照，执行 168 组常量、Diff、冲突标记、LFS 指针、rebase 计划、终端状态和文件动作等返回值／错误比较。[逐符号结果](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/model-parity.json) 已关联对应 P0 ID。此证据适用于共享模型，不替代 Git 副作用、原生安装或界面输入的断言。

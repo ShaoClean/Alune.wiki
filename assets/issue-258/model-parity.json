@@ -1,0 +1,2153 @@
+{
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+  "rows": [
+    {
+      "name": "SSHConnectionConfig",
+      "file": "packages/shared/src/types/connection.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "ConnectionStatus",
+      "file": "packages/shared/src/types/connection.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "ConnectionActivityStatus",
+      "file": "packages/shared/src/types/connection.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "ConnectionStatusInfo",
+      "file": "packages/shared/src/types/connection.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "ConnectionTestResult",
+      "file": "packages/shared/src/types/connection.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "ConnectionInfo",
+      "file": "packages/shared/src/types/connection.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "diffImageMediaType",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 6
+    },
+    {
+      "name": "WorktreeKind",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "Repository",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RepositoryStatus",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RepositoryOperationKind",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RepositoryOperationState",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "ConflictKind",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "ConflictSide",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "ConflictBlockChoice",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "ConflictStepResult",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RepositoryContext",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "WorktreeInfo",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "REPOSITORY_STATUS_TIMEOUT_MS",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "REPOSITORY_FOREGROUND_STATUS_TIMEOUT_MS",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "REPOSITORY_STATUS_REQUEST_TIMEOUT_MS",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "REPOSITORY_STATUS_CACHE_MS",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "CommitInfo",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "CommitReference",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "GraphCommit",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "LogPage",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "CommitFile",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "FileStatus",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "SkippedChange",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "NewFileDeletionPreview",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "DiscardChangesScope",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "DiscardChangesPreview",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "DiscardChangesResult",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "BranchInfo",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "SwitchBranchOptions",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "SwitchBranchResult",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "BranchNameConflict",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "StashEntry",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "DiffOptions",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "DiffImageSide",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "DiffImageOptions",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "DiffImageContent",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "DIFF_IMAGE_MEDIA_TYPES",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "DIFF_IMAGE_MAX_BYTES",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "RepositoryTreeEntryKind",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RepositoryTreeEntry",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RepositoryTreeListing",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RepositoryFilePreview",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "REPOSITORY_TREE_MAX_ENTRIES",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "REPOSITORY_TEXT_PREVIEW_MAX_BYTES",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "LogOptions",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RemoteInfo",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "WorkspaceFilePreview",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "SigningConfig",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "CommitSignature",
+      "file": "packages/shared/src/types/repository.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "CommandOutputEvent",
+      "file": "packages/shared/src/types/events.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "CommandExitEvent",
+      "file": "packages/shared/src/types/events.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "ConnectionStatusEvent",
+      "file": "packages/shared/src/types/events.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RepositoryStatusEvent",
+      "file": "packages/shared/src/types/events.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "ServerEvents",
+      "file": "packages/shared/src/types/events.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "AiProtocol",
+      "file": "packages/shared/src/types/ai.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "AiModel",
+      "file": "packages/shared/src/types/ai.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "AiProvider",
+      "file": "packages/shared/src/types/ai.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "CommitGenerationPreferences",
+      "file": "packages/shared/src/types/ai.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "AiSettings",
+      "file": "packages/shared/src/types/ai.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "SaveAiProvider",
+      "file": "packages/shared/src/types/ai.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "TestAiProvider",
+      "file": "packages/shared/src/types/ai.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "GeneratedCommit",
+      "file": "packages/shared/src/types/ai.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestProvider",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestFilter",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestRemote",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestQuery",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestItem",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestPage",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestDetailQuery",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestResourceQuery",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestDiscussionKind",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestDiscussionQuery",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestDetail",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestFile",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestCodeContext",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestMergeMethod",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestActions",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestCommentPosition",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestMutation",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestMutationResult",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestComment",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestDiscussion",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestResourcePage",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "generic type signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestCreationQuery",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestCreationPreview",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "CreatePullRequest",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "CreatedPullRequest",
+      "file": "packages/shared/src/types/pull-requests.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "AccessTokenScope",
+      "file": "packages/shared/src/types/access-tokens.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "AccessToken",
+      "file": "packages/shared/src/types/access-tokens.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "AccessTokenSettings",
+      "file": "packages/shared/src/types/access-tokens.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "SaveAccessToken",
+      "file": "packages/shared/src/types/access-tokens.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestSelection",
+      "file": "packages/shared/src/types/access-tokens.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "ApplyAccessToken",
+      "file": "packages/shared/src/types/access-tokens.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "ProxyProtocol",
+      "file": "packages/shared/src/types/proxy.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "NetworkProxyConfig",
+      "file": "packages/shared/src/types/proxy.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "SaveNetworkProxy",
+      "file": "packages/shared/src/types/proxy.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "GitProxyStatus",
+      "file": "packages/shared/src/types/proxy.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "ProxyConnectionStatus",
+      "file": "packages/shared/src/types/proxy.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "ProxyTestResult",
+      "file": "packages/shared/src/types/proxy.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "ANALYTICS_DAY_MS",
+      "file": "packages/shared/src/types/repository-analytics.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "ANALYTICS_CACHE_MS",
+      "file": "packages/shared/src/types/repository-analytics.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "ANALYTICS_BATCH_SIZE",
+      "file": "packages/shared/src/types/repository-analytics.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "RepositoryAnalytics",
+      "file": "packages/shared/src/types/repository-analytics.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RepositoryAnalyticsEntry",
+      "file": "packages/shared/src/types/repository-analytics.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "TERMINAL_LIMITS",
+      "file": "packages/shared/src/types/terminal.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "TerminalState",
+      "file": "packages/shared/src/types/terminal.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "TerminalSession",
+      "file": "packages/shared/src/types/terminal.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "TerminalOutput",
+      "file": "packages/shared/src/types/terminal.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "TerminalReply",
+      "file": "packages/shared/src/types/terminal.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "generic type signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "terminalNeedsConfirmation",
+      "file": "packages/shared/src/types/terminal.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 5
+    },
+    {
+      "name": "BLAME_MAX_BYTES",
+      "file": "packages/shared/src/types/blame.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "BLAME_MAX_LINES",
+      "file": "packages/shared/src/types/blame.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "BLAME_TIMEOUT_MS",
+      "file": "packages/shared/src/types/blame.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "BlameOptions",
+      "file": "packages/shared/src/types/blame.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "BlameCommit",
+      "file": "packages/shared/src/types/blame.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "BlameLine",
+      "file": "packages/shared/src/types/blame.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "BlameResult",
+      "file": "packages/shared/src/types/blame.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "BlameCommitDetail",
+      "file": "packages/shared/src/types/blame.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "GitTag",
+      "file": "packages/shared/src/types/tags.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RemoteTag",
+      "file": "packages/shared/src/types/tags.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "CreateTagOptions",
+      "file": "packages/shared/src/types/tags.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "DeleteTagOptions",
+      "file": "packages/shared/src/types/tags.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PushTagOptions",
+      "file": "packages/shared/src/types/tags.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "CheckoutTagOptions",
+      "file": "packages/shared/src/types/tags.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "previewRebasePlan",
+      "file": "packages/shared/src/types/rebase.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 6
+    },
+    {
+      "name": "RebaseAction",
+      "file": "packages/shared/src/types/rebase.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RebaseCommit",
+      "file": "packages/shared/src/types/rebase.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RebasePlanEntry",
+      "file": "packages/shared/src/types/rebase.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RebasePreview",
+      "file": "packages/shared/src/types/rebase.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RebaseRequest",
+      "file": "packages/shared/src/types/rebase.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RebaseState",
+      "file": "packages/shared/src/types/rebase.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RebaseResult",
+      "file": "packages/shared/src/types/rebase.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RebaseConflict",
+      "file": "packages/shared/src/types/rebase.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RebaseResolution",
+      "file": "packages/shared/src/types/rebase.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "RebasePreviewCommit",
+      "file": "packages/shared/src/types/rebase.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestAccount",
+      "file": "packages/shared/src/types/pull-request-center.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestSource",
+      "file": "packages/shared/src/types/pull-request-center.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestSources",
+      "file": "packages/shared/src/types/pull-request-center.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestCenterQuery",
+      "file": "packages/shared/src/types/pull-request-center.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestCenterItem",
+      "file": "packages/shared/src/types/pull-request-center.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PullRequestCenterPage",
+      "file": "packages/shared/src/types/pull-request-center.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "LOG_LEVELS",
+      "file": "packages/shared/src/types/logging.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "LogLevel",
+      "file": "packages/shared/src/types/logging.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "LogEntry",
+      "file": "packages/shared/src/types/logging.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "LoggingSettings",
+      "file": "packages/shared/src/types/logging.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "SaveLoggingSettings",
+      "file": "packages/shared/src/types/logging.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "LOGGING_LIMITS",
+      "file": "packages/shared/src/types/logging.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "changeActions",
+      "file": "packages/shared/src/change-actions.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 42
+    },
+    {
+      "name": "changeKindLabel",
+      "file": "packages/shared/src/change-actions.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 42
+    },
+    {
+      "name": "pullRequestDiffLines",
+      "file": "packages/shared/src/pull-request-lines.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 6
+    },
+    {
+      "name": "pullRequestRange",
+      "file": "packages/shared/src/pull-request-lines.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 15
+    },
+    {
+      "name": "PullRequestDiffLine",
+      "file": "packages/shared/src/pull-request-lines.ts",
+      "owner": "protocol",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "parseConflictMarkers",
+      "file": "packages/shared/src/merge-conflicts.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 5
+    },
+    {
+      "name": "conflictBlocks",
+      "file": "packages/shared/src/merge-conflicts.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 5
+    },
+    {
+      "name": "resolveConflictBlock",
+      "file": "packages/shared/src/merge-conflicts.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 6
+    },
+    {
+      "name": "ConflictBlock",
+      "file": "packages/shared/src/merge-conflicts.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "ConflictSegment",
+      "file": "packages/shared/src/merge-conflicts.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "ConflictMarkerError",
+      "file": "packages/shared/src/merge-conflicts.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        },
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "parsePatchHunks",
+      "file": "packages/shared/src/partial-diff.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 6
+    },
+    {
+      "name": "PartialDiffAction",
+      "file": "packages/shared/src/partial-diff.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PartialDiffSelection",
+      "file": "packages/shared/src/partial-diff.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PartialDiffPreview",
+      "file": "packages/shared/src/partial-diff.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PartialDiffRequest",
+      "file": "packages/shared/src/partial-diff.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PatchRow",
+      "file": "packages/shared/src/partial-diff.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "PatchHunk",
+      "file": "packages/shared/src/partial-diff.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "parseLfsPointer",
+      "file": "packages/shared/src/lfs.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 5
+    },
+    {
+      "name": "LfsPointer",
+      "file": "packages/shared/src/lfs.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "LfsStatus",
+      "file": "packages/shared/src/lfs.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    },
+    {
+      "name": "LFS_STATUS_TIMEOUT_MS",
+      "file": "packages/shared/src/lfs.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "value signature, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true,
+      "runtimeSamples": 1
+    },
+    {
+      "name": "SubmoduleInfo",
+      "file": "packages/shared/src/lfs.ts",
+      "owner": "domain",
+      "checks": [
+        {
+          "check": "type, both directions",
+          "ok": true
+        }
+      ],
+      "compatible": true
+    }
+  ]
+}

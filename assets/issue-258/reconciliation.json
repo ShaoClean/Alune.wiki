@@ -22242,7 +22242,18 @@
       "scenario": "P0-DOMAIN-2239",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 42,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/change-actions.ts:changeKindLabel",
@@ -22251,7 +22262,18 @@
       "scenario": "P0-DOMAIN-2240",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 42,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/shared/src/index.ts:packages/shared/src/index.ts",
@@ -22278,7 +22300,18 @@
       "scenario": "P0-DOMAIN-2243",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/lfs.ts:parseLfsPointer",
@@ -22287,7 +22320,18 @@
       "scenario": "P0-DOMAIN-2244",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 5,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/lfs.ts:LfsStatus",
@@ -22296,7 +22340,18 @@
       "scenario": "P0-DOMAIN-2245",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/lfs.ts:LFS_STATUS_TIMEOUT_MS",
@@ -22305,7 +22360,18 @@
       "scenario": "P0-DOMAIN-2246",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/lfs.ts:SubmoduleInfo",
@@ -22314,7 +22380,18 @@
       "scenario": "P0-DOMAIN-2247",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/shared/src/merge-conflicts.ts:packages/shared/src/merge-conflicts.ts",
@@ -22332,7 +22409,18 @@
       "scenario": "P0-DOMAIN-2249",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/merge-conflicts.ts:ConflictSegment",
@@ -22341,7 +22429,18 @@
       "scenario": "P0-DOMAIN-2250",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/merge-conflicts.ts:ConflictMarkerError",
@@ -22350,7 +22449,22 @@
       "scenario": "P0-DOMAIN-2251",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          },
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/merge-conflicts.ts:parseConflictMarkers",
@@ -22359,7 +22473,18 @@
       "scenario": "P0-DOMAIN-2252",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 5,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/merge-conflicts.ts:conflictBlocks",
@@ -22368,7 +22493,18 @@
       "scenario": "P0-DOMAIN-2253",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 5,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/merge-conflicts.ts:resolveConflictBlock",
@@ -22377,7 +22513,18 @@
       "scenario": "P0-DOMAIN-2254",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 6,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/shared/src/partial-diff.ts:packages/shared/src/partial-diff.ts",
@@ -22395,7 +22542,18 @@
       "scenario": "P0-DOMAIN-2256",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/partial-diff.ts:PartialDiffSelection",
@@ -22404,7 +22562,18 @@
       "scenario": "P0-DOMAIN-2257",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/partial-diff.ts:PartialDiffPreview",
@@ -22413,7 +22582,18 @@
       "scenario": "P0-DOMAIN-2258",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/partial-diff.ts:PartialDiffRequest",
@@ -22422,7 +22602,18 @@
       "scenario": "P0-DOMAIN-2259",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/partial-diff.ts:PatchRow",
@@ -22431,7 +22622,18 @@
       "scenario": "P0-DOMAIN-2260",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/partial-diff.ts:PatchHunk",
@@ -22440,7 +22642,18 @@
       "scenario": "P0-DOMAIN-2261",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/partial-diff.ts:parsePatchHunks",
@@ -22449,7 +22662,18 @@
       "scenario": "P0-DOMAIN-2262",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 6,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/shared/src/pull-request-lines.ts:packages/shared/src/pull-request-lines.ts",
@@ -22467,7 +22691,18 @@
       "scenario": "P0-DOMAIN-2264",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/pull-request-lines.ts:pullRequestDiffLines",
@@ -22476,7 +22711,18 @@
       "scenario": "P0-DOMAIN-2265",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 6,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/pull-request-lines.ts:pullRequestRange",
@@ -22485,7 +22731,18 @@
       "scenario": "P0-DOMAIN-2266",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 15,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/shared/src/types/access-tokens.ts:packages/shared/src/types/access-tokens.ts",
@@ -22503,7 +22760,18 @@
       "scenario": "P0-PROTOCOL-2268",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/access-tokens.ts:AccessToken",
@@ -22512,7 +22780,18 @@
       "scenario": "P0-PROTOCOL-2269",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/access-tokens.ts:AccessTokenSettings",
@@ -22521,7 +22800,18 @@
       "scenario": "P0-PROTOCOL-2270",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/access-tokens.ts:SaveAccessToken",
@@ -22530,7 +22820,18 @@
       "scenario": "P0-PROTOCOL-2271",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/access-tokens.ts:PullRequestSelection",
@@ -22539,7 +22840,18 @@
       "scenario": "P0-PROTOCOL-2272",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/access-tokens.ts:ApplyAccessToken",
@@ -22548,7 +22860,18 @@
       "scenario": "P0-PROTOCOL-2273",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/shared/src/types/ai.ts:packages/shared/src/types/ai.ts",
@@ -22566,7 +22889,18 @@
       "scenario": "P0-PROTOCOL-2275",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/ai.ts:AiModel",
@@ -22575,7 +22909,18 @@
       "scenario": "P0-PROTOCOL-2276",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/ai.ts:AiProvider",
@@ -22584,7 +22929,18 @@
       "scenario": "P0-PROTOCOL-2277",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/ai.ts:CommitGenerationPreferences",
@@ -22593,7 +22949,18 @@
       "scenario": "P0-PROTOCOL-2278",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/ai.ts:AiSettings",
@@ -22602,7 +22969,18 @@
       "scenario": "P0-PROTOCOL-2279",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/ai.ts:SaveAiProvider",
@@ -22611,7 +22989,18 @@
       "scenario": "P0-PROTOCOL-2280",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/ai.ts:TestAiProvider",
@@ -22620,7 +23009,18 @@
       "scenario": "P0-PROTOCOL-2281",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/ai.ts:GeneratedCommit",
@@ -22629,7 +23029,18 @@
       "scenario": "P0-PROTOCOL-2282",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/shared/src/types/blame.ts:packages/shared/src/types/blame.ts",
@@ -22647,7 +23058,18 @@
       "scenario": "P0-PROTOCOL-2284",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/blame.ts:BLAME_MAX_LINES",
@@ -22656,7 +23078,18 @@
       "scenario": "P0-PROTOCOL-2285",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/blame.ts:BLAME_TIMEOUT_MS",
@@ -22665,7 +23098,18 @@
       "scenario": "P0-PROTOCOL-2286",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/blame.ts:BlameOptions",
@@ -22674,7 +23118,18 @@
       "scenario": "P0-PROTOCOL-2287",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/blame.ts:BlameCommit",
@@ -22683,7 +23138,18 @@
       "scenario": "P0-PROTOCOL-2288",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/blame.ts:BlameLine",
@@ -22692,7 +23158,18 @@
       "scenario": "P0-PROTOCOL-2289",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/blame.ts:BlameResult",
@@ -22701,7 +23178,18 @@
       "scenario": "P0-PROTOCOL-2290",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/blame.ts:BlameCommitDetail",
@@ -22710,7 +23198,18 @@
       "scenario": "P0-PROTOCOL-2291",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/shared/src/types/connection.ts:packages/shared/src/types/connection.ts",
@@ -22728,7 +23227,18 @@
       "scenario": "P0-PROTOCOL-2293",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/connection.ts:ConnectionStatus",
@@ -22737,7 +23247,18 @@
       "scenario": "P0-PROTOCOL-2294",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/connection.ts:ConnectionActivityStatus",
@@ -22746,7 +23267,18 @@
       "scenario": "P0-PROTOCOL-2295",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/connection.ts:ConnectionStatusInfo",
@@ -22755,7 +23287,18 @@
       "scenario": "P0-PROTOCOL-2296",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/connection.ts:ConnectionTestResult",
@@ -22764,7 +23307,18 @@
       "scenario": "P0-PROTOCOL-2297",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/connection.ts:ConnectionInfo",
@@ -22773,7 +23327,18 @@
       "scenario": "P0-PROTOCOL-2298",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/shared/src/types/events.ts:packages/shared/src/types/events.ts",
@@ -22791,7 +23356,18 @@
       "scenario": "P0-PROTOCOL-2300",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/events.ts:CommandExitEvent",
@@ -22800,7 +23376,18 @@
       "scenario": "P0-PROTOCOL-2301",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/events.ts:ConnectionStatusEvent",
@@ -22809,7 +23396,18 @@
       "scenario": "P0-PROTOCOL-2302",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/events.ts:RepositoryStatusEvent",
@@ -22818,7 +23416,18 @@
       "scenario": "P0-PROTOCOL-2303",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/events.ts:ServerEvents",
@@ -22827,7 +23436,18 @@
       "scenario": "P0-PROTOCOL-2304",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/shared/src/types/index.ts:packages/shared/src/types/index.ts",
@@ -22854,7 +23474,18 @@
       "scenario": "P0-PROTOCOL-2307",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/logging.ts:LogLevel",
@@ -22863,7 +23494,18 @@
       "scenario": "P0-PROTOCOL-2308",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/logging.ts:LogEntry",
@@ -22872,7 +23514,18 @@
       "scenario": "P0-PROTOCOL-2309",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/logging.ts:LoggingSettings",
@@ -22881,7 +23534,18 @@
       "scenario": "P0-PROTOCOL-2310",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/logging.ts:SaveLoggingSettings",
@@ -22890,7 +23554,18 @@
       "scenario": "P0-PROTOCOL-2311",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/logging.ts:LOGGING_LIMITS",
@@ -22899,7 +23574,18 @@
       "scenario": "P0-PROTOCOL-2312",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/shared/src/types/proxy.ts:packages/shared/src/types/proxy.ts",
@@ -22917,7 +23603,18 @@
       "scenario": "P0-PROTOCOL-2314",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/proxy.ts:NetworkProxyConfig",
@@ -22926,7 +23623,18 @@
       "scenario": "P0-PROTOCOL-2315",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/proxy.ts:SaveNetworkProxy",
@@ -22935,7 +23643,18 @@
       "scenario": "P0-PROTOCOL-2316",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/proxy.ts:GitProxyStatus",
@@ -22944,7 +23663,18 @@
       "scenario": "P0-PROTOCOL-2317",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/proxy.ts:ProxyConnectionStatus",
@@ -22953,7 +23683,18 @@
       "scenario": "P0-PROTOCOL-2318",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/proxy.ts:ProxyTestResult",
@@ -22962,7 +23703,18 @@
       "scenario": "P0-PROTOCOL-2319",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/shared/src/types/pull-request-center.ts:packages/shared/src/types/pull-request-center.ts",
@@ -22980,7 +23732,18 @@
       "scenario": "P0-PROTOCOL-2321",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-request-center.ts:PullRequestSource",
@@ -22989,7 +23752,18 @@
       "scenario": "P0-PROTOCOL-2322",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-request-center.ts:PullRequestSources",
@@ -22998,7 +23772,18 @@
       "scenario": "P0-PROTOCOL-2323",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-request-center.ts:PullRequestCenterQuery",
@@ -23007,7 +23792,18 @@
       "scenario": "P0-PROTOCOL-2324",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-request-center.ts:PullRequestCenterItem",
@@ -23016,7 +23812,18 @@
       "scenario": "P0-PROTOCOL-2325",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-request-center.ts:PullRequestCenterPage",
@@ -23025,7 +23832,18 @@
       "scenario": "P0-PROTOCOL-2326",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/shared/src/types/pull-requests.ts:packages/shared/src/types/pull-requests.ts",
@@ -23043,7 +23861,18 @@
       "scenario": "P0-PROTOCOL-2328",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestFilter",
@@ -23052,7 +23881,18 @@
       "scenario": "P0-PROTOCOL-2329",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestRemote",
@@ -23061,7 +23901,18 @@
       "scenario": "P0-PROTOCOL-2330",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestQuery",
@@ -23070,7 +23921,18 @@
       "scenario": "P0-PROTOCOL-2331",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestItem",
@@ -23079,7 +23941,18 @@
       "scenario": "P0-PROTOCOL-2332",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestPage",
@@ -23088,7 +23961,18 @@
       "scenario": "P0-PROTOCOL-2333",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestDetailQuery",
@@ -23097,7 +23981,18 @@
       "scenario": "P0-PROTOCOL-2334",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestResourceQuery",
@@ -23106,7 +24001,18 @@
       "scenario": "P0-PROTOCOL-2335",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestDiscussionKind",
@@ -23115,7 +24021,18 @@
       "scenario": "P0-PROTOCOL-2336",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestDiscussionQuery",
@@ -23124,7 +24041,18 @@
       "scenario": "P0-PROTOCOL-2337",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestDetail",
@@ -23133,7 +24061,18 @@
       "scenario": "P0-PROTOCOL-2338",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestFile",
@@ -23142,7 +24081,18 @@
       "scenario": "P0-PROTOCOL-2339",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestCodeContext",
@@ -23151,7 +24101,18 @@
       "scenario": "P0-PROTOCOL-2340",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestMergeMethod",
@@ -23160,7 +24121,18 @@
       "scenario": "P0-PROTOCOL-2341",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestActions",
@@ -23169,7 +24141,18 @@
       "scenario": "P0-PROTOCOL-2342",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestCommentPosition",
@@ -23178,7 +24161,18 @@
       "scenario": "P0-PROTOCOL-2343",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestMutation",
@@ -23187,7 +24181,18 @@
       "scenario": "P0-PROTOCOL-2344",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestMutationResult",
@@ -23196,7 +24201,18 @@
       "scenario": "P0-PROTOCOL-2345",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestComment",
@@ -23205,7 +24221,18 @@
       "scenario": "P0-PROTOCOL-2346",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestDiscussion",
@@ -23214,7 +24241,18 @@
       "scenario": "P0-PROTOCOL-2347",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestResourcePage",
@@ -23223,7 +24261,18 @@
       "scenario": "P0-PROTOCOL-2348",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "generic type signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestCreationQuery",
@@ -23232,7 +24281,18 @@
       "scenario": "P0-PROTOCOL-2349",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:PullRequestCreationPreview",
@@ -23241,7 +24301,18 @@
       "scenario": "P0-PROTOCOL-2350",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:CreatePullRequest",
@@ -23250,7 +24321,18 @@
       "scenario": "P0-PROTOCOL-2351",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/pull-requests.ts:CreatedPullRequest",
@@ -23259,7 +24341,18 @@
       "scenario": "P0-PROTOCOL-2352",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/shared/src/types/rebase.ts:packages/shared/src/types/rebase.ts",
@@ -23277,7 +24370,18 @@
       "scenario": "P0-PROTOCOL-2354",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/rebase.ts:RebaseCommit",
@@ -23286,7 +24390,18 @@
       "scenario": "P0-PROTOCOL-2355",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/rebase.ts:RebasePlanEntry",
@@ -23295,7 +24410,18 @@
       "scenario": "P0-PROTOCOL-2356",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/rebase.ts:RebasePreview",
@@ -23304,7 +24430,18 @@
       "scenario": "P0-PROTOCOL-2357",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/rebase.ts:RebaseRequest",
@@ -23313,7 +24450,18 @@
       "scenario": "P0-PROTOCOL-2358",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/rebase.ts:RebaseState",
@@ -23322,7 +24470,18 @@
       "scenario": "P0-PROTOCOL-2359",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/rebase.ts:RebaseResult",
@@ -23331,7 +24490,18 @@
       "scenario": "P0-PROTOCOL-2360",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/rebase.ts:RebaseConflict",
@@ -23340,7 +24510,18 @@
       "scenario": "P0-PROTOCOL-2361",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/rebase.ts:RebaseResolution",
@@ -23349,7 +24530,18 @@
       "scenario": "P0-PROTOCOL-2362",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/rebase.ts:RebasePreviewCommit",
@@ -23358,7 +24550,18 @@
       "scenario": "P0-PROTOCOL-2363",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/rebase.ts:previewRebasePlan",
@@ -23367,7 +24570,18 @@
       "scenario": "P0-PROTOCOL-2364",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 6,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/shared/src/types/repository-analytics.ts:packages/shared/src/types/repository-analytics.ts",
@@ -23385,7 +24599,18 @@
       "scenario": "P0-PROTOCOL-2366",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository-analytics.ts:ANALYTICS_CACHE_MS",
@@ -23394,7 +24619,18 @@
       "scenario": "P0-PROTOCOL-2367",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository-analytics.ts:ANALYTICS_BATCH_SIZE",
@@ -23403,7 +24639,18 @@
       "scenario": "P0-PROTOCOL-2368",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository-analytics.ts:RepositoryAnalytics",
@@ -23412,7 +24659,18 @@
       "scenario": "P0-PROTOCOL-2369",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository-analytics.ts:RepositoryAnalyticsEntry",
@@ -23421,7 +24679,18 @@
       "scenario": "P0-PROTOCOL-2370",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/shared/src/types/repository.ts:packages/shared/src/types/repository.ts",
@@ -23439,7 +24708,18 @@
       "scenario": "P0-PROTOCOL-2372",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:Repository",
@@ -23448,7 +24728,18 @@
       "scenario": "P0-PROTOCOL-2373",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:RepositoryStatus",
@@ -23457,7 +24748,18 @@
       "scenario": "P0-PROTOCOL-2374",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:RepositoryOperationKind",
@@ -23466,7 +24768,18 @@
       "scenario": "P0-PROTOCOL-2375",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:RepositoryOperationState",
@@ -23475,7 +24788,18 @@
       "scenario": "P0-PROTOCOL-2376",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:ConflictKind",
@@ -23484,7 +24808,18 @@
       "scenario": "P0-PROTOCOL-2377",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:ConflictSide",
@@ -23493,7 +24828,18 @@
       "scenario": "P0-PROTOCOL-2378",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:ConflictBlockChoice",
@@ -23502,7 +24848,18 @@
       "scenario": "P0-PROTOCOL-2379",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:ConflictStepResult",
@@ -23511,7 +24868,18 @@
       "scenario": "P0-PROTOCOL-2380",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:RepositoryContext",
@@ -23520,7 +24888,18 @@
       "scenario": "P0-PROTOCOL-2381",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:WorktreeInfo",
@@ -23529,7 +24908,18 @@
       "scenario": "P0-PROTOCOL-2382",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:REPOSITORY_STATUS_TIMEOUT_MS",
@@ -23538,7 +24928,18 @@
       "scenario": "P0-PROTOCOL-2383",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:REPOSITORY_FOREGROUND_STATUS_TIMEOUT_MS",
@@ -23547,7 +24948,18 @@
       "scenario": "P0-PROTOCOL-2384",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:REPOSITORY_STATUS_REQUEST_TIMEOUT_MS",
@@ -23556,7 +24968,18 @@
       "scenario": "P0-PROTOCOL-2385",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:REPOSITORY_STATUS_CACHE_MS",
@@ -23565,7 +24988,18 @@
       "scenario": "P0-PROTOCOL-2386",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:CommitInfo",
@@ -23574,7 +25008,18 @@
       "scenario": "P0-PROTOCOL-2387",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:CommitReference",
@@ -23583,7 +25028,18 @@
       "scenario": "P0-PROTOCOL-2388",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:GraphCommit",
@@ -23592,7 +25048,18 @@
       "scenario": "P0-PROTOCOL-2389",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:LogPage",
@@ -23601,7 +25068,18 @@
       "scenario": "P0-PROTOCOL-2390",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:CommitFile",
@@ -23610,7 +25088,18 @@
       "scenario": "P0-PROTOCOL-2391",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:FileStatus",
@@ -23619,7 +25108,18 @@
       "scenario": "P0-PROTOCOL-2392",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:SkippedChange",
@@ -23628,7 +25128,18 @@
       "scenario": "P0-PROTOCOL-2393",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:NewFileDeletionPreview",
@@ -23637,7 +25148,18 @@
       "scenario": "P0-PROTOCOL-2394",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:DiscardChangesScope",
@@ -23646,7 +25168,18 @@
       "scenario": "P0-PROTOCOL-2395",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:DiscardChangesPreview",
@@ -23655,7 +25188,18 @@
       "scenario": "P0-PROTOCOL-2396",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:DiscardChangesResult",
@@ -23664,7 +25208,18 @@
       "scenario": "P0-PROTOCOL-2397",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:BranchInfo",
@@ -23673,7 +25228,18 @@
       "scenario": "P0-PROTOCOL-2398",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:SwitchBranchOptions",
@@ -23682,7 +25248,18 @@
       "scenario": "P0-PROTOCOL-2399",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:SwitchBranchResult",
@@ -23691,7 +25268,18 @@
       "scenario": "P0-PROTOCOL-2400",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:BranchNameConflict",
@@ -23700,7 +25288,18 @@
       "scenario": "P0-PROTOCOL-2401",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:StashEntry",
@@ -23709,7 +25308,18 @@
       "scenario": "P0-PROTOCOL-2402",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:DiffOptions",
@@ -23718,7 +25328,18 @@
       "scenario": "P0-PROTOCOL-2403",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:DiffImageSide",
@@ -23727,7 +25348,18 @@
       "scenario": "P0-PROTOCOL-2404",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:DiffImageOptions",
@@ -23736,7 +25368,18 @@
       "scenario": "P0-PROTOCOL-2405",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:DiffImageContent",
@@ -23745,7 +25388,18 @@
       "scenario": "P0-PROTOCOL-2406",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:DIFF_IMAGE_MEDIA_TYPES",
@@ -23754,7 +25408,18 @@
       "scenario": "P0-PROTOCOL-2407",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:DIFF_IMAGE_MAX_BYTES",
@@ -23763,7 +25428,18 @@
       "scenario": "P0-PROTOCOL-2408",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:diffImageMediaType",
@@ -23772,7 +25448,18 @@
       "scenario": "P0-PROTOCOL-2409",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 6,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:RepositoryTreeEntryKind",
@@ -23781,7 +25468,18 @@
       "scenario": "P0-PROTOCOL-2410",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:RepositoryTreeEntry",
@@ -23790,7 +25488,18 @@
       "scenario": "P0-PROTOCOL-2411",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:RepositoryTreeListing",
@@ -23799,7 +25508,18 @@
       "scenario": "P0-PROTOCOL-2412",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:RepositoryFilePreview",
@@ -23808,7 +25528,18 @@
       "scenario": "P0-PROTOCOL-2413",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:REPOSITORY_TREE_MAX_ENTRIES",
@@ -23817,7 +25548,18 @@
       "scenario": "P0-PROTOCOL-2414",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:REPOSITORY_TEXT_PREVIEW_MAX_BYTES",
@@ -23826,7 +25568,18 @@
       "scenario": "P0-PROTOCOL-2415",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:LogOptions",
@@ -23835,7 +25588,18 @@
       "scenario": "P0-PROTOCOL-2416",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:RemoteInfo",
@@ -23844,7 +25608,18 @@
       "scenario": "P0-PROTOCOL-2417",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:WorkspaceFilePreview",
@@ -23853,7 +25628,18 @@
       "scenario": "P0-PROTOCOL-2418",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:SigningConfig",
@@ -23862,7 +25648,18 @@
       "scenario": "P0-PROTOCOL-2419",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/repository.ts:CommitSignature",
@@ -23871,7 +25668,18 @@
       "scenario": "P0-PROTOCOL-2420",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/shared/src/types/tags.ts:packages/shared/src/types/tags.ts",
@@ -23889,7 +25697,18 @@
       "scenario": "P0-PROTOCOL-2422",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/tags.ts:RemoteTag",
@@ -23898,7 +25717,18 @@
       "scenario": "P0-PROTOCOL-2423",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/tags.ts:CreateTagOptions",
@@ -23907,7 +25737,18 @@
       "scenario": "P0-PROTOCOL-2424",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/tags.ts:DeleteTagOptions",
@@ -23916,7 +25757,18 @@
       "scenario": "P0-PROTOCOL-2425",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/tags.ts:PushTagOptions",
@@ -23925,7 +25777,18 @@
       "scenario": "P0-PROTOCOL-2426",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/tags.ts:CheckoutTagOptions",
@@ -23934,7 +25797,18 @@
       "scenario": "P0-PROTOCOL-2427",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/shared/src/types/terminal.ts:packages/shared/src/types/terminal.ts",
@@ -23952,7 +25826,18 @@
       "scenario": "P0-PROTOCOL-2429",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 1,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/terminal.ts:TerminalState",
@@ -23961,7 +25846,18 @@
       "scenario": "P0-PROTOCOL-2430",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/terminal.ts:TerminalSession",
@@ -23970,7 +25866,18 @@
       "scenario": "P0-PROTOCOL-2431",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/terminal.ts:TerminalOutput",
@@ -23979,7 +25886,18 @@
       "scenario": "P0-PROTOCOL-2432",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "type, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/terminal.ts:TerminalReply",
@@ -23988,7 +25906,18 @@
       "scenario": "P0-PROTOCOL-2433",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "generic type signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 0,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "export:packages/shared/src/types/terminal.ts:terminalNeedsConfirmation",
@@ -23997,7 +25926,18 @@
       "scenario": "P0-PROTOCOL-2434",
       "priorPhaseMapping": [],
       "candidateReceipts": [],
-      "status": "requires-reconciliation"
+      "status": "model-parity-verified",
+      "modelParity": {
+        "sha": "2f0f089a7867f23855197aeef2660c38f93e9b47",
+        "checks": [
+          {
+            "check": "value signature, both directions",
+            "ok": true
+          }
+        ],
+        "runtimeSamples": 5,
+        "proof": "assets/issue-258/model-parity.json"
+      }
     },
     {
       "id": "source:packages/ssh-client/src/change-entries.ts:packages/ssh-client/src/change-entries.ts",
