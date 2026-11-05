@@ -78,3 +78,5 @@
 - [Issue #252：P3 仓库、文件与 Git 只读迁移及验收](Issue-252)
 
 - [Issue #253：P4 Git、文件与 Worktree 写入迁移及验收](Issue-253)
+
+- [Issue #254：P5 终端会话与进程生命周期迁移及验收](Issue-254)
