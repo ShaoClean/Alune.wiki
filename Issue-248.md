@@ -190,3 +190,7 @@ P0 已开始，尚未放行；P1～P9 未实施。[逐入口台账](Issue-249)�
 ### P6 验收与交接（2026-11-05）
 
 [P6 记录](Issue-255)：协议 1.5 的 AI、PR/MR 与工作区业务已实现，凭据仍在本机使用。已验证隔离写入、真实 SSH 读取、浏览器草稿和匿名平台读取；[PR #266](https://github.com/ShaoClean/Alune/pull/266) 的 44 项 CI 检查已通过，包含四平台独立包及桌面 write/restore。[真实 GitHub PR #267](https://github.com/ShaoClean/Alune/pull/267) 的创建、评论、断线去重、关闭与合并补验通过。自建 HTTPS GitLab 已补验真实 MR 创建、讨论及行内定位、断线去重、关闭与分支清理。P6 阶段验收完成，默认入口保持原状。
+
+### P7 实施与验收（2026-11-05）
+
+[P7 实施与证据](Issue-256) · [PR #268](https://github.com/ShaoClean/Alune/pull/268)。协议 1.6 新增 SSH 远程同款 Agent、跨主机目录、本机账户的远端仓库快照与受控升级。实际结果、平台差异与复验入口见阶段页。默认入口尚未切换，总计划保持开放。

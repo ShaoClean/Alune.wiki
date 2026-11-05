@@ -1,0 +1,25 @@
+{
+  "faults": {
+    "target": "darwin-arm64",
+    "noGit": true,
+    "crashOffline": true,
+    "reconnectedSameIdentity": true,
+    "blackholeDetectedMs": 58555
+  },
+  "upgrade": {
+    "target": "darwin-arm64",
+    "first": "af3eeb3a916f1a170f28c4cb3623bb17074fdb271b1a5b4453f8333275c9deab",
+    "second": "a524124414cd4436c966874c6ec4c7168a34b3653bb7ab5a63bcae09ee9bc9dd",
+    "requiresExplicitUpgrade": true,
+    "preservedIdentity": true,
+    "preservedRegistration": true
+  },
+  "lfsAndSignature": {
+    "target": "darwin-arm64",
+    "signedCommitVerified": true,
+    "lfsPointerAndObject": true,
+    "agentPush": true,
+    "clonedObjectMatches": true,
+    "agentPreviewMatches": true
+  }
+}
