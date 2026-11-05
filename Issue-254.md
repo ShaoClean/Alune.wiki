@@ -39,3 +39,11 @@
 - 以预先约定的 P0 原始基线比较，本机 P5 候选（cad0347）32/32 项达到阈值：8 组 p50、8 组 p95、8 组峰值内存、8 组进程残留。各组 p95 为 80.0–98.7 ms；未观察到遗留 PID。
 - 补做同日仅运行终端的对照，冻结旧入口（99b56d5）的服务和测试客户端在同一 Node 进程；新入口使用测试客户端、独立 stdio Agent 和 PTY worker。延迟及进程残留通过；峰值 RSS 有 7/8 组超出旧值的 120%（新值 162.4–196.7 MiB）。此数据含额外进程及其独立运行时，是实际的内存开销；P0 原始基线还包含仓库读取负载，不能混为同一种测试。未据此切换默认入口。
 - [候选原始样本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-254/newperf.json) · [冻结旧入口同日样本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-254/oldperf.json) · [逐项阈值及比较](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-254/performance-summary.json)。
+
+### Windows 修复候选 cad0347
+
+[修复提交](https://github.com/ShaoClean/Alune/commit/cad03472365b8a9f86e5421fc3fcad3d9945b7e6) 等待 IPC 交付原生退出状态，处理 ConPTY 在退出与输出排空之间拒绝 resize 的情况，并为 Windows 原生控制台清理保留独立的有界时间。继续执行原有测试和退出码断言。第二轮：[独立 Agent](https://github.com/ShaoClean/Alune/actions/runs/41981206780)、[桌面终端](https://github.com/ShaoClean/Alune/actions/runs/41981206750)。
+
+该提交在本机另以真实 stdio Agent 同时打开同一新建 Worktree 的 8 个 PTY：第 9 个请求被拒；明确确认删除干净 Worktree 仍因活跃终端而被拒，目录和 Git 登记保留；确认关闭 8 个终端后，从主仓库删除该 Worktree 成功。
+
+为分离测试客户端是否与旧服务同进程的影响，另将相同旧 Socket.IO 客户端移入独立 Node 进程，保持相同仓库、命令、样本、RSS 采样及关闭逻辑。旧入口 8 组峰值为 178–210 MiB，新入口 162–197 MiB；以这种相同客户端进程边界对比，8 组 p50、p95 和 RSS 均在阈值内。此结果不替代上面的原始 P0 或同进程对照，也不代表每个终端额外进程没有开销。[独立客户端旧样本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-254/separate-client-legacy.json) · [基准脚本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-254/terminal-bench.cjs) · [拆分旧客户端脚本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-254/separate-client-bench.cjs)。运行时将 ALUNE_CHECKOUT 指向候选检出；旧路径另设 ALUNE_BASELINE_SOURCE_ROOT 指向已构建的冻结旧检出，stdio 路径使用 ALUNE_BASELINE_AGENT_READS=1。样本参数为 20。
