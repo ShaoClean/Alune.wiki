@@ -80,3 +80,4 @@
 - [Issue #253：P4 Git、文件与 Worktree 写入迁移及验收](Issue-253)
 
 - [Issue #254：P5 终端会话与进程生命周期迁移及验收](Issue-254)
+- [Issue #255：P6 AI、PR/MR、账户和工作区](Issue-255) · [PR #266](https://github.com/ShaoClean/Alune/pull/266)

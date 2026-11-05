@@ -1,0 +1,50 @@
+# Agent P6：AI 草稿、PR/MR 协作与工作区资源
+
+[执行 Issue #255](https://github.com/ShaoClean/Alune/issues/255) · [总计划 #248](Issue-248) · [P5](Issue-254)。状态：实现完成，真实测试账号写入尚未验收；不放行默认入口。2026-11-05（北京时间）。
+
+代码：基于 `cad0347` 的 `codex/agent-p6-collaboration`，提交 `a0be5e7b99f5ea733b93d04aa0dc1d3e0b6aea0e`。[代码 PR #266](https://github.com/ShaoClean/Alune/pull/266) 目标为 P5；四平台 CI 已触发。
+
+## 行为与边界
+
+协议 1.5 引入 AI 测试/模型获取、提交与 PR 起草、PR/MR 查询/动作/创建/账户绑定、中心分页及工作区资源分组。P2 的设置与凭据 RPC 继续使用；HTTP 和 Agent 共享实现。对照 [P0 逐入口映射](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-255/migration-map.json) 包含 543 个分类条目，其中 25 个 HTTP 路由逐项映射；客户端输入不会因此持久化。
+
+- 本机持有服务商凭据并发起外部请求；AI 可用配置的代理，PR/MR 延续原有网络路径。可信本机宿主可注入旧 SSH 读取桥，仅开放已登记仓库的远端列表、分支与暂存快照。连接或路径变化后拒绝旧引用。没有桥的 stdio Agent 显式呈现离线。
+- 项目和 PR 编号用于结果去重；资源引用用于区分同 ID 的不同主机。账户筛选约束可选来源，单来源失败不隐藏其它来源。临时令牌读取的账号身份不复用命名令牌的缓存。
+- AI 草稿保留 96 KiB 暂存限制、配置与索引版本检查、60 秒超时和取消。生成不提交或推送。PR 创建/评论/合并/关闭在调度前登记稳定操作 ID，回执只存元数据，未知结果查询 tasks.get 并核对平台，不自动重发或改走 HTTP。
+- 默认桌面和 HTTP 入口保留；关闭显式适配器可恢复默认入口。应用数据恢复不撤销 Git 或平台上已经发生的动作。真实远程 Agent 的路由属 P7。
+
+## 验收记录
+
+本地 macOS arm64、Node 22.23.3，均在临时仓库和数据目录运行。真实平台只做公开匿名读取。
+
+| 场景 | 实际结果 |
+| --- | --- |
+| 原有接口 | 服务端完整 Jest 373 通过；之后新增同 ID 跨主机与账户筛选用例，中心专项 12 通过。Web 326 通过，生产构建成功。含原有 GitHub/GitLab/自建 GitLab、提交起草、模型协议、配置与未确认写入夹具。 |
+| 协议、SDK 和独立 Agent | 协议 13、SDK 10 通过；完整 Agent 104 通过、3 个环境条件跳过。最终变更后写回执与协作专项 4 通过。包边界、浏览器无 Node 依赖检查通过。 |
+| 实际 stdio + Git | 独立进程识别外主机资源，暂存与未暂存同文件时仅允许暂存文本；过期配置、生成中索引变化、超过 96 KiB 均拒绝；Git HEAD 未变。模拟平台收到评论后丢失响应，重启仍能查询 unknown 回执，同 ID 未重发。 |
+| 受控 SSH | 回环 ssh2 + Git 读取远端、分支 SHA、暂存快照，登记改绑后来源标记 offline。主机、SSH 会话和凭据均为测试专用。 |
+| 浏览器 | 真实 Alune 页面经 WebSocket 转 stdio 接入 Agent，临时模型只接受暂存数据。输入两项原稿后生成“feat: P6 草稿验收”，点击撤销，两项均恢复。未提交或推送。 |
+| 匿名 GitHub | ShaoClean/Alune 列表 30 项，PR #265 详情、文件第一页 30 项、讨论接口成功（0 条）。 |
+| 匿名 GitLab.com 与自建实例 | gitlab-org/gitlab !268222、KDE frameworks/kio !2460、freedesktop mesa/mesa !45650 的列表均 30 项，详情和文件分别返回 2/3/1 项。讨论均拒绝匿名访问（认证失败）。GNOME 实例此次返回上游不可用，未算通过。 |
+| 独立包 | macOS arm64 自带 Node 22.22.0，`node scripts/agent/test-packaged.mjs <package> --require-clean` 校验 1,317 个文件，通过包内资源分组、远端发现、仓库读写、终端、重启和恢复回归。 |
+
+![隔离页面通过 Agent 生成的可撤销草稿](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-255/generated-draft.png)
+
+未验证：没有获准的真实测试账户/仓库，因此没有在托管平台执行创建、评论/审阅、合并或关闭，也未完成 GitLab 登录后讨论读取。夹具通过不代替这些项目。P6 新提交的 Windows、Linux 和 macOS x64 原生验证状态取决于其自己的 CI，不能沿用 P5。P0 性能场景没有 AI 模型或协作平台耗时，不据此声明提速。
+
+### 远端发现的性能对照
+
+同一 macOS arm64/Node 22.23.3、同一临时 Git 仓库（两个远端），分别通过冻结旧 HTTP 服务与 HTTP→独立 stdio Agent 获取远端/令牌选择。旧构建的 PR 服务源文件与 P5 基线 `cad0347` 的 Git blob 一致。各 20 个全新进程首请求，交替顺序；另预热一次后各 20 个同进程请求。计时包含请求、Git 读取、序列化和解码，不包含服务启动、登记、模型或托管平台的网络延迟；并非清空系统缓存。每 25 ms 采样 worker 及可见后代 RSS，退出后 100 ms 核对已观察 PID。
+
+| 场景 | 旧 HTTP p50/p95 | P6 p50/p95 | 旧/P6 采样峰值 RSS |
+| --- | --- | --- | --- |
+| 首请求 | 21.0 / 29.2 ms | 15.7 / 17.1 ms | 98,672 / 98,096 KiB |
+| 热请求 | 12.0 / 13.8 ms | 7.1 / 11.4 ms | 98,752 / 103,888 KiB |
+
+此场景的 p50/p95、内存和进程清理满足 P0 阈值，未观察到残留 PID；采样可能漏掉短命进程。不外推为外网平台或模型生成速度。[原始数据](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-255/remotes-performance.json)。
+
+### 本机桌面原入口
+
+桌面构建 10/10、桌面单元 47/47。两次全新临时数据的 Electron 冒烟均通过 AI API/系统凭据、390px 设置页、仓库、Diff 与反馈场景，随后在 L2 弹窗再次打开时失败：预期安全的取消按钮，实际焦点为关闭按钮；restore 阶段未执行。[P0 记录](Issue-249-Validation)已有相同断言失败。该首轮实现未修改 desktop 或共享 UI；同期运行已打包 P5 对照时在更早的 feedback 弹窗消失等待处停止，没有到达同一 L2 断言，因此不能据此判定根因，也未将桌面完整冒烟计为通过。
+
+**补充复验（4317c62）**：同一构建的临时对照只在每次打开确认框前调用已有的原生窗口激活函数，未直接聚焦任何按钮、未改变断言，完整 write/restore 通过。将该前置条件移到正式测试驱动的每次打开动作后，重新运行 `npm run desktop:build` 与 `npm run desktop:test`：构建 10/10、单元 47/47、Electron write/restore 均通过。实际核对了系统保护的命名令牌、仓库选择和 AI 配置/密钥在重启后恢复，以及侧栏跨端口恢复。首轮的两次失败仍保留；此补丁只涉及测试驱动。分支最新提交 `4317c62093b182f51430f844f737483674604d57`，Agent 的实现与独立包验收版本 `a0be5e7` 相同。
