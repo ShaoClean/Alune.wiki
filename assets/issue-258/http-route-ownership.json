@@ -7,889 +7,2374 @@
       "route": "GET /access-tokens",
       "candidate": "accounts.tokens.list",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "accounts.tokens.list"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "accounts.tokens.list": 6
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/access-tokens/access-tokens.controller.ts:POST /access-tokens",
       "route": "POST /access-tokens",
       "candidate": "accounts.tokens.save",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "accounts.tokens.save"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "accounts.tokens.save": 5
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/access-tokens/access-tokens.controller.ts:PUT /access-tokens/:id",
       "route": "PUT /access-tokens/:id",
       "candidate": "accounts.tokens.save",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "accounts.tokens.save"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "accounts.tokens.save": 5
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/access-tokens/access-tokens.controller.ts:DELETE /access-tokens/:id",
       "route": "DELETE /access-tokens/:id",
       "candidate": "accounts.tokens.delete",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "accounts.tokens.delete"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "accounts.tokens.delete": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/settings-rpc.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/ai/ai.controller.ts:GET /ai/settings",
       "route": "GET /ai/settings",
       "candidate": "settings.ai.get",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "settings.ai.get"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "settings.ai.get": 24
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "packages/agent/tests/task-journal.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/ai/ai.controller.ts:POST /ai/providers",
       "route": "POST /ai/providers",
       "candidate": "settings.ai.saveProvider",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "settings.ai.saveProvider"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "settings.ai.saveProvider": 7
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/ai/ai.controller.ts:PUT /ai/providers/:id",
       "route": "PUT /ai/providers/:id",
       "candidate": "settings.ai.saveProvider",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "settings.ai.saveProvider"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "settings.ai.saveProvider": 7
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/ai/ai.controller.ts:PUT /ai/commit-settings",
       "route": "PUT /ai/commit-settings",
       "candidate": "settings.ai.saveCommit",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "settings.ai.saveCommit"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "settings.ai.saveCommit": 17
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "packages/agent/tests/task-journal.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/ai/ai.controller.ts:POST /ai/providers/:id/test",
       "route": "POST /ai/providers/:id/test",
       "candidate": "ai.test",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "ai.test"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "ai.test": 1
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/ai/ai.controller.ts:POST /ai/providers/:id/models",
       "route": "POST /ai/providers/:id/models",
       "candidate": "ai.models",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "ai.models"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "ai.models": 1
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/ai/ai.controller.ts:POST /ai/repositories/:id/pull-request",
       "route": "POST /ai/repositories/:id/pull-request",
       "candidate": "ai.generatePullRequest",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "ai.generatePullRequest"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "ai.generatePullRequest": 2
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/ai/ai.controller.ts:POST /ai/repositories/:id/generate",
       "route": "POST /ai/repositories/:id/generate",
       "candidate": "ai.generate",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "ai.generate"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "ai.generate": 2
+      },
+      "positiveCases": [
+        "packages/agent/tests/collaboration.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/app.controller.ts:GET /",
       "route": "GET /",
       "candidate": "Authenticated static frontend origin; agent.health for business readiness",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "agent.health"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "agent.health": 4104
+      },
+      "positiveCases": [
+        "packages/agent/tests/process.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/connection/connection.controller.ts:POST /connections",
       "route": "POST /connections",
       "candidate": "accounts.hosts.save",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "accounts.hosts.save"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "accounts.hosts.save": 5
+      },
+      "positiveCases": [
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/connection/connection.controller.ts:GET /connections",
       "route": "GET /connections",
       "candidate": "accounts.hosts.list + hosts.catalog",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "accounts.hosts.list",
+        "hosts.catalog"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "accounts.hosts.list": 8,
+        "hosts.catalog": 20
+      },
+      "positiveCases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/connection/connection.controller.ts:GET /connections/:id",
       "route": "GET /connections/:id",
       "candidate": "accounts.hosts.list (public profile only)",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "accounts.hosts.list"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "accounts.hosts.list": 8
+      },
+      "positiveCases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/connection/connection.controller.ts:DELETE /connections/:id",
       "route": "DELETE /connections/:id",
       "candidate": "workspace.remove/host",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "workspace.remove/host"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "workspace.remove/host": 1
+      },
+      "positiveCases": [
+        "apps/web/tests/agent-workspace.integration.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/connection/connection.controller.ts:POST /connections/:id/test",
       "route": "POST /connections/:id/test",
       "candidate": "hosts.open + agent.health (explicit SSH pin/install policy)",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "hosts.open",
+        "agent.health"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "hosts.open": 6,
+        "agent.health": 4104
+      },
+      "positiveCases": [
+        "packages/agent/tests/process.test.cjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/file/file.controller.ts:GET /files/list",
       "route": "GET /files/list",
       "candidate": "repositories.read/tree (registered resource only)",
       "source": "P8/P9",
-      "boundary": "pending-maintainer-decision-outside-registered-repositories"
+      "boundary": "pending-maintainer-decision-outside-registered-repositories",
+      "rpcVariants": [
+        "repositories.read/tree"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/tree": 2
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "proxy-files.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/file/file.controller.ts:GET /files/read",
       "route": "GET /files/read",
       "candidate": "repositories.read/file (registered resource only)",
       "source": "P8/P9",
-      "boundary": "pending-maintainer-decision-outside-registered-repositories"
+      "boundary": "pending-maintainer-decision-outside-registered-repositories",
+      "rpcVariants": [
+        "repositories.read/file"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/file": 11
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/file/file.controller.ts:POST /files/write",
       "route": "POST /files/write",
       "candidate": "repositories.prepareWrite → repositories.write/writeFile",
       "source": "Issue-253",
-      "boundary": "pending-maintainer-decision-outside-registered-repositories"
+      "boundary": "pending-maintainer-decision-outside-registered-repositories",
+      "rpcVariants": [
+        "repositories.prepareWrite/writeFile",
+        "repositories.write/writeFile"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/writeFile": 4,
+        "repositories.write/writeFile": 3
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs",
+        "proxy-files.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/submodules",
       "route": "POST /repositories/:id/submodules",
       "candidate": "repositories.prepareWrite → repositories.write/submodules",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/submodules",
+        "repositories.write/submodules"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/submodules": 2,
+        "repositories.write/submodules": 2
+      },
+      "positiveCases": [
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/interactive-rebase/preview",
       "route": "POST /repositories/:id/interactive-rebase/preview",
       "candidate": "repositories.read/previewRebase",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/previewRebase"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/previewRebase": 2
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/interactive-rebase",
       "route": "GET /repositories/:id/interactive-rebase",
       "candidate": "repositories.read/rebaseState",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/rebaseState"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/rebaseState": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/interactive-rebase",
       "route": "POST /repositories/:id/interactive-rebase",
       "candidate": "repositories.prepareWrite → repositories.write/startRebase",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/startRebase",
+        "repositories.write/startRebase"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/startRebase": 3,
+        "repositories.write/startRebase": 2
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/interactive-rebase/control",
       "route": "POST /repositories/:id/interactive-rebase/control",
       "candidate": "repositories.prepareWrite → repositories.write/controlRebase",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/controlRebase",
+        "repositories.write/controlRebase"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/controlRebase": 2,
+        "repositories.write/controlRebase": 2
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/interactive-rebase/conflict",
       "route": "POST /repositories/:id/interactive-rebase/conflict",
       "candidate": "repositories.read/rebaseConflict",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/rebaseConflict"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/rebaseConflict": 2
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/interactive-rebase/resolve",
       "route": "POST /repositories/:id/interactive-rebase/resolve",
       "candidate": "repositories.prepareWrite → repositories.write/resolveRebaseConflict",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/resolveRebaseConflict",
+        "repositories.write/resolveRebaseConflict"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/resolveRebaseConflict": 2,
+        "repositories.write/resolveRebaseConflict": 2
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/ignore-directory",
       "route": "POST /repositories/:id/ignore-directory",
       "candidate": "repositories.prepareWrite → repositories.write/ignoreDirectory",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/ignoreDirectory",
+        "repositories.write/ignoreDirectory"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/ignoreDirectory": 1,
+        "repositories.write/ignoreDirectory": 1
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/partial-diff",
       "route": "POST /repositories/:id/partial-diff",
       "candidate": "repositories.prepareWrite → repositories.write/partialDiff",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/partialDiff",
+        "repositories.write/partialDiff"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/partialDiff": 1,
+        "repositories.write/partialDiff": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stage",
       "route": "POST /repositories/:id/stage",
       "candidate": "repositories.prepareWrite → repositories.write/stage",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/stage",
+        "repositories.write/stage"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/stage": 8,
+        "repositories.write/stage": 7
+      },
+      "positiveCases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs",
+        "packages/agent/tests/ui-host.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/unstage",
       "route": "POST /repositories/:id/unstage",
       "candidate": "repositories.prepareWrite → repositories.write/unstage",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/unstage",
+        "repositories.write/unstage"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/unstage": 1,
+        "repositories.write/unstage": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/commit",
       "route": "POST /repositories/:id/commit",
       "candidate": "repositories.prepareWrite → repositories.write/commit",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/commit",
+        "repositories.write/commit"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/commit": 6,
+        "repositories.write/commit": 4
+      },
+      "positiveCases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/push",
       "route": "POST /repositories/:id/push",
       "candidate": "repositories.prepareWrite → repositories.write/push",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/push",
+        "repositories.write/push"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/push": 1,
+        "repositories.write/push": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/pull",
       "route": "POST /repositories/:id/pull",
       "candidate": "repositories.prepareWrite → repositories.write/pull",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/pull",
+        "repositories.write/pull"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/pull": 1,
+        "repositories.write/pull": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/fetch",
       "route": "POST /repositories/:id/fetch",
       "candidate": "repositories.prepareWrite → repositories.write/fetch",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/fetch",
+        "repositories.write/fetch"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/fetch": 5,
+        "repositories.write/fetch": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/tags",
       "route": "GET /repositories/:id/tags",
       "candidate": "repositories.read/tags",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/tags/local"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/tags/local": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/tags/remote",
       "route": "GET /repositories/:id/tags/remote",
       "candidate": "repositories.read/tags",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/tags/local"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/tags/local": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/tags",
       "route": "POST /repositories/:id/tags",
       "candidate": "repositories.prepareWrite → repositories.write/createTag",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/createTag",
+        "repositories.write/createTag"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/createTag": 2,
+        "repositories.write/createTag": 2
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/tags/delete",
       "route": "POST /repositories/:id/tags/delete",
       "candidate": "repositories.prepareWrite → repositories.write/deleteTag",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/deleteTag",
+        "repositories.write/deleteTag"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/deleteTag": 1,
+        "repositories.write/deleteTag": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/tags/push",
       "route": "POST /repositories/:id/tags/push",
       "candidate": "repositories.prepareWrite → repositories.write/pushTag",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/pushTag",
+        "repositories.write/pushTag"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/pushTag": 1,
+        "repositories.write/pushTag": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/tags/checkout",
       "route": "POST /repositories/:id/tags/checkout",
       "candidate": "repositories.prepareWrite → repositories.write/checkoutTag",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/checkoutTag",
+        "repositories.write/checkoutTag"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/checkoutTag": 1,
+        "repositories.write/checkoutTag": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/branch",
       "route": "POST /repositories/:id/branch",
       "candidate": "repositories.prepareWrite → repositories.write/createBranch",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/createBranch",
+        "repositories.write/createBranch"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/createBranch": 5,
+        "repositories.write/createBranch": 3
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/switch",
       "route": "POST /repositories/:id/switch",
       "candidate": "repositories.prepareWrite → repositories.write/switchBranch",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/switchBranch",
+        "repositories.write/switchBranch"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/switchBranch": 2,
+        "repositories.write/switchBranch": 2
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/branch/delete",
       "route": "POST /repositories/:id/branch/delete",
       "candidate": "repositories.prepareWrite → repositories.write/deleteBranch",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/deleteBranch",
+        "repositories.write/deleteBranch"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/deleteBranch": 1,
+        "repositories.write/deleteBranch": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/merge",
       "route": "POST /repositories/:id/merge",
       "candidate": "repositories.prepareWrite → repositories.write/merge",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/merge",
+        "repositories.write/merge"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/merge": 2,
+        "repositories.write/merge": 1
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/rebase",
       "route": "POST /repositories/:id/rebase",
       "candidate": "repositories.prepareWrite → repositories.write/rebase",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/rebase",
+        "repositories.write/rebase"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/rebase": 1,
+        "repositories.write/rebase": 1
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stash",
       "route": "POST /repositories/:id/stash",
       "candidate": "repositories.prepareWrite → repositories.write/stash",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/stash",
+        "repositories.write/stash"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/stash": 2,
+        "repositories.write/stash": 2
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stash/pop",
       "route": "POST /repositories/:id/stash/pop",
       "candidate": "repositories.prepareWrite → repositories.write/stashPop",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/stashPop",
+        "repositories.write/stashPop"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/stashPop": 1,
+        "repositories.write/stashPop": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stash/apply",
       "route": "POST /repositories/:id/stash/apply",
       "candidate": "repositories.prepareWrite → repositories.write/stashApply",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/stashApply",
+        "repositories.write/stashApply"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/stashApply": 1,
+        "repositories.write/stashApply": 1
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stash/drop",
       "route": "POST /repositories/:id/stash/drop",
       "candidate": "repositories.prepareWrite → repositories.write/stashDrop",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/stashDrop",
+        "repositories.write/stashDrop"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/stashDrop": 1,
+        "repositories.write/stashDrop": 1
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/checkout",
       "route": "POST /repositories/:id/checkout",
       "candidate": "repositories.prepareWrite → repositories.write/checkout",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/checkout",
+        "repositories.write/checkout"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/checkout": 2,
+        "repositories.write/checkout": 2
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/workspace-file/preview",
       "route": "POST /repositories/:id/workspace-file/preview",
       "candidate": "repositories.read/previewWorkspaceFile",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/previewWorkspaceFile"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/previewWorkspaceFile": 3
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs",
+        "proxy-files.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/workspace-file",
       "route": "POST /repositories/:id/workspace-file",
       "candidate": "repositories.prepareWrite → repositories.write/mutateWorkspaceFile",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/mutateWorkspaceFile",
+        "repositories.write/mutateWorkspaceFile"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/mutateWorkspaceFile": 2,
+        "repositories.write/mutateWorkspaceFile": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/delete-new-file/preview",
       "route": "POST /repositories/:id/delete-new-file/preview",
       "candidate": "repositories.read/previewNewFileDeletion",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/previewNewFileDeletion"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/previewNewFileDeletion": 2
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/discard-changes/preview",
       "route": "POST /repositories/:id/discard-changes/preview",
       "candidate": "repositories.read/previewDiscardChanges",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/previewDiscardChanges"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/previewDiscardChanges": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/discard-changes",
       "route": "POST /repositories/:id/discard-changes",
       "candidate": "repositories.prepareWrite → repositories.write/discardChanges",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/discardChanges",
+        "repositories.write/discardChanges"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/discardChanges": 1,
+        "repositories.write/discardChanges": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/delete-new-file",
       "route": "POST /repositories/:id/delete-new-file",
       "candidate": "repositories.prepareWrite → repositories.write/deleteNewFile",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/deleteNewFile",
+        "repositories.write/deleteNewFile"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/deleteNewFile": 2,
+        "repositories.write/deleteNewFile": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/reset",
       "route": "POST /repositories/:id/reset",
       "candidate": "repositories.prepareWrite → repositories.write/reset",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/reset",
+        "repositories.write/reset"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/reset": 1,
+        "repositories.write/reset": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/cherry-pick",
       "route": "POST /repositories/:id/cherry-pick",
       "candidate": "repositories.prepareWrite → repositories.write/cherryPick",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/cherryPick",
+        "repositories.write/cherryPick"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/cherryPick": 2,
+        "repositories.write/cherryPick": 1
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/revert",
       "route": "POST /repositories/:id/revert",
       "candidate": "repositories.prepareWrite → repositories.write/revert",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/revert",
+        "repositories.write/revert"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/revert": 1,
+        "repositories.write/revert": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/conflicts/continue",
       "route": "POST /repositories/:id/conflicts/continue",
       "candidate": "repositories.prepareWrite → repositories.write/continueOperation",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/continueOperation",
+        "repositories.write/continueOperation"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/continueOperation": 2,
+        "repositories.write/continueOperation": 2
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/conflicts/skip",
       "route": "POST /repositories/:id/conflicts/skip",
       "candidate": "repositories.prepareWrite → repositories.write/skipOperation",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/skipOperation",
+        "repositories.write/skipOperation"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/skipOperation": 1,
+        "repositories.write/skipOperation": 1
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/conflicts/abort",
       "route": "POST /repositories/:id/conflicts/abort",
       "candidate": "repositories.prepareWrite → repositories.write/abortOperation",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/abortOperation",
+        "repositories.write/abortOperation"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/abortOperation": 1,
+        "repositories.write/abortOperation": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/conflicts/resolve-file",
       "route": "POST /repositories/:id/conflicts/resolve-file",
       "candidate": "repositories.prepareWrite → repositories.write/resolveConflictFile",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/resolveConflictFile",
+        "repositories.write/resolveConflictFile"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/resolveConflictFile": 1,
+        "repositories.write/resolveConflictFile": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/conflicts/resolve-block",
       "route": "POST /repositories/:id/conflicts/resolve-block",
       "candidate": "repositories.prepareWrite → repositories.write/resolveConflictBlock",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/resolveConflictBlock",
+        "repositories.write/resolveConflictBlock"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/resolveConflictBlock": 1,
+        "repositories.write/resolveConflictBlock": 1
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/operation",
       "route": "GET /repositories/:id/operation",
       "candidate": "repositories.operation",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.operation"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.operation": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/operation/cancel",
       "route": "POST /repositories/:id/operation/cancel",
       "candidate": "repositories.cancelWrite",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.cancelWrite"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.cancelWrite": 2
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/history/deepen",
       "route": "POST /repositories/:id/history/deepen",
       "candidate": "repositories.prepareWrite → repositories.write/deepen",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/deepen",
+        "repositories.write/deepen"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/deepen": 1,
+        "repositories.write/deepen": 1
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/branch/rename",
       "route": "POST /repositories/:id/branch/rename",
       "candidate": "repositories.prepareWrite → repositories.write/renameBranch",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/renameBranch",
+        "repositories.write/renameBranch"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/renameBranch": 1,
+        "repositories.write/renameBranch": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stash/show",
       "route": "POST /repositories/:id/stash/show",
       "candidate": "repositories.read/stashDiff",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/stashDiff"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/stashDiff": 1
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/remotes",
       "route": "POST /repositories/:id/remotes",
       "candidate": "repositories.prepareWrite → repositories.write/addRemote",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/addRemote",
+        "repositories.write/addRemote"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/addRemote": 1,
+        "repositories.write/addRemote": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/signing",
       "route": "GET /repositories/:id/signing",
       "candidate": "repositories.read/signing",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/signing"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/signing": 2
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/signing",
       "route": "POST /repositories/:id/signing",
       "candidate": "repositories.prepareWrite → repositories.write/saveSigningConfig",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/saveSigningConfig",
+        "repositories.write/saveSigningConfig"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/saveSigningConfig": 1,
+        "repositories.write/saveSigningConfig": 1
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/signatures",
       "route": "POST /repositories/:id/signatures",
       "candidate": "repositories.read/signatures",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/signatures"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/signatures": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/author",
       "route": "POST /repositories/:id/author",
       "candidate": "repositories.prepareWrite → repositories.write/saveAuthor",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/saveAuthor",
+        "repositories.write/saveAuthor"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/saveAuthor": 2,
+        "repositories.write/saveAuthor": 1
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/worktrees/create",
       "route": "POST /repositories/:id/worktrees/create",
       "candidate": "repositories.prepareWrite → repositories.write/createWorktree",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/createWorktree",
+        "repositories.write/createWorktree"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/createWorktree": 4,
+        "repositories.write/createWorktree": 4
+      },
+      "positiveCases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/repository-writes.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/worktrees/remove",
       "route": "POST /repositories/:id/worktrees/remove",
       "candidate": "repositories.prepareWrite → repositories.write/removeWorktree",
       "source": "Issue-253",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.prepareWrite/removeWorktree",
+        "repositories.write/removeWorktree"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.prepareWrite/removeWorktree": 9,
+        "repositories.write/removeWorktree": 3
+      },
+      "positiveCases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/repository-writes.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/logging/logging.controller.ts:GET /logs/settings",
       "route": "GET /logs/settings",
       "candidate": "diagnostics.logs.settings",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "diagnostics.logs.settings"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "diagnostics.logs.settings": 2
+      },
+      "positiveCases": [
+        "packages/agent/tests/diagnostics.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/logging/logging.controller.ts:PUT /logs/settings",
       "route": "PUT /logs/settings",
       "candidate": "diagnostics.logs.saveSettings",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "diagnostics.logs.saveSettings"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "diagnostics.logs.saveSettings": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/diagnostics.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/logging/logging.controller.ts:GET /logs/recent",
       "route": "GET /logs/recent",
       "candidate": "diagnostics.logs.snapshot/chunk/release",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "diagnostics.logs.snapshot",
+        "diagnostics.logs.chunk",
+        "diagnostics.logs.release"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "diagnostics.logs.snapshot": 9,
+        "diagnostics.logs.chunk": 13,
+        "diagnostics.logs.release": 4
+      },
+      "positiveCases": [
+        "packages/agent/tests/diagnostics.test.cjs",
+        "packages/agent/tests/ui-host.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/logging/logging.controller.ts:POST /logs/client",
       "route": "POST /logs/client",
       "candidate": "diagnostics.logs.client",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "diagnostics.logs.client"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "diagnostics.logs.client": 63
+      },
+      "positiveCases": [
+        "packages/agent/tests/diagnostics.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/proxy/proxy.controller.ts:GET /network-proxy",
       "route": "GET /network-proxy",
       "candidate": "settings.proxy.get",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "settings.proxy.get"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "settings.proxy.get": 5
+      },
+      "positiveCases": [
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/proxy/proxy.controller.ts:PUT /network-proxy",
       "route": "PUT /network-proxy",
       "candidate": "settings.proxy.save",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "settings.proxy.save"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "settings.proxy.save": 4
+      },
+      "positiveCases": [
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/proxy/proxy.controller.ts:GET /network-proxy/connections",
       "route": "GET /network-proxy/connections",
       "candidate": "hosts.catalog (applied proxy revision + active tasks)",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "hosts.catalog"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "hosts.catalog": 20
+      },
+      "positiveCases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/proxy/proxy.controller.ts:POST /network-proxy/connections/:id/reconnect",
       "route": "POST /network-proxy/connections/:id/reconnect",
       "candidate": "hosts.open (reconnectRevision)",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "hosts.open"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "hosts.open": 6
+      },
+      "positiveCases": [
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/proxy/proxy.controller.ts:POST /network-proxy/test",
       "route": "POST /network-proxy/test",
       "candidate": "network.testProxy",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "network.testProxy/http",
+        "network.testProxy/ssh",
+        "network.testProxy/git"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "network.testProxy/http": 1,
+        "network.testProxy/ssh": 2,
+        "network.testProxy/git": 1
+      },
+      "positiveCases": [
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/pull-request-center.controller.ts:POST /pull-request-center/sources",
       "route": "POST /pull-request-center/sources",
       "candidate": "catalog.reviews.sources",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "catalog.reviews.sources"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "catalog.reviews.sources": 4
+      },
+      "positiveCases": [
+        "packages/agent/tests/collaboration.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/pull-request-center.controller.ts:POST /pull-request-center/context",
       "route": "POST /pull-request-center/context",
       "candidate": "catalog.reviews.context",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "catalog.reviews.context"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "catalog.reviews.context": 2
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/pull-request-center.controller.ts:POST /pull-request-center/list",
       "route": "POST /pull-request-center/list",
       "candidate": "catalog.reviews.list",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "catalog.reviews.list"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "catalog.reviews.list": 1
+      },
+      "positiveCases": [
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/pull-requests.controller.ts:GET /repositories/:id/pull-requests/remotes",
       "route": "GET /repositories/:id/pull-requests/remotes",
       "candidate": "reviews.remotes",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "reviews.remotes"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "reviews.remotes": 1
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/list",
       "route": "POST /repositories/:id/pull-requests/list",
       "candidate": "reviews.list",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "reviews.list"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "reviews.list": 2
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/detail",
       "route": "POST /repositories/:id/pull-requests/detail",
       "candidate": "reviews.detail",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "reviews.detail"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "reviews.detail": 2
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/files",
       "route": "POST /repositories/:id/pull-requests/files",
       "candidate": "reviews.files",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "reviews.files"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "reviews.files": 2
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/discussions",
       "route": "POST /repositories/:id/pull-requests/discussions",
       "candidate": "reviews.discussions",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "reviews.discussions"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "reviews.discussions": 2
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/actions",
       "route": "POST /repositories/:id/pull-requests/actions",
       "candidate": "reviews.actions",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "reviews.actions"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "reviews.actions": 4
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/mutate",
       "route": "POST /repositories/:id/pull-requests/mutate",
       "candidate": "reviews.mutate",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "reviews.mutate"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "reviews.mutate": 2
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/preview",
       "route": "POST /repositories/:id/pull-requests/preview",
       "candidate": "reviews.preview",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "reviews.preview"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "reviews.preview": 2
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/create",
       "route": "POST /repositories/:id/pull-requests/create",
       "candidate": "reviews.create",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "reviews.create"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "reviews.create": 2
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/token",
       "route": "POST /repositories/:id/pull-requests/token",
       "candidate": "reviews.applyToken",
       "source": "Issue-255",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "reviews.applyToken"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "reviews.applyToken": 3
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository-analytics.controller.ts:POST /repositories/analytics/summary",
       "route": "POST /repositories/analytics/summary",
       "candidate": "repositories.analytics grouped by owner; per-repository error",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.analytics"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.analytics": 5
+      },
+      "positiveCases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/submodules",
       "route": "GET /repositories/:id/submodules",
       "candidate": "repositories.read/submodules",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/submodules"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/submodules": 3
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/lfs",
       "route": "GET /repositories/:id/lfs",
       "candidate": "repositories.read/lfs",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/lfs"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/lfs": 3
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:POST /repositories/:id/submodules/open",
       "route": "POST /repositories/:id/submodules/open",
       "candidate": "repositories.openRelated/submodule",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.openRelated/submodule"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.openRelated/submodule": 1
+      },
+      "positiveCases": [
+        "proxy-files.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/scan",
       "route": "GET /repositories/scan",
       "candidate": "repositories.discover (host-local; SSH route P7)",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.discover"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.discover": 1
+      },
+      "positiveCases": [
+        "proxy-files.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:POST /repositories",
       "route": "POST /repositories",
       "candidate": "repositories.register + hosts.bindRepository on SSH",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.register",
+        "hosts.bindRepository"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.register": 23,
+        "hosts.bindRepository": 5
+      },
+      "positiveCases": [
+        "collaboration-replay.test.cjs",
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs",
+        "packages/agent/tests/terminals.test.cjs",
+        "packages/agent/tests/ui-host.test.cjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:POST /repositories/local/inspect",
       "route": "POST /repositories/local/inspect",
       "candidate": "repositories.inspect",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.inspect"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.inspect": 1
+      },
+      "positiveCases": [
+        "proxy-files.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/context",
       "route": "GET /repositories/:id/context",
       "candidate": "repositories.read/context",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/context"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/context": 4
+      },
+      "positiveCases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "proxy-files.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories",
       "route": "GET /repositories",
       "candidate": "repositories.list",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.list"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.list": 24
+      },
+      "positiveCases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "packages/agent/tests/ui-host.test.cjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id",
       "route": "GET /repositories/:id",
       "candidate": "repositories.get",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.get"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.get": 70
+      },
+      "positiveCases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "collaboration-replay.test.cjs",
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "packages/agent/tests/ui-host.test.cjs",
+        "proxy-files.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:DELETE /repositories/:id",
       "route": "DELETE /repositories/:id",
       "candidate": "workspace.remove/repository",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "workspace.remove/repository"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "workspace.remove/repository": 1
+      },
+      "positiveCases": [
+        "apps/web/tests/agent-workspace.integration.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:POST /repositories/:id/pin",
       "route": "POST /repositories/:id/pin",
       "candidate": "repositories.pin",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.pin"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.pin": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/status",
       "route": "GET /repositories/:id/status",
       "candidate": "repositories.read/status",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/status"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/status": 5
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/worktrees",
       "route": "GET /repositories/:id/worktrees",
       "candidate": "repositories.read/worktrees",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/worktrees"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/worktrees": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:POST /repositories/:id/worktrees/open",
       "route": "POST /repositories/:id/worktrees/open",
       "candidate": "repositories.openRelated/worktree",
       "source": "P8/P9",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.openRelated/worktree"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.openRelated/worktree": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/log",
       "route": "GET /repositories/:id/log",
       "candidate": "repositories.read/log",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/log"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/log": 6
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/commit-files",
       "route": "GET /repositories/:id/commit-files",
       "candidate": "repositories.read/commitFiles",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/commitFiles"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/commitFiles": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff",
       "route": "GET /repositories/:id/diff",
       "candidate": "repositories.read/diff or editableDiff",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/diff"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/diff": 2
+      },
+      "positiveCases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff-image",
       "route": "GET /repositories/:id/diff-image",
       "candidate": "repositories.read/diffImage",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/diffImage"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/diffImage": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/tree",
       "route": "GET /repositories/:id/tree",
       "candidate": "repositories.read/tree",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/tree"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/tree": 2
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "proxy-files.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/file",
       "route": "GET /repositories/:id/file",
       "candidate": "repositories.read/file",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/file"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/file": 11
+      },
+      "positiveCases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/blame",
       "route": "GET /repositories/:id/blame",
       "candidate": "repositories.read/blame",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/blame"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/blame": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/blame-commit",
       "route": "GET /repositories/:id/blame-commit",
       "candidate": "repositories.read/blameCommit",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/blameCommit"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/blameCommit": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/branches",
       "route": "GET /repositories/:id/branches",
       "candidate": "repositories.read/branches",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/branches"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/branches": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/stashes",
       "route": "GET /repositories/:id/stashes",
       "candidate": "repositories.read/stashes",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/stashes"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/stashes": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/remotes",
       "route": "GET /repositories/:id/remotes",
       "candidate": "repositories.read/remotes",
       "source": "Issue-252",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "repositories.read/remotes"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "repositories.read/remotes": 1
+      },
+      "positiveCases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
     },
     {
       "id": "http:apps/server/src/terminal/terminal.module.ts:GET /terminals/impact",
       "route": "GET /terminals/impact",
       "candidate": "兼容 HTTP impact 与共享 registry；独立会话使用 terminals.list",
       "source": "Issue-254",
-      "boundary": "mapped-not-a-passing-receipt"
+      "boundary": "mapped-not-a-passing-receipt",
+      "rpcVariants": [
+        "desktop.terminals.impact",
+        "terminals.list"
+      ],
+      "rpcObservedAt": "ecf4b27d3cfd80f08054c4447009015445e57328",
+      "positiveCalls": {
+        "desktop.terminals.impact": 3,
+        "terminals.list": 8
+      },
+      "positiveCases": [
+        "packages/agent/tests/terminals.test.cjs",
+        "packages/agent/tests/ui-host.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
     }
   ]
 }

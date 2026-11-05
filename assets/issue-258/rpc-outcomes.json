@@ -1,0 +1,1540 @@
+{
+  "sha": "ecf4b27d3cfd80f08054c4447009015445e57328",
+  "target": "darwin-arm64",
+  "scope": "Only typed RPC outcomes from passing test files; not an assertion of every parameter combination. Latest successful nonempty report per test file.",
+  "methods": {
+    "accounts.hosts.delete": {
+      "ok": 0,
+      "rejected": 1,
+      "cases": []
+    },
+    "accounts.hosts.list": {
+      "ok": 8,
+      "rejected": 0,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "accounts.hosts.save": {
+      "ok": 5,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "accounts.tokens.delete": {
+      "ok": 1,
+      "rejected": 1,
+      "cases": [
+        "packages/agent/tests/settings-rpc.test.cjs"
+      ]
+    },
+    "accounts.tokens.list": {
+      "ok": 6,
+      "rejected": 0,
+      "cases": [
+        "collaboration-replay.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "accounts.tokens.save": {
+      "ok": 5,
+      "rejected": 0,
+      "cases": [
+        "collaboration-replay.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "agent.capabilities": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/process.test.cjs"
+      ]
+    },
+    "agent.health": {
+      "ok": 4104,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/process.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "agent.version": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/process.test.cjs"
+      ]
+    },
+    "ai.generate": {
+      "ok": 2,
+      "rejected": 3,
+      "cases": [
+        "packages/agent/tests/collaboration.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "ai.generatePullRequest": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "collaboration-replay.test.cjs"
+      ]
+    },
+    "ai.models": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "collaboration-replay.test.cjs"
+      ]
+    },
+    "ai.test": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "collaboration-replay.test.cjs"
+      ]
+    },
+    "catalog.reviews.context": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "collaboration-replay.test.cjs"
+      ]
+    },
+    "catalog.reviews.list": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "catalog.reviews.sources": {
+      "ok": 4,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/collaboration.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "desktop.log": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/ui-host.test.cjs"
+      ]
+    },
+    "desktop.terminals.impact": {
+      "ok": 3,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/ui-host.test.cjs"
+      ]
+    },
+    "diagnostics.logs.chunk": {
+      "ok": 13,
+      "rejected": 2,
+      "cases": [
+        "packages/agent/tests/diagnostics.test.cjs",
+        "packages/agent/tests/ui-host.test.cjs"
+      ]
+    },
+    "diagnostics.logs.client": {
+      "ok": 63,
+      "rejected": 1,
+      "cases": [
+        "packages/agent/tests/diagnostics.test.cjs"
+      ]
+    },
+    "diagnostics.logs.release": {
+      "ok": 4,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/diagnostics.test.cjs",
+        "packages/agent/tests/ui-host.test.cjs"
+      ]
+    },
+    "diagnostics.logs.saveSettings": {
+      "ok": 1,
+      "rejected": 2,
+      "cases": [
+        "packages/agent/tests/diagnostics.test.cjs"
+      ]
+    },
+    "diagnostics.logs.settings": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/diagnostics.test.cjs"
+      ]
+    },
+    "diagnostics.logs.snapshot": {
+      "ok": 9,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/diagnostics.test.cjs",
+        "packages/agent/tests/ui-host.test.cjs"
+      ]
+    },
+    "events.subscribe": {
+      "ok": 49,
+      "rejected": 0,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/diagnostics.test.cjs",
+        "packages/agent/tests/process.test.cjs",
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "packages/agent/tests/terminals.test.cjs",
+        "packages/agent/tests/ui-host.test.cjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "hosts.bindRepository": {
+      "ok": 5,
+      "rejected": 0,
+      "cases": [
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "hosts.catalog": {
+      "ok": 20,
+      "rejected": 0,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "hosts.disconnect": {
+      "ok": 4,
+      "rejected": 2,
+      "cases": [
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "hosts.open": {
+      "ok": 6,
+      "rejected": 7,
+      "cases": [
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "hosts.receive": {
+      "ok": 187,
+      "rejected": 6,
+      "cases": [
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "hosts.send": {
+      "ok": 188,
+      "rejected": 1,
+      "cases": [
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "network.testProxy/git": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "proxy-files.test.cjs"
+      ]
+    },
+    "network.testProxy/http": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "proxy-files.test.cjs"
+      ]
+    },
+    "network.testProxy/ssh": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "network.updaterBridge": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/network-runtime.test.cjs"
+      ]
+    },
+    "repositories.analytics": {
+      "ok": 5,
+      "rejected": 0,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.cancelWrite": {
+      "ok": 2,
+      "rejected": 1,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "repositories.chunk": {
+      "ok": 7,
+      "rejected": 1,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.discover": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "proxy-files.test.cjs"
+      ]
+    },
+    "repositories.get": {
+      "ok": 70,
+      "rejected": 1,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "collaboration-replay.test.cjs",
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "packages/agent/tests/ui-host.test.cjs",
+        "proxy-files.test.cjs"
+      ]
+    },
+    "repositories.inspect": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "proxy-files.test.cjs"
+      ]
+    },
+    "repositories.invalidate": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.list": {
+      "ok": 24,
+      "rejected": 0,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "packages/agent/tests/ui-host.test.cjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "repositories.openRelated/submodule": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "proxy-files.test.cjs"
+      ]
+    },
+    "repositories.openRelated/worktree": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.operation": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.pin": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/abortOperation": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/addRemote": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/checkout": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/checkoutTag": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/cherryPick": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/commit": {
+      "ok": 6,
+      "rejected": 0,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/continueOperation": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/controlRebase": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/createBranch": {
+      "ok": 5,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "repositories.prepareWrite/createTag": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/createWorktree": {
+      "ok": 4,
+      "rejected": 0,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/repository-writes.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "repositories.prepareWrite/deepen": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/deleteBranch": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/deleteNewFile": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/deleteTag": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/discardChanges": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/execute": {
+      "ok": 0,
+      "rejected": 1,
+      "cases": []
+    },
+    "repositories.prepareWrite/fetch": {
+      "ok": 5,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "repositories.prepareWrite/ignoreDirectory": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/merge": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/mutateWorkspaceFile": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/partialDiff": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/pull": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/push": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/pushTag": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/rebase": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/removeWorktree": {
+      "ok": 9,
+      "rejected": 0,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/repository-writes.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "repositories.prepareWrite/renameBranch": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/reset": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/resolveConflictBlock": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/resolveConflictFile": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/resolveRebaseConflict": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/revert": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/saveAuthor": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/saveSigningConfig": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/skipOperation": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/stage": {
+      "ok": 8,
+      "rejected": 0,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs",
+        "packages/agent/tests/ui-host.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/startRebase": {
+      "ok": 3,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/stash": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/stashApply": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/stashDrop": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/stashPop": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/submodules": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "repositories.prepareWrite/switchBranch": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/unstage": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.prepareWrite/writeFile": {
+      "ok": 4,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs",
+        "proxy-files.test.cjs"
+      ]
+    },
+    "repositories.read/analytics": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.read/blame": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.read/blameCommit": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.read/branches": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.read/commitFiles": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.read/context": {
+      "ok": 4,
+      "rejected": 0,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "proxy-files.test.cjs"
+      ]
+    },
+    "repositories.read/diff": {
+      "ok": 2,
+      "rejected": 2,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.read/diffImage": {
+      "ok": 1,
+      "rejected": 1,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.read/editableDiff": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.read/file": {
+      "ok": 11,
+      "rejected": 1,
+      "cases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "repositories.read/invalid": {
+      "ok": 0,
+      "rejected": 1,
+      "cases": []
+    },
+    "repositories.read/lfs": {
+      "ok": 3,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "repositories.read/log": {
+      "ok": 6,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "repositories.read/previewDiscardChanges": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.read/previewNewFileDeletion": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.read/previewRebase": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.read/previewWorkspaceFile": {
+      "ok": 3,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs",
+        "proxy-files.test.cjs"
+      ]
+    },
+    "repositories.read/rebaseConflict": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.read/rebaseState": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.read/remotes": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.read/signatures": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.read/signing": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.read/snapshot": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.read/stashDiff": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.read/stashes": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.read/status": {
+      "ok": 5,
+      "rejected": 2,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "repositories.read/submodules": {
+      "ok": 3,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "repositories.read/tags/local": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.read/tags/remote": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.read/tree": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "proxy-files.test.cjs"
+      ]
+    },
+    "repositories.read/worktrees": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.register": {
+      "ok": 23,
+      "rejected": 0,
+      "cases": [
+        "collaboration-replay.test.cjs",
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs",
+        "packages/agent/tests/terminals.test.cjs",
+        "packages/agent/tests/ui-host.test.cjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "repositories.release": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.unregister": {
+      "ok": 1,
+      "rejected": 2,
+      "cases": [
+        "packages/agent/tests/repositories-rpc.test.cjs"
+      ]
+    },
+    "repositories.write/abortOperation": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/addRemote": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/checkout": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.write/checkoutTag": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/cherryPick": {
+      "ok": 1,
+      "rejected": 1,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.write/commit": {
+      "ok": 4,
+      "rejected": 4,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/continueOperation": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/controlRebase": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.write/createBranch": {
+      "ok": 3,
+      "rejected": 2,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "repositories.write/createTag": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/createWorktree": {
+      "ok": 4,
+      "rejected": 0,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/repository-writes.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "repositories.write/deepen": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.write/deleteBranch": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/deleteNewFile": {
+      "ok": 1,
+      "rejected": 1,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/deleteTag": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/discardChanges": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/fetch": {
+      "ok": 1,
+      "rejected": 5,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/ignoreDirectory": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.write/merge": {
+      "ok": 1,
+      "rejected": 1,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.write/mutateWorkspaceFile": {
+      "ok": 1,
+      "rejected": 1,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/partialDiff": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/pull": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/push": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/pushTag": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/rebase": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.write/removeWorktree": {
+      "ok": 3,
+      "rejected": 6,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/repository-writes.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "repositories.write/renameBranch": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/reset": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/resolveConflictBlock": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.write/resolveConflictFile": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/resolveRebaseConflict": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.write/revert": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/saveAuthor": {
+      "ok": 1,
+      "rejected": 1,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.write/saveSigningConfig": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.write/skipOperation": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.write/stage": {
+      "ok": 7,
+      "rejected": 2,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs",
+        "packages/agent/tests/ui-host.test.cjs"
+      ]
+    },
+    "repositories.write/startRebase": {
+      "ok": 2,
+      "rejected": 1,
+      "cases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/stash": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/stashApply": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.write/stashDrop": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "git-edge-actions.test.cjs"
+      ]
+    },
+    "repositories.write/stashPop": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/submodules": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "repositories.write/switchBranch": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/unstage": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs"
+      ]
+    },
+    "repositories.write/writeFile": {
+      "ok": 3,
+      "rejected": 1,
+      "cases": [
+        "packages/agent/tests/repository-writes.test.cjs",
+        "proxy-files.test.cjs"
+      ]
+    },
+    "requests.cancel": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/process.test.cjs"
+      ]
+    },
+    "reviews.actions": {
+      "ok": 4,
+      "rejected": 0,
+      "cases": [
+        "collaboration-replay.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "reviews.applyToken": {
+      "ok": 3,
+      "rejected": 0,
+      "cases": [
+        "collaboration-replay.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "reviews.create": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "collaboration-replay.test.cjs"
+      ]
+    },
+    "reviews.detail": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "collaboration-replay.test.cjs"
+      ]
+    },
+    "reviews.discussions": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "collaboration-replay.test.cjs"
+      ]
+    },
+    "reviews.files": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "collaboration-replay.test.cjs"
+      ]
+    },
+    "reviews.list": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "collaboration-replay.test.cjs"
+      ]
+    },
+    "reviews.mutate": {
+      "ok": 2,
+      "rejected": 6,
+      "cases": [
+        "collaboration-replay.test.cjs"
+      ]
+    },
+    "reviews.preview": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "collaboration-replay.test.cjs"
+      ]
+    },
+    "reviews.remotes": {
+      "ok": 1,
+      "rejected": 1,
+      "cases": [
+        "collaboration-replay.test.cjs"
+      ]
+    },
+    "settings.ai.get": {
+      "ok": 24,
+      "rejected": 0,
+      "cases": [
+        "collaboration-replay.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "packages/agent/tests/task-journal.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "settings.ai.saveCommit": {
+      "ok": 17,
+      "rejected": 1,
+      "cases": [
+        "collaboration-replay.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "packages/agent/tests/task-journal.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "settings.ai.saveProvider": {
+      "ok": 7,
+      "rejected": 1,
+      "cases": [
+        "collaboration-replay.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "packages/agent/tests/repositories-rpc.test.cjs",
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "settings.credentials.prepare": {
+      "ok": 0,
+      "rejected": 2,
+      "cases": []
+    },
+    "settings.proxy.get": {
+      "ok": 5,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "settings.proxy.save": {
+      "ok": 4,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/settings-rpc.test.cjs",
+        "proxy-files.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "storage.backupDatabase": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/state-cli.test.cjs"
+      ]
+    },
+    "storage.status": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/state-cli.test.cjs"
+      ]
+    },
+    "tasks.get": {
+      "ok": 21,
+      "rejected": 0,
+      "cases": [
+        "collaboration-replay.test.cjs",
+        "packages/agent/tests/collaboration.test.cjs",
+        "packages/agent/tests/diagnostics.test.cjs",
+        "packages/agent/tests/process.test.cjs",
+        "packages/agent/tests/repository-writes.test.cjs",
+        "packages/agent/tests/task-journal.test.cjs",
+        "packages/agent/tests/ui-host.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "terminals.ack": {
+      "ok": 56,
+      "rejected": 2,
+      "cases": [
+        "packages/agent/tests/terminals.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "terminals.close": {
+      "ok": 4,
+      "rejected": 2,
+      "cases": [
+        "packages/agent/tests/terminals.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "terminals.create": {
+      "ok": 8,
+      "rejected": 2,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs",
+        "packages/agent/tests/terminals.test.cjs",
+        "packages/agent/tests/ui-host.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "terminals.input": {
+      "ok": 8,
+      "rejected": 2,
+      "cases": [
+        "packages/agent/tests/terminals.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "terminals.list": {
+      "ok": 8,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/terminals.test.cjs",
+        "packages/agent/tests/ui-host.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "terminals.resize": {
+      "ok": 2,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/terminals.test.cjs",
+        "scripts/agent/test-ssh-packaged.mjs"
+      ]
+    },
+    "workspace.groups": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "packages/agent/tests/collaboration.test.cjs"
+      ]
+    },
+    "workspace.remove/host": {
+      "ok": 1,
+      "rejected": 0,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs"
+      ]
+    },
+    "workspace.remove/repository": {
+      "ok": 1,
+      "rejected": 2,
+      "cases": [
+        "apps/web/tests/agent-workspace.integration.mjs"
+      ]
+    }
+  }
+}

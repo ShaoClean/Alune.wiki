@@ -1,0 +1,1099 @@
+{
+  "stage": "before-retirement",
+  "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "runs": [
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-arm64",
+      "scenario": "theme, reduced motion, imported code colors, font and size write/restore",
+      "assertion": "theme, reduced motion, imported code colors, font and size write/restore",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": []
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-arm64",
+      "scenario": "discard dialog: cancel focus, key trapping, destructive acknowledgement and no write on escape",
+      "assertion": "discard dialog: cancel focus, key trapping, destructive acknowledgement and no write on escape",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:602",
+        "ui-handler:apps/web/src/components/DiscardChangesDialog.tsx:AluneModal.onCancel:144",
+        "ui-handler:apps/web/src/components/DiscardChangesDialog.tsx:CheckCard.onChange:236"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-arm64",
+      "scenario": "settings shell: retained DOM, draft, scroll and focus, keyboard, proxy navigation guards",
+      "assertion": "settings shell: retained DOM, draft, scroll and focus, keyboard, proxy navigation guards",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/Layout.tsx:Input.onChange:500",
+        "ui-handler:apps/web/src/components/Layout.tsx:PanelResizeHandle.onChange:548",
+        "ui-handler:apps/web/src/components/Layout.tsx:PanelToggle.onClick:373",
+        "ui-handler:apps/web/src/components/Layout.tsx:SettingsNavigation.onSelect:481",
+        "ui-handler:apps/web/src/components/Layout.tsx:WorkspaceStatusBar.onSettings:614",
+        "ui-handler:apps/web/src/components/Layout.tsx:div.onFocusCapture:359",
+        "ui-handler:apps/web/src/components/Layout.tsx:div.onScroll:489",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:Dropdown.onOpenChange:246",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:button.onClick:311",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:button.onClick:330",
+        "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:RepositorySwitcher.onBrowse:66",
+        "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:RepositorySwitcher.onSettings:68",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Button.onClick:115",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Input.onChange:369",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:button.onClick:89",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:699",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:706",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Input.onChange:340",
+        "ui-handler:apps/web/src/components/settings/SettingsCenter.tsx:button.onClick:59"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-arm64",
+      "scenario": "theme, reduced motion, imported code colors, font and size write/restore",
+      "assertion": "theme, reduced motion, imported code colors, font and size write/restore",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/settings/AppearanceSettings.tsx:Radio.Group.onChange:19",
+        "ui-handler:apps/web/src/components/settings/AppearanceSettings.tsx:Switch.onChange:31",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Input.onChange:146",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:InputNumber.onChange:174",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Select.onChange:109",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:input.onChange:219"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-arm64",
+      "scenario": "collection list/overview/collect/grid, one real repository",
+      "assertion": "collection list/overview/collect/grid, one real repository",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:28",
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:38",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Button.onClick:266",
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:19"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-arm64",
+      "scenario": "Markdown relative link opens tracked source; Blame round-trip",
+      "assertion": "Markdown relative link opens tracked source; Blame round-trip",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/FilesView.tsx:div.onClick:596",
+        "ui-handler:apps/web/src/components/FilesView.tsx:TreeItem.onOpen:503",
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:794",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onMarkdownModeChange:537",
+        "ui-handler:apps/web/src/components/MarkdownPreview.tsx:a.onClick:171",
+        "ui-handler:apps/web/src/components/FilesView.tsx:MarkdownPreview.onOpenFile:941",
+        "ui-handler:apps/web/src/components/FilesView.tsx:PreviewBody.onOpenFile:841",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onOpenFile:538",
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:806",
+        "ui-handler:apps/web/src/components/FilesView.tsx:BlameView.onVersionChange:829"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-arm64",
+      "scenario": "history row matches HEAD; selected commit exposes real changed files",
+      "assertion": "history row matches HEAD; selected commit exposes real changed files",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/HistoryView.tsx:div.onClick:398",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:HistoryView.onSelectCommit:193"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-arm64",
+      "scenario": "create and switch branch with staged edits; registered tag retains the original commit",
+      "assertion": "create and switch branch with staged edits; registered tag retains the original commit",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onSelect:688",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:331",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Input.onChange:100",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onChange:418",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onOk:72",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onCreate:419",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:BranchesView.onRefresh:656",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:284"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-arm64",
+      "scenario": "selected staged file opens real diff, toggles full-file view and closes",
+      "assertion": "selected staged file opens real diff, toggles full-file view and closes",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:380",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:546",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:626"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-arm64",
+      "scenario": "register a separate repository by absolute path, inspect then open its workspace",
+      "assertion": "register a separate repository by absolute path, inspect then open its workspace",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RebaseOperationNotice.onManagedChange:736",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:Input.onChange:141",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:Button.onClick:151",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:AluneModal.onOk:104",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:OpenLocalRepository.onClose:427"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-arm64",
+      "scenario": "stash create, preview and pop restore original bytes without an extra stash entry",
+      "assertion": "stash create, preview and pop restore original bytes without an extra stash entry",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onSelect:688",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Input.onChange:434",
+        "ui-handler:apps/web/src/components/StashesView.tsx:AluneModal.onOk:423",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:StashesView.onRefresh:660",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:314",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:404",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:329"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-arm64",
+      "scenario": "commit through workbench then amend HEAD without an extra commit",
+      "assertion": "commit through workbench then amend HEAD without an extra commit",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:466",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Input.onChange:850",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Input.TextArea.onChange:870",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:918",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:837",
+        "ui-handler:apps/web/src/components/AmendCommitDialog.tsx:Input.TextArea.onChange:86",
+        "ui-handler:apps/web/src/components/AmendCommitDialog.tsx:AluneModal.onOk:63",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:AmendCommitDialog.onCommitted:827"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-arm64",
+      "scenario": "create a tag at HEAD, push only to a disposable bare repository and filter tags",
+      "assertion": "create a tag at HEAD, push only to a disposable bare repository and filter tags",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:144",
+        "ui-handler:apps/web/src/components/CreateTagDialog.tsx:Input.onChange:90",
+        "ui-handler:apps/web/src/components/CreateTagDialog.tsx:AluneModal.onOk:73",
+        "ui-handler:apps/web/src/components/TagsView.tsx:CreateTagDialog.onCreated:280",
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:252",
+        "ui-handler:apps/web/src/components/TagsView.tsx:Input.onChange:156"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-arm64",
+      "scenario": "add a named local remote and verify its address in the actual Git config",
+      "assertion": "add a named local remote and verify its address in the actual Git config",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Button.onClick:97",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Input.onChange:181",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Input.onChange:194",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:AluneModal.onOk:169"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-arm64",
+      "scenario": "resolve an actual Git merge hunk, stage the chosen side, continue and verify both parents and committed bytes",
+      "assertion": "resolve an actual Git merge hunk, stage the chosen side, continue and verify both parents and committed bytes",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:380",
+        "ui-handler:apps/web/src/components/ConflictResolver.tsx:Button.onClick:256",
+        "ui-handler:apps/web/src/components/ConflictResolver.tsx:Button.onClick:360",
+        "ui-handler:apps/web/src/components/ConflictOperationBar.tsx:Button.onClick:153",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:ConflictOperationBar.onBusyChange:777"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-arm64",
+      "scenario": "create and open a linked Worktree; switching back lists both real registrations at the same commit",
+      "assertion": "create and open a linked Worktree; switching back lists both real registrations at the same commit",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/WorktreesMenu.tsx:Popover.onOpenChange:27",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Button.onClick:314",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Input.onChange:384",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Input.onChange:394",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:AluneModal.onOk:370",
+        "ui-handler:apps/web/src/components/WorktreesMenu.tsx:WorktreesPanel.onOpened:36"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-arm64",
+      "scenario": "remove only the workspace registration, preserving the Git directory, index and HEAD",
+      "assertion": "remove only the workspace registration, preserving the Git directory, index and HEAD",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/AlunePopconfirm.tsx:AlunePopconfirm.onConfirm:32",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:RemoveRepositoryConfirm.onConfirm:189"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-x64",
+      "scenario": "theme, reduced motion, imported code colors, font and size write/restore",
+      "assertion": "theme, reduced motion, imported code colors, font and size write/restore",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": []
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-x64",
+      "scenario": "discard dialog: cancel focus, key trapping, destructive acknowledgement and no write on escape",
+      "assertion": "discard dialog: cancel focus, key trapping, destructive acknowledgement and no write on escape",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:602",
+        "ui-handler:apps/web/src/components/DiscardChangesDialog.tsx:AluneModal.onCancel:144",
+        "ui-handler:apps/web/src/components/DiscardChangesDialog.tsx:CheckCard.onChange:236"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-x64",
+      "scenario": "settings shell: retained DOM, draft, scroll and focus, keyboard, proxy navigation guards",
+      "assertion": "settings shell: retained DOM, draft, scroll and focus, keyboard, proxy navigation guards",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/Layout.tsx:Input.onChange:500",
+        "ui-handler:apps/web/src/components/Layout.tsx:PanelResizeHandle.onChange:548",
+        "ui-handler:apps/web/src/components/Layout.tsx:PanelToggle.onClick:373",
+        "ui-handler:apps/web/src/components/Layout.tsx:SettingsNavigation.onSelect:481",
+        "ui-handler:apps/web/src/components/Layout.tsx:WorkspaceStatusBar.onSettings:614",
+        "ui-handler:apps/web/src/components/Layout.tsx:div.onFocusCapture:359",
+        "ui-handler:apps/web/src/components/Layout.tsx:div.onScroll:489",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:Dropdown.onOpenChange:246",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:button.onClick:311",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:button.onClick:330",
+        "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:RepositorySwitcher.onBrowse:66",
+        "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:RepositorySwitcher.onSettings:68",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Button.onClick:115",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Input.onChange:369",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:button.onClick:89",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:699",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:706",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Input.onChange:340",
+        "ui-handler:apps/web/src/components/settings/SettingsCenter.tsx:button.onClick:59"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-x64",
+      "scenario": "theme, reduced motion, imported code colors, font and size write/restore",
+      "assertion": "theme, reduced motion, imported code colors, font and size write/restore",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/settings/AppearanceSettings.tsx:Radio.Group.onChange:19",
+        "ui-handler:apps/web/src/components/settings/AppearanceSettings.tsx:Switch.onChange:31",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Input.onChange:146",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:InputNumber.onChange:174",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Select.onChange:109",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:input.onChange:219"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-x64",
+      "scenario": "collection list/overview/collect/grid, one real repository",
+      "assertion": "collection list/overview/collect/grid, one real repository",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:28",
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:38",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Button.onClick:266",
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:19"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-x64",
+      "scenario": "Markdown relative link opens tracked source; Blame round-trip",
+      "assertion": "Markdown relative link opens tracked source; Blame round-trip",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/FilesView.tsx:div.onClick:596",
+        "ui-handler:apps/web/src/components/FilesView.tsx:TreeItem.onOpen:503",
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:794",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onMarkdownModeChange:537",
+        "ui-handler:apps/web/src/components/MarkdownPreview.tsx:a.onClick:171",
+        "ui-handler:apps/web/src/components/FilesView.tsx:MarkdownPreview.onOpenFile:941",
+        "ui-handler:apps/web/src/components/FilesView.tsx:PreviewBody.onOpenFile:841",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onOpenFile:538",
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:806",
+        "ui-handler:apps/web/src/components/FilesView.tsx:BlameView.onVersionChange:829"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-x64",
+      "scenario": "history row matches HEAD; selected commit exposes real changed files",
+      "assertion": "history row matches HEAD; selected commit exposes real changed files",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/HistoryView.tsx:div.onClick:398",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:HistoryView.onSelectCommit:193"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-x64",
+      "scenario": "create and switch branch with staged edits; registered tag retains the original commit",
+      "assertion": "create and switch branch with staged edits; registered tag retains the original commit",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onSelect:688",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:331",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Input.onChange:100",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onChange:418",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onOk:72",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onCreate:419",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:BranchesView.onRefresh:656",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:284"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-x64",
+      "scenario": "selected staged file opens real diff, toggles full-file view and closes",
+      "assertion": "selected staged file opens real diff, toggles full-file view and closes",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:380",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:546",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:626"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-x64",
+      "scenario": "register a separate repository by absolute path, inspect then open its workspace",
+      "assertion": "register a separate repository by absolute path, inspect then open its workspace",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RebaseOperationNotice.onManagedChange:736",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:Input.onChange:141",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:Button.onClick:151",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:AluneModal.onOk:104",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:OpenLocalRepository.onClose:427"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-x64",
+      "scenario": "stash create, preview and pop restore original bytes without an extra stash entry",
+      "assertion": "stash create, preview and pop restore original bytes without an extra stash entry",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RebaseOperationNotice.onManagedChange:736",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onSelect:688",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Input.onChange:434",
+        "ui-handler:apps/web/src/components/StashesView.tsx:AluneModal.onOk:423",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:StashesView.onRefresh:660",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:314",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:404",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:329",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onFinished:725"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-x64",
+      "scenario": "commit through workbench then amend HEAD without an extra commit",
+      "assertion": "commit through workbench then amend HEAD without an extra commit",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:466",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Input.onChange:850",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Input.TextArea.onChange:870",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:918",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:837",
+        "ui-handler:apps/web/src/components/AmendCommitDialog.tsx:Input.TextArea.onChange:86",
+        "ui-handler:apps/web/src/components/AmendCommitDialog.tsx:AluneModal.onOk:63"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-x64",
+      "scenario": "create a tag at HEAD, push only to a disposable bare repository and filter tags",
+      "assertion": "create a tag at HEAD, push only to a disposable bare repository and filter tags",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:144",
+        "ui-handler:apps/web/src/components/CreateTagDialog.tsx:Input.onChange:90",
+        "ui-handler:apps/web/src/components/CreateTagDialog.tsx:AluneModal.onOk:73",
+        "ui-handler:apps/web/src/components/TagsView.tsx:CreateTagDialog.onCreated:280",
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:252",
+        "ui-handler:apps/web/src/components/TagsView.tsx:Input.onChange:156"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-x64",
+      "scenario": "add a named local remote and verify its address in the actual Git config",
+      "assertion": "add a named local remote and verify its address in the actual Git config",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Button.onClick:97",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Input.onChange:181",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Input.onChange:194",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:AluneModal.onOk:169"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-x64",
+      "scenario": "resolve an actual Git merge hunk, stage the chosen side, continue and verify both parents and committed bytes",
+      "assertion": "resolve an actual Git merge hunk, stage the chosen side, continue and verify both parents and committed bytes",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:380",
+        "ui-handler:apps/web/src/components/ConflictResolver.tsx:Button.onClick:256",
+        "ui-handler:apps/web/src/components/ConflictResolver.tsx:Button.onClick:360",
+        "ui-handler:apps/web/src/components/ConflictOperationBar.tsx:Button.onClick:153",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:ConflictOperationBar.onBusyChange:777"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-x64",
+      "scenario": "create and open a linked Worktree; switching back lists both real registrations at the same commit",
+      "assertion": "create and open a linked Worktree; switching back lists both real registrations at the same commit",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/WorktreesMenu.tsx:Popover.onOpenChange:27",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Button.onClick:314",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Input.onChange:384",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Input.onChange:394",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:AluneModal.onOk:370",
+        "ui-handler:apps/web/src/components/WorktreesMenu.tsx:WorktreesPanel.onOpened:36"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "darwin-x64",
+      "scenario": "remove only the workspace registration, preserving the Git directory, index and HEAD",
+      "assertion": "remove only the workspace registration, preserving the Git directory, index and HEAD",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/AlunePopconfirm.tsx:AlunePopconfirm.onConfirm:32",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:RemoveRepositoryConfirm.onConfirm:189"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "linux-x64",
+      "scenario": "theme, reduced motion, imported code colors, font and size write/restore",
+      "assertion": "theme, reduced motion, imported code colors, font and size write/restore",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": []
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "linux-x64",
+      "scenario": "discard dialog: cancel focus, key trapping, destructive acknowledgement and no write on escape",
+      "assertion": "discard dialog: cancel focus, key trapping, destructive acknowledgement and no write on escape",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:602",
+        "ui-handler:apps/web/src/components/DiscardChangesDialog.tsx:AluneModal.onCancel:144",
+        "ui-handler:apps/web/src/components/DiscardChangesDialog.tsx:CheckCard.onChange:236"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "linux-x64",
+      "scenario": "settings shell: retained DOM, draft, scroll and focus, keyboard, proxy navigation guards",
+      "assertion": "settings shell: retained DOM, draft, scroll and focus, keyboard, proxy navigation guards",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/Layout.tsx:Input.onChange:500",
+        "ui-handler:apps/web/src/components/Layout.tsx:PanelResizeHandle.onChange:548",
+        "ui-handler:apps/web/src/components/Layout.tsx:PanelToggle.onClick:373",
+        "ui-handler:apps/web/src/components/Layout.tsx:SettingsNavigation.onSelect:481",
+        "ui-handler:apps/web/src/components/Layout.tsx:WorkspaceStatusBar.onSettings:614",
+        "ui-handler:apps/web/src/components/Layout.tsx:div.onFocusCapture:359",
+        "ui-handler:apps/web/src/components/Layout.tsx:div.onScroll:489",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:Dropdown.onOpenChange:246",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:button.onClick:311",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:button.onClick:330",
+        "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:RepositorySwitcher.onBrowse:66",
+        "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:RepositorySwitcher.onSettings:68",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Button.onClick:115",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Input.onChange:369",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:button.onClick:89",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:699",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:706",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Input.onChange:340",
+        "ui-handler:apps/web/src/components/settings/SettingsCenter.tsx:button.onClick:59"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "linux-x64",
+      "scenario": "theme, reduced motion, imported code colors, font and size write/restore",
+      "assertion": "theme, reduced motion, imported code colors, font and size write/restore",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/settings/AppearanceSettings.tsx:Radio.Group.onChange:19",
+        "ui-handler:apps/web/src/components/settings/AppearanceSettings.tsx:Switch.onChange:31",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Input.onChange:146",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:InputNumber.onChange:174",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Select.onChange:109",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:input.onChange:219"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "linux-x64",
+      "scenario": "collection list/overview/collect/grid, one real repository",
+      "assertion": "collection list/overview/collect/grid, one real repository",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:28",
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:38",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Button.onClick:266",
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:19"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "linux-x64",
+      "scenario": "Markdown relative link opens tracked source; Blame round-trip",
+      "assertion": "Markdown relative link opens tracked source; Blame round-trip",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/FilesView.tsx:div.onClick:596",
+        "ui-handler:apps/web/src/components/FilesView.tsx:TreeItem.onOpen:503",
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:794",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onMarkdownModeChange:537",
+        "ui-handler:apps/web/src/components/MarkdownPreview.tsx:a.onClick:171",
+        "ui-handler:apps/web/src/components/FilesView.tsx:MarkdownPreview.onOpenFile:941",
+        "ui-handler:apps/web/src/components/FilesView.tsx:PreviewBody.onOpenFile:841",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onOpenFile:538",
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:806",
+        "ui-handler:apps/web/src/components/FilesView.tsx:BlameView.onVersionChange:829"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "linux-x64",
+      "scenario": "history row matches HEAD; selected commit exposes real changed files",
+      "assertion": "history row matches HEAD; selected commit exposes real changed files",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/HistoryView.tsx:div.onClick:398",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:HistoryView.onSelectCommit:193"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "linux-x64",
+      "scenario": "create and switch branch with staged edits; registered tag retains the original commit",
+      "assertion": "create and switch branch with staged edits; registered tag retains the original commit",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onSelect:688",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:331",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Input.onChange:100",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onChange:418",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onOk:72",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onCreate:419",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:BranchesView.onRefresh:656",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:284"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "linux-x64",
+      "scenario": "selected staged file opens real diff, toggles full-file view and closes",
+      "assertion": "selected staged file opens real diff, toggles full-file view and closes",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:380",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:546",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:626"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "linux-x64",
+      "scenario": "register a separate repository by absolute path, inspect then open its workspace",
+      "assertion": "register a separate repository by absolute path, inspect then open its workspace",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RebaseOperationNotice.onManagedChange:736",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:Input.onChange:141",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:Button.onClick:151",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:AluneModal.onOk:104",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:OpenLocalRepository.onClose:427"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "linux-x64",
+      "scenario": "stash create, preview and pop restore original bytes without an extra stash entry",
+      "assertion": "stash create, preview and pop restore original bytes without an extra stash entry",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onSelect:688",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Input.onChange:434",
+        "ui-handler:apps/web/src/components/StashesView.tsx:AluneModal.onOk:423",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:StashesView.onRefresh:660",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:314",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:404",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:329"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "linux-x64",
+      "scenario": "commit through workbench then amend HEAD without an extra commit",
+      "assertion": "commit through workbench then amend HEAD without an extra commit",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:466",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Input.onChange:850",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Input.TextArea.onChange:870",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:918",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:837",
+        "ui-handler:apps/web/src/components/AmendCommitDialog.tsx:Input.TextArea.onChange:86",
+        "ui-handler:apps/web/src/components/AmendCommitDialog.tsx:AluneModal.onOk:63",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:AmendCommitDialog.onCommitted:827"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "linux-x64",
+      "scenario": "create a tag at HEAD, push only to a disposable bare repository and filter tags",
+      "assertion": "create a tag at HEAD, push only to a disposable bare repository and filter tags",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:144",
+        "ui-handler:apps/web/src/components/CreateTagDialog.tsx:Input.onChange:90",
+        "ui-handler:apps/web/src/components/CreateTagDialog.tsx:AluneModal.onOk:73",
+        "ui-handler:apps/web/src/components/TagsView.tsx:CreateTagDialog.onCreated:280",
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:252",
+        "ui-handler:apps/web/src/components/TagsView.tsx:Input.onChange:156"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "linux-x64",
+      "scenario": "add a named local remote and verify its address in the actual Git config",
+      "assertion": "add a named local remote and verify its address in the actual Git config",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Button.onClick:97",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Input.onChange:181",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Input.onChange:194",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:AluneModal.onOk:169"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "linux-x64",
+      "scenario": "resolve an actual Git merge hunk, stage the chosen side, continue and verify both parents and committed bytes",
+      "assertion": "resolve an actual Git merge hunk, stage the chosen side, continue and verify both parents and committed bytes",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:380",
+        "ui-handler:apps/web/src/components/ConflictResolver.tsx:Button.onClick:256",
+        "ui-handler:apps/web/src/components/ConflictResolver.tsx:Button.onClick:360",
+        "ui-handler:apps/web/src/components/ConflictOperationBar.tsx:Button.onClick:153",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:ConflictOperationBar.onBusyChange:777",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:ConflictOperationBar.onChanged:778"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "linux-x64",
+      "scenario": "create and open a linked Worktree; switching back lists both real registrations at the same commit",
+      "assertion": "create and open a linked Worktree; switching back lists both real registrations at the same commit",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/WorktreesMenu.tsx:Popover.onOpenChange:27",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Button.onClick:314",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Input.onChange:384",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Input.onChange:394",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:AluneModal.onOk:370",
+        "ui-handler:apps/web/src/components/WorktreesMenu.tsx:WorktreesPanel.onOpened:36"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "linux-x64",
+      "scenario": "remove only the workspace registration, preserving the Git directory, index and HEAD",
+      "assertion": "remove only the workspace registration, preserving the Git directory, index and HEAD",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/AlunePopconfirm.tsx:AlunePopconfirm.onConfirm:32",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:RemoveRepositoryConfirm.onConfirm:189"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "win32-x64",
+      "scenario": "theme, reduced motion, imported code colors, font and size write/restore",
+      "assertion": "theme, reduced motion, imported code colors, font and size write/restore",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": []
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "win32-x64",
+      "scenario": "discard dialog: cancel focus, key trapping, destructive acknowledgement and no write on escape",
+      "assertion": "discard dialog: cancel focus, key trapping, destructive acknowledgement and no write on escape",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:602",
+        "ui-handler:apps/web/src/components/DiscardChangesDialog.tsx:AluneModal.onCancel:144",
+        "ui-handler:apps/web/src/components/DiscardChangesDialog.tsx:CheckCard.onChange:236"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "win32-x64",
+      "scenario": "settings shell: retained DOM, draft, scroll and focus, keyboard, proxy navigation guards",
+      "assertion": "settings shell: retained DOM, draft, scroll and focus, keyboard, proxy navigation guards",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/Layout.tsx:Input.onChange:500",
+        "ui-handler:apps/web/src/components/Layout.tsx:PanelResizeHandle.onChange:548",
+        "ui-handler:apps/web/src/components/Layout.tsx:PanelToggle.onClick:373",
+        "ui-handler:apps/web/src/components/Layout.tsx:SettingsNavigation.onSelect:481",
+        "ui-handler:apps/web/src/components/Layout.tsx:WorkspaceStatusBar.onSettings:614",
+        "ui-handler:apps/web/src/components/Layout.tsx:div.onFocusCapture:359",
+        "ui-handler:apps/web/src/components/Layout.tsx:div.onScroll:489",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:Dropdown.onOpenChange:246",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:button.onClick:311",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:button.onClick:330",
+        "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:RepositorySwitcher.onBrowse:66",
+        "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:RepositorySwitcher.onSettings:68",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Button.onClick:115",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Input.onChange:369",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:button.onClick:89",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:699",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:706",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Input.onChange:340",
+        "ui-handler:apps/web/src/components/settings/SettingsCenter.tsx:button.onClick:59"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "win32-x64",
+      "scenario": "theme, reduced motion, imported code colors, font and size write/restore",
+      "assertion": "theme, reduced motion, imported code colors, font and size write/restore",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/settings/AppearanceSettings.tsx:Radio.Group.onChange:19",
+        "ui-handler:apps/web/src/components/settings/AppearanceSettings.tsx:Switch.onChange:31",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Input.onChange:146",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:InputNumber.onChange:174",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Select.onChange:109",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:input.onChange:219"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "win32-x64",
+      "scenario": "collection list/overview/collect/grid, one real repository",
+      "assertion": "collection list/overview/collect/grid, one real repository",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:28",
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:38",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Button.onClick:266",
+        "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:19"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "win32-x64",
+      "scenario": "Markdown relative link opens tracked source; Blame round-trip",
+      "assertion": "Markdown relative link opens tracked source; Blame round-trip",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/FilesView.tsx:div.onClick:596",
+        "ui-handler:apps/web/src/components/FilesView.tsx:TreeItem.onOpen:503",
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:794",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onMarkdownModeChange:537",
+        "ui-handler:apps/web/src/components/MarkdownPreview.tsx:a.onClick:171",
+        "ui-handler:apps/web/src/components/FilesView.tsx:MarkdownPreview.onOpenFile:941",
+        "ui-handler:apps/web/src/components/FilesView.tsx:PreviewBody.onOpenFile:841",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onOpenFile:538",
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:806",
+        "ui-handler:apps/web/src/components/FilesView.tsx:BlameView.onVersionChange:829"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "win32-x64",
+      "scenario": "history row matches HEAD; selected commit exposes real changed files",
+      "assertion": "history row matches HEAD; selected commit exposes real changed files",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/HistoryView.tsx:div.onClick:398",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:HistoryView.onSelectCommit:193"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "win32-x64",
+      "scenario": "create and switch branch with staged edits; registered tag retains the original commit",
+      "assertion": "create and switch branch with staged edits; registered tag retains the original commit",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onSelect:688",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:331",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Input.onChange:100",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onChange:418",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onOk:72",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onCreate:419",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:BranchesView.onRefresh:656",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:284"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "win32-x64",
+      "scenario": "selected staged file opens real diff, toggles full-file view and closes",
+      "assertion": "selected staged file opens real diff, toggles full-file view and closes",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:380",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:546",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:626"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "win32-x64",
+      "scenario": "register a separate repository by absolute path, inspect then open its workspace",
+      "assertion": "register a separate repository by absolute path, inspect then open its workspace",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RebaseOperationNotice.onManagedChange:736",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:Input.onChange:141",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:Button.onClick:151",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:AluneModal.onOk:104",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:OpenLocalRepository.onClose:427"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "win32-x64",
+      "scenario": "stash create, preview and pop restore original bytes without an extra stash entry",
+      "assertion": "stash create, preview and pop restore original bytes without an extra stash entry",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onSelect:688",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onFinished:725",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Input.onChange:434",
+        "ui-handler:apps/web/src/components/StashesView.tsx:AluneModal.onOk:423",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:StashesView.onRefresh:660",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:314",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:404",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:329"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "win32-x64",
+      "scenario": "commit through workbench then amend HEAD without an extra commit",
+      "assertion": "commit through workbench then amend HEAD without an extra commit",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:466",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Input.onChange:850",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Input.TextArea.onChange:870",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:918",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:837",
+        "ui-handler:apps/web/src/components/AmendCommitDialog.tsx:Input.TextArea.onChange:86",
+        "ui-handler:apps/web/src/components/AmendCommitDialog.tsx:AluneModal.onOk:63"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "win32-x64",
+      "scenario": "create a tag at HEAD, push only to a disposable bare repository and filter tags",
+      "assertion": "create a tag at HEAD, push only to a disposable bare repository and filter tags",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:144",
+        "ui-handler:apps/web/src/components/CreateTagDialog.tsx:Input.onChange:90",
+        "ui-handler:apps/web/src/components/CreateTagDialog.tsx:AluneModal.onOk:73",
+        "ui-handler:apps/web/src/components/TagsView.tsx:CreateTagDialog.onCreated:280",
+        "ui-handler:apps/web/src/components/TagsView.tsx:Input.onChange:156"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "win32-x64",
+      "scenario": "add a named local remote and verify its address in the actual Git config",
+      "assertion": "add a named local remote and verify its address in the actual Git config",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Button.onClick:97",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Input.onChange:181",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Input.onChange:194",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:AluneModal.onOk:169"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "win32-x64",
+      "scenario": "resolve an actual Git merge hunk, stage the chosen side, continue and verify both parents and committed bytes",
+      "assertion": "resolve an actual Git merge hunk, stage the chosen side, continue and verify both parents and committed bytes",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:380",
+        "ui-handler:apps/web/src/components/ConflictResolver.tsx:Button.onClick:256",
+        "ui-handler:apps/web/src/components/ConflictResolver.tsx:Button.onClick:360",
+        "ui-handler:apps/web/src/components/ConflictOperationBar.tsx:Button.onClick:153",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:ConflictOperationBar.onBusyChange:777",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:ConflictOperationBar.onChanged:778"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "win32-x64",
+      "scenario": "create and open a linked Worktree; switching back lists both real registrations at the same commit",
+      "assertion": "create and open a linked Worktree; switching back lists both real registrations at the same commit",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/WorktreesMenu.tsx:Popover.onOpenChange:27",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Button.onClick:314",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Input.onChange:384",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Input.onChange:394",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:AluneModal.onOk:370",
+        "ui-handler:apps/web/src/components/WorktreesMenu.tsx:WorktreesPanel.onOpened:36"
+      ]
+    },
+    {
+      "sha": "5280ea11376e79d637004f5055df671ac24a26ab",
+      "target": "win32-x64",
+      "scenario": "remove only the workspace registration, preserving the Git directory, index and HEAD",
+      "assertion": "remove only the workspace registration, preserving the Git directory, index and HEAD",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42032478744",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/components/AlunePopconfirm.tsx:AlunePopconfirm.onConfirm:32",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:RemoveRepositoryConfirm.onConfirm:189"
+      ]
+    }
+  ]
+}

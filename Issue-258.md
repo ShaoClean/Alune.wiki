@@ -55,3 +55,23 @@ PR 头 f479aba，CI 合并树 c0954eab9f8e8689a6d04a07cb74fd60d11c2d69。安装�
 ### 纯模型兼容性
 
 在候选 checkout 以 Node 22 执行[冻结模型对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/check-model-parity.mjs)。从 Git 提取 P0 `packages/shared/src`，由同一 TypeScript 编译器对比原有公开符号与新 `domain` / `protocol` 归属。176/176 个导出双向可赋值；泛型使用泛型函数签名统一类型参数后比较。对于 31 个运行时导出，还用同一个冻结实现作为对照，执行 168 组常量、Diff、冲突标记、LFS 指针、rebase 计划、终端状态和文件动作等返回值／错误比较。[逐符号结果](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/model-parity.json) 已关联对应 P0 ID。此证据适用于共享模型，不替代 Git 副作用、原生安装或界面输入的断言。
+
+
+## 交付候选与业务补验（ecf4b27）
+
+本阶段仍为删旧前验收。代码 HEAD `ecf4b27d3cfd80f08054c4447009015445e57328` 与 CI 合并树提交 `5280ea11376e79d637004f5055df671ac24a26ab` 的 Git tree 均为 `7d11e8e07e21f7d290c092f7e6613399e27151cb`。已验证的安装器仅作为 Actions 工件保留 7 天，不是正式 Release：
+
+| 平台 | 候选安装器（隔离验收） |
+| --- | --- |
+| macOS arm64 | [DMG](https://github.com/ShaoClean/Alune/actions/runs/42032478744/artifacts/13416654011) |
+| macOS x64 | [DMG](https://github.com/ShaoClean/Alune/actions/runs/42032478744/artifacts/13418130868) |
+| Windows x64 | [NSIS](https://github.com/ShaoClean/Alune/actions/runs/42032478744/artifacts/13418125286) |
+| Linux x64 | [AppImage](https://github.com/ShaoClean/Alune/actions/runs/42032478744/artifacts/13416644194) |
+
+本机从干净 HEAD 打包使用 Node 22.22.0，1,813 个文件摘要通过；控制 PATH 中无系统 Node/Electron 时，SQLite、PTY、Git 检测和独立包生命周期正常；移除 Git 时单列 Git 不可用，原生依赖仍可用。SSH 路由和真实 LFS/签名补验通过：目标机暂存、签名提交、验签、push 到隔离 bare 仓库，独立 clone 的 LFS 对象与预览字节一致。
+
+[客户端 RPC 实际调用记录](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/rpc-outcomes.json) 只记录方法、受限枚举和成功/拒绝计数。macOS arm64 Agent 全套 107 项通过、3 项条件跳过；另运行工作区 API、独立包、SSH、[Git 边界写入](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/git-edge-actions.test.cjs)、[隔离协作](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/collaboration-replay.test.cjs)、[HTTP/SSH/Git 代理与已授权文件](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/proxy-files.test.cjs)。覆盖 29/29 种仓库读取和 45/45 种仓库写入的成功调用；隔离 GitHub/GitLab 写入验证相同 operationId 不重复发布，仅模拟托管平台/模型 HTTP，对未处理的外网请求一律拒绝。
+
+[127 项旧 HTTP 入口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/http-route-ownership.json) 均有对应候选方法的成功调用记录。方法执行不等于所有输入输出、异常和资源范围完全相同，尤其不能覆盖已复现的 3 项仓库外文件范围差异。[全部 P0 入口进度](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/reconciliation.json) 分开保留模型对照、RPC 和 UI 断言；尚不满足全量逐项放行。
+
+复验时在已构建的候选 checkout 使用 Node 22、现有测试 TypeScript loader 和[只采集枚举的客户端记录器](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/trace-rpc.cjs)：`ALUNE_TRACE_RUN=新临时目录 node --import ./apps/web/tests/resolve-ts.mjs --require /path/trace-rpc.cjs --test /path/git-edge-actions.test.cjs`。代理/SSH 复验另设 `ALUNE_VERIFIED_BUNDLE` 指向经过独立校验的本机运行包。回退保留原始发布包和迁移前数据，尚未合并、发 tag 或删除源实现。

@@ -27,3 +27,10 @@ Windows 取消提交钩子的旧回归最初超出 12 秒；用 Toolhelp 进程�
 候选工作区另以无凭据方式[实读 GitHub 与 GitLab](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/public-review-reads.jsonl)：真实列表各 30 项、详情与变更文件均成功；没有向外部项目发布测试评论、创建 MR 或合并。P6 的受权平台写入证明仍单列在 [P6](Issue-255)，不冒充本次重新写入。
 
 f479aba 的已打包候选在四个平台运行真实仓库列表/总览统计、Markdown 相对链接到源码、Blame、提交/文件历史、创建及切换分支、暂存 Diff 全文件切换，以及设置/布局/键盘和外观重启。[四平台桌面作业](https://github.com/ShaoClean/Alune/actions/runs/42020401956) 含 workbench.json 和实际 UI 截图。macOS 两种架构的另一项 stdio 订阅者退出断言曾间歇失败，不记为全 CI 通过。
+
+
+## 最新候选（ecf4b27，2026-11-05）
+
+[实现](https://github.com/ShaoClean/Alune/commit/ecf4b27d3cfd80f08054c4447009015445e57328) · [完整桌面与真实更新作业](https://github.com/ShaoClean/Alune/actions/runs/42032478744)。四平台安装、升级旧数据、应用内真实下载/重启与恢复旧版均通过，见 [P9](Issue-258)。macOS arm64 的一次原生 DMG 单元测试因 hdiutil 返回 Resource temporarily unavailable 失败；原提交单作业重跑通过，断言未改。此前另有订阅者退出和异步 UI 按钮动作时序问题，已增加管道排空、前台进程组就绪信号、同一渲染任务检查后单次点击及最终 Git 状态检查。[最新 PR 检查快照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/pr-269-checks.json)：50 个成功，1 个网站部署按策略跳过。
+
+CI 的界面追踪只用于验收构建，不进入独立候选的正式 Web 资源。四平台共导出 68 条带事实断言的[场景回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/ui-receipts.json)；回调触发后，须与该场景声明的 P0 行为组一致才纳入自动关联。四个平台合并后观察到 115 个不同回调 ID，其中 100 个匹配业务断言范围，覆盖 31 个界面行为组。这不是 888 个 UI 回调全部通过，图片或源码映射不补足缺少的回执。
