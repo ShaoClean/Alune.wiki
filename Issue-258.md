@@ -41,3 +41,10 @@ PR 头 f479aba，CI 合并树 c0954eab9f8e8689a6d04a07cb74fd60d11c2d69。安装�
 [P0 全表的核对视图](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/reconciliation.json) 保留 2,758 个原始 ID、目标模块、场景、可用的前期映射及当前逐条关联的候选执行回执。首批[机器可读回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/pre-gate-sample.json) 手工核对了 31 个 UI 回调；其它行仍需核对，不能以模块有测试或包可启动推断通过。这里的 31 是已关联的逐条回执数，不代表只通过了 31 项测试。
 
 在仓库根目录运行 `node scripts/agent/check-release-evidence.mjs ledger.json pre-gate-sample.json missing.json` 可以显示未录入的 ID 和门槛。该样本预期返回非零。只有完整的删旧前及删旧后两份记录均验证通过，才可宣称最终退役；暂时保持阶段 Issue 开放。
+
+
+### 退役时必须明确的文件边界
+
+[127 个旧 HTTP 入口去向](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/http-route-ownership.json) 包含 P3～P6 已有映射和 P8/P9 的目录、连接、日志及代理入口。每项有目标不等于每项已经放行。
+
+旧 `/files/list`、`/files/read`、`/files/write` 只需要 SSH connectionId 与绝对路径。以冻结旧 HTTP 服务和实际回环 SFTP 通道，在临时未登记目录中列举、读取、写入测试文件成功。候选 Agent 在同一场景中对三个请求均拒绝，文件字节保持不变。当前 Web 展示未调用该通用 API，但 P0 将其列入既有能力。旧服务器仍在，因此没有删除这条路径。必须决定是引入显式授权的目录资源，还是明确接受仅在已登记仓库/Worktree 内操作；不开放无约束 RPC，也不把安全边界差异写成等价通过。
