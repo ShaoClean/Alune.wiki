@@ -82,3 +82,5 @@
 - [Issue #254：P5 终端会话与进程生命周期迁移及验收](Issue-254)
 - [Issue #255：P6 AI、PR/MR、账户和工作区](Issue-255) · [PR #266](https://github.com/ShaoClean/Alune/pull/266)
 - [Issue #256：P7 SSH 远程 Agent、主机路由与跨主机一致性](Issue-256) · [PR #268](https://github.com/ShaoClean/Alune/pull/268)。
+- [Issue #257：P8 桌面与 Web 候选工作区](Issue-257) · [PR #269](https://github.com/ShaoClean/Alune/pull/269)。
+- [Issue #258：P9 原生包、性能与退役放行](Issue-258) · [PR #269](https://github.com/ShaoClean/Alune/pull/269)。

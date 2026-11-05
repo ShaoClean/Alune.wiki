@@ -1,0 +1,22 @@
+# Issue #257：P8 桌面与 Web 候选工作区
+
+[Issue #257](https://github.com/ShaoClean/Alune/issues/257) · [PR #269](https://github.com/ShaoClean/Alune/pull/269) · [总计划](Issue-248) · [P7 前置验收](Issue-256) · [P9 放行](Issue-258)
+
+状态：候选入口已实施，默认入口仍为旧版。阶段完成须依据 [P0 台账](Issue-249) 的实际交互记录、安装与恢复验收，不能把编译或截图等同逐项通过。
+
+## 执行与数据边界
+
+桌面主进程托管静态资源、受信窗口 IPC 和原生能力，独立 Node 子进程持有数据库及原生 Git/SSH/PTY。生产包内 Node 与 Electron 各用匹配 ABI 的原生库。Web 的 Vite 网关及 Electron 的 preload 使用同一 Agent Client；每个窗口有独立 request ID、订阅和终端 owner，共享单写者状态。日志窗口不能登记仓库、执行 Git 或操作终端。旧数据从快照事务导入；Electron 私有导入子进程只能申请解密原始凭据字段对应的密文，渲染层不接收已有密钥。
+
+## 实测记录（2026-11-05）
+
+| 场景 | 证据与范围 |
+| --- | --- |
+| Electron / macOS arm64 | 将脱敏旧数据库、已打开仓库与偏好放在隔离目录。真实窗口暂存改动，核对暂存区、HEAD 与旧源文件哈希，关闭并再次打开验证标签和暂存状态。独立日志窗口通过只读会话查看原生诊断记录。[写入截图](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/write.png) · [重启截图](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/restore.png)。 |
+| 独立 Web | Vite 和独立 Agent 配合浏览器实际打开同类旧数据，查看真实 Git Diff、暂存、创建 PTY 并写入可在仓库外部核对的哨兵内容；确认关闭会话。[Diff](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/web-diff.png) · [终端确认](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-257/web-terminal.png)。 |
+| 窗口隔离和掉线 | 实际子进程：两个工作区和一个日志窗口，跨窗登记变更通知、重复操作 ID 拒绝、按 ID 读取回执、终端输出不串窗、窗口掉线回收 PTY，其他窗口仍可读。测试入口：packages/agent/tests/ui-host.test.cjs。 |
+| SSH 与关闭保护 | macOS 自带 OpenSSH，回环地址、一次性公私钥、临时目标 HOME。独立部署包经 SSH 安装，对真实仓库暂存并确认同操作 ID 不重放；远端运行中的终端出现在本机原生退出列表，不完整确认被拒绝。不是生产服务器上的部署。 |
+
+首轮真实 UI 发现通配符订阅导致任务状态合并、反复触发 resync 并取消正常状态读取；改为只订阅 UI 所需主题后原场景通过。首轮 .app 暴露 electron-builder 默认过滤额外目录下 node_modules；改用签名前复制完整运行包并逐文件校验，在该 .app 上重新完成写入/重启。
+
+恢复：退出候选并启动原版，保留原数据库/偏好/密钥和 Agent 数据目录；Git 或平台的副作用不因切换执行器撤销。遇到 unknown 结果须核对任务回执与真实 Git 状态。完整放行前不要删除兼容入口或源数据。
