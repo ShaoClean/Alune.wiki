@@ -18,7 +18,7 @@ const [frozen, out] = process.argv.slice(2),
   home = p.join(tmp, "home"),
   outside = p.join(tmp, "outside"),
   data = p.join(tmp, "candidate"),
-  bundle = p.join(cwd, "apps/desktop/dist/agent-runtime"),
+  bundle = process.env.ALUNE_BENCH_PACKAGE || p.join(cwd, "apps/desktop/dist/agent-runtime"),
   manifest = require(p.join(bundle, "manifest.json"));
 const git = (...a) =>
   execFileSync("git", ["-C", repo, ...a], {

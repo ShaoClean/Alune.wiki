@@ -27,9 +27,8 @@ const put = (name, data) => fs.writeFileSync(path.join(repo, name), data);
 const bytes = (name) => fs.readFileSync(path.join(repo, name), "utf8");
 const hash = (data) =>
   createHash("sha256").update(JSON.stringify(data)).digest("hex");
-const manifest = require(
-  path.join(cwd, "apps/desktop/dist/agent-runtime/manifest.json"),
-);
+const pkg = process.env.ALUNE_BENCH_PACKAGE || path.join(cwd, "apps/desktop/dist/agent-runtime");
+const manifest = require(path.join(pkg, "manifest.json"));
 assert.equal(manifest.sourceSha, call("git", ["rev-parse", "HEAD"], cwd));
 assert.equal(manifest.dirty, false);
 assert.equal(
@@ -156,7 +155,6 @@ async function run(kind) {
     const { superviseUiAgent, AgentClient, frameTransport } = require(
       path.join(cwd, "packages/agent-client/dist/node"),
     );
-    const pkg = path.join(cwd, "apps/desktop/dist/agent-runtime");
     host = await superviseUiAgent(
       path.join(
         pkg,

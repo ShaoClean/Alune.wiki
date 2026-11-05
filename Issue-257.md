@@ -85,3 +85,5 @@ acd7380 的四平台[桌面写入与重启恢复作业](https://github.com/ShaoC
 在 Windows x64、Linux x64、macOS arm64 和 x64 的实际 Electron 窗口中，重排仓库、重启、关闭当前/左侧/右侧/其余标签，核对当前路由、原生会话顺序和链接工作树；在临时裸 Git 远端核对获取、拉取、推送、标签及带租约强推，并中止正在等待 HTTP 的拉取。修复了拖动后误吞菜单命令、选中后快速关闭会重新打开标签、工具栏获取远端传入多余分支参数三个可复现问题。
 
 [四平台原始回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/3b3a1c2-ui-receipts.json)共 264 条，对应 346/888 个原回调，324 个在四个平台均有回执；[逐项缺口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/3b3a1c2-ui-summary.json)仍有 542 个没有通过场景关联。重启验证等不产生 P0 回调的场景不为分子增加条目。
+
+**1498fe2 复核：**[264 条四平台桌面回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1498fe2-ui-receipts.json)关联 346 个不同的原回调，325 个在四个平台均执行，542 个未关联。[逐回调结果](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1498fe2-ui-summary.json)。后续 83ed72c 的本机真实窗口另测布局尺寸、面板显隐、Diff 模式、重开和恢复默认；这些本机操作不计入 1498fe2 的四平台覆盖数。

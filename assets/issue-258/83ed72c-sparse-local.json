@@ -1,0 +1,80 @@
+{
+  "package": {
+    "target": "darwin-arm64",
+    "sourceSha": "83ed72c2057f63648abed3b2fa1509fa8b465b05",
+    "filesVerified": 1813,
+    "protocol": "initialize/health/version/capabilities/subscription/tasks/EOF/restart identity passed",
+    "native": {
+      "sqlite": true,
+      "pty": true
+    },
+    "secretAdapter": "temporary-keychain",
+    "state": "configuration revision and mutation receipt survived restart",
+    "recovery": "encrypted CLI capsule restored identity and public configuration",
+    "terminals": "real repository PTY, independent renderer ACK, input/resize/exit/close passed",
+    "repositories": "packaged registration/status/diff/log/file passed without ssh-client",
+    "node": "v22.22.0",
+    "electron": "not resolvable"
+  },
+  "ssh": [
+    {
+      "target": "darwin-arm64",
+      "protocol": {
+        "major": 1,
+        "minor": 6
+      },
+      "sourceSha": "83ed72c2057f63648abed3b2fa1509fa8b465b05",
+      "version": "0.11.0",
+      "sha256": "049f0aea10b995d3e6d8c8a32df691829352f78098ea68b517f4bc12161ecad2",
+      "manifestSha256": "f52c64e0c952d6304b452ffb6a824ce119a87af0d0fcd1ece571dd27577faf8a"
+    },
+    {
+      "target": "darwin-arm64",
+      "owner": "3afefd25-8cfd-40b7-a890-bacece40a36b",
+      "verified": [
+        "SSH pin",
+        "install",
+        "Agent parity",
+        "worktree safeguards",
+        "PTY ACK",
+        "proxy fetch",
+        "submodule sync/update",
+        "cancel",
+        "interrupted write not replayed",
+        "unknown version and damaged upgrade",
+        "offline catalog",
+        "reconnect receipt",
+        "damaged archive refused"
+      ]
+    }
+  ],
+  "suites": {
+    "protocol": [
+      "# pass 13",
+      "# fail 0",
+      "# skipped 0"
+    ],
+    "sdk": [
+      "# pass 11",
+      "# fail 0",
+      "# skipped 0"
+    ],
+    "agent": [
+      "# pass 107",
+      "# fail 0",
+      "# skipped 3"
+    ],
+    "web": [
+      "# pass 332",
+      "# fail 0",
+      "# skipped 0"
+    ],
+    "gateway": [
+      "# pass 2",
+      "# fail 0",
+      "# skipped 0"
+    ]
+  },
+  "sourceClean": true,
+  "scope": "sparse macOS arm64 standalone Agent, official Node 22.22.0; no legacy sources or Electron"
+}

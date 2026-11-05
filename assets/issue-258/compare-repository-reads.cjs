@@ -120,7 +120,7 @@ let old, host, client, trace;
   const { superviseUiAgent, frameTransport, AgentClient } = require(
     p.join(root, "packages/agent-client/dist/node"),
   );
-  const bundle = p.join(root, "apps/desktop/dist/agent-runtime");
+  const bundle = process.env.ALUNE_BENCH_PACKAGE || p.join(root, "apps/desktop/dist/agent-runtime");
   const manifest = JSON.parse(
     fs.readFileSync(p.join(bundle, "manifest.json"), "utf8"),
   );

@@ -94,7 +94,7 @@ async function until(test, description) {
   const oldId = (
     await req("POST", "/repositories", { source: "local", path: repo })
   ).id;
-  const pkg = p.join(cwd, "apps/desktop/dist/agent-runtime"),
+  const pkg = process.env.ALUNE_BENCH_PACKAGE || p.join(cwd, "apps/desktop/dist/agent-runtime"),
     manifest = require(p.join(pkg, "manifest.json"));
   assert.equal(manifest.sourceSha, sha);
   assert.equal(manifest.dirty, false);

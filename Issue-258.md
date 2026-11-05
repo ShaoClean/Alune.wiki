@@ -151,3 +151,13 @@ acd7380 的[176 个冻结共享导出](https://raw.githubusercontent.com/wiki/Sh
 [四平台安装、升级和回退](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/3b3a1c2-native-release-cycle.json)全部通过，核对真实安装器哈希和应用内下载/重启；该次托管安装器仍从完整检出构建。[1498fe2 的安装器作业](https://github.com/ShaoClean/Alune/actions/runs/42098256878)开始强制使用无旧源码检出。[旧依赖审计](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/3b3a1c2-retirement-imports.json)由 35 个文件 95 处降到 24 个文件 54 处：53 处旧 server、1 处旧 SSH、0 处旧 shared；计数只含静态引用和清单，不包含动态拼接。保留正式旧入口和历史回归。Windows 独立作业在原生依赖编译、Agent 测试后停在既有 Web 弹窗守卫测试的 Windows 盘符拼接错误；后续提交修正原测试，未跳过断言。macOS 单测 14 运行器被托管平台拒绝配置，改为受支持的 15 arm64。
 
 [实际界面台账](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/3b3a1c2-ui-summary.json)：264 条场景回执，346/888 个原回调已关联，324 个四平台均有回执，542 个尚未关联。冻结旧版 3 个跨登记目录的文件操作仍待决定，未变更授权边界、普通默认入口或发布配置。本轮不作为删除旧代码后的第二轮验收。
+
+## 1498fe2：四平台从未检出旧服务源码的候选安装器实际升级、回退
+
+[四份作业、安装器哈希和原生更新回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1498fe2-native-release-cycle.json)：Windows x64、Linux x64、macOS arm64/x64 全部通过。每份作业先后在安装前后验证旧工作区、旧依赖与预构建输出不存在，然后从源码打包并在同一平台执行原版安装、候选升级/数据验证、回退和应用内下载重启。旧源码仍在仓库历史和普通入口；这不代替正式删旧后的第二轮验收。
+
+1498fe2 的 Windows 独立 Agent 作业通过，包括此前失败的完整 Web 单测和独立打包 SSH；[Linux 网关进程](https://github.com/ShaoClean/Alune/actions/runs/42098256843/job/127493915064)在 Web 332 项通过后出现 SIGSEGV，没有 JS 错误栈。macOS 本机五轮网关/工作区未复现；83ed72c 增加托管 Linux 原生栈诊断，不上传进程内存、不自动重试、不放宽断言。仅安装器四平台全绿，不能据此把整套独立作业标绿。
+
+83ed72c 从全新检出重建并核验[1,813 个文件和包内 SSH 原生能力](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/83ed72c-sparse-local.json)。[与冻结旧版的 159 个场景](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/83ed72c-http-receipts.json)再次关联 124/127 个不同 HTTP 入口；[已登记/未登记 SFTP 范围对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/83ed72c-ssh-scope.json)明确三个未放行的接口。对照工具可传入 ALUNE_BENCH_PACKAGE，仍验证源提交和 clean 标记，无需覆盖常规桌面构建。平台写入使用隔离的回环测试服务。
+
+**83ed72c 性能：**同机 macOS arm64、官方 Node 22.22.0、冻结旧版和本次从干净检出打包的 Agent，small、5,000 文件、64 MiB 和 LFS 四组仓库各取冷/热 20 次。[交替采样原始数据](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/83ed72c-performance.json) · [80/80 个阈值单元通过](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/83ed72c-performance-comparison.json)。仍保留前一候选 94c38ca 首轮的超限记录，不将本机结果外推到其他 CPU、网络和 UI 绘制。
