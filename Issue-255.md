@@ -1,6 +1,6 @@
 # Agent P6：AI 草稿、PR/MR 协作与工作区资源
 
-[执行 Issue #255](https://github.com/ShaoClean/Alune/issues/255) · [总计划 #248](Issue-248) · [P5](Issue-254)。状态：实现完成，真实 GitHub 测试 PR 的读写已验收；GitLab 授权读写待验收；不放行默认入口。2026-11-05（北京时间）。
+[执行 Issue #255](https://github.com/ShaoClean/Alune/issues/255) · [总计划 #248](Issue-248) · [P5](Issue-254)。状态：P6 阶段验收完成。GitHub 与自建 HTTPS GitLab 的授权读写均已验证，默认入口保持原状。2026-11-05（北京时间）。
 
 代码：基于 `cad0347` 的 `codex/agent-p6-collaboration`，提交 `a0be5e7b99f5ea733b93d04aa0dc1d3e0b6aea0e`。[代码 PR #266](https://github.com/ShaoClean/Alune/pull/266) 目标为 P5；[最终提交 4317c62](https://github.com/ShaoClean/Alune/commit/4317c62093b182f51430f844f737483674604d57) 的四平台 CI 已通过。
 
@@ -66,4 +66,13 @@
 - [普通评论](https://github.com/ShaoClean/Alune/pull/267#issuecomment-6652753062)：真实评论成功后，测试传输层丢弃返回给客户端的成功响应并断开。重启后按原操作 ID 查到 succeeded，同 ID 再提交被拒绝；GitHub 讨论中该评论恰好一条。这是客户端丢回执的实测，不是伪造 GitHub 返回未知状态。
 - [行内审阅评论](https://github.com/ShaoClean/Alune/pull/267#discussion_r4477897890)：Agent 在新增文件右侧第 2 行发出，走讨论接口读回并验证路径、行号。没有执行审批他人 PR。创建、普通评论、行内评论、关闭、合并五笔持久回执均在后续独立进程中查到。
 - 起草：真实 GitHub 分支比较、提交 SHA、文件和补丁进入本机确定性模型夹具，未向外部 AI 发送请求。模型请求里没有 GitHub 凭据，返回的草稿版本与真实比较快照一致。
-- [脱敏验收数据](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-255/github-live.json)。GitLab.com / HTTPS 自建 GitLab 的匿名列表、详情和文件已测；带账号的讨论读取及真实 MR 写入仍待授权的 GitLab 测试项目，不能用 GitHub 实测代替。
+- [脱敏验收数据](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-255/github-live.json)。GitLab.com / HTTPS 自建 GitLab 的匿名列表、详情和文件已测；当时尚缺 GitLab 带账号的讨论与真实 MR 写入证据，后续补验见下。
+
+### 自建 HTTPS GitLab 登录后实测与收尾
+
+在获准的测试项目中，用同一 macOS arm64 独立 Agent 包和隔离状态目录建立了两条临时分支。只有合成测试文本，不涉及业务分支。以下结果来自生产 stdio RPC 和 GitLab 状态回读：
+
+- 预览真实分支比较、创建草稿 MR，核对详情、文件、账号和草稿权限；起草使用真实提交和补丁、本机确定性模型，模型没有收到 GitLab 凭据。
+- 普通评论成功后丢弃客户端回执，重启查到成功记录；用原操作 ID 重发被拒绝。登录后的讨论列表中该评论只有一条。另通过行内讨论接口发布评论，从讨论页读回并核对文件路径及新增第 2 行。
+- Agent 关闭 MR；独立 GitLab API 确认 closed 且未合并。创建、普通评论、行内评论、关闭四份持久回执均在新进程中查到。按预期 SHA 删除测试分支，再查询确认两条远端引用均不存在。随后复核已关闭 MR 的列表与讨论分页，以及关闭后不可再次关闭或合并。
+- 此次按授权关闭 MR，未执行 GitLab 真实合并；GitHub 的真实合并与 GitLab 合并夹具分别见上文。GitLab.com 实测范围为匿名读取，登录后实测范围为自建 GitLab。四平台 CI 及上述验收满足 P6 的阶段交接要求，不切换生产默认入口。
