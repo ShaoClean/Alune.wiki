@@ -1,5 +1,5 @@
 {
-  "candidate": "5a2fe73462f843dd70d123602a55943ddffc25ce",
+  "candidate": "f6b152ba875e11f921a3263f13e26dfeeceb0319",
   "stage": "before-retirement",
   "status": "not-approved",
   "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
@@ -17,7 +17,18 @@
     "remainingUnassociated": 404,
     "notProjectCompletionRate": true
   },
-  "latestSameSourceFourPlatformRegression": "pending final Windows/Intel desktop results",
+  "latestSameSourceFourPlatformRegression": {
+    "status": "incomplete",
+    "checksSnapshot": {
+      "passed": 35,
+      "failed": 1,
+      "cancelled": 13,
+      "policySkipped": 1
+    },
+    "WindowsInstallerFailure": "published releases.atom returned HTTP 404; native update not proved",
+    "externalState": "recent workflow runs subsequently return HTTP 404 and are absent from Actions list; cause unconfirmed, user clarification pending",
+    "completeFourPlatformPassed": false
+  },
   "performance": {
     "initialComplete": {
       "source": "d5d10da",
@@ -46,7 +57,7 @@
   "afterRetirementFullRegressionExecuted": false,
   "blockers": [
     "complete P0 acceptance entries remain unassociated",
-    "performance cold large-file Diff p95 exceeds the frozen threshold",
-    "latest same-source four-platform desktop receipts still being collected"
+    "performance cold large-file Diff p95 exceeds frozen threshold",
+    "latest same-source four-platform jobs cancelled or records removed; actual update verification returned 404"
   ]
 }
