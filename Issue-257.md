@@ -121,3 +121,9 @@ Worktree 场景通过面板取消创建、实际创建新分支与磁盘目录�
 较慢的标签操作会显示“创建标签进行中”“从标签检出进行中”等具体标题，测试原先只识别“Git 操作进行中”。现在通过 info 类型、进行中标题和“取消操作”动作识别进度，只关闭提示、不取消任务；成功提示也按 success 类型及本轮已验证操作识别，其他错误仍失败。临时 Git post-checkout hook 延迟实际检出完成，核对恰好三次真实检出；必须等标签操作结束后再切分支，不能用 refs 已移动替代请求已结束。
 
 Linux 的配置读取在变更期间报告 Task cancelled，已做固定时序前后对照。适配层只对列出的当前元数据视图处理本地失效；使用原主机/资源和冻结参数重读。还发现“真正的读取失败与失效通知同到”会被旧逻辑重试，以及调用者修改参数对象会改变后续读取；新增拒绝重试未知结果/真实错误、固定原参数的回归后通过。[12 项适配器测试与 337 项 Web 单测记录](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/6410cb5-live-read-regressions.json)。这些是受控协议单测；文件/Diff 快照、取消、写入不据此重放，不能将它们计为四平台 UI 通过。
+
+## 6410cb5 四平台结果；1642bbb 作者与配置补验
+
+6410cb5 的四平台桌面/安装回归已全部通过：[360 条场景回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/6410cb5-ui-receipts.json)对应 422/888 个不同原回调，399 个在四个平台都有记录；[466 个尚未关联的条目](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/6410cb5-ui-summary.json)继续保留。来源代码与 CI 合成提交的 Git tree 已核对相同。不能把静态可识别的 888 个都记成已操作通过。
+
+1642bbb 在真实候选窗口另使用独立的 file:// 浅克隆，保留不同的已暂存与未暂存文本。[作者与仓库提示的本机 9/9 个回调](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1642bbb-context-local.json)有以下证据：取消不写 user.name/user.email；保存后只改变该仓库本地配置，隔离的全局配置逐字节未变；重新打开配置生效。临时损坏本地配置后出现真实读取错误，恢复原字节并点击重试才恢复。暂时移走裸上游使补齐历史失败，检查 HEAD/index/工作区未变后，恢复上游并显式重试，浅克隆标记消失且历史从 1 条增长。移除远端后通过提示进入远端表单并恢复地址。最后只移除应用登记，保留所有 Git 数据。合并本机回放共 84 个场景；这部分尚不计为四平台通过。

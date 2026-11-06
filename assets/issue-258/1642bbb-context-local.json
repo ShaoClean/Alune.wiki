@@ -1,0 +1,67 @@
+{
+  "source": "1642bbbd4a4d6ca5be7049cc9e68ea8d6ce82141",
+  "scope": "macOS arm64 actual candidate UI; isolated shallow file:// upstream; only test repositories and test-owned global config; not four-platform proof",
+  "originalCallbacks": 9,
+  "executed": 9,
+  "scenarios": [
+    {
+      "ui": [
+        "UI-035"
+      ],
+      "scenario": "cancel author settings without writing either key, then save both local keys and reopen; global Git configuration, HEAD, index and working bytes remain unchanged",
+      "executed": [
+        "ui-handler:apps/web/src/components/RepositoryContextNotice.tsx:FeedbackNotice.onAction:124",
+        "ui-handler:apps/web/src/components/RepositoryContextNotice.tsx:Input.onChange:177",
+        "ui-handler:apps/web/src/components/RepositoryContextNotice.tsx:Input.onChange:209",
+        "ui-handler:apps/web/src/components/RepositoryContextNotice.tsx:AluneModal.onCancel:158",
+        "ui-handler:apps/web/src/components/RepositoryContextNotice.tsx:AluneModal.onOk:159"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-035",
+        "UI-072"
+      ],
+      "scenario": "a malformed local Git config reports an actual context read error; restore its exact bytes and explicitly retry to recover the saved author without touching HEAD, index or working files",
+      "executed": [
+        "ui-handler:apps/web/src/components/RepositoryContextNotice.tsx:FeedbackNotice.onAction:93"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-035"
+      ],
+      "scenario": "a real shallow fetch fails while its isolated upstream is unavailable; inspect unchanged Git state, restore the upstream and explicitly retry to acquire full history without altering HEAD or user edits",
+      "executed": [
+        "ui-handler:apps/web/src/components/RepositoryContextNotice.tsx:FeedbackNotice.onAction:140",
+        "ui-handler:apps/web/src/components/RepositoryContextNotice.tsx:FeedbackNotice.onAction:148"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-035",
+        "UI-034"
+      ],
+      "scenario": "the missing-remote notice opens remote management; add the isolated upstream through its form and preserve the original Git content",
+      "executed": [
+        "ui-handler:apps/web/src/components/RepositoryContextNotice.tsx:FeedbackNotice.onAction:111"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    }
+  ]
+}
