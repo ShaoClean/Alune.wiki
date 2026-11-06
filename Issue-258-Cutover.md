@@ -4,7 +4,7 @@
 
 状态：**未放行**。当前保留旧默认入口、apps/server、packages/ssh-client 与 packages/shared。删旧后的第二轮回归尚未执行。本页给出待执行的步骤；历史四平台安装器回退成功，不等同于正式切换完成。
 
-2026-11-07 当前候选为 `42faf90`。[删旧前实际缺口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-gate-missing.json)仍包括完整 P0 逐项回执、性能及当前四平台安装/更新证据。执行顺序已确认，当前保留在证据门槛；不将缺少证据解释为需要再次批准切换。迁移前副本和原版安装器校验记录继续保留，不启用自动过期删除。
+2026-11-07 当前候选为 `1ca6c59`。GitHub 手动触发明确返回账号级 Actions 禁用（HTTP 422）；须先由 GitHub 侧解除，仓库代码或 enabled 开关无法替代。[删旧前实际缺口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1ca6c59-gate-missing.json)仍包括完整 P0 逐项回执、性能及当前四平台安装/更新证据。执行顺序已确认，当前保留在证据门槛；不将缺少证据解释为需要再次批准切换。迁移前副本和原版安装器校验记录继续保留，不启用自动过期删除。
 
 ## 版本和权限兼容
 

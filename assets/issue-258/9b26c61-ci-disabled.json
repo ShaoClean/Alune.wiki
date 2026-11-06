@@ -1,0 +1,23 @@
+{
+  "source": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+  "observedAt": "2026-11-06T19:04:41.934425+00:00",
+  "repository": "ShaoClean/Alune",
+  "actionsEnabledAtRepository": true,
+  "workflowActive": true,
+  "manualDispatch": {
+    "command": "gh workflow run unit-tests.yml --ref codex/agent-p8-p9 --repo ShaoClean/Alune",
+    "httpStatus": 422,
+    "message": "Actions has been disabled for this user.",
+    "request": "https://api.github.com/repos/ShaoClean/Alune/actions/workflows/363111209/dispatches",
+    "runCreated": false
+  },
+  "confirmedCiBlocker": "account-level Actions disablement; repository code or its enabled switch cannot lift this restriction",
+  "publicStableFeed": {
+    "url": "https://github.com/ShaoClean/Alune/releases.atom",
+    "lastResult": "HTTP 404",
+    "relationshipToActionsDisablement": "not established"
+  },
+  "draftPrStillOpen": true,
+  "defaultEntrySwitched": false,
+  "legacyRetired": false
+}

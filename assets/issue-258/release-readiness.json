@@ -1,5 +1,5 @@
 {
-  "candidate": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
+  "candidate": "1ca6c5978f0816a4db62fdb943397b9f85ed22d3",
   "stage": "before-retirement",
   "status": "not-approved",
   "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
@@ -7,18 +7,19 @@
     "covered": 127,
     "total": 127,
     "pairedCases": 162,
-    "proof": "42faf90-http-receipts.json",
+    "proof": "1ca6c59-http-receipts.json",
     "scope": "observable response projections and side effects; explicitly approved directory grants are an intentional authorization strategy change"
   },
   "localUi": {
-    "source": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
+    "source": "1ca6c5978f0816a4db62fdb943397b9f85ed22d3",
     "platform": "darwin-arm64",
-    "scenarioReceipts": 139,
-    "associated": 513,
+    "scenarioReceipts": 145,
+    "workbenchScenarios": 134,
+    "associated": 529,
     "total": 888,
-    "unassociated": 375,
+    "unassociated": 359,
     "notProjectCompletionRate": true,
-    "proof": "42faf90-ui-local-summary.json"
+    "proof": "1ca6c59-ui-local-summary.json"
   },
   "lastCompleteFourPlatformUi": {
     "source": "177949d",
@@ -29,8 +30,10 @@
     "notCurrentCandidate": true
   },
   "latestSameSourceFourPlatformRegression": {
-    "status": "unavailable; no new jobs or checks after push and draft reopen",
-    "proof": "42faf90-ci-unavailable.json",
+    "status": "blocked: account-level GitHub Actions disablement",
+    "httpStatus": 422,
+    "message": "Actions has been disabled for this user.",
+    "proof": "1ca6c59-ci-disabled.json",
     "completeFourPlatformPassed": false
   },
   "performance": {
@@ -77,48 +80,33 @@
     ],
     "status": "failed; all complete runs preserved, thresholds unchanged",
     "proof": "42faf90-performance-comparison.json",
-    "diagnostic": "42faf90-gc-diagnostic.json; not gate evidence"
+    "diagnostic": "42faf90-gc-diagnostic.json; not gate evidence",
+    "latestFullMeasurementSource": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
+    "runtimeEquivalenceProof": "1ca6c59-runtime-equivalence.json",
+    "currentCandidatePassClaimed": false
   },
   "realProviderWriteDecision": "reuse P6 original GitHub/self-hosted GitLab evidence with current isolated regression",
   "defaultEntrySwitched": false,
   "legacyImplementationRetired": false,
   "afterRetirementFullRegressionExecuted": false,
   "blockers": [
-    "complete P0 acceptance entries remain unassociated",
-    "four warm status/terminal latency cells exceed frozen thresholds",
-    "public stable update source returns HTTP 404; current four-platform Actions jobs have not been generated"
+    "complete P0 assertions remain unassociated",
+    "unchanged measured Agent runtime previously failed four warm status/PTY performance cells; no new pass claimed",
+    "GitHub API explicitly rejects dispatch with account Actions disabled; four-platform CI cannot run",
+    "public stable update feed still returned HTTP 404; relationship to Actions disablement unconfirmed"
   ],
   "cleanSparseCheckout": {
-    "source": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
+    "source": "1ca6c5978f0816a4db62fdb943397b9f85ed22d3",
     "platform": "darwin-arm64",
     "passed": true,
-    "proof": "42faf90-sparse-local.json",
+    "proof": "1ca6c59-sparse-local.json",
     "notAfterRetirement": true
   },
   "currentCandidateLedger": {
     "total": 2758,
-    "associated": 816,
-    "unassociated": 1942,
-    "missingInstalledUpgradePlatforms": [
-      "darwin-arm64",
-      "darwin-x64",
-      "linux-x64",
-      "win32-x64"
-    ],
-    "missingGates": [
-      "performance",
-      "darwin-arm64:native-update",
-      "darwin-x64:native-update",
-      "darwin-x64:clean-checkout",
-      "darwin-x64:packaged-agent",
-      "linux-x64:native-update",
-      "linux-x64:clean-checkout",
-      "linux-x64:packaged-agent",
-      "win32-x64:native-update",
-      "win32-x64:clean-checkout",
-      "win32-x64:packaged-agent"
-    ],
-    "proof": "42faf90-gate-missing.json",
+    "associated": 832,
+    "unassociated": 1926,
+    "proof": "1ca6c59-gate-missing.json",
     "notProjectCompletionRate": true
   }
 }

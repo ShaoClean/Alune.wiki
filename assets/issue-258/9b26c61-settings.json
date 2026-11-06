@@ -1,0 +1,269 @@
+{
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "candidate": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+  "target": "darwin-arm64",
+  "scope": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+  "rows": [
+    {
+      "scenario": "create isolated host profile",
+      "route": "POST /connections",
+      "result": "equal",
+      "projection": {
+        "name": "temporary label",
+        "host": "127.0.0.1",
+        "port": 23452,
+        "username": "parity",
+        "authType": "sshAgent"
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "list host with auth presence and status",
+      "route": "GET /connections",
+      "result": "equal",
+      "projection": [
+        {
+          "name": "temporary label",
+          "host": "127.0.0.1",
+          "port": 23452,
+          "username": "parity",
+          "authType": "sshAgent",
+          "hasAuth": false,
+          "status": "unknown"
+        }
+      ],
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "get host with auth presence and status",
+      "route": "GET /connections/:id",
+      "result": "equal",
+      "projection": {
+        "name": "temporary label",
+        "host": "127.0.0.1",
+        "port": 23452,
+        "username": "parity",
+        "authType": "sshAgent",
+        "hasAuth": false,
+        "status": "unknown"
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "stored password appears as presence only",
+      "route": "GET /connections/:id",
+      "result": "equal",
+      "projection": {
+        "name": "second fixture profile",
+        "host": "127.0.0.1",
+        "port": 23452,
+        "username": "parity",
+        "authType": "password",
+        "hasAuth": true,
+        "status": "unknown"
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "read proxy settings",
+      "route": "GET /network-proxy",
+      "result": "equal",
+      "projection": {
+        "enabled": false,
+        "protocol": "http",
+        "host": "",
+        "port": 8080,
+        "authEnabled": false,
+        "hasCredentials": false
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "save local proxy address",
+      "route": "PUT /network-proxy",
+      "result": "equal",
+      "projection": {
+        "enabled": true,
+        "protocol": "http",
+        "host": "127.0.0.1",
+        "port": 19361,
+        "authEnabled": false,
+        "hasCredentials": false
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "offline proxy route summary",
+      "route": "GET /network-proxy/connections",
+      "result": "equal",
+      "projection": [
+        {
+          "name": "temporary label",
+          "connected": false,
+          "connecting": false,
+          "pendingReconnect": false,
+          "activeTasks": 0,
+          "forwarding": "disconnected"
+        }
+      ],
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "empty names and associations",
+      "route": "GET /access-tokens",
+      "result": "equal",
+      "projection": [],
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "save named token without leaking it",
+      "route": "POST /access-tokens",
+      "result": "equal",
+      "projection": [
+        {
+          "name": "read tests",
+          "scope": null,
+          "associations": []
+        }
+      ],
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "rename named token without changing secret",
+      "route": "PUT /access-tokens/:id",
+      "result": "equal",
+      "projection": [
+        {
+          "name": "renamed token",
+          "scope": null,
+          "associations": []
+        }
+      ],
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "delete named token",
+      "route": "DELETE /access-tokens/:id",
+      "result": "equal",
+      "projection": [],
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "read default logging preferences",
+      "route": "GET /logs/settings",
+      "result": "equal",
+      "projection": {
+        "level": "INFO",
+        "retentionDays": 14,
+        "maxTotalMB": 200,
+        "customDirectory": null
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "save log limits",
+      "route": "PUT /logs/settings",
+      "result": "equal",
+      "projection": {
+        "level": "DEBUG",
+        "retentionDays": 9,
+        "maxTotalMB": 24,
+        "customDirectory": null
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "report renderer diagnostic",
+      "route": "POST /logs/client",
+      "result": "equal",
+      "projection": true,
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "read actual diagnostic from history",
+      "route": "GET /logs/recent",
+      "result": "equal",
+      "projection": {
+        "level": "WARN",
+        "message": "P0 synthetic diagnostic",
+        "source": "web"
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "read AI commit defaults",
+      "route": "GET /ai/settings",
+      "result": "equal",
+      "projection": {
+        "providerId": null,
+        "modelId": null,
+        "language": "zh-CN",
+        "format": "conventional",
+        "prompt": ""
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "save provider without sending a network request",
+      "route": "POST /ai/providers",
+      "result": "equal",
+      "projection": {
+        "name": "local fixture",
+        "enabled": true,
+        "protocol": "openai",
+        "baseUrl": "http://127.0.0.1:9/v1",
+        "models": [
+          {
+            "id": "fake",
+            "name": "fixture model",
+            "enabled": true
+          }
+        ],
+        "hasApiKey": true
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "update model display name",
+      "route": "PUT /ai/providers/:id",
+      "result": "equal",
+      "projection": {
+        "name": "local fixture",
+        "enabled": true,
+        "protocol": "openai",
+        "baseUrl": "http://127.0.0.1:9/v1",
+        "models": [
+          {
+            "id": "fake",
+            "name": "updated fixture",
+            "enabled": true
+          }
+        ],
+        "hasApiKey": true
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "select model for commit drafts",
+      "route": "PUT /ai/commit-settings",
+      "result": "equal",
+      "projection": {
+        "providerId": "<selected provider>",
+        "modelId": "fake",
+        "language": "en",
+        "format": "natural",
+        "prompt": "fixture prompt"
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "remove offline SSH profile",
+      "route": "DELETE /connections/:id",
+      "result": "equal",
+      "projection": {
+        "remaining": 0
+      },
+      "observedFrozenMethods": []
+    }
+  ]
+}

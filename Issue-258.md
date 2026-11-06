@@ -286,3 +286,30 @@ ebd76e3 的[Linux/Windows 回执](https://raw.githubusercontent.com/wiki/ShaoCle
 [删旧前部分回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-before-retirement-partial.json)与完整 2,758 个 P0 ID 运行同一门槛脚本，实际非零退出。[缺口报告](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-gate-missing.json)：816 个 ID 关联本候选断言，1,942 个未关联；当前源码的四平台原生安装/升级/更新证据未齐，性能门槛失败。这是证据关联状态，不是项目完成率，也不能用先前候选的四平台成功替代。
 
 [当前放行状态](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/release-readiness.json)保持 not-approved。保留普通旧入口、全部旧实现、兼容层及迁移前副本；条件满足后继续按[切换/退役顺序](Issue-258-Cutover)执行，不重新请求已明确的执行授权。
+
+
+## 1ca6c59：补齐文件/终端交互，并确认账号级 CI 阻塞（2026-11-07）
+
+最新源码 [`1ca6c59`](https://github.com/ShaoClean/Alune/commit/1ca6c5978f0816a4db62fdb943397b9f85ed22d3)，工作树干净。新增修复在文件选择切换时核对 FileState 的请求路径，防止前一文件的已读内容、刷新内容或错误被标到新路径；同路径刷新仍保留旧内容，特殊文件的静态说明不标记为等待读取。[同一断言的旧代码失败/修复后通过](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1ca6c59-preview-owner-regression.json)已归档。Markdown 测试夹具现在同步所选路径与读取结果路径，原有 Markdown 检测断言保留。
+
+新增真实交互涵盖：长文件切换后的阅读位置、Blame 忽略空白/真实忽略文件仍固定父版本、返回工作区和提交信息浮层；终端 Home/End 与原生指针调整后用包内 Node 验证实际 PTY 行数，8 个独立会话达到上限并由全局列表逐个确认关闭；仓库提示显示规范 Worktree 路径，Escape 与选择标签均能关闭且不改变归属/顺序。滚动步骤等待真实 scroll 事件，焦点使用已有原生激活 helper。POSIX 夹具固定 /bin/sh，Windows 保留系统命令解释器。
+
+本提交的[原生 write/restore](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1ca6c59-desktop-ui.log)完整通过，工作区场景从 128 增至 **134**。[145 条本机回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1ca6c59-ui-local-receipts.json)关联 **529/888** 个原回调（比 42faf90 增加 16），[359 个仍未关联](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1ca6c59-ui-local-summary.json)；只代表 macOS arm64，不是四平台通过或项目完成率。
+
+[再次从全新稀疏检出验证](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1ca6c59-sparse-local.json)：从未检出三个旧工作区或旧 dist；Agent **116 通过/3 条件跳过**、协议 13、SDK 11、Web **342**、网关 2、运行时下载 4 均无失败。三个跳过包括 Windows 专属场景及需要旧检出的对照，不能计作平台通过。[包内 1,821 个文件与加密恢复](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1ca6c59-sparse-package-tests.log)、[隔离包真实 SSH](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1ca6c59-sparse-isolated-ssh.log)、[实际 1.0–1.7 协商/拒绝](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1ca6c59-protocol.log)通过，最后源码仍干净。主工作树另以冻结旧实现完成[162 场景、127/127 旧 HTTP 操作对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1ca6c59-http-receipts.json)，[176 个共享导出/168 个运行时场景](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1ca6c59-models.json)仍一致。
+
+### CI 的明确阻塞原因
+
+原先只能观察到 404 与新作业未生成；本轮用手动触发取得了更明确的[原始错误](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1ca6c59-dispatch.log)：
+
+> HTTP 422: Actions has been disabled for this user.
+
+[结构化记录](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1ca6c59-ci-disabled.json)保留命令、端点和源码。仓库开关 enabled、工作流 active 不能解除这个账号级限制；未创建成功作业。当前需要 GitHub 侧恢复账号 Actions，才可能生成新的四平台验收。未擅自改变仓库可见性、令牌权限或给更新器注入私有令牌。公开稳定版更新源先前返回 404，与 Actions 禁用是否同因尚无证据。
+
+### 仍不放行切换和退役
+
+本轮后续改动只涉及前端及验收代码。[包内 1,821 个文件均与 42faf90 同 SHA-256，计时所用 Agent/SDK/Git/PTY 源码也未改变](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1ca6c59-runtime-equivalence.json)。因此保留 **42faf90 完整矩阵 76/80 未通过**的结论，不重新取一轮较好样本，也不将它改写成新源码的性能通过。该计时一直不含 Chromium 渲染。
+
+[本提交的部分放行回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1ca6c59-before-retirement-partial.json)再次用完整 2,758 个 ID 校验，[实际非零退出](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1ca6c59-gate-missing.json)：**832 个关联断言、1,926 个未关联**，性能未放行，当前四平台原生安装/升级/更新缺失。不得以该数字推算项目完成率。
+
+[最新状态](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/release-readiness.json)继续 not-approved。默认入口、旧实现、兼容层和迁移前副本均保留；账号限制解除后仍须补齐功能/性能及四平台证据，再按既定顺序执行切换、退役和删旧后的完整回归。

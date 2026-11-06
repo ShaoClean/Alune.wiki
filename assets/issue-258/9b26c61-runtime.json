@@ -1,0 +1,42 @@
+{
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "candidate": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+  "target": "darwin-arm64",
+  "scope": "frozen HTTP and Socket.IO against packaged Agent readiness, real Git cancellation and desktop PTY impact; compares stated effects and session identity, not wire envelopes",
+  "rows": [
+    {
+      "scenario": "authenticated application readiness",
+      "route": "GET /",
+      "result": "equal",
+      "projection": {
+        "ready": true,
+        "scope": "readiness only: legacy text response and negotiated Agent health are distinct wire formats"
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "cancel a pending Git fetch without changing refs or index",
+      "route": "POST /repositories/:id/operation/cancel",
+      "result": "equal",
+      "projection": {
+        "started": true,
+        "cancelled": true,
+        "remoteConnectionClosed": true,
+        "stateUnchanged": true
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "desktop impact includes the actual running local shell and empties after confirmed close",
+      "route": "GET /terminals/impact",
+      "result": "equal",
+      "projection": {
+        "location": "本机",
+        "source": "local",
+        "running": 1,
+        "afterClose": 0
+      },
+      "observedFrozenMethods": []
+    }
+  ]
+}

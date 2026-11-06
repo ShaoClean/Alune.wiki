@@ -198,3 +198,8 @@ ebd76e3 的[Linux/Windows 回执](https://raw.githubusercontent.com/wiki/ShaoCle
 ## 42faf90 的本机补验（2026-11-07）
 
 当前 JSON IPC 已在真实 Electron 与包内 Node 22.22.0 下完成 write/restore，128 个工作区场景通过。[139 条本机回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-ui-local-receipts.json)关联 513/888 个原回调，375 个仍未关联；不作为新的四平台交集。全新稀疏检出、Web 340 项与独立网关 2 项无失败。[完整结果与未放行门槛](Issue-258#42faf90继续-p9保留性能与-ci-阻塞2026-11-07)见 P9；默认入口未切换。
+
+
+## 1ca6c59 的后续补验（2026-11-07）
+
+文件预览不再把旧路径的结果套到新选择；同路径刷新仍保留内容，特殊文件静态提示不等待读取。原生工作区 134 场景和 write/restore 通过，Web 342 项无失败；145 条本机回执关联 529/888 个原回调，359 个仍未关联。[完整记录与账号 Actions 禁用的 HTTP 422 证据](Issue-258#1ca6c59补齐文件终端交互并确认账号级-ci-阻塞2026-11-07)。不将本机结果替代四平台验收，P8 继续开放。

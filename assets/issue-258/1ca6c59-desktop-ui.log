@@ -1,0 +1,147 @@
+Verified workbench scenario: collection list/overview/collect/grid, one real repository
+Verified workbench scenario: metric drill-down separates total and active repositories; 7/30/90-day commit counts match actual UTC Git commit dates
+Verified workbench scenario: dirty working tree and clean local repository appear in the correct metric, source segment and chart drill-downs
+Verified workbench scenario: date drill-down matches its sole contributing repository; source and activity ranking show the correct memberships
+Verified workbench scenario: language and attention filters, then open the chosen registered working tree from the detail table; Git state is unchanged
+Verified workbench scenario: Markdown relative link opens tracked source; Blame round-trip
+Verified workbench scenario: history row matches HEAD; selected commit exposes real changed files
+Verified workbench scenario: create and switch branch with staged edits; registered tag retains the original commit
+Verified workbench scenario: selected staged file opens real diff, toggles full-file view and closes
+Verified workbench scenario: register a separate repository by absolute path, inspect then open its workspace
+Verified workbench scenario: stash create, preview and pop restore original bytes without an extra stash entry
+Verified workbench scenario: open creation from the empty state, select untracked files and cancel without changes; create the stash and verify its real tracked and untracked blobs
+Verified workbench scenario: Escape closes the read-only stash preview; applying restores tracked and untracked content while retaining the exact stash object and original HEAD/index
+Verified workbench scenario: cancel dropping a stash then confirm: the stash ref disappears, but the applied files, index and HEAD are preserved
+Verified workbench scenario: a missing stash object fails the initial list without breaking repository status; remove only that test ref and explicitly retry to recover the empty stash list with HEAD, index and working bytes intact
+Verified workbench scenario: commit through workbench then amend HEAD without an extra commit
+Verified workbench scenario: create a tag at HEAD, push only to a disposable bare repository and filter tags
+Verified workbench scenario: reject duplicate and invalid tag names, cancel without changing refs, create a real annotated tag and filter by its annotation and commit hash
+Verified native Git tag read failure: fatal: missing object 1111111111111111111111111111111111111111 for refs/tags/ui-missing-object
+重试
+Verified workbench scenario: a malformed local ref makes tag reading fail visibly; after repairing only that temporary ref, explicit retry restores the original list without changing HEAD or valid tag objects
+Verified workbench scenario: cancel then confirm pushing all tags to the selected isolated remote; compare tag objects and prove the original remote is unchanged
+Verified workbench scenario: the selected remote becomes unavailable: local tag remains visible with unknown remote state; explicit retry after recovery reads the same remote object
+Verified workbench scenario: cancel tag checkout, create a branch at the tag, explicitly enter detached HEAD and switch back without changing the original branch or worktree
+Verified workbench scenario: cancel tag deletion, then remove only the local tag; the remote annotation object and commit stay intact
+Verified workbench scenario: a remote tag changed after confirmation opened: the lease rejects deletion, both refs remain intact and refreshing reports the conflicting object
+Verified workbench scenario: open deletion while its real Git remote read is pending behind a controlled local transport; after it completes explicitly select the loaded object and delete both refs, preserving HEAD and the other remote
+Verified workbench scenario: reject duplicate branch names and cancel without refs; create and switch, cancel renaming, then rename the active branch while preserving its commit, upstream and worktree
+Verified workbench scenario: cancel branch deletion, then confirm deleting an unmerged branch: Git rejects it and both branch refs retain their original commits
+Verified workbench scenario: cancel merge then merge the real source commit and file into the selected branch; delete the merged source ref while preserving its commit and the untouched main branch
+Verified workbench scenario: the branch row opens PR/MR creation with its exact source branch without changing Git refs
+Verified workbench scenario: malformed packed refs fail the initial branch list; restore the exact original bytes and explicitly retry, preserving main, the renamed branch and working content
+Verified workbench scenario: cancel author settings without writing either key, then save both local keys and reopen; global Git configuration, HEAD, index and working bytes remain unchanged
+Verified workbench scenario: a malformed local Git config reports an actual context read error; restore its exact bytes and explicitly retry to recover the saved author without touching HEAD, index or working files
+Verified workbench scenario: a real shallow fetch fails while its isolated upstream is unavailable; inspect unchanged Git state, restore the upstream and explicitly retry to acquire full history without altering HEAD or user edits
+Verified workbench scenario: the missing-remote notice opens remote management; add the isolated upstream through its form and preserve the original Git content
+Verified workbench scenario: add a named local remote and verify its address in the actual Git config
+Verified workbench scenario: change remote URL prefixes while retaining its repository path and input focus; cancel the form and verify no remote configuration or Git ref changed
+Verified workbench scenario: reject a duplicate remote without overwriting origin; save a trimmed name and local URL, then refresh an independently changed push URL
+Verified workbench scenario: copy fetch and push callbacks emit the independently configured values to a controlled renderer sink; the local OS clipboard is untouched
+Verified workbench scenario: refresh after externally removing only the test remote; its card disappears and all original remotes and Git content are preserved
+Verified workbench scenario: invalid local Git configuration fails the initial remote list; restore its exact bytes and explicitly retry to recover both original endpoints without altering Git content
+Verified workbench scenario: resolve an actual Git merge hunk, stage the chosen side, continue and verify both parents and committed bytes
+Verified workbench scenario: mouse file menu: invalid name cannot submit; stale rename preserves both versions; reread then rename moves only working bytes
+Verified workbench scenario: Shift+F10 file menu: cancel preserves the file; acknowledging deletes the working file and preserves the original staged blob
+Verified workbench scenario: clear a line selection, stage only one of two adjacent additions, cancel then confirm discarding the other; verify HEAD, index and working bytes
+Verified workbench scenario: keyboard branch picker: Escape preserves HEAD, then filtered Enter switches both ways and Git confirms each branch
+Verified workbench scenario: file reading position survives switching to a different real tracked file and back; restored content matches Git
+Verified workbench scenario: file search: matches correspond to actual source ranges, whole-word and case filters compose, previous/next wrap, invalid regex preserves ranges, closing clears highlights
+Verified workbench scenario: Blame whitespace and actual ignore-file options retain the pinned parent revision; return to the worktree resolves the original HEAD
+Verified workbench scenario: Blame focus popover resolves the actual commit hash and dismisses without changing the selected file version
+Verified workbench scenario: Blame follows a changed line to its actual parent commit, returns and opens its exact historical file; leaving the scoped history preserves that commit and Diff
+Verified workbench scenario: fullscreen history Diff navigates between the two real changed blocks then returns to the same detail
+Verified workbench scenario: filter the Git graph by actual commit hash, clear filters and restore the parent commit row
+Verified workbench scenario: advance a real branch between history pages: stale paging stops at its original 50 rows; explicit refresh loads every Git commit without duplicates across virtualized pages
+Verified workbench scenario: filter real commits by author; clearing the filter restores the selected commit and its exact file Diff
+Verified workbench scenario: toggle the selected historical file between full-file and changes-only Diff, enter focused reading and return to the same commit and file
+Verified workbench scenario: cancel then create a tag from historical commit details; the ref points to the selected old commit rather than HEAD, and the working branch stays unchanged
+Verified workbench scenario: compact history returns from details to the grid, then reopens the same selected Git commit
+Verified workbench scenario: inclusive date filters match Git, an invalid range keeps the last valid rows, and current-branch scope excludes the independent side branch
+Verified workbench scenario: follow a real rename into the old file path and select its exact original committed bytes
+Verified workbench scenario: keyboard limits change graph/detail geometry and viewing all changed files preserves the historical commit
+Verified workbench scenario: Home and Enter in the commit grid open the exact newest visible Git commit
+Verified workbench scenario: prime history through a real tag creation, scroll its cached graph and switch panels; returning preserves both scroll position and the selected commit
+Verified workbench scenario: a controlled delayed renderer frame and late visibility clamp cannot replace the retained history scroll position or selected commit
+Verified workbench scenario: a missing historical tree fails commit-file and Diff reads; restoring the exact object and using the notice retry recovers the same commit and file bytes
+Verified workbench scenario: a missing historical tree fails commit-file and Diff reads; restoring the exact object and using the inline retry recovers the same commit and file bytes
+Verified workbench scenario: a real verifier configuration error is shown by the graph; after restoring configuration, explicit retry reports unknown verification for the intentionally unavailable verifier, never unsigned or valid
+Verified workbench scenario: detail-level signature verification fails and explicitly retries against the same historical commit; the controlled unavailable verifier remains unknown rather than falsely verified
+Verified workbench scenario: a cached Blame link encounters a missing old commit; restoring that exact object and explicitly retrying opens the requested ancestor, not the newer HEAD
+Verified workbench scenario: a missing referenced commit fails the initial history list; repair only the test ref and explicitly retry to recover the exact ordered Git commits
+Verified workbench scenario: clear an empty filter using its own action, open rebase from the selected ancestor through both toolbar and row menu, cancel both plans and preserve every Git ref
+Verified workbench scenario: open a rebase plan from its exact graph commit, change and undo an action, reorder by button and keyboard, edit a message, preview and return without rewriting HEAD
+Verified workbench scenario: cancel skip and abort, edit and stage the first conflict, choose the incoming second conflict and continue twice; verify final messages, parents and bytes
+Verified workbench scenario: confirm skip on a reordered branch; only the remaining original patch is committed atop the same base
+Verified workbench scenario: a published plan requires acknowledgement; abort after staging a custom resolution restores original HEAD, index and working bytes and leaves remote ref intact
+Verified workbench scenario: terminal keyboard limits change actual PTY rows; native pointer drag restores the original height and retains output
+Verified workbench scenario: real terminal renders file bytes from its registered Git directory; maximize, restore and collapse retain the session output
+Verified workbench scenario: two PTYs have distinct output; Home/End and all-sessions switch ownership; cancel preserves both and explicit acknowledgement closes each separately
+Verified workbench scenario: eight distinct real PTYs disable the ninth create control; the global session list explicitly closes each and releases every tab
+Verified workbench scenario: keyboard navigation inside the view toolbar opens actual tracked files; signing dialog saves and reloads the SSH key reference on the local execution host
+Verified workbench scenario: push a branch, dismiss the keyboard push menu, fetch a new remote ref, push a tag and pull an incoming commit; verify local and bare refs independently
+Verified workbench scenario: cancel a force-with-lease operation, reject the wrong branch name, then explicitly confirm the correct name and verify the new upstream object
+Verified workbench scenario: cancel from the toolbar while a real pull is waiting for its loopback remote; connection closes, original control returns and refs, index and working bytes are unchanged
+Verified workbench scenario: open the Worktree panel from the keyboard, Escape closes it and returns focus to the toolbar
+Verified workbench scenario: cancel creation without a branch or directory, create and open a real worktree, then refresh a Git lock and verify directory removal is unavailable while locked
+Verified workbench scenario: dismiss the worktree menu with Escape and preserve focus; cancel removal and reject acknowledged removal of an untracked file without changing its bytes or branch
+Verified workbench scenario: after removing only the test sentinel, explicitly remove the clean directory; Git registration and its tab disappear, while its branch, the other worktree and the original selected repository survive
+Verified workbench scenario: switch repositories from the tree; a folded local group survives reload, temporarily expands for a worktree search and returns to its saved fold after clearing
+Verified workbench scenario: Alt+Up reorders actual repository rows and persists through reload without altering the tab strip or the selected worktree
+Verified workbench scenario: cancel a tree drag, then drop below a sibling; suppress the trailing click, verify the persisted order, active repository and unchanged Git worktree
+Verified workbench scenario: Escape dismisses the actions menu and returns focus; cancelling sidebar removal preserves the active registration, staged blob and working file
+Verified workbench scenario: confirm sidebar removal and reload: the registration and tab are gone, other registrations retain their order, HEAD, staged blob and working bytes are unchanged
+Verified workbench scenario: repository identity tooltip shows the canonical linked-worktree path; Escape and selecting the tab dismiss it without changing order or ownership
+Verified workbench scenario: select and immediately close the newly selected tab; navigate to the surviving neighbor and never reopen the closed registration
+Verified workbench scenario: keyboard reorders a real repository tab without changing its active repository; saved order and active ID survive a fresh route
+Verified workbench scenario: cancel and complete tab dragging; dismiss the keyboard menu without side effects, then close just the right-hand tab using the displayed count
+Verified workbench scenario: close left, other and last tabs, reopen all three registrations and verify the persisted active tab, order and physical worktree
+Verified workbench scenario: create and open a linked Worktree; switching back lists both real registrations at the same commit
+Verified workbench scenario: remove only the workspace registration, preserving the Git directory, index and HEAD
+Verified workbench scenario: create offline provider and manual model, edit its display name, disable/re-enable, save and find the persisted configuration after reload
+Verified workbench scenario: discover a model from a loopback provider, cancel an in-flight connection test, then verify a fresh explicit test reaches the configured service
+Verified workbench scenario: select persisted provider/model, English and natural language format; reopen to verify all values and custom prompt
+Verified workbench scenario: generate using the selected model and real staged bytes, exclude a distinct unstaged sentinel, undo to both original draft fields and preserve the Git index
+Verified workbench scenario: cancel model deletion then confirm and persist it; removing the default clears the selection without losing the saved prompt
+Verified workbench scenario: save an isolated log directory and retention limits, reload and verify directory, days and megabytes
+Verified workbench scenario: change both panel widths, visibility and Diff mode; verify native persistence and reopen settings
+Verified workbench scenario: reset layout to the original dimensions and unified Diff while preserving workspace tree groups and order
+Verified workbench scenario: invalid SSH profile cannot submit; save and reload a named SSH Agent profile without a password or connection attempt
+Verified workbench scenario: reject moving a local repository onto a disconnected SSH host; drag the host group, reopen the sidebar and verify its saved order and original repository ownership
+Verified workbench scenario: save a password profile with its optional password left blank, inspect the authentication method in list view and remove that isolated profile from card view
+Verified workbench scenario: discard unsaved proxy edits, save and reload HTTP host/port, route a HEAD through the loopback proxy and inspect the offline SSH profile
+Verified workbench scenario: cancel deletion preserves the profile; confirmed deletion removes it from both connections and the saved proxy status view
+Verified workbench scenario: select the self-hosted GitLab platform, apply a one-session token, open the selected MR and load its real file Diff
+Verified workbench scenario: select a renamed file and return, inspect and collapse request details, cancel both merge and close without changing platform state
+Verified workbench scenario: post one code discussion on adjacent added lines and see the resulting thread on the selected file
+Verified workbench scenario: post a comment through the discussion composer and see the same text in the resulting thread
+Verified workbench scenario: create a draft MR for the previewed source branch and open the returned request
+Verified workbench scenario: cross-repository center discovers saved source, composes platform and search filters, opens the exact new MR and returns to its filtered list
+Verified workbench scenario: clear search and select closed in one renderer turn: the state patch merges with the reset query, rather than restoring the previous title search
+Verified workbench scenario: narrow center drawer edits and clears filters, isolates the closed MR, restores filter after detail navigation and dismisses with cancel
+Verified workbench scenario: connect to the disposable pinned SSH peer, then explicitly authorize its exact canonical directory with read-only access by default
+Verified workbench scenario: explicitly choose read-write access, revoke the separate read grant and reload the real renderer; reconnecting to the same pinned Agent starts with no inherited directory grants
+Verified workbench scenario: remove the SSH profile and explicitly trust a newly created profile for that same persistent Agent; deleted cached ownership does not block reconnect or restore old directory grants
+Verified workbench scenario: branch overview refresh reads the real Git branch; selecting its row exposes the exact path, source/search filters retain it and the empty-state action clears the search
+Verified workbench scenario: a genuinely malformed Git config leaves the last known branch visibly stale; restoring its exact bytes and explicitly refreshing recovers status, and the detail strip opens that same repository
+Verified workbench scenario: Enter on the branch overview row opens its exact registered workspace while HEAD, all refs, Git index and working bytes remain unchanged
+Verified workbench scenario: initialize/update the actual HTTP-backed submodule to the exact recorded commit; verify child bytes, parent HEAD and unchanged gitlink index
+Verified workbench scenario: sync only the submodule URL from .gitmodules, then open its registered child in a new tab and read bytes from the expected child commit
+Verified workbench scenario: a genuinely malformed child Git config causes a visible extension read failure; restoring its exact bytes and clicking retry restores the same module without changing Git refs or indexes
+Verified workbench scenario: decode the committed PNG into its actual 1×1 dimensions, report the deliberately truncated working PNG as undecodable and preserve both original bytes and Git index
+Verified workbench scenario: the new-file deletion dialog requires acknowledgement; cancellation preserves the different staged and working versions of the same newly added file
+Verified workbench scenario: a concurrent edit invalidates the deletion preview without removing either version; explicit reread resets acknowledgement, and a second confirmation removes only the new file and its staged addition
+Verified workbench scenario: keyboard limits and native pointer capture resize sidebarWidth to measured/persisted values, then restore its original width
+Verified workbench scenario: keyboard limits and native pointer capture resize changesWidth to measured/persisted values, then restore its original width
+Verified workbench scenario: native window resize traverses all four toolbar tiers, retains seven accessible view controls and stored panel preferences, and leaves Git refs, index and tracked working bytes unchanged
+Candidate native workbench: 134 scenarios passed
+Desktop dialogs passed: L2 alertdialog with Cancel focus and disabled ↵, Esc and focus return, focus trap, 360ms enter / 160ms exit and reduced-motion fade, and 390px bottom sheet.
+Desktop shared settings shell passed: geometry/tokens, retained workspace DOM/draft/search/focus, collapsed entry, resizing, right-panel guard, idempotent settings entry, provider draft at container thresholds, drawers down to 320px, proxy navigation confirmation, and return routes.
+Desktop code appearance UI passed: mode filtering, separate preferences, JSON import, token colors, missing-font fallback, aligned gutters and reload.
+Desktop appearance UI, reload, reduced motion and existing layout/order preservation passed.
+Candidate write: actual Git index, migrated tab, legacy source hashes, native update check and live log window passed.
+[80627:1107/031004.794430:ERROR:base/process/process_mac.cc:53] task_policy_set TASK_CATEGORY_POLICY: (os/kern) invalid argument (4)
+[80627:1107/031004.794673:ERROR:base/process/process_mac.cc:98] task_policy_set TASK_SUPPRESSION_POLICY: (os/kern) invalid argument (4)
+Desktop custom code theme, font and size survived process restart and a changed HTTP origin.
+Desktop appearance survived process restart and changed HTTP origin; native background matches.
+Candidate restore: actual Git index, migrated tab, legacy source hashes, native update check and live log window passed.

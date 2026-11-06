@@ -1,0 +1,300 @@
+{
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "candidate": "1ca6c5978f0816a4db62fdb943397b9f85ed22d3",
+  "platform": "darwin-arm64",
+  "fixture": "same Git worktree, local bare remote, two commits, second linked worktree, stash, ignored/untracked files, text and PNG, staged/unstaged bytes differ",
+  "gitStateUnchanged": true,
+  "results": [
+    {
+      "scenario": "context",
+      "route": "GET /repositories/:id/context",
+      "result": "equal",
+      "sha256": "c36c7cfff306dd41413767d40da907f65872fedf20b0e2c6a64516dcba20729d"
+    },
+    {
+      "scenario": "status",
+      "route": "GET /repositories/:id/status",
+      "result": "equal",
+      "sha256": "a2cca9998d3ce0c1ef3d9264d6c1d6bb4d985959962f38f0490e79469e17c1a8"
+    },
+    {
+      "scenario": "branches",
+      "route": "GET /repositories/:id/branches",
+      "result": "equal",
+      "sha256": "869dc87217e5113a25efdc8468b8e4154fc58ddc5f0beac5be846f893fedfda3"
+    },
+    {
+      "scenario": "stashes",
+      "route": "GET /repositories/:id/stashes",
+      "result": "equal",
+      "sha256": "90f3df7d14d98174832edde060afdb3fab8a8b974e7509b223cb9a9cb40607de"
+    },
+    {
+      "scenario": "remotes",
+      "route": "GET /repositories/:id/remotes",
+      "result": "equal",
+      "sha256": "db7eb7a22788372466228b6624f0f388fc7c16b940dd815a57efa42abef7b250"
+    },
+    {
+      "scenario": "submodules",
+      "route": "GET /repositories/:id/submodules",
+      "result": "equal",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "scenario": "lfs",
+      "route": "GET /repositories/:id/lfs",
+      "result": "equal",
+      "sha256": "23037bf7bbd58963e58da60f836a005d89cbf5400c25939920e64e495f2ecee7"
+    },
+    {
+      "scenario": "worktrees",
+      "route": "GET /repositories/:id/worktrees",
+      "result": "equal",
+      "sha256": "7db819f3050690e229b653e90a496cbc108e8d6b38f0854c147e80a62610b893"
+    },
+    {
+      "scenario": "signing",
+      "route": "GET /repositories/:id/signing",
+      "result": "equal",
+      "sha256": "52b8f4711f7578a00667985e1d061e1f7a28d7394aa39d021a0060ee4bce7502"
+    },
+    {
+      "scenario": "interactive-rebase",
+      "route": "GET /repositories/:id/interactive-rebase",
+      "result": "equal",
+      "sha256": "9c4df52291f8e05d0f5eda31256ce704ca4cf21d60c16fea2efe342ba1bc7648"
+    },
+    {
+      "scenario": "tags",
+      "route": "GET /repositories/:id/tags",
+      "result": "equal",
+      "sha256": "0b60b1ab8bd05d46c9fa24d706932c62312210053d41d07030fd469fa809978a"
+    },
+    {
+      "scenario": "remote annotated refs",
+      "route": "GET /repositories/:id/tags/remote",
+      "result": "equal",
+      "sha256": "a531b2d8bf32ee9d236bba6bf5706bc02a52c42c476ee5481ceb9b0a2f44e5f7"
+    },
+    {
+      "scenario": "commit page",
+      "route": "GET /repositories/:id/log",
+      "result": "equal",
+      "sha256": "b0feea950700df803371e94b2d36a66eee399ab2f738d1ae04ff354e70c967de"
+    },
+    {
+      "scenario": "commit file list",
+      "route": "GET /repositories/:id/commit-files",
+      "result": "equal",
+      "sha256": "2c73ac194fa476fdcb1d914cdb48cbfe1616f41add459b05f15333106dd14094"
+    },
+    {
+      "scenario": "diff {\"file\":\"src/中 [x].txt\"}",
+      "route": "GET /repositories/:id/diff",
+      "result": "equal",
+      "sha256": "a970580ae8993b3075abf0394c0f993850a3e66885bf653dc75086cd0ea9f1e1"
+    },
+    {
+      "scenario": "diff {\"file\":\"src/中 [x].txt\",\"staged\":true}",
+      "route": "GET /repositories/:id/diff",
+      "result": "equal",
+      "sha256": "e472b3a16fc3f8790ef45f24b517f87dcafee152f48b4f1e505fe0c859c16a1d"
+    },
+    {
+      "scenario": "diff {\"file\":\"src/中 [x].txt\",\"fullFile\":true}",
+      "route": "GET /repositories/:id/diff",
+      "result": "equal",
+      "sha256": "a970580ae8993b3075abf0394c0f993850a3e66885bf653dc75086cd0ea9f1e1"
+    },
+    {
+      "scenario": "diff {\"file\":\"src/中 [x].txt\",\"editable\":true}",
+      "route": "GET /repositories/:id/diff",
+      "result": "equal",
+      "sha256": "6025cf242fea6fb54090f1ba6aea84aecb4a60a23af556be9786f434f05c0005"
+    },
+    {
+      "scenario": "diff {\"file\":\"src/中 [x].txt\",\"commit\":\"41b90d8954c7a2e10b3f1a9383be6218c5ab741a\"}",
+      "route": "GET /repositories/:id/diff",
+      "result": "equal",
+      "sha256": "3d8cbaaf24b3ab187aae5ebcdbabc3d73bf984e2c82fa8ca22a2896a6f948723"
+    },
+    {
+      "scenario": "PNG image before",
+      "route": "GET /repositories/:id/diff-image",
+      "result": "equal",
+      "sha256": "09371ab2a06884f0fe778276c5f9a1b0f5ad555011869fb97f7267c122d9f899"
+    },
+    {
+      "scenario": "PNG image after",
+      "route": "GET /repositories/:id/diff-image",
+      "result": "equal",
+      "sha256": "82867ca931afae71c9ef7eb6ecadb52c12ac4eb5076961f86076d4ac1b44c8a3"
+    },
+    {
+      "scenario": "tree root",
+      "route": "GET /repositories/:id/tree",
+      "result": "equal",
+      "sha256": "83af7e59b2e02483e83529a941499998d317374b8f6a1d4c9abaf82e70f3b2a4"
+    },
+    {
+      "scenario": "tree src",
+      "route": "GET /repositories/:id/tree",
+      "result": "equal",
+      "sha256": "1149f8fa7443798b366c230a1e75569db492f020d47be36884d64a982de905bd"
+    },
+    {
+      "scenario": "file src/中 [x].txt",
+      "route": "GET /repositories/:id/file",
+      "result": "equal",
+      "sha256": "27d43783cb35b9ae267657a3c792edb1e5349ff01053f2558e8fecc87134d166"
+    },
+    {
+      "scenario": "file asset.png",
+      "route": "GET /repositories/:id/file",
+      "result": "equal",
+      "sha256": "a29a727082546b0303ae2a211dbee68b15964fd23e7b040fe67d2dbb962a36dd"
+    },
+    {
+      "scenario": "file untracked",
+      "route": "GET /repositories/:id/file",
+      "result": "equal",
+      "sha256": "30c0f3a2f6871b22003b6c3311a6393c66a945899e85a2deaf6b0456295653bc"
+    },
+    {
+      "scenario": "blame",
+      "route": "GET /repositories/:id/blame",
+      "result": "equal",
+      "sha256": "98a5fb675bce90ea60694d22967103aae62777c5d85d14580f657346ded036a5",
+      "comparison": "working Blame: both uncommitted timestamps fall within the observed Git call interval; every other field is deep-equal",
+      "timestamps": [
+        "2026-11-06T19:11:56.000Z",
+        "2026-11-06T19:11:56.000Z"
+      ],
+      "started": 1793992316871,
+      "finished": 1793992316923
+    },
+    {
+      "scenario": "committed blame",
+      "route": "GET /repositories/:id/blame",
+      "result": "equal",
+      "sha256": "c066e7b68af516922e70c63915bf262f0aa79d914e6aff58e8d525360c901db7"
+    },
+    {
+      "scenario": "blame commit",
+      "route": "GET /repositories/:id/blame-commit",
+      "result": "equal",
+      "sha256": "610e06761cbf8a084a7d3df5f3fe02079c2a321499e88be7964d7bf9626664a2"
+    },
+    {
+      "scenario": "signatures",
+      "route": "POST /repositories/:id/signatures",
+      "result": "equal",
+      "sha256": "c2a2fd9a3351e2673fc4822cfee7e56ea4c94c1cafeb2f48e866c7679cf3b307"
+    },
+    {
+      "scenario": "file mutation preview",
+      "route": "POST /repositories/:id/workspace-file/preview",
+      "result": "equal",
+      "sha256": "cf6de7e7ec1a97a80d0d8250a380665beea1bd800c6cdf5a6bf53afc079d8e5b"
+    },
+    {
+      "scenario": "stale history pagination",
+      "route": "GET /repositories/:id/log",
+      "result": "equal",
+      "comparison": "error meaning consumed by the UI, not transport envelope",
+      "httpStatus": 409,
+      "agentKind": "conflict",
+      "httpCode": "HISTORY_CHANGED",
+      "agentCode": "HISTORY_CHANGED"
+    },
+    {
+      "scenario": "missing working file",
+      "route": "GET /repositories/:id/file",
+      "result": "equal",
+      "comparison": "error meaning consumed by the UI, not transport envelope",
+      "httpStatus": 404,
+      "agentKind": "not-found"
+    },
+    {
+      "scenario": "missing before-side image",
+      "route": "GET /repositories/:id/diff-image",
+      "result": "equal",
+      "comparison": "error meaning consumed by the UI, not transport envelope",
+      "httpStatus": 404,
+      "agentKind": "not-found"
+    },
+    {
+      "scenario": "register existing Git directory",
+      "route": "POST /repositories",
+      "result": "equal",
+      "comparison": "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      "sha256": "f96826c69fe0040074d836558e41094a4747e05ff8b5f9c96e7325d5ef969718",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "inspect local repository from disk",
+      "route": "POST /repositories/local/inspect",
+      "result": "equal",
+      "comparison": "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      "sha256": "6305947ebd0b8c9315f8fe22cf42fa13d32ad527892f67a7c59035042e3cd300",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "get registered repository",
+      "route": "GET /repositories/:id",
+      "result": "equal",
+      "comparison": "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      "sha256": "f96826c69fe0040074d836558e41094a4747e05ff8b5f9c96e7325d5ef969718",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "list both registrations",
+      "route": "GET /repositories",
+      "result": "equal",
+      "comparison": "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      "sha256": "aebc10eff24ad5467b5d63356dc4a9be7e23035f1062c915c2132ab84f88e99f",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "pin and reread registration",
+      "route": "POST /repositories/:id/pin",
+      "result": "equal",
+      "comparison": "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      "sha256": "6ddb4737504308ce43fe93372200a7113da961dcd39d027eae735fdac515a5e6",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "collect actual repository analytics",
+      "route": "POST /repositories/analytics/summary",
+      "result": "equal",
+      "comparison": "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      "sha256": "b2061271490fcaa0fa6fb070e152985d725b32830fe549aa72abe04446702666",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "open existing linked worktree",
+      "route": "POST /repositories/:id/worktrees/open",
+      "result": "equal",
+      "comparison": "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      "sha256": "19adf6df9076f780be22d0707e1b120e97ce67972c9f1bcaa75a520210ed0120",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "read idle operation state",
+      "route": "GET /repositories/:id/operation",
+      "result": "equal",
+      "comparison": "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      "sha256": "7d124c1a7f40100adef282ef87a08885f5818b6dbb3a186b5fa7208f8774e9ae",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "unregister only, preserve worktree bytes",
+      "route": "DELETE /repositories/:id",
+      "result": "equal",
+      "comparison": "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      "sha256": "e6de509e309e1ac04cac86f07dc4affbdcf74756c222cd36402af17bfb15341b",
+      "observedFrozenMethods": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+
+> web@0.0.0 test:agent-dev
+> node --import ./tests/resolve-ts.mjs --test tests/agent-dev.integration.mjs tests/agent-workspace.integration.mjs
+
+TAP version 13
+# Subtest: Web development requires a local invitation and rejects other origins; a reopened tab sees the same Git state
+ok 1 - Web development requires a local invitation and rejects other origins; a reopened tab sees the same Git state
+  ---
+  duration_ms: 875.614667
+  type: 'test'
+  ...
+# Subtest: UI facade keeps mixed-host analytics, Git writes, Worktree aliases, terminal consent and host deletion consistent
+ok 2 - UI facade keeps mixed-host analytics, Git writes, Worktree aliases, terminal consent and host deletion consistent
+  ---
+  duration_ms: 2151.560209
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4133.556125

@@ -1,0 +1,2066 @@
+
+> web@0.0.0 test
+> node --import ./tests/resolve-ts.mjs --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: saving a token retires older metadata reads so they cannot restore a deleted credential
+ok 1 - saving a token retires older metadata reads so they cannot restore a deleted credential
+  ---
+  duration_ms: 0.553041
+  type: 'test'
+  ...
+# Subtest: a late failure cannot hide metadata refreshed by a newer socket event
+ok 2 - a late failure cannot hide metadata refreshed by a newer socket event
+  ---
+  duration_ms: 0.572791
+  type: 'test'
+  ...
+# Subtest: query seam preserves plain/full/partial diff shapes and only routes selected repositories
+ok 3 - query seam preserves plain/full/partial diff shapes and only routes selected repositories
+  ---
+  duration_ms: 3.047958
+  type: 'test'
+  ...
+# Subtest: legacy writes invalidate before and after once, including unknown failures; stale queries never apply
+ok 4 - legacy writes invalidate before and after once, including unknown failures; stale queries never apply
+  ---
+  duration_ms: 0.534292
+  type: 'test'
+  ...
+# Subtest: failed post-write invalidation never replays or falsifies a completed write and blocks next read until refreshed
+ok 5 - failed post-write invalidation never replays or falsifies a completed write and blocks next read until refreshed
+  ---
+  duration_ms: 0.187042
+  type: 'test'
+  ...
+# Subtest: resource change/resync rejects pending reads and disposal detaches listeners
+ok 6 - resource change/resync rejects pending reads and disposal detaches listeners
+  ---
+  duration_ms: 14.869416
+  type: 'test'
+  ...
+# Subtest: selected P4 write sends the approved revision once, then queries its exact operation on unknown outcome
+ok 7 - selected P4 write sends the approved revision once, then queries its exact operation on unknown outcome
+  ---
+  duration_ms: 6.70425
+  type: 'test'
+  ...
+# Subtest: history and signature reads repeat only after local invalidation, without accepting stale results
+ok 8 - history and signature reads repeat only after local invalidation, without accepting stale results
+  ---
+  duration_ms: 251.288292
+  type: 'test'
+  ...
+# Subtest: aborting a superseded read does not dispatch another request
+ok 9 - aborting a superseded read does not dispatch another request
+  ---
+  duration_ms: 7.298709
+  type: 'test'
+  ...
+# Subtest: status cancelled by an observed repository change refreshes the same owner and parameters, but caller cancellation and backend errors remain visible
+ok 10 - status cancelled by an observed repository change refreshes the same owner and parameters, but caller cancellation and backend errors remain visible
+  ---
+  duration_ms: 121.68225
+  type: 'test'
+  ...
+# Subtest: context cancelled by an observed repository change refreshes the same owner and parameters, but caller cancellation and backend errors remain visible
+ok 11 - context cancelled by an observed repository change refreshes the same owner and parameters, but caller cancellation and backend errors remain visible
+  ---
+  duration_ms: 125.778917
+  type: 'test'
+  ...
+# Subtest: live metadata invalidated before its result arrives refreshes once with the original host and arguments
+ok 12 - live metadata invalidated before its result arrives refreshes once with the original host and arguments
+  ---
+  duration_ms: 1119.478334
+  type: 'test'
+  ...
+# Subtest: a concurrent metadata invalidation cannot turn a genuine failure or unknown outcome into a retry
+ok 13 - a concurrent metadata invalidation cannot turn a genuine failure or unknown outcome into a retry
+  ---
+  duration_ms: 0.465
+  type: 'test'
+  ...
+# Subtest: a refreshed live read retains the original parameters even if the caller edits its object
+ok 14 - a refreshed live read retains the original parameters even if the caller edits its object
+  ---
+  duration_ms: 122.369084
+  type: 'test'
+  ...
+# Subtest: an owning-resource invalidation refreshes even before its event; history conflicts and unknown outcomes stay visible
+ok 15 - an owning-resource invalidation refreshes even before its event; history conflicts and unknown outcomes stay visible
+  ---
+  duration_ms: 245.4755
+  type: 'test'
+  ...
+# Subtest: a pinned Diff never refreshes automatically even when the owning Agent marks its read invalidated
+ok 16 - a pinned Diff never refreshes automatically even when the owning Agent marks its read invalidated
+  ---
+  duration_ms: 0.227417
+  type: 'test'
+  ...
+# Subtest: missing/corrupt appearance defaults to system without coercing malformed values
+ok 17 - missing/corrupt appearance defaults to system without coercing malformed values
+  ---
+  duration_ms: 1.003666
+  type: 'test'
+  ...
+# Subtest: appearance survives reload and layout reset without changing existing workspace preferences
+ok 18 - appearance survives reload and layout reset without changing existing workspace preferences
+  ---
+  duration_ms: 0.799167
+  type: 'test'
+  ...
+# Subtest: browser first-paint bootstrap handles saved, corrupt, unavailable and desktop storage
+ok 19 - browser first-paint bootstrap handles saved, corrupt, unavailable and desktop storage
+  ---
+  duration_ms: 1.756625
+  type: 'test'
+  ...
+# Subtest: light readable text, status and Diff; visible focus and input boundaries
+ok 20 - light readable text, status and Diff; visible focus and input boundaries
+  ---
+  duration_ms: 0.488959
+  type: 'test'
+  ...
+# Subtest: dark readable text, status and Diff; visible focus and input boundaries
+ok 21 - dark readable text, status and Diff; visible focus and input boundaries
+  ---
+  duration_ms: 2.982417
+  type: 'test'
+  ...
+# Subtest: live OS changes update root tokens; app reduce motion cannot override OS; disposal removes listeners
+ok 22 - live OS changes update root tokens; app reduce motion cannot override OS; disposal removes listeners
+  ---
+  duration_ms: 4.445541
+  type: 'test'
+  ...
+# Subtest: only consecutive lines from the same commit are visually merged
+ok 23 - only consecutive lines from the same commit are visually merged
+  ---
+  duration_ms: 0.949584
+  type: 'test'
+  ...
+# Subtest: old blame dates remain relative while hover retains the exact date
+ok 24 - old blame dates remain relative while hover retains the exact date
+  ---
+  duration_ms: 56.068291
+  type: 'test'
+  ...
+# Subtest: 分支下拉框方向键在首尾循环，空列表没有高亮项
+ok 25 - 分支下拉框方向键在首尾循环，空列表没有高亮项
+  ---
+  duration_ms: 7.34575
+  type: 'test'
+  ...
+# Subtest: 分支下拉框采用 combobox + listbox，焦点留在筛选框
+ok 26 - 分支下拉框采用 combobox + listbox，焦点留在筛选框
+  ---
+  duration_ms: 0.565
+  type: 'test'
+  ...
+# Subtest: 远程分支切换静默刷新数据，并忽略重复点击
+ok 27 - 远程分支切换静默刷新数据，并忽略重复点击
+  ---
+  duration_ms: 12.912459
+  type: 'test'
+  ...
+# Subtest: 名称冲突时直接切换到现有本地分支并提示（上游：无）
+ok 28 - 名称冲突时直接切换到现有本地分支并提示（上游：无）
+  ---
+  duration_ms: 0.568417
+  type: 'test'
+  ...
+# Subtest: 名称冲突时直接切换到现有本地分支并提示（上游：refs/remotes/upstream/demo）
+ok 29 - 名称冲突时直接切换到现有本地分支并提示（上游：refs/remotes/upstream/demo）
+  ---
+  duration_ms: 1.028833
+  type: 'test'
+  ...
+# Subtest: Git or connection errors are shown and release the pending guard
+ok 30 - Git or connection errors are shown and release the pending guard
+  ---
+  duration_ms: 0.404833
+  type: 'test'
+  ...
+# Subtest: directory rows have names, repository icons, type labels and appropriate actions
+ok 31 - directory rows have names, repository icons, type labels and appropriate actions
+  ---
+  duration_ms: 105.906125
+  type: 'test'
+  ...
+# Subtest: old trailing-slash responses and tracked directory replacements never expose file deletion
+ok 32 - old trailing-slash responses and tracked directory replacements never expose file deletion
+  ---
+  duration_ms: 30.125542
+  type: 'test'
+  ...
+# Subtest: normal files and submodule pointer changes remain actionable; dirty-only submodules do not stage
+ok 33 - normal files and submodule pointer changes remain actionable; dirty-only submodules do not stage
+  ---
+  duration_ms: 17.942833
+  type: 'test'
+  ...
+# Subtest: all four Catppuccin palettes are immediately available and match their appearance
+ok 34 - all four Catppuccin palettes are immediately available and match their appearance
+  ---
+  duration_ms: 1.509333
+  type: 'test'
+  ...
+# Subtest: imports JSONC, editor colors and syntax styles with scope priority and a documented fallback
+ok 35 - imports JSONC, editor colors and syntax styles with scope priority and a documented fallback
+  ---
+  duration_ms: 1.950833
+  type: 'test'
+  ...
+# Subtest: invalid or unclassified imports are rejected before changing preferences
+ok 36 - invalid or unclassified imports are rejected before changing preferences
+  ---
+  duration_ms: 10.83925
+  type: 'test'
+  ...
+# Subtest: restore rejects mismatched, missing, corrupt and duplicate themes while preserving valid preferences
+ok 37 - restore rejects mismatched, missing, corrupt and duplicate themes while preserving valid preferences
+  ---
+  duration_ms: 5.926125
+  type: 'test'
+  ...
+# Subtest: install/select/restart/uninstall/reset preserves per-mode choices, appearance and unrelated workspace state
+ok 38 - install/select/restart/uninstall/reset preserves per-mode choices, appearance and unrelated workspace state
+  ---
+  duration_ms: 1.16025
+  type: 'test'
+  ...
+# Subtest: resolved OS changes restore the right code theme and cannot override explicit appearance
+ok 39 - resolved OS changes restore the right code theme and cannot override explicit appearance
+  ---
+  duration_ms: 1.896125
+  type: 'test'
+  ...
+# Subtest: syntax colors actually reach TypeScript/Python/JSON tokens and keep file content escaped
+ok 40 - syntax colors actually reach TypeScript/Python/JSON tokens and keep file content escaped
+  ---
+  duration_ms: 19.587042
+  type: 'test'
+  ...
+# Subtest: old and malformed preferences default each collection to cards independently
+ok 41 - old and malformed preferences default each collection to cards independently
+  ---
+  duration_ms: 2.053583
+  type: 'test'
+  ...
+# Subtest: independent view choices survive reload, list reconciliation and layout reset
+ok 42 - independent view choices survive reload, list reconciliation and layout reset
+  ---
+  duration_ms: 0.850791
+  type: 'test'
+  ...
+# Subtest: overview persists only for repositories and malformed connection overview falls back to grid
+ok 43 - overview persists only for repositories and malformed connection overview falls back to grid
+  ---
+  duration_ms: 0.358792
+  type: 'test'
+  ...
+# Subtest: 辅助工具栏在描述输入之后、提交按钮之前，提交始终是最后一步
+ok 44 - 辅助工具栏在描述输入之后、提交按钮之前，提交始终是最后一步
+  ---
+  duration_ms: 90.406458
+  type: 'test'
+  ...
+# Subtest: 生成入口是摘要输入框右侧的图标，文案只在悬停时提示
+ok 45 - 生成入口是摘要输入框右侧的图标，文案只在悬停时提示
+  ---
+  duration_ms: 26.523875
+  type: 'test'
+  ...
+# Subtest: 模型选择与生成操作均有可访问名称
+ok 46 - 模型选择与生成操作均有可访问名称
+  ---
+  duration_ms: 5.020583
+  type: 'test'
+  ...
+# Subtest: 重排控件顺序不改变提交按钮的启用条件
+ok 47 - 重排控件顺序不改变提交按钮的启用条件
+  ---
+  duration_ms: 0.117416
+  type: 'test'
+  ...
+# Subtest: 工具栏在窄侧栏下换行，模型选择始终可见
+ok 48 - 工具栏在窄侧栏下换行，模型选择始终可见
+  ---
+  duration_ms: 3.267167
+  type: 'test'
+  ...
+# Subtest: 提交表单不再保留居中的底部说明样式
+ok 49 - 提交表单不再保留居中的底部说明样式
+  ---
+  duration_ms: 0.881583
+  type: 'test'
+  ...
+# Subtest: generation fills both fields atomically and undo restores the entire previous draft
+ok 50 - generation fills both fields atomically and undo restores the entire previous draft
+  ---
+  duration_ms: 0.871917
+  type: 'test'
+  ...
+# Subtest: manual edits retire undo and stale generation even if text is edited back to its original value
+ok 51 - manual edits retire undo and stale generation even if text is edited back to its original value
+  ---
+  duration_ms: 0.098666
+  type: 'test'
+  ...
+# Subtest: cancel, failed requests, repository switches and out-of-order responses preserve drafts
+ok 52 - cancel, failed requests, repository switches and out-of-order responses preserve drafts
+  ---
+  duration_ms: 0.14625
+  type: 'test'
+  ...
+# Subtest: regeneration undo restores the previous generated draft, then submission retires undo
+ok 53 - regeneration undo restores the previous generated draft, then submission retires undo
+  ---
+  duration_ms: 0.103667
+  type: 'test'
+  ...
+# Subtest: disabled provider/model or missing configuration cannot be used as the default
+ok 54 - disabled provider/model or missing configuration cannot be used as the default
+  ---
+  duration_ms: 0.100459
+  type: 'test'
+  ...
+# Subtest: linear history starts at its tip, joins every parent and stops at its root
+ok 55 - linear history starts at its tip, joins every parent and stops at its root
+  ---
+  duration_ms: 0.998667
+  type: 'test'
+  ...
+# Subtest: merges, octopus merges and disconnected roots retain exactly the unresolved parent targets
+ok 56 - merges, octopus merges and disconnected roots retain exactly the unresolved parent targets
+  ---
+  duration_ms: 0.651417
+  type: 'test'
+  ...
+# Subtest: every possible page boundary preserves all existing geometry and colors
+ok 57 - every possible page boundary preserves all existing geometry and colors
+  ---
+  duration_ms: 1.004834
+  type: 'test'
+  ...
+# Subtest: a parent below the loaded page remains an open edge, and a new branch has no false incoming edge
+ok 58 - a parent below the loaded page remains an open edge, and a new branch has no false incoming edge
+  ---
+  duration_ms: 0.101375
+  type: 'test'
+  ...
+# Subtest: filtered results form one dashed chain that stays open while more pages remain
+ok 59 - filtered results form one dashed chain that stays open while more pages remain
+  ---
+  duration_ms: 0.406583
+  type: 'test'
+  ...
+# Subtest: 列表返回的实际连接状态直接进入 store，未建连时保持未测试
+ok 60 - 列表返回的实际连接状态直接进入 store，未建连时保持未测试
+  ---
+  duration_ms: 7.325459
+  type: 'test'
+  ...
+# Subtest: 打开仓库触发的推送事件无需测试连接即可更新状态
+ok 61 - 打开仓库触发的推送事件无需测试连接即可更新状态
+  ---
+  duration_ms: 0.209209
+  type: 'test'
+  ...
+# Subtest: 过期的事件与列表响应都不能覆盖更新的状态
+ok 62 - 过期的事件与列表响应都不能覆盖更新的状态
+  ---
+  duration_ms: 0.166292
+  type: 'test'
+  ...
+# Subtest: 失败的连接报告错误而不是在线，且状态按连接隔离
+ok 63 - 失败的连接报告错误而不是在线，且状态按连接隔离
+  ---
+  duration_ms: 0.116417
+  type: 'test'
+  ...
+# Subtest: 显式测试只补齐缺失状态，旧响应不覆盖推送，删除时清理状态
+ok 64 - 显式测试只补齐缺失状态，旧响应不覆盖推送，删除时清理状态
+  ---
+  duration_ms: 3.014459
+  type: 'test'
+  ...
+# Subtest: 工具区图标随实际连接状态变化，未建连时显示未测试圆点
+ok 65 - 工具区图标随实际连接状态变化，未建连时显示未测试圆点
+  ---
+  duration_ms: 120.956625
+  type: 'test'
+  ...
+# Subtest: desktop hydration completes before either list can validate saved order
+ok 66 - desktop hydration completes before either list can validate saved order
+  ---
+  duration_ms: 6.595959
+  type: 'test'
+  ...
+# Subtest: storage failures are reported without rejecting UI updates, and later writes recover
+ok 67 - storage failures are reported without rejecting UI updates, and later writes recover
+  ---
+  duration_ms: 0.281125
+  type: 'test'
+  ...
+# Subtest: antd Modal is only used inside AluneModal
+ok 68 - antd Modal is only used inside AluneModal
+  ---
+  duration_ms: 1.797625
+  type: 'test'
+  ...
+# Subtest: antd Popconfirm is only used inside AlunePopconfirm
+ok 69 - antd Popconfirm is only used inside AlunePopconfirm
+  ---
+  duration_ms: 8.593916
+  type: 'test'
+  ...
+# Subtest: imperative antd dialogs are replaced by useAluneConfirm
+ok 70 - imperative antd dialogs are replaced by useAluneConfirm
+  ---
+  duration_ms: 0.905083
+  type: 'test'
+  ...
+# Subtest: fields inside AluneModal do not add their own Enter submit
+ok 71 - fields inside AluneModal do not add their own Enter submit
+  ---
+  duration_ms: 0.643667
+  type: 'test'
+  ...
+# Subtest: each run of added/removed lines is one stop, including several per hunk
+ok 72 - each run of added/removed lines is one stop, including several per hunk
+  ---
+  duration_ms: 1.059667
+  type: 'test'
+  ...
+# Subtest: unified view exposes navigation and tags change rows
+ok 73 - unified view exposes navigation and tags change rows
+  ---
+  duration_ms: 57.923916
+  type: 'test'
+  ...
+# Subtest: split view exposes navigation and tags change rows
+ok 74 - split view exposes navigation and tags change rows
+  ---
+  duration_ms: 15.97175
+  type: 'test'
+  ...
+# Subtest: non-text diffs show no change navigation
+ok 75 - non-text diffs show no change navigation
+  ---
+  duration_ms: 13.915
+  type: 'test'
+  ...
+# Subtest: line actions render inside the single header row, not as a second toolbar row
+ok 76 - line actions render inside the single header row, not as a second toolbar row
+  ---
+  duration_ms: 33.323083
+  type: 'test'
+  ...
+# Subtest: opens a read-only patch and validates only after explicitly enabling line actions
+ok 77 - opens a read-only patch and validates only after explicitly enabling line actions
+  ---
+  duration_ms: 20.830459
+  type: 'test'
+  ...
+# Subtest: a failed validation preserves the readable diff without enabling writes
+ok 78 - a failed validation preserves the readable diff without enabling writes
+  ---
+  duration_ms: 8.293291
+  type: 'test'
+  ...
+# Subtest: a failed initial read does not start validation
+ok 79 - a failed initial read does not start validation
+  ---
+  duration_ms: 1.907458
+  type: 'test'
+  ...
+# Subtest: switch cancels read and ignores its late response
+ok 80 - switch cancels read and ignores its late response
+  ---
+  duration_ms: 0.356042
+  type: 'test'
+  ...
+# Subtest: clear cancels read and ignores its late response
+ok 81 - clear cancels read and ignores its late response
+  ---
+  duration_ms: 0.609458
+  type: 'test'
+  ...
+# Subtest: close cancels read and ignores its late response
+ok 82 - close cancels read and ignores its late response
+  ---
+  duration_ms: 6.384292
+  type: 'test'
+  ...
+# Subtest: switch cancels validation and ignores its late response
+ok 83 - switch cancels validation and ignores its late response
+  ---
+  duration_ms: 11.272834
+  type: 'test'
+  ...
+# Subtest: clear cancels validation and ignores its late response
+ok 84 - clear cancels validation and ignores its late response
+  ---
+  duration_ms: 0.325958
+  type: 'test'
+  ...
+# Subtest: close cancels validation and ignores its late response
+ok 85 - close cancels validation and ignores its late response
+  ---
+  duration_ms: 0.361959
+  type: 'test'
+  ...
+# Subtest: history uses only the read request
+ok 86 - history uses only the read request
+  ---
+  duration_ms: 0.336834
+  type: 'test'
+  ...
+# Subtest: refresh disables the previous revision until the new snapshots arrive
+ok 87 - refresh disables the previous revision until the new snapshots arrive
+  ---
+  duration_ms: 36.830458
+  type: 'test'
+  ...
+# Subtest: ordinary refreshes do not opt in to line actions
+ok 88 - ordinary refreshes do not opt in to line actions
+  ---
+  duration_ms: 0.259083
+  type: 'test'
+  ...
+# Subtest: preparation ignores duplicate clicks and can be retried after failure
+ok 89 - preparation ignores duplicate clicks and can be retried after failure
+  ---
+  duration_ms: 0.294959
+  type: 'test'
+  ...
+# Subtest: switching file, repository, or staged side requires a new opt-in
+ok 90 - switching file, repository, or staged side requires a new opt-in
+  ---
+  duration_ms: 0.488542
+  type: 'test'
+  ...
+# Subtest: full-file mode survives refresh and validates actions against the same scope
+ok 91 - full-file mode survives refresh and validates actions against the same scope
+  ---
+  duration_ms: 1.027834
+  type: 'test'
+  ...
+# Subtest: switching scope cancels earlier reads; history and worktree scopes stay independent
+ok 92 - switching scope cancels earlier reads; history and worktree scopes stay independent
+  ---
+  duration_ms: 0.191958
+  type: 'test'
+  ...
+# Subtest: fullscreen and focus are separate actions, including when a focus callback is provided
+ok 93 - fullscreen and focus are separate actions, including when a focus callback is provided
+  ---
+  duration_ms: 76.259584
+  type: 'test'
+  ...
+# Subtest: loading, error and empty diffs disable the fullscreen entry
+ok 94 - loading, error and empty diffs disable the fullscreen entry
+  ---
+  duration_ms: 43.494708
+  type: 'test'
+  ...
+# Subtest: hunk parsing marks header-like file content as an addition
+ok 95 - hunk parsing marks header-like file content as an addition
+  ---
+  duration_ms: 0.541959
+  type: 'test'
+  ...
+# Subtest: empty and binary file notices are distinct without hiding mixed history patches
+ok 96 - empty and binary file notices are distinct without hiding mixed history patches
+  ---
+  duration_ms: 0.324625
+  type: 'test'
+  ...
+# Subtest: the latest file/side wins when older successes and failures arrive late
+ok 97 - the latest file/side wins when older successes and failures arrive late
+  ---
+  duration_ms: 0.892667
+  type: 'test'
+  ...
+# Subtest: closing or losing the selected file invalidates pending requests and clears errors
+ok 98 - closing or losing the selected file invalidates pending requests and clears errors
+  ---
+  duration_ms: 0.512292
+  type: 'test'
+  ...
+# Subtest: line numbers follow each hunk and do not advance for patch metadata
+ok 99 - line numbers follow each hunk and do not advance for patch metadata
+  ---
+  duration_ms: 0.292875
+  type: 'test'
+  ...
+# Subtest: refreshing the same comparison keeps readable content until the latest response
+ok 100 - refreshing the same comparison keeps readable content until the latest response
+  ---
+  duration_ms: 0.335667
+  type: 'test'
+  ...
+# Subtest: failed refresh hides outdated content, exposes the error and permits retry
+ok 101 - failed refresh hides outdated content, exposes the error and permits retry
+  ---
+  duration_ms: 0.396084
+  type: 'test'
+  ...
+# Subtest: changing repository, file, side, commit or parent never retains another comparison
+ok 102 - changing repository, file, side, commit or parent never retains another comparison
+  ---
+  duration_ms: 0.520958
+  type: 'test'
+  ...
+# Subtest: 视图切换只显示图标，并保留可访问名称与选中态
+ok 103 - 视图切换只显示图标，并保留可访问名称与选中态
+  ---
+  duration_ms: 13.358458
+  type: 'test'
+  ...
+# Subtest: the inspector and History keep separate Diff slots that load and clear independently
+ok 104 - the inspector and History keep separate Diff slots that load and clear independently
+  ---
+  duration_ms: 0.421833
+  type: 'test'
+  ...
+# Subtest: clearing one slot invalidates only its own pending request
+ok 105 - clearing one slot invalidates only its own pending request
+  ---
+  duration_ms: 0.182375
+  type: 'test'
+  ...
+# Subtest: a retained inspector Diff refreshes in place when its panel is shown again
+ok 106 - a retained inspector Diff refreshes in place when its panel is shown again
+  ---
+  duration_ms: 0.249583
+  type: 'test'
+  ...
+# Subtest: closing a tab stops pending requests in both Diff slots
+ok 107 - closing a tab stops pending requests in both Diff slots
+  ---
+  duration_ms: 0.1485
+  type: 'test'
+  ...
+# Subtest: scope and enable-line controls are adjacent icons with accessible hover labels
+ok 108 - scope and enable-line controls are adjacent icons with accessible hover labels
+  ---
+  duration_ms: 30.215416
+  type: 'test'
+  ...
+# Subtest: patch tokenization preserves text, side-specific multiline comments, file languages and hunk boundaries
+ok 109 - patch tokenization preserves text, side-specific multiline comments, file languages and hunk boundaries
+  ---
+  duration_ms: 74.924
+  type: 'test'
+  ...
+# Subtest: unknown file types stay plain; supplied paths cover headerless PR/MR patches and deleted files
+ok 110 - unknown file types stay plain; supplied paths cover headerless PR/MR patches and deleted files
+  ---
+  duration_ms: 0.579084
+  type: 'test'
+  ...
+# Subtest: HTML adapter escapes file content and retains multiline styles for the word diff renderer
+ok 111 - HTML adapter escapes file content and retains multiline styles for the word diff renderer
+  ---
+  duration_ms: 0.463459
+  type: 'test'
+  ...
+# Subtest: custom diff backgrounds import, persist and override fallbacks without requiring a storage migration
+ok 112 - custom diff backgrounds import, persist and override fallbacks without requiring a storage migration
+  ---
+  duration_ms: 2.541667
+  type: 'test'
+  ...
+# Subtest: Git C-quoted non-ASCII file names retain their language suffix
+ok 113 - Git C-quoted non-ASCII file names retain their language suffix
+  ---
+  duration_ms: 0.306
+  type: 'test'
+  ...
+# Subtest: real word diff composition preserves literal entities and escaped markup without truncation
+ok 114 - real word diff composition preserves literal entities and escaped markup without truncation
+  ---
+  duration_ms: 2.18275
+  type: 'test'
+  ...
+# Subtest: acknowledged errors survive render and remount without reopening; a new request can notify again
+ok 115 - acknowledged errors survive render and remount without reopening; a new request can notify again
+  ---
+  duration_ms: 0.882833
+  type: 'test'
+  ...
+# Subtest: simultaneous failures retain arrival order when an earlier source updates its action state
+ok 116 - simultaneous failures retain arrival order when an earlier source updates its action state
+  ---
+  duration_ms: 0.48775
+  type: 'test'
+  ...
+# Subtest: StrictMode cleanup cannot remove a newer lease; navigation removes the live callback
+ok 117 - StrictMode cleanup cannot remove a newer lease; navigation removes the live callback
+  ---
+  duration_ms: 0.135834
+  type: 'test'
+  ...
+# Subtest: retry prevents duplicate submissions and an identical subsequent failure can be shown
+ok 118 - retry prevents duplicate submissions and an identical subsequent failure can be shown
+  ---
+  duration_ms: 0.229541
+  type: 'test'
+  ...
+# Subtest: late rejected actions cannot resurrect a removed repository or alter its replacement
+ok 119 - late rejected actions cannot resurrect a removed repository or alter its replacement
+  ---
+  duration_ms: 0.136333
+  type: 'test'
+  ...
+# Subtest: persistent explanations and background failures enter the same modal queue
+ok 120 - persistent explanations and background failures enter the same modal queue
+  ---
+  duration_ms: 0.072834
+  type: 'test'
+  ...
+# Subtest: inbox-only updates share source identity without interrupting or duplicating the modal queue
+ok 121 - inbox-only updates share source identity without interrupting or duplicating the modal queue
+  ---
+  duration_ms: 0.19675
+  type: 'test'
+  ...
+# Subtest: an inbox action failure still announces the error and preserves its retry action
+ok 122 - an inbox action failure still announces the error and preserves its retry action
+  ---
+  duration_ms: 0.119541
+  type: 'test'
+  ...
+# Subtest: a new failed attempt does not inherit the previous attempt busy lock
+ok 123 - a new failed attempt does not inherit the previous attempt busy lock
+  ---
+  duration_ms: 1.505333
+  type: 'test'
+  ...
+# Subtest: retry re-arms background failures; only a new revision reopens an acknowledged result
+ok 124 - retry re-arms background failures; only a new revision reopens an acknowledged result
+  ---
+  duration_ms: 3.861709
+  type: 'test'
+  ...
+# Subtest: error shares acknowledgement, stable polling identity and ordered delivery
+ok 125 - error shares acknowledgement, stable polling identity and ordered delivery
+  ---
+  duration_ms: 0.484958
+  type: 'test'
+  ...
+# Subtest: warning shares acknowledgement, stable polling identity and ordered delivery
+ok 126 - warning shares acknowledgement, stable polling identity and ordered delivery
+  ---
+  duration_ms: 0.064292
+  type: 'test'
+  ...
+# Subtest: success shares acknowledgement, stable polling identity and ordered delivery
+ok 127 - success shares acknowledgement, stable polling identity and ordered delivery
+  ---
+  duration_ms: 0.042542
+  type: 'test'
+  ...
+# Subtest: info shares acknowledgement, stable polling identity and ordered delivery
+ok 128 - info shares acknowledgement, stable polling identity and ordered delivery
+  ---
+  duration_ms: 0.037667
+  type: 'test'
+  ...
+# Subtest: moving an acknowledged form error to the page does not announce it again
+ok 129 - moving an acknowledged form error to the page does not announce it again
+  ---
+  duration_ms: 0.071
+  type: 'test'
+  ...
+# Subtest: a new event from an acknowledged source follows already queued events
+ok 130 - a new event from an acknowledged source follows already queued events
+  ---
+  duration_ms: 0.075417
+  type: 'test'
+  ...
+# Subtest: read state follows the revision: a new revision of the same source is unread again
+ok 131 - read state follows the revision: a new revision of the same source is unread again
+  ---
+  duration_ms: 0.127292
+  type: 'test'
+  ...
+# Subtest: dialog-hosted results are never counted as read or unread in the inbox
+ok 132 - dialog-hosted results are never counted as read or unread in the inbox
+  ---
+  duration_ms: 0.042625
+  type: 'test'
+  ...
+# Subtest: one-off results can be dismissed or cleared once read; ongoing conditions cannot
+ok 133 - one-off results can be dismissed or cleared once read; ongoing conditions cannot
+  ---
+  duration_ms: 0.125917
+  type: 'test'
+  ...
+# Subtest: the inbox keeps the latest one-off results without evicting ongoing conditions
+ok 134 - the inbox keeps the latest one-off results without evicting ongoing conditions
+  ---
+  duration_ms: 21.873875
+  type: 'test'
+  ...
+# Subtest: common file types use distinct Material Icon Theme assets
+ok 135 - common file types use distinct Material Icon Theme assets
+  ---
+  duration_ms: 13.846208
+  type: 'test'
+  ...
+# Subtest: unknown file types use a generic file icon
+ok 136 - unknown file types use a generic file icon
+  ---
+  duration_ms: 0.155708
+  type: 'test'
+  ...
+# (node:85166) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///private/tmp/alune-sparse-proof-eHISN7/checkout/packages/agent/src/modules/git/git-status.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /private/tmp/alune-sparse-proof-eHISN7/checkout/packages/agent/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: changed states have distinct text badges; ignored files have only a color and label
+ok 137 - changed states have distinct text badges; ignored files have only a color and label
+  ---
+  duration_ms: 1.23325
+  type: 'test'
+  ...
+# Subtest: listing ignore metadata does not color parents or override tracked changes
+ok 138 - listing ignore metadata does not color parents or override tracked changes
+  ---
+  duration_ms: 25.582209
+  type: 'test'
+  ...
+# Subtest: mixed index/worktree records use deterministic priorities, preserving staged additions
+ok 139 - mixed index/worktree records use deterministic priorities, preserving staged additions
+  ---
+  duration_ms: 0.1535
+  type: 'test'
+  ...
+# Subtest: directories summarize descendants without coloring clean siblings or rename sources
+ok 140 - directories summarize descendants without coloring clean siblings or rename sources
+  ---
+  duration_ms: 0.119041
+  type: 'test'
+  ...
+# Subtest: literal paths and directory records do not leak decorations across path boundaries
+ok 141 - literal paths and directory records do not leak decorations across path boundaries
+  ---
+  duration_ms: 0.134333
+  type: 'test'
+  ...
+# Subtest: new snapshots remove stale colors and identical/reordered polls have stable revisions
+ok 142 - new snapshots remove stale colors and identical/reordered polls have stable revisions
+  ---
+  duration_ms: 0.122208
+  type: 'test'
+  ...
+# Subtest: rendered tree rows expose status text while preserving navigation, selection and special hints
+ok 143 - rendered tree rows expose status text while preserving navigation, selection and special hints
+  ---
+  duration_ms: 2.647834
+  type: 'test'
+  ...
+# Subtest: real Git status preserves decorations through staging, renaming, deletion and a clean commit
+ok 144 - real Git status preserves decorations through staging, renaming, deletion and a clean commit
+  ---
+  duration_ms: 323.359917
+  type: 'test'
+  ...
+# Subtest: 只展开的目录会被读取，未加载的子目录显示读取中并交给视图加载
+ok 145 - 只展开的目录会被读取，未加载的子目录显示读取中并交给视图加载
+  ---
+  duration_ms: 1.254084
+  type: 'test'
+  ...
+# Subtest: 根目录的读取中和失败不生成树行，由视图整体显示
+ok 146 - 根目录的读取中和失败不生成树行，由视图整体显示
+  ---
+  duration_ms: 0.204417
+  type: 'test'
+  ...
+# Subtest: 单个目录失败、为空或被截断时只在该目录下提示，不影响兄弟节点
+ok 147 - 单个目录失败、为空或被截断时只在该目录下提示，不影响兄弟节点
+  ---
+  duration_ms: 0.175292
+  type: 'test'
+  ...
+# Subtest: 刷新时保留旧列表，刷新失败也继续显示旧内容
+ok 148 - 刷新时保留旧列表，刷新失败也继续显示旧内容
+  ---
+  duration_ms: 0.098334
+  type: 'test'
+  ...
+# Subtest: 符号链接、子模块和特殊文件不可展开，即使同名路径被标记为展开
+ok 149 - 符号链接、子模块和特殊文件不可展开，即使同名路径被标记为展开
+  ---
+  duration_ms: 0.1475
+  type: 'test'
+  ...
+# Subtest: 可见目录只包含根和展开且其父级也可见的目录
+ok 150 - 可见目录只包含根和展开且其父级也可见的目录
+  ---
+  duration_ms: 0.215917
+  type: 'test'
+  ...
+# Subtest: 错误信息优先使用服务端返回的说明和状态码
+ok 151 - 错误信息优先使用服务端返回的说明和状态码
+  ---
+  duration_ms: 0.151709
+  type: 'test'
+  ...
+# Subtest: 按文件名和扩展名识别语言，未知类型按纯文本处理
+ok 152 - 按文件名和扩展名识别语言，未知类型按纯文本处理
+  ---
+  duration_ms: 0.124375
+  type: 'test'
+  ...
+# Subtest: 语法高亮生成 React 元素而不是 HTML 字符串，未知语法返回 null
+ok 153 - 语法高亮生成 React 元素而不是 HTML 字符串，未知语法返回 null
+  ---
+  duration_ms: 29.223417
+  type: 'test'
+  ...
+# Subtest: 每种已识别语言都有对应的 Prism 语法
+ok 154 - 每种已识别语言都有对应的 Prism 语法
+  ---
+  duration_ms: 120.347167
+  type: 'test'
+  ...
+# Subtest: 显示文本时统一换行符，末尾换行不额外占一行
+ok 155 - 显示文本时统一换行符，末尾换行不额外占一行
+  ---
+  duration_ms: 0.236917
+  type: 'test'
+  ...
+# Subtest: 文件夹图标区分展开、嵌套仓库和链接
+ok 156 - 文件夹图标区分展开、嵌套仓库和链接
+  ---
+  duration_ms: 2.24275
+  type: 'test'
+  ...
+# Subtest: 未选择文件时提示预览和右键文件操作
+ok 157 - 未选择文件时提示预览和右键文件操作
+  ---
+  duration_ms: 0.688209
+  type: 'test'
+  ...
+# Subtest: 文本预览显示路径、行号、语言、编码和大小，不依赖 language- 类名
+ok 158 - 文本预览显示路径、行号、语言、编码和大小，不依赖 language- 类名
+  ---
+  duration_ms: 45.741375
+  type: 'test'
+  ...
+# Subtest: 无法识别语言的文本按纯文本显示，UTF-16 标出编码，空文件单独说明
+ok 159 - 无法识别语言的文本按纯文本显示，UTF-16 标出编码，空文件单独说明
+  ---
+  duration_ms: 3.789041
+  type: 'test'
+  ...
+# Subtest: 图片沿用差异视图的预览组件，但只显示工作区一侧
+ok 160 - 图片沿用差异视图的预览组件，但只显示工作区一侧
+  ---
+  duration_ms: 1.361875
+  type: 'test'
+  ...
+# Subtest: 抽出共享图片预览后，图片差异仍按变更前后分栏显示
+ok 161 - 抽出共享图片预览后，图片差异仍按变更前后分栏显示
+  ---
+  duration_ms: 0.8015
+  type: 'test'
+  ...
+# Subtest: 能力限制和读取失败不在文件正文中插入横条（弹窗行为由 feedback-browser 验证）
+ok 162 - 能力限制和读取失败不在文件正文中插入横条（弹窗行为由 feedback-browser 验证）
+  ---
+  duration_ms: 16.420417
+  type: 'test'
+  ...
+# Subtest: 首次读取显示加载状态，刷新时保留旧内容并标记忙碌
+ok 163 - 首次读取显示加载状态，刷新时保留旧内容并标记忙碌
+  ---
+  duration_ms: 6.921708
+  type: 'test'
+  ...
+# Subtest: 切换文件时不把前一文件的内容或错误展示到新路径下
+ok 164 - 切换文件时不把前一文件的内容或错误展示到新路径下
+  ---
+  duration_ms: 3.281875
+  type: 'test'
+  ...
+# Subtest: 超大文本关闭语法高亮并提示原因
+ok 165 - 超大文本关闭语法高亮并提示原因
+  ---
+  duration_ms: 1.5825
+  type: 'test'
+  ...
+# Subtest: 文件视图首屏显示文件操作入口、目录加载状态和可调整的树宽度
+ok 166 - 文件视图首屏显示文件操作入口、目录加载状态和可调整的树宽度
+  ---
+  duration_ms: 3.16125
+  type: 'test'
+  ...
+# Subtest: 文件树宽度在布局偏好中持久化并限制范围
+ok 167 - 文件树宽度在布局偏好中持久化并限制范围
+  ---
+  duration_ms: 0.106708
+  type: 'test'
+  ...
+# Subtest: 文件视图只读：只调用读取接口，不写入 HTML，也不用 display: none 隐藏内容
+ok 168 - 文件视图只读：只调用读取接口，不写入 HTML，也不用 display: none 隐藏内容
+  ---
+  duration_ms: 0.91775
+  type: 'test'
+  ...
+# Subtest: plain search escapes regex characters and ignores case by default
+ok 169 - plain search escapes regex characters and ignores case by default
+  ---
+  duration_ms: 1.117167
+  type: 'test'
+  ...
+# Subtest: whole word matching works for plain, regex and non-ASCII words
+ok 170 - whole word matching works for plain, regex and non-ASCII words
+  ---
+  duration_ms: 0.910541
+  type: 'test'
+  ...
+# Subtest: regex mode combines with case matching and supports loose escapes
+ok 171 - regex mode combines with case matching and supports loose escapes
+  ---
+  duration_ms: 0.247541
+  type: 'test'
+  ...
+# Subtest: invalid regex reports an error instead of throwing
+ok 172 - invalid regex reports an error instead of throwing
+  ---
+  duration_ms: 0.149166
+  type: 'test'
+  ...
+# Subtest: empty regex matches are skipped without looping
+ok 173 - empty regex matches are skipped without looping
+  ---
+  duration_ms: 0.186584
+  type: 'test'
+  ...
+# Subtest: match count stops at the VSCode limit
+ok 174 - match count stops at the VSCode limit
+  ---
+  duration_ms: 4.566208
+  type: 'test'
+  ...
+# Subtest: refreshed results keep the nearest match after the previous position
+ok 175 - refreshed results keep the nearest match after the previous position
+  ---
+  duration_ms: 0.106458
+  type: 'test'
+  ...
+# Subtest: 暂存、取消暂存、拉取、推送不弹出进行中提示，其他 Git 操作保持原样
+ok 176 - 暂存、取消暂存、拉取、推送不弹出进行中提示，其他 Git 操作保持原样
+  ---
+  duration_ms: 3.602792
+  type: 'test'
+  ...
+# Subtest: 同步进度只写入发起同步的仓库，结束后清空
+ok 177 - 同步进度只写入发起同步的仓库，结束后清空
+  ---
+  duration_ms: 0.285666
+  type: 'test'
+  ...
+# Subtest: pages append once and use server offsets even when defensive deduplication removes a row
+ok 178 - pages append once and use server offsets even when defensive deduplication removes a row
+  ---
+  duration_ms: 2.368333
+  type: 'test'
+  ...
+# Subtest: duplicate loading clicks share one append and failures preserve data for retry
+ok 179 - duplicate loading clicks share one append and failures preserve data for retry
+  ---
+  duration_ms: 0.428209
+  type: 'test'
+  ...
+# Subtest: refresh replaces only on success and supersedes an older append response
+ok 180 - refresh replaces only on success and supersedes an older append response
+  ---
+  duration_ms: 0.638208
+  type: 'test'
+  ...
+# Subtest: reference changes keep the visible history but prevent appending until refresh
+ok 181 - reference changes keep the visible history but prevent appending until refresh
+  ---
+  duration_ms: 0.387125
+  type: 'test'
+  ...
+# Subtest: each tab keeps its own history while another is shown; closing a tab aborts its reads
+ok 182 - each tab keeps its own history while another is shown; closing a tab aborts its reads
+  ---
+  duration_ms: 0.778083
+  type: 'test'
+  ...
+# Subtest: commit-file failures belong only to the selected commit and cannot duplicate a global notice
+ok 183 - commit-file failures belong only to the selected commit and cannot duplicate a global notice
+  ---
+  duration_ms: 0.320875
+  type: 'test'
+  ...
+# Subtest: blame jumps start at an older commit and pagination retains that revision scope
+ok 184 - blame jumps start at an older commit and pagination retains that revision scope
+  ---
+  duration_ms: 0.288459
+  type: 'test'
+  ...
+# Subtest: filters reach every page, survive refreshes and are cleared by a jump to one commit
+ok 185 - filters reach every page, survive refreshes and are cleared by a jump to one commit
+  ---
+  duration_ms: 0.421458
+  type: 'test'
+  ...
+# Subtest: filters that hide commits switch the graph to a chain; a path alone keeps the topology
+ok 186 - filters that hide commits switch the graph to a chain; a path alone keeps the topology
+  ---
+  duration_ms: 0.309458
+  type: 'test'
+  ...
+# Subtest: date inputs cover whole local days and drafts drop empty fields
+ok 187 - date inputs cover whole local days and drafts drop empty fields
+  ---
+  duration_ms: 11.759333
+  type: 'test'
+  ...
+# Subtest: standard OpenSSH and hexadecimal host pins resolve to identical bytes, never a truncated or MD5 key
+ok 188 - standard OpenSSH and hexadecimal host pins resolve to identical bytes, never a truncated or MD5 key
+  ---
+  duration_ms: 0.824084
+  type: 'test'
+  ...
+# Subtest: added, deleted and modified image patches map to their own preview mode
+ok 189 - added, deleted and modified image patches map to their own preview mode
+  ---
+  duration_ms: 0.714
+  type: 'test'
+  ...
+# Subtest: supported extensions are matched case-insensitively and by the file name only
+ok 190 - supported extensions are matched case-insensitively and by the file name only
+  ---
+  duration_ms: 0.172708
+  type: 'test'
+  ...
+# Subtest: non-image binaries, text patches and multi-file patches keep the existing notices
+ok 191 - non-image binaries, text patches and multi-file patches keep the existing notices
+  ---
+  duration_ms: 0.186625
+  type: 'test'
+  ...
+# Subtest: LFS diffs identify both OIDs and real sizes including unchanged context
+ok 192 - LFS diffs identify both OIDs and real sizes including unchanged context
+  ---
+  duration_ms: 2.74925
+  type: 'test'
+  ...
+# Subtest: LFS additions and deletions retain the absent side
+ok 193 - LFS additions and deletions retain the absent side
+  ---
+  duration_ms: 0.23825
+  type: 'test'
+  ...
+# Subtest: LFS diff renders readable metadata instead of pointer source
+ok 194 - LFS diff renders readable metadata instead of pointer source
+  ---
+  duration_ms: 102.770583
+  type: 'test'
+  ...
+# Subtest: local groups survive connection reconciliation, reload and removal of a remote host
+ok 195 - local groups survive connection reconciliation, reload and removal of a remote host
+  ---
+  duration_ms: 2.470541
+  type: 'test'
+  ...
+# Subtest: same-name local and SSH repositories isolate drafts; closing a local tab preserves registration
+ok 196 - same-name local and SSH repositories isolate drafts; closing a local tab preserves registration
+  ---
+  duration_ms: 0.760208
+  type: 'test'
+  ...
+# Subtest: registering a local repository while a stale registry load is pending preserves the new entry
+ok 197 - registering a local repository while a stale registry load is pending preserves the new entry
+  ---
+  duration_ms: 2.595167
+  type: 'test'
+  ...
+# Subtest: Markdown renders GFM, Chinese headings and literal fenced/indented code
+ok 198 - Markdown renders GFM, Chinese headings and literal fenced/indented code
+  ---
+  duration_ms: 34.856459
+  type: 'test'
+  ...
+# Subtest: heading slugs account for formatting and collisions with explicitly numbered headings
+ok 199 - heading slugs account for formatting and collisions with explicitly numbered headings
+  ---
+  duration_ms: 28.206958
+  type: 'test'
+  ...
+# Subtest: Markdown file detection is case insensitive and does not execute MDX
+ok 200 - Markdown file detection is case insensitive and does not execute MDX
+  ---
+  duration_ms: 106.141208
+  type: 'test'
+  ...
+# Subtest: empty, whitespace, large and failed Markdown retain clear states and complete source
+ok 201 - empty, whitespace, large and failed Markdown retain clear states and complete source
+  ---
+  duration_ms: 11.599875
+  type: 'test'
+  ...
+# Subtest: repository paths normalize within the worktree, relative to the current document or root
+ok 202 - repository paths normalize within the worktree, relative to the current document or root
+  ---
+  duration_ms: 0.258458
+  type: 'test'
+  ...
+# Subtest: dangerous schemes, encoded traversal, .git, absolute OS paths and malformed URLs are blocked
+ok 203 - dangerous schemes, encoded traversal, .git, absolute OS paths and malformed URLs are blocked
+  ---
+  duration_ms: 2.476166
+  type: 'test'
+  ...
+# Subtest: external links are HTTP(S) only; image rendering starts with explicit, readable fallbacks
+ok 204 - external links are HTTP(S) only; image rendering starts with explicit, readable fallbacks
+  ---
+  duration_ms: 2.808166
+  type: 'test'
+  ...
+# Subtest: 操作标题、进度与双方含义按操作类型区分
+ok 205 - 操作标题、进度与双方含义按操作类型区分
+  ---
+  duration_ms: 0.998083
+  type: 'test'
+  ...
+# Subtest: 删除/修改与重命名冲突只提供整文件操作，删除操作被标记
+ok 206 - 删除/修改与重命名冲突只提供整文件操作，删除操作被标记
+  ---
+  duration_ms: 0.275334
+  type: 'test'
+  ...
+# Subtest: 冲突之间的未改动内容只保留相邻几行
+ok 207 - 冲突之间的未改动内容只保留相邻几行
+  ---
+  duration_ms: 0.179208
+  type: 'test'
+  ...
+# Subtest: 仍有冲突时不能继续，变基可以跳过，中止始终可用
+ok 208 - 仍有冲突时不能继续，变基可以跳过，中止始终可用
+  ---
+  duration_ms: 95.899458
+  type: 'test'
+  ...
+# Subtest: 交互式变基使用专用控制栏，同时保留通用冲突文件入口
+ok 209 - 交互式变基使用专用控制栏，同时保留通用冲突文件入口
+  ---
+  duration_ms: 57.050416
+  type: 'test'
+  ...
+# Subtest: 冲突解决后可以继续；合并没有跳过
+ok 210 - 冲突解决后可以继续；合并没有跳过
+  ---
+  duration_ms: 1.612875
+  type: 'test'
+  ...
+# Subtest: 储藏应用留下的冲突只显示提示，没有继续或中止
+ok 211 - 储藏应用留下的冲突只显示提示，没有继续或中止
+  ---
+  duration_ms: 0.710167
+  type: 'test'
+  ...
+# Subtest: 冲突文件在变更列表顶部单独分组，显示冲突类型并提供标记为已解决
+ok 212 - 冲突文件在变更列表顶部单独分组，显示冲突类型并提供标记为已解决
+  ---
+  duration_ms: 45.601708
+  type: 'test'
+  ...
+# Subtest: line IDs retain patch positions and no-newline markers attach only to their rows
+ok 213 - line IDs retain patch positions and no-newline markers attach only to their rows
+  ---
+  duration_ms: 1.270666
+  type: 'test'
+  ...
+# Subtest: unified renders the same actionable lines and hunk controls
+ok 214 - unified renders the same actionable lines and hunk controls
+  ---
+  duration_ms: 113.242709
+  type: 'test'
+  ...
+# Subtest: split renders the same actionable lines and hunk controls
+ok 215 - split renders the same actionable lines and hunk controls
+  ---
+  duration_ms: 16.392625
+  type: 'test'
+  ...
+# Subtest: history remains read only; staged comparison offers only unstage
+ok 216 - history remains read only; staged comparison offers only unstage
+  ---
+  duration_ms: 39.816459
+  type: 'test'
+  ...
+# Subtest: unified offers an enable button before preparation
+ok 217 - unified offers an enable button before preparation
+  ---
+  duration_ms: 76.649042
+  type: 'test'
+  ...
+# Subtest: split offers an enable button before preparation
+ok 218 - split offers an enable button before preparation
+  ---
+  duration_ms: 49.621917
+  type: 'test'
+  ...
+# Subtest: URL round trip retains all filters, deduplicates projects and excludes detail identity
+ok 219 - URL round trip retains all filters, deduplicates projects and excludes detail identity
+  ---
+  duration_ms: 1.17325
+  type: 'test'
+  ...
+# Subtest: source discovery and sparse searches continue across cursors and append without duplicates
+ok 220 - source discovery and sparse searches continue across cursors and append without duplicates
+  ---
+  duration_ms: 14.609709
+  type: 'test'
+  ...
+# Subtest: a background refresh preserves rows and scroll until new results arrive, errors preserve prior results
+ok 221 - a background refresh preserves rows and scroll until new results arrive, errors preserve prior results
+  ---
+  duration_ms: 2.526583
+  type: 'test'
+  ...
+# Subtest: late results from a cancelled filter cannot overwrite the current view
+ok 222 - late results from a cancelled filter cannot overwrite the current view
+  ---
+  duration_ms: 3.640042
+  type: 'test'
+  ...
+# Subtest: origin is selected explicitly before another platform; invalid remotes have a usable fallback
+ok 223 - origin is selected explicitly before another platform; invalid remotes have a usable fallback
+  ---
+  duration_ms: 0.591167
+  type: 'test'
+  ...
+# Subtest: list titles open details with a separate external link and escape untrusted titles
+ok 224 - list titles open details with a separate external link and escape untrusted titles
+  ---
+  duration_ms: 178.693416
+  type: 'test'
+  ...
+# Subtest: discussion replies merge across pages without duplicates and retain code context
+ok 225 - discussion replies merge across pages without duplicates and retain code context
+  ---
+  duration_ms: 24.524042
+  type: 'test'
+  ...
+# Subtest: unified patches preserve real line numbers across hunks and escape code
+ok 226 - unified patches preserve real line numbers across hunks and escape code
+  ---
+  duration_ms: 1.078084
+  type: 'test'
+  ...
+# Subtest: review line buttons expose the selected side/range and disable writes while pending
+ok 227 - review line buttons expose the selected side/range and disable writes while pending
+  ---
+  duration_ms: 1.383542
+  type: 'test'
+  ...
+# Subtest: line guidance leaves disabled-state explanations to the feedback dialog
+ok 228 - line guidance leaves disabled-state explanations to the feedback dialog
+  ---
+  duration_ms: 1.21775
+  type: 'test'
+  ...
+# Subtest: details open in file review with collapsed context and retain discussion navigation
+ok 229 - details open in file review with collapsed context and retain discussion navigation
+  ---
+  duration_ms: 148.991667
+  type: 'test'
+  ...
+# Subtest: 业务操作不再发布常规成功消息，公共反馈系统仍可报告诊断结果
+ok 230 - 业务操作不再发布常规成功消息，公共反馈系统仍可报告诊断结果
+  ---
+  duration_ms: 47.296625
+  type: 'test'
+  ...
+# Subtest: 非命令式的常规完成提示同样移除，不替换为通知横条
+ok 231 - 非命令式的常规完成提示同样移除，不替换为通知横条
+  ---
+  duration_ms: 0.515167
+  type: 'test'
+  ...
+# Subtest: 部分放弃结果保留恢复、删除、未完成与未知计数
+ok 232 - 部分放弃结果保留恢复、删除、未完成与未知计数
+  ---
+  duration_ms: 0.374833
+  type: 'test'
+  ...
+# Subtest: release notes render Markdown, nested lists and GFM tables without interpreting code
+ok 233 - release notes render Markdown, nested lists and GFM tables without interpreting code
+  ---
+  duration_ms: 100.79825
+  type: 'test'
+  ...
+# Subtest: empty or whitespace notes keep the placeholder and plain text stays readable
+ok 234 - empty or whitespace notes keep the placeholder and plain text stays readable
+  ---
+  duration_ms: 2.074125
+  type: 'test'
+  ...
+# Subtest: raw HTML is ignored and Markdown images cannot load external resources
+ok 235 - raw HTML is ignored and Markdown images cannot load external resources
+  ---
+  duration_ms: 6.086583
+  type: 'test'
+  ...
+# Subtest: only absolute HTTP(S) links are interactive, including reference links and autolinks
+ok 236 - only absolute HTTP(S) links are interactive, including reference links and autolinks
+  ---
+  duration_ms: 31.201958
+  type: 'test'
+  ...
+# Subtest: unknown, pending, detached and unborn branches remain distinct
+ok 237 - unknown, pending, detached and unborn branches remain distinct
+  ---
+  duration_ms: 0.626709
+  type: 'test'
+  ...
+# Subtest: expired, failed and offline reads retain the branch without presenting old worktree metrics as current
+ok 238 - expired, failed and offline reads retain the branch without presenting old worktree metrics as current
+  ---
+  duration_ms: 0.16375
+  type: 'test'
+  ...
+# Subtest: refreshing preserves a usable branch and counts each changed file once
+ok 239 - refreshing preserves a usable branch and counts each changed file once
+  ---
+  duration_ms: 0.17825
+  type: 'test'
+  ...
+# Subtest: grouping retains same-name worktrees and orphaned sources and searches current status branches
+ok 240 - grouping retains same-name worktrees and orphaned sources and searches current status branches
+  ---
+  duration_ms: 0.625916
+  type: 'test'
+  ...
+# Subtest: grid view preserves local and SSH sources, filtering and repository actions
+ok 241 - grid view preserves local and SSH sources, filtering and repository actions
+  ---
+  duration_ms: 142.836667
+  type: 'test'
+  ...
+# Subtest: list view preserves local and SSH sources, filtering and repository actions
+ok 242 - list view preserves local and SSH sources, filtering and repository actions
+  ---
+  duration_ms: 53.355583
+  type: 'test'
+  ...
+# Subtest: same-name directories get unique suffixes without inferring worktree identity
+ok 243 - same-name directories get unique suffixes without inferring worktree identity
+  ---
+  duration_ms: 1.434667
+  type: 'test'
+  ...
+# Subtest: suffixes expand through repeated parents and stay scoped to their host
+ok 244 - suffixes expand through repeated parents and stay scoped to their host
+  ---
+  duration_ms: 0.188
+  type: 'test'
+  ...
+# Subtest: Windows and literal POSIX paths remain distinguishable
+ok 245 - Windows and literal POSIX paths remain distinguishable
+  ---
+  duration_ms: 1.686
+  type: 'test'
+  ...
+# Subtest: compact workspace identities distinguish the main checkout and multiple worktrees
+ok 246 - compact workspace identities distinguish the main checkout and multiple worktrees
+  ---
+  duration_ms: 1.60625
+  type: 'test'
+  ...
+# Subtest: removing repeated directory names does not reintroduce collisions
+ok 247 - removing repeated directory names does not reintroduce collisions
+  ---
+  duration_ms: 0.19375
+  type: 'test'
+  ...
+# Subtest: compact labels respect Windows drives, POSIX backslashes and host boundaries
+ok 248 - compact labels respect Windows drives, POSIX backslashes and host boundaries
+  ---
+  duration_ms: 0.109959
+  type: 'test'
+  ...
+# Subtest: nested registrations remain distinct when the parent shares the repository name
+ok 249 - nested registrations remain distinct when the parent shares the repository name
+  ---
+  duration_ms: 0.156458
+  type: 'test'
+  ...
+# Subtest: accessible identities include the type, host and original path without guessing unknown kinds
+ok 250 - accessible identities include the type, host and original path without guessing unknown kinds
+  ---
+  duration_ms: 0.06925
+  type: 'test'
+  ...
+# Subtest: mutually exclusive states, deduplicated pending sync union and changed paths
+ok 251 - mutually exclusive states, deduplicated pending sync union and changed paths
+  ---
+  duration_ms: 29.194416
+  type: 'test'
+  ...
+# Subtest: all 15 source and period combinations conserve totals and intersection drilldowns
+ok 252 - all 15 source and period combinations conserve totals and intersection drilldowns
+  ---
+  duration_ms: 3.047917
+  type: 'test'
+  ...
+# Subtest: period boundaries use complete UTC days, with the preceding equal period
+ok 253 - period boundaries use complete UTC days, with the preceding equal period
+  ---
+  duration_ms: 1.968791
+  type: 'test'
+  ...
+# Subtest: failed, old-day and expired cached statistics never masquerade as current zeroes
+ok 254 - failed, old-day and expired cached statistics never masquerade as current zeroes
+  ---
+  duration_ms: 0.446167
+  type: 'test'
+  ...
+# Subtest: simultaneous list failures remain owned by their panels and each successful retry clears only its own error
+ok 255 - simultaneous list failures remain owned by their panels and each successful retry clears only its own error
+  ---
+  duration_ms: 1.55625
+  type: 'test'
+  ...
+# Subtest: legacy and malformed sessions normalize to unique IDs without persisting metadata
+ok 256 - legacy and malformed sessions normalize to unique IDs without persisting metadata
+  ---
+  duration_ms: 1.174542
+  type: 'test'
+  ...
+# Subtest: open, switch, reorder, single close and batch close save immediately
+ok 257 - open, switch, reorder, single close and batch close save immediately
+  ---
+  duration_ms: 17.565708
+  type: 'test'
+  ...
+# Subtest: a new store restores local, SSH and worktree tabs in saved order without workspace requests
+ok 258 - a new store restores local, SSH and worktree tabs in saved order without workspace requests
+  ---
+  duration_ms: 6.79175
+  type: 'test'
+  ...
+# Subtest: an explicit address wins even before a delayed full list finishes
+ok 259 - an explicit address wins even before a delayed full list finishes
+  ---
+  duration_ms: 0.295792
+  type: 'test'
+  ...
+# Subtest: list failures and opening one known tab cannot erase unrestored IDs; retry uses fresh names
+ok 260 - list failures and opening one known tab cannot erase unrestored IDs; retry uses fresh names
+  ---
+  duration_ms: 0.745417
+  type: 'test'
+  ...
+# Subtest: only a complete list removes absent registrations and picks right then left neighbors
+ok 261 - only a complete list removes absent registrations and picks right then left neighbors
+  ---
+  duration_ms: 0.742959
+  type: 'test'
+  ...
+# Subtest: closing all while a list is pending is not undone by its response or another restart
+ok 262 - closing all while a list is pending is not undone by its response or another restart
+  ---
+  duration_ms: 0.352334
+  type: 'test'
+  ...
+# Subtest: forget and delete prune persisted tabs including tabs not yet restored
+ok 263 - forget and delete prune persisted tabs including tabs not yet restored
+  ---
+  duration_ms: 0.278625
+  type: 'test'
+  ...
+# Subtest: an invalid address after registry validation cannot replace the saved active tab
+ok 264 - an invalid address after registry validation cannot replace the saved active tab
+  ---
+  duration_ms: 0.3075
+  type: 'test'
+  ...
+# Subtest: first list failure is distinct from an empty successful registry and from Git errors
+ok 265 - first list failure is distinct from an empty successful registry and from Git errors
+  ---
+  duration_ms: 1.606583
+  type: 'test'
+  ...
+# Subtest: the registry becomes available without starting or waiting for remote reads; list refreshes coalesce
+ok 266 - the registry becomes available without starting or waiting for remote reads; list refreshes coalesce
+  ---
+  duration_ms: 2.929125
+  type: 'test'
+  ...
+# Subtest: background concurrency is bounded, the current repository has a reserved slot, and failures are independent
+ok 267 - background concurrency is bounded, the current repository has a reserved slot, and failures are independent
+  ---
+  duration_ms: 49.368417
+  type: 'test'
+  ...
+# Subtest: the current repository is promoted ahead of queued visible work
+ok 268 - the current repository is promoted ahead of queued visible work
+  ---
+  duration_ms: 1.667417
+  type: 'test'
+  ...
+# Subtest: duplicate refreshes share a request, failure keeps cached data and timestamp, and manual retry recovers
+ok 269 - duplicate refreshes share a request, failure keeps cached data and timestamp, and manual retry recovers
+  ---
+  duration_ms: 18.939042
+  type: 'test'
+  ...
+# Subtest: fresh visible cache is reused; expired cache refreshes when visible again
+ok 270 - fresh visible cache is reused; expired cache refreshes when visible again
+  ---
+  duration_ms: 2.863084
+  type: 'test'
+  ...
+# Subtest: status and failed registry refreshes preserve order, folds, and prior registration and summaries
+ok 271 - status and failed registry refreshes preserve order, folds, and prior registration and summaries
+  ---
+  duration_ms: 1.910791
+  type: 'test'
+  ...
+# Subtest: switching cancels the previous foreground read and ignores its late response
+ok 272 - switching cancels the previous foreground read and ignores its late response
+  ---
+  duration_ms: 1.885917
+  type: 'test'
+  ...
+# Subtest: deletion aborts pending status and late status or metadata cannot resurrect it
+ok 273 - deletion aborts pending status and late status or metadata cannot resurrect it
+  ---
+  duration_ms: 3.403167
+  type: 'test'
+  ...
+# Subtest: a confirmed full registry removal prunes pending cache without accepting its late reply
+ok 274 - a confirmed full registry removal prunes pending cache without accepting its late reply
+  ---
+  duration_ms: 4.969
+  type: 'test'
+  ...
+# Subtest: deletion failure preserves the registered repository and workspace state
+ok 275 - deletion failure preserves the registered repository and workspace state
+  ---
+  duration_ms: 0.524083
+  type: 'test'
+  ...
+# Subtest: a Git mutation waits for a pre-mutation read, then shares a fresh validation request
+ok 276 - a Git mutation waits for a pre-mutation read, then shares a fresh validation request
+  ---
+  duration_ms: 0.761083
+  type: 'test'
+  ...
+# Subtest: background status and cached reopening do not invalidate the active Diff
+ok 277 - background status and cached reopening do not invalidate the active Diff
+  ---
+  duration_ms: 10.028458
+  type: 'test'
+  ...
+# Subtest: post-mutation status failure still invalidates the preview, background failure does not
+ok 278 - post-mutation status failure still invalidates the preview, background failure does not
+  ---
+  duration_ms: 0.489875
+  type: 'test'
+  ...
+# Subtest: cancelling a retry preserves a previously failed cache as stale until a successful read
+ok 279 - cancelling a retry preserves a previously failed cache as stale until a successful read
+  ---
+  duration_ms: 7.382833
+  type: 'test'
+  ...
+# (node:87741) ExperimentalWarning: The MockTimers API is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: slow foreground reads stay visible, can be cancelled and retried without accepting a late result
+ok 280 - slow foreground reads stay visible, can be cancelled and retried without accepting a late result
+  ---
+  duration_ms: 2.711
+  type: 'test'
+  ...
+# Subtest: opening a running background read replaces its short request deadline
+ok 281 - opening a running background read replaces its short request deadline
+  ---
+  duration_ms: 0.934125
+  type: 'test'
+  ...
+# Subtest: horizontal drop halves use the tab midpoint
+ok 282 - horizontal drop halves use the tab midpoint
+  ---
+  duration_ms: 0.56825
+  type: 'test'
+  ...
+# Subtest: reordering handles adjacent and distant drops without changing no-op arrays
+ok 283 - reordering handles adjacent and distant drops without changing no-op arrays
+  ---
+  duration_ms: 0.418167
+  type: 'test'
+  ...
+# Subtest: moving open tabs preserves selection and content state and does not notify on a no-op
+ok 284 - moving open tabs preserves selection and content state and does not notify on a no-op
+  ---
+  duration_ms: 0.8565
+  type: 'test'
+  ...
+# Subtest: close commands act on the target tab in the current visible order
+ok 285 - close commands act on the target tab in the current visible order
+  ---
+  duration_ms: 0.197166
+  type: 'test'
+  ...
+# Subtest: batch closing removes only open tabs and keeps registrations and statuses
+ok 286 - batch closing removes only open tabs and keeps registrations and statuses
+  ---
+  duration_ms: 0.388125
+  type: 'test'
+  ...
+# Subtest: switching workspaces retains each tab selection, including the staged side
+ok 287 - switching workspaces retains each tab selection, including the staged side
+  ---
+  duration_ms: 0.287875
+  type: 'test'
+  ...
+# Subtest: closing or forgetting tabs discards only their selections and late updates cannot restore them
+ok 288 - closing or forgetting tabs discards only their selections and late updates cannot restore them
+  ---
+  duration_ms: 2.024208
+  type: 'test'
+  ...
+# Subtest: showing another tab keeps every hidden tab’s loaded panels and preview
+ok 289 - showing another tab keeps every hidden tab’s loaded panels and preview
+  ---
+  duration_ms: 5.058542
+  type: 'test'
+  ...
+# Subtest: closing a tab drops its workspace and aborts its reads; late replies cannot restore it
+ok 290 - closing a tab drops its workspace and aborts its reads; late replies cannot restore it
+  ---
+  duration_ms: 2.161959
+  type: 'test'
+  ...
+# Subtest: a status read validating a Git write keeps running after its tab is hidden
+ok 291 - a status read validating a Git write keeps running after its tab is hidden
+  ---
+  duration_ms: 19.520833
+  type: 'test'
+  ...
+# Subtest: settings reuse workspace navigation and have no independent full-screen shell
+ok 292 - settings reuse workspace navigation and have no independent full-screen shell
+  ---
+  duration_ms: 1.015208
+  type: 'test'
+  ...
+# Subtest: all twelve settings dropdowns use named, explicitly associated antd inputs
+ok 293 - all twelve settings dropdowns use named, explicitly associated antd inputs
+  ---
+  duration_ms: 1.091917
+  type: 'test'
+  ...
+# Subtest: connection folds are independent and survive hydration
+ok 294 - connection folds are independent and survive hydration
+  ---
+  duration_ms: 1.618958
+  type: 'test'
+  ...
+# Subtest: both levels reorder without changing open tabs, selection or repository ownership
+ok 295 - both levels reorder without changing open tabs, selection or repository ownership
+  ---
+  duration_ms: 0.562166
+  type: 'test'
+  ...
+# Subtest: cross-connection, mixed-level, missing and self drops do not alter saved order
+ok 296 - cross-connection, mixed-level, missing and self drops do not alter saved order
+  ---
+  duration_ms: 0.204917
+  type: 'test'
+  ...
+# Subtest: refresh preserves custom order, appends new items and removes confirmed missing IDs
+ok 297 - refresh preserves custom order, appends new items and removes confirmed missing IDs
+  ---
+  duration_ms: 0.337208
+  type: 'test'
+  ...
+# Subtest: individual create and delete update only the affected preferences
+ok 298 - individual create and delete update only the affected preferences
+  ---
+  duration_ms: 0.56925
+  type: 'test'
+  ...
+# Subtest: failed list requests preserve all sidebar settings
+ok 299 - failed list requests preserve all sidebar settings
+  ---
+  duration_ms: 0.407417
+  type: 'test'
+  ...
+# Subtest: page filtering uses a full registry and cannot erase another connection order
+ok 300 - page filtering uses a full registry and cannot erase another connection order
+  ---
+  duration_ms: 0.254375
+  type: 'test'
+  ...
+# Subtest: a repository list started before deletion cannot restore the removed ordering entry
+ok 301 - a repository list started before deletion cannot restore the removed ordering entry
+  ---
+  duration_ms: 0.32
+  type: 'test'
+  ...
+# Subtest: legacy and malformed preferences normalize sidebar data without restoring unrelated state
+ok 302 - legacy and malformed preferences normalize sidebar data without restoring unrelated state
+  ---
+  duration_ms: 0.341375
+  type: 'test'
+  ...
+# Subtest: repository validation keeps live metadata separate from persisted preferences
+ok 303 - repository validation keeps live metadata separate from persisted preferences
+  ---
+  duration_ms: 0.270292
+  type: 'test'
+  ...
+# Subtest: a connection list started before deletion cannot resurrect a removed group
+ok 304 - a connection list started before deletion cannot resurrect a removed group
+  ---
+  duration_ms: 0.258125
+  type: 'test'
+  ...
+# Subtest: 工具条按导航 / 上下文 / 动作三段排列，改动数按路径去重
+ok 305 - 工具条按导航 / 上下文 / 动作三段排列，改动数按路径去重
+  ---
+  duration_ms: 70.667041
+  type: 'test'
+  ...
+# Subtest: 落后计数随拉取按钮使用琥珀色徽标，改动数随改动标签
+ok 306 - 落后计数随拉取按钮使用琥珀色徽标，改动数随改动标签
+  ---
+  duration_ms: 22.143084
+  type: 'test'
+  ...
+# Subtest: 未知状态不显示虚假的零改动，干净仓库明确显示零
+ok 307 - 未知状态不显示虚假的零改动，干净仓库明确显示零
+  ---
+  duration_ms: 32.180375
+  type: 'test'
+  ...
+# Subtest: 执行同步时其他同步按钮不可用，运行中的拉取或推送可点击取消
+ok 308 - 执行同步时其他同步按钮不可用，运行中的拉取或推送可点击取消
+  ---
+  duration_ms: 62.564208
+  type: 'test'
+  ...
+# Subtest: 推送执行中按钮内联显示转圈与文案，强制推送有独立文案
+ok 309 - 推送执行中按钮内联显示转圈与文案，强制推送有独立文案
+  ---
+  duration_ms: 28.934
+  type: 'test'
+  ...
+# Subtest: 推送是工具条上唯一的主色实心按钮
+ok 310 - 推送是工具条上唯一的主色实心按钮
+  ---
+  duration_ms: 11.945375
+  type: 'test'
+  ...
+# Subtest: 全部视图平铺为标签，每个视图都有唯一选中态
+ok 311 - 全部视图平铺为标签，每个视图都有唯一选中态
+  ---
+  duration_ms: 79.800667
+  type: 'test'
+  ...
+# Subtest: 分支胶囊是打开切换菜单的选择器，而不是跳转到分支视图
+ok 312 - 分支胶囊是打开切换菜单的选择器，而不是跳转到分支视图
+  ---
+  duration_ms: 15.66075
+  type: 'test'
+  ...
+# Subtest: 分支菜单锚定按钮右下方，不随右侧文件列表横移
+ok 313 - 分支菜单锚定按钮右下方，不随右侧文件列表横移
+  ---
+  duration_ms: 0.720292
+  type: 'test'
+  ...
+# Subtest: 推送菜单锚定按钮右下方，不受当前视图的文件列表位置影响
+ok 314 - 推送菜单锚定按钮右下方，不受当前视图的文件列表位置影响
+  ---
+  duration_ms: 0.650042
+  type: 'test'
+  ...
+# Subtest: 窄屏不隐藏也不折叠任何入口，每个视图和操作都只出现一次
+ok 315 - 窄屏不隐藏也不折叠任何入口，每个视图和操作都只出现一次
+  ---
+  duration_ms: 46.558
+  type: 'test'
+  ...
+# Subtest: 分支与分支管理合并为一个视图，刷新独立于视图标签
+ok 316 - 分支与分支管理合并为一个视图，刷新独立于视图标签
+  ---
+  duration_ms: 22.469708
+  type: 'test'
+  ...
+# Subtest: 视图标签放不下时先收成图标再横向滚动，不用 display: none 隐藏
+ok 317 - 视图标签放不下时先收成图标再横向滚动，不用 display: none 隐藏
+  ---
+  duration_ms: 31.852417
+  type: 'test'
+  ...
+# Subtest: 同步动作在 900-1100px 收起文字，<700px 视图导航转为图标分段
+ok 318 - 同步动作在 900-1100px 收起文字，<700px 视图导航转为图标分段
+  ---
+  duration_ms: 13.023375
+  type: 'test'
+  ...
+# Subtest: 四档断点按窗口宽度划分
+ok 319 - 四档断点按窗口宽度划分
+  ---
+  duration_ms: 0.282333
+  type: 'test'
+  ...
+# Subtest: 统一导航入口同时展示当前连接、当前仓库和全部打开数量
+ok 320 - 统一导航入口同时展示当前连接、当前仓库和全部打开数量
+  ---
+  duration_ms: 1.796417
+  type: 'test'
+  ...
+# Subtest: 未选中仓库时统一入口显示品牌与实际打开数量
+ok 321 - 未选中仓库时统一入口显示品牌与实际打开数量
+  ---
+  duration_ms: 0.64975
+  type: 'test'
+  ...
+# Subtest: 仓库搜索覆盖名称、分支、路径、连接名和端点
+ok 322 - 仓库搜索覆盖名称、分支、路径、连接名和端点
+  ---
+  duration_ms: 0.238166
+  type: 'test'
+  ...
+# Subtest: 统一导航保留工作区与应用入口，旧侧栏菜单不再参与布局
+ok 323 - 统一导航保留工作区与应用入口，旧侧栏菜单不再参与布局
+  ---
+  duration_ms: 0.286083
+  type: 'test'
+  ...
+# Subtest: 移动布局覆盖后置工具栏列定义，状态栏和仓库徽标保持可见
+ok 324 - 移动布局覆盖后置工具栏列定义，状态栏和仓库徽标保持可见
+  ---
+  duration_ms: 0.176791
+  type: 'test'
+  ...
+# Subtest: terminal history counts UTF-8 and retains newest lines within both bounds
+ok 325 - terminal history counts UTF-8 and retains newest lines within both bounds
+  ---
+  duration_ms: 3.023833
+  type: 'test'
+  ...
+# Subtest: terminal selection is remembered independently for repositories and hiding preserves sessions
+ok 326 - terminal selection is remembered independently for repositories and hiding preserves sessions
+  ---
+  duration_ms: 0.498375
+  type: 'test'
+  ...
+# Subtest: unchanged duplicate callbacks keep the correct original identities, but an extra indistinguishable copy earns none
+ok 327 - unchanged duplicate callbacks keep the correct original identities, but an extra indistinguishable copy earns none
+  ---
+  duration_ms: 10.508791
+  type: 'test'
+  ...
+# Subtest: DOM registration does not count as execution, preserves this and removal, and leaves escaped handlers alone
+ok 328 - DOM registration does not count as execution, preserves this and removal, and leaves escaped handlers alone
+  ---
+  duration_ms: 36.252542
+  type: 'test'
+  ...
+# Subtest: one callback shared by two listeners credits only the dispatched registration, never a direct call
+ok 329 - one callback shared by two listeners credits only the dispatched registration, never a direct call
+  ---
+  duration_ms: 7.095458
+  type: 'test'
+  ...
+# Subtest: absolute clipboard paths use the current local/worktree/SSH root and preserve literal filenames
+ok 330 - absolute clipboard paths use the current local/worktree/SSH root and preserve literal filenames
+  ---
+  duration_ms: 1.149375
+  type: 'test'
+  ...
+# Subtest: layout validates old, malformed and out-of-range preferences
+ok 331 - layout validates old, malformed and out-of-range preferences
+  ---
+  duration_ms: 0.978708
+  type: 'test'
+  ...
+# Subtest: window fitting preserves inspector space without replacing saved preferences
+ok 332 - window fitting preserves inspector space without replacing saved preferences
+  ---
+  duration_ms: 0.128959
+  type: 'test'
+  ...
+# Subtest: old tree preferences survive adding, saving, rehydrating and resetting layout
+ok 333 - old tree preferences survive adding, saving, rehydrating and resetting layout
+  ---
+  duration_ms: 3.874917
+  type: 'test'
+  ...
+# Subtest: commit drafts are isolated by repository and late submission completion preserves newer text
+ok 334 - commit drafts are isolated by repository and late submission completion preserves newer text
+  ---
+  duration_ms: 0.167167
+  type: 'test'
+  ...
+# Subtest: late diffs and status land in their own tab and never replace the shown one
+ok 335 - late diffs and status land in their own tab and never replace the shown one
+  ---
+  duration_ms: 0.96325
+  type: 'test'
+  ...
+# Subtest: deleting the selected file invalidates a pending diff so a late response cannot restore it
+ok 336 - deleting the selected file invalidates a pending diff so a late response cannot restore it
+  ---
+  duration_ms: 0.198958
+  type: 'test'
+  ...
+# Subtest: all panel combinations fit without spending space on a hidden sidebar
+ok 337 - all panel combinations fit without spending space on a hidden sidebar
+  ---
+  duration_ms: 0.236541
+  type: 'test'
+  ...
+# Subtest: registration and tabs deduplicate, closing keeps registration and independent drafts
+ok 338 - registration and tabs deduplicate, closing keeps registration and independent drafts
+  ---
+  duration_ms: 2.329375
+  type: 'test'
+  ...
+# Subtest: a stale registry response cannot prune a worktree opened while refresh was pending
+ok 339 - a stale registry response cannot prune a worktree opened while refresh was pending
+  ---
+  duration_ms: 2.523
+  type: 'test'
+  ...
+# Subtest: out-of-order Diff and status stay with their own worktree tab
+ok 340 - out-of-order Diff and status stay with their own worktree tab
+  ---
+  duration_ms: 25.845125
+  type: 'test'
+  ...
+# Subtest: verified identity survives list refresh and optional identity read failure
+ok 341 - verified identity survives list refresh and optional identity read failure
+  ---
+  duration_ms: 0.627333
+  type: 'test'
+  ...
+1..341
+# tests 341
+# suites 0
+# pass 341
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 18865.519

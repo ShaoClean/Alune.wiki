@@ -1,0 +1,126 @@
+{
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "candidate": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+  "target": "darwin-arm64",
+  "scope": "loopback HTTP proxy, isolated SSH endpoints and same actual filesystem: success and resulting connections, file bytes and Git index",
+  "rows": [
+    {
+      "scenario": "scan identifies actual repository",
+      "route": "GET /repositories/scan",
+      "result": "equal",
+      "projection": {
+        "registeredPathFound": true
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "verify live SSH connection",
+      "route": "POST /connections/:id/test",
+      "result": "equal",
+      "projection": {
+        "connected": true
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "reconnect using newly saved proxy route",
+      "route": "POST /network-proxy/connections/:id/reconnect",
+      "result": "equal",
+      "projection": {
+        "connected": true,
+        "pendingReconnect": false,
+        "tunnelObserved": true
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "http probe reaches its test endpoint",
+      "route": "POST /network-proxy/test",
+      "result": "equal",
+      "projection": {
+        "success": true,
+        "upstreamObserved": true
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "ssh probe reaches its test endpoint",
+      "route": "POST /network-proxy/test",
+      "result": "equal",
+      "projection": {
+        "success": true,
+        "upstreamObserved": true
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "git probe reaches its test endpoint",
+      "route": "POST /network-proxy/test",
+      "result": "equal",
+      "projection": {
+        "success": true,
+        "upstreamObserved": true
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "list outside repository after explicit read authorization",
+      "route": "GET /files/list",
+      "result": "equal",
+      "projection": {
+        "ordinaryFilePresent": true
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "read outside repository after explicit read authorization",
+      "route": "GET /files/read",
+      "result": "equal",
+      "projection": {
+        "content": "outside before\n"
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "write outside repository after explicit read-write authorization",
+      "route": "POST /files/write",
+      "result": "equal",
+      "projection": {
+        "content": "written with explicit authorization\n",
+        "indexUnchanged": true
+      },
+      "observedFrozenMethods": []
+    }
+  ],
+  "registeredFileCases": [
+    {
+      "scenario": "list a registered remote repository",
+      "route": "GET /files/list",
+      "result": "equal",
+      "projection": {
+        "ordinaryFilePresent": true
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "read bytes in registered remote repository",
+      "route": "GET /files/read",
+      "result": "equal",
+      "projection": {
+        "content": "original\n"
+      },
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "write only working bytes in registered remote repository",
+      "route": "POST /files/write",
+      "result": "equal",
+      "projection": {
+        "work": "replacement",
+        "index": "original"
+      },
+      "observedFrozenMethods": []
+    }
+  ],
+  "unregisteredFiles": "Policy adjustment approved 2026-11-06: explicit session directory authorization required. All three operations match after the required grant; unauthorized, read-only writes, revoked grants and symlink escape are rejected. List projection proves ordinary file presence, not all SFTP metadata fields."
+}

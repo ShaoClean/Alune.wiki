@@ -1,0 +1,371 @@
+{
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "verifiedOriginalSources": 145,
+  "candidate": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+  "platform": "darwin-arm64",
+  "transport": "frozen real HTTP versus candidate workspace facade, independent packaged Agent",
+  "scope": "identical working directory from a fresh Git initialization per run. After each call compare HEAD, branch, refs, index, porcelain, working bytes, config and isolated bare remote refs. Response envelopes not compared.",
+  "rows": [
+    {
+      "scenario": "set repository author",
+      "route": "POST /repositories/:id/author",
+      "result": "equal",
+      "stateSha256": "17be2e6bfe89960f1fc8c253b717b2ed1ae33ecfe72136f49ff9bfaf0498de34"
+    },
+    {
+      "scenario": "set repository signing key",
+      "route": "POST /repositories/:id/signing",
+      "result": "equal",
+      "stateSha256": "1dfc22e2cc9d9eafc3e2ebcd131a562cbf0f7b1806879e84764df6b0488550e8"
+    },
+    {
+      "scenario": "stage literal filename",
+      "route": "POST /repositories/:id/stage",
+      "result": "equal",
+      "stateSha256": "f662f98ab6f62f647fdc6aedc663e0700b4633d386e76249853b9e63e7d516a1"
+    },
+    {
+      "scenario": "unstage preserves worktree",
+      "route": "POST /repositories/:id/unstage",
+      "result": "equal",
+      "stateSha256": "e491524a299acadfbc152ba79ada067fdc5d2f940ee8ab17c1aeb91f020538a9"
+    },
+    {
+      "scenario": "stage before commit",
+      "route": "POST /repositories/:id/stage",
+      "result": "equal",
+      "stateSha256": "f662f98ab6f62f647fdc6aedc663e0700b4633d386e76249853b9e63e7d516a1"
+    },
+    {
+      "scenario": "commit staged blob and description",
+      "route": "POST /repositories/:id/commit",
+      "result": "equal",
+      "stateSha256": "ab61890b63f8c92557a5befc6a351a19c268bdcd745da0f3312ff0fe2934eeae"
+    },
+    {
+      "scenario": "amend same parent",
+      "route": "POST /repositories/:id/commit",
+      "result": "equal",
+      "stateSha256": "1bf3001a3887472d738e7c02828aaf71190b212822f6c377f2968f6209fcf37e"
+    },
+    {
+      "scenario": "create and switch branch",
+      "route": "POST /repositories/:id/branch",
+      "result": "equal",
+      "stateSha256": "4b99afb80f047673ca0cf996092d243cb529f004e0e11f48d75f70517c9876ab"
+    },
+    {
+      "scenario": "rename checked-out branch",
+      "route": "POST /repositories/:id/branch/rename",
+      "result": "equal",
+      "stateSha256": "0dfb76125401d5d887aa9757861d48a46959ebbaa6b82ef22adccaaa3971db50"
+    },
+    {
+      "scenario": "switch back to main",
+      "route": "POST /repositories/:id/switch",
+      "result": "equal",
+      "stateSha256": "abde67075fd8a30969ec60dfa4a0282aaa13638a1138d6ffb0c2838d1b8d9e9d"
+    },
+    {
+      "scenario": "merge local branch",
+      "route": "POST /repositories/:id/merge",
+      "result": "equal",
+      "stateSha256": "6efa1325bba7015b5a459ed7591b3d71c24c4cedbe2f058e52b2f63f2044121a"
+    },
+    {
+      "scenario": "delete merged branch",
+      "route": "POST /repositories/:id/branch/delete",
+      "result": "equal",
+      "stateSha256": "e06f17a02478c547c1653c7073bece11e704fc96e3fe12ac63045f1652246fc0"
+    },
+    {
+      "scenario": "tag actual commit",
+      "route": "POST /repositories/:id/tags",
+      "result": "equal",
+      "stateSha256": "9a74c582bc2784d6755569e7cb8bfd28bb8d0f388726faf3a9b018fe39586b2d"
+    },
+    {
+      "scenario": "push tag to disposable bare remote",
+      "route": "POST /repositories/:id/tags/push",
+      "result": "equal",
+      "stateSha256": "95623203c63b53038e1a4810f1f15cca7f008568ef3d513859944df632941be4"
+    },
+    {
+      "scenario": "delete local tag keeping remote tag",
+      "route": "POST /repositories/:id/tags/delete",
+      "result": "equal",
+      "stateSha256": "38efa6fcd8aaa63a06f9f6442f66cc7387a7e9b247bfc910c018cd1852e74be6"
+    },
+    {
+      "scenario": "push branch to disposable bare remote",
+      "route": "POST /repositories/:id/push",
+      "result": "equal",
+      "stateSha256": "15e7db41f5150234a5e741451fd19d6750d52282ed16bec9592c34dc4a793dbf"
+    },
+    {
+      "scenario": "add second local remote",
+      "route": "POST /repositories/:id/remotes",
+      "result": "equal",
+      "stateSha256": "b94fbe01df97ae2afc99e167a7c3ed1291fc7142b2b582320ef15fde9dbe4fb5"
+    },
+    {
+      "scenario": "fetch new remote tracking branch",
+      "route": "POST /repositories/:id/fetch",
+      "result": "equal",
+      "stateSha256": "e5492c375814ecaa0fb9b21cd5d1de9a48118eb28440b4577c80b1fca713736b"
+    },
+    {
+      "scenario": "stash changed bytes",
+      "route": "POST /repositories/:id/stash",
+      "result": "equal",
+      "stateSha256": "cb5ea7da073d12f9975de47662e3547f37f9602d9d71f1dcadde33c0c65acd81"
+    },
+    {
+      "scenario": "read stash patch",
+      "route": "POST /repositories/:id/stash/show",
+      "result": "equal",
+      "stateSha256": "cb5ea7da073d12f9975de47662e3547f37f9602d9d71f1dcadde33c0c65acd81"
+    },
+    {
+      "scenario": "apply stash without dropping",
+      "route": "POST /repositories/:id/stash/apply",
+      "result": "equal",
+      "stateSha256": "cd68c46115f820f52d3b1d9e1d5a4974caaa3e77ba03384978c0fcc99657e77a"
+    },
+    {
+      "scenario": "restore tracked path",
+      "route": "POST /repositories/:id/checkout",
+      "result": "equal",
+      "stateSha256": "cb5ea7da073d12f9975de47662e3547f37f9602d9d71f1dcadde33c0c65acd81"
+    },
+    {
+      "scenario": "pop stash and restore bytes",
+      "route": "POST /repositories/:id/stash/pop",
+      "result": "equal",
+      "stateSha256": "2f7feebf81596b99b43782f371b136635d69c71b922f6c81573bb006d60bc1e8"
+    },
+    {
+      "scenario": "stash for drop",
+      "route": "POST /repositories/:id/stash",
+      "result": "equal",
+      "stateSha256": "5749459086d5ae9325e454e2a04fba6caab10f5bb026f94d4c694941b2b29409"
+    },
+    {
+      "scenario": "drop stash",
+      "route": "POST /repositories/:id/stash/drop",
+      "result": "equal",
+      "stateSha256": "e5492c375814ecaa0fb9b21cd5d1de9a48118eb28440b4577c80b1fca713736b"
+    },
+    {
+      "scenario": "revert commit",
+      "route": "POST /repositories/:id/revert",
+      "result": "equal",
+      "stateSha256": "6f15e1858d3f07a50c4dd23f841ab638264829ab17e062037a3497d7ab3a12b7"
+    },
+    {
+      "scenario": "hard reset specified commit",
+      "route": "POST /repositories/:id/reset",
+      "result": "equal",
+      "stateSha256": "ca6e0d695f2ccfeacc91a8bb6a41ace58ef8855411d443dd126932c1037f8d54"
+    },
+    {
+      "scenario": "cherry-pick other change",
+      "route": "POST /repositories/:id/cherry-pick",
+      "result": "equal",
+      "stateSha256": "e5492c375814ecaa0fb9b21cd5d1de9a48118eb28440b4577c80b1fca713736b"
+    },
+    {
+      "scenario": "pull a new upstream commit",
+      "route": "POST /repositories/:id/pull",
+      "result": "equal",
+      "stateSha256": "cab30d8854729a1d3544fb055d01edb8923f47fbf6f794a1292b736455f04e9a"
+    },
+    {
+      "scenario": "rebase divergent branch onto main",
+      "route": "POST /repositories/:id/rebase",
+      "result": "equal",
+      "stateSha256": "2a386e6ad52a5ec64e6f22dae0ed9ad0b25b5cff85c729784ef61108233a7c8a"
+    },
+    {
+      "scenario": "create checkout target",
+      "route": "POST /repositories/:id/tags",
+      "result": "equal",
+      "stateSha256": "2fd3fa2e27349fa1a6bf767cb52478f63fa910b161746e06d3ca44aaf4316ff9"
+    },
+    {
+      "scenario": "check out tag as a new branch",
+      "route": "POST /repositories/:id/tags/checkout",
+      "result": "equal",
+      "stateSha256": "82dd17f99c99f5d6650ef05c478e0e03c880472a46cfec2635545611d954efa8"
+    },
+    {
+      "scenario": "create a linked worktree and registration",
+      "route": "POST /repositories/:id/worktrees/create",
+      "result": "equal",
+      "stateSha256": "b6295e1f14ca2e49dd7b881b19cf0ef3f3b5d653aa47a131220496241f5aa378"
+    },
+    {
+      "scenario": "remove linked worktree and registration",
+      "route": "POST /repositories/:id/worktrees/remove",
+      "result": "equal",
+      "stateSha256": "b6295e1f14ca2e49dd7b881b19cf0ef3f3b5d653aa47a131220496241f5aa378"
+    },
+    {
+      "scenario": "preview workspace file",
+      "route": "POST /repositories/:id/workspace-file/preview",
+      "result": "equal",
+      "stateSha256": "ceb914b2ebbc232ba25c15b6827b9445a59eaa8e86a1195c331948a8d535ae03"
+    },
+    {
+      "scenario": "rename only working bytes",
+      "route": "POST /repositories/:id/workspace-file",
+      "result": "equal",
+      "stateSha256": "4d943a6a6739d0fc9092748d66a68b737af79a97ceb16974ec81ae00af0a0c67"
+    },
+    {
+      "scenario": "preview untracked file deletion",
+      "route": "POST /repositories/:id/delete-new-file/preview",
+      "result": "equal",
+      "stateSha256": "4d943a6a6739d0fc9092748d66a68b737af79a97ceb16974ec81ae00af0a0c67"
+    },
+    {
+      "scenario": "delete only previewed new file",
+      "route": "POST /repositories/:id/delete-new-file",
+      "result": "equal",
+      "stateSha256": "73f10ebc458948263504cea175e9588d84cc3e1dda2bf23d8be684d19528ce46"
+    },
+    {
+      "scenario": "preview discard scope",
+      "route": "POST /repositories/:id/discard-changes/preview",
+      "result": "equal",
+      "stateSha256": "9b5a59d22c7a8ba0e54ed5294cb2412fb601392836f3e1e787af2ffa35bea036"
+    },
+    {
+      "scenario": "discard tracked only, preserve untracked",
+      "route": "POST /repositories/:id/discard-changes",
+      "result": "equal",
+      "stateSha256": "152545cba09baa52ca7a73ac5e00fc740c018dec83bfe086e5482a4f33461a29"
+    },
+    {
+      "scenario": "abort restores HEAD, index and current bytes",
+      "route": "POST /repositories/:id/conflicts/abort",
+      "result": "equal",
+      "stateSha256": "c782021c286f13de89afe467a1c95335903a775159eb23af0b4b2431bebdaa28"
+    },
+    {
+      "scenario": "choose incoming whole-file conflict version",
+      "route": "POST /repositories/:id/conflicts/resolve-file",
+      "result": "equal",
+      "stateSha256": "8c9c98224ef96c0a0a010a7fbf0916f1b8ccaf32413f4b3a248791e6fe2fd0b3"
+    },
+    {
+      "scenario": "abort after resolution preserves original committed state",
+      "route": "POST /repositories/:id/conflicts/abort",
+      "result": "equal",
+      "stateSha256": "c782021c286f13de89afe467a1c95335903a775159eb23af0b4b2431bebdaa28"
+    },
+    {
+      "scenario": "resolve selected marker block only",
+      "route": "POST /repositories/:id/conflicts/resolve-block",
+      "result": "equal",
+      "stateSha256": "4a88b5e296c347e627b57417be015e5f9e2e0a0c7150259e1e63912d19d2664e"
+    },
+    {
+      "scenario": "stage real conflict result",
+      "route": "POST /repositories/:id/stage",
+      "result": "equal",
+      "stateSha256": "8c9c98224ef96c0a0a010a7fbf0916f1b8ccaf32413f4b3a248791e6fe2fd0b3"
+    },
+    {
+      "scenario": "continue resolved merge and preserve both parents",
+      "route": "POST /repositories/:id/conflicts/continue",
+      "result": "equal",
+      "stateSha256": "e35de737a84511cc6a5084307a71197a456a90ea3a76ef0d9b320e53fca508dd"
+    },
+    {
+      "scenario": "skip pending conflicted rebase patch",
+      "route": "POST /repositories/:id/conflicts/skip",
+      "result": "equal",
+      "stateSha256": "60587115b08a76a259a507a9d92ad53ad54032827586403d3e879b2b96550c43"
+    },
+    {
+      "scenario": "preview two commits for interactive reordering",
+      "route": "POST /repositories/:id/interactive-rebase/preview",
+      "result": "equal",
+      "stateSha256": "99aee97ea1b29bc99d3e2088dc90d12be293d9f279c99211dbab741fc9d97a63"
+    },
+    {
+      "scenario": "start interactive rebase and stop at first conflict",
+      "route": "POST /repositories/:id/interactive-rebase",
+      "result": "equal",
+      "stateSha256": "aa0c817c6ddc48043da13bff017af5208f19bd2db6505ca551256aa67df27894"
+    },
+    {
+      "scenario": "read first managed conflict snapshot",
+      "route": "POST /repositories/:id/interactive-rebase/conflict",
+      "result": "equal",
+      "stateSha256": "aa0c817c6ddc48043da13bff017af5208f19bd2db6505ca551256aa67df27894"
+    },
+    {
+      "scenario": "resolve first managed conflict with explicit content",
+      "route": "POST /repositories/:id/interactive-rebase/resolve",
+      "result": "equal",
+      "stateSha256": "3eb5bd2a4a6f2f27fc08170c1ac9089cb9eca6ef96e920c8ed047804f095f2d7"
+    },
+    {
+      "scenario": "continue reordered rebase to next conflicting commit",
+      "route": "POST /repositories/:id/interactive-rebase/control",
+      "result": "equal",
+      "stateSha256": "1857f3d4887b3038f69f1918944bb82b396972ac755a6af17400d5a007e0f9fa"
+    },
+    {
+      "scenario": "read second managed conflict snapshot",
+      "route": "POST /repositories/:id/interactive-rebase/conflict",
+      "result": "equal",
+      "stateSha256": "1857f3d4887b3038f69f1918944bb82b396972ac755a6af17400d5a007e0f9fa"
+    },
+    {
+      "scenario": "resolve second managed conflict using incoming version",
+      "route": "POST /repositories/:id/interactive-rebase/resolve",
+      "result": "equal",
+      "stateSha256": "de82e4c371d9937fbb16e017662886dd31b8d04d4481429b563297fa13c9b9db"
+    },
+    {
+      "scenario": "complete reordered rebase and preserve upstream branch",
+      "route": "POST /repositories/:id/interactive-rebase/control",
+      "result": "equal",
+      "stateSha256": "7917f832c6d27318afd2a9c711b179540729ba72f39faabbd6123fa9ded021a5"
+    },
+    {
+      "scenario": "stage only first of two distant hunks",
+      "route": "POST /repositories/:id/partial-diff",
+      "result": "equal",
+      "stateSha256": "efc69ca27a868376540664ca3fb54524da2a7a2f4e7f4005701537e2863918e7"
+    },
+    {
+      "scenario": "ignore nested directory while retaining data",
+      "route": "POST /repositories/:id/ignore-directory",
+      "result": "equal",
+      "stateSha256": "3f222e02dde198668792a7b80a83e374e67f28c60f72c0d99b3b4a9bc9b696ea"
+    },
+    {
+      "scenario": "deepen registered shallow clone through local remote",
+      "route": "POST /repositories/:id/history/deepen",
+      "result": "equal",
+      "stateSha256": "d020ae61ab9d55653dfb4f4a09b2661f0b7d9a3878531e38e548df94ee7c0ccb"
+    },
+    {
+      "scenario": "initialize deinitialized submodule at pinned commit",
+      "route": "POST /repositories/:id/submodules",
+      "result": "equal",
+      "stateSha256": "d498a0afb177cc9cc74f51525a184ac38d13e7895bd7ab4100b78c2160d5da5c"
+    },
+    {
+      "scenario": "open initialized submodule as repository",
+      "route": "POST /repositories/:id/submodules/open",
+      "result": "equal",
+      "stateSha256": "d498a0afb177cc9cc74f51525a184ac38d13e7895bd7ab4100b78c2160d5da5c"
+    }
+  ],
+  "outcome": "passed"
+}

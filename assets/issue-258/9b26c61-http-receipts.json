@@ -1,0 +1,1789 @@
+{
+  "stage": "before-retirement",
+  "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "runs": [
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "context",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/context"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "status",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/status"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "branches",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/branches"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "stashes",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/stashes"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "remotes",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/remotes"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "submodules",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/submodules"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "lfs",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/lfs"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "worktrees",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/worktrees"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "signing",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/signing"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "interactive-rebase",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/interactive-rebase"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "tags",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/tags"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "remote annotated refs",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/tags/remote"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "commit page",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/log"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "commit file list",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/commit-files"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "diff {\"file\":\"src/中 [x].txt\"}",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "diff {\"file\":\"src/中 [x].txt\",\"staged\":true}",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "diff {\"file\":\"src/中 [x].txt\",\"fullFile\":true}",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "diff {\"file\":\"src/中 [x].txt\",\"editable\":true}",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "diff {\"file\":\"src/中 [x].txt\",\"commit\":\"2cb26208529b6cd37953f830e0d51369fe99a014\"}",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "PNG image before",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff-image"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "PNG image after",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff-image"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "tree root",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/tree"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "tree src",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/tree"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "file src/中 [x].txt",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/file"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "file asset.png",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/file"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "file untracked",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/file"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "blame",
+      "assertion": "working Blame: both uncommitted timestamps fall within the observed Git call interval; every other field is deep-equal",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/blame"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "committed blame",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/blame"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "blame commit",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/blame-commit"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "signatures",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/signatures"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "file mutation preview",
+      "assertion": "Compared the complete observable HTTP response with the candidate workspace facade.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/workspace-file/preview"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "stale history pagination",
+      "assertion": "error meaning consumed by the UI, not transport envelope",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/log"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "missing working file",
+      "assertion": "error meaning consumed by the UI, not transport envelope",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/file"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "missing before-side image",
+      "assertion": "error meaning consumed by the UI, not transport envelope",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id/diff-image"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "register existing Git directory",
+      "assertion": "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:POST /repositories"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "inspect local repository from disk",
+      "assertion": "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:POST /repositories/local/inspect"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "get registered repository",
+      "assertion": "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/:id"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "list both registrations",
+      "assertion": "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "pin and reread registration",
+      "assertion": "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:POST /repositories/:id/pin"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "collect actual repository analytics",
+      "assertion": "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      "entries": [
+        "http:apps/server/src/repository/repository-analytics.controller.ts:POST /repositories/analytics/summary"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "open existing linked worktree",
+      "assertion": "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:POST /repositories/:id/worktrees/open"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "read idle operation state",
+      "assertion": "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:GET /repositories/:id/operation"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "unregister only, preserve worktree bytes",
+      "assertion": "Matched the stated observable catalog attributes and Git effects; registration UUIDs and collection timestamps are generated independently.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:DELETE /repositories/:id"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-reads.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "set repository author",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/author"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "set repository signing key",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/signing"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "stage literal filename",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stage"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "unstage preserves worktree",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/unstage"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "stage before commit",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stage"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "commit staged blob and description",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/commit"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "amend same parent",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/commit"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "create and switch branch",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/branch"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "rename checked-out branch",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/branch/rename"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "switch back to main",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/switch"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "merge local branch",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/merge"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "delete merged branch",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/branch/delete"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "tag actual commit",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/tags"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "push tag to disposable bare remote",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/tags/push"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "delete local tag keeping remote tag",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/tags/delete"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "push branch to disposable bare remote",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/push"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "add second local remote",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/remotes"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "fetch new remote tracking branch",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/fetch"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "stash changed bytes",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stash"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "read stash patch",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stash/show"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "apply stash without dropping",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stash/apply"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "restore tracked path",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/checkout"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "pop stash and restore bytes",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stash/pop"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "stash for drop",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stash"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "drop stash",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stash/drop"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "revert commit",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/revert"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "hard reset specified commit",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/reset"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "cherry-pick other change",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/cherry-pick"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "pull a new upstream commit",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/pull"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "rebase divergent branch onto main",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/rebase"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "create checkout target",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/tags"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "check out tag as a new branch",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/tags/checkout"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "create a linked worktree and registration",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/worktrees/create"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "remove linked worktree and registration",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/worktrees/remove"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "preview workspace file",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/workspace-file/preview"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "rename only working bytes",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/workspace-file"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "preview untracked file deletion",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/delete-new-file/preview"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "delete only previewed new file",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/delete-new-file"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "preview discard scope",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/discard-changes/preview"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "discard tracked only, preserve untracked",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/discard-changes"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "abort restores HEAD, index and current bytes",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/conflicts/abort"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "choose incoming whole-file conflict version",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/conflicts/resolve-file"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "abort after resolution preserves original committed state",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/conflicts/abort"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "resolve selected marker block only",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/conflicts/resolve-block"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "stage real conflict result",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/stage"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "continue resolved merge and preserve both parents",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/conflicts/continue"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "skip pending conflicted rebase patch",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/conflicts/skip"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "preview two commits for interactive reordering",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/interactive-rebase/preview"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "start interactive rebase and stop at first conflict",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/interactive-rebase"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "read first managed conflict snapshot",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/interactive-rebase/conflict"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "resolve first managed conflict with explicit content",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/interactive-rebase/resolve"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "continue reordered rebase to next conflicting commit",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/interactive-rebase/control"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "read second managed conflict snapshot",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/interactive-rebase/conflict"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "resolve second managed conflict using incoming version",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/interactive-rebase/resolve"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "complete reordered rebase and preserve upstream branch",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/interactive-rebase/control"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "stage only first of two distant hunks",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/partial-diff"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "ignore nested directory while retaining data",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/ignore-directory"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "deepen registered shallow clone through local remote",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/history/deepen"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "initialize deinitialized submodule at pinned commit",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/submodules"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "open initialized submodule as repository",
+      "assertion": "Verified intended Git side effect, then compared HEAD, branch, refs, index, working bytes, config and bare remote refs.",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:POST /repositories/:id/submodules/open"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-writes.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "create isolated host profile",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/connection/connection.controller.ts:POST /connections"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "list host with auth presence and status",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/connection/connection.controller.ts:GET /connections"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "get host with auth presence and status",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/connection/connection.controller.ts:GET /connections/:id"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "stored password appears as presence only",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/connection/connection.controller.ts:GET /connections/:id"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "read proxy settings",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/proxy/proxy.controller.ts:GET /network-proxy"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "save local proxy address",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/proxy/proxy.controller.ts:PUT /network-proxy"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "offline proxy route summary",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/proxy/proxy.controller.ts:GET /network-proxy/connections"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "empty names and associations",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/access-tokens/access-tokens.controller.ts:GET /access-tokens"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "save named token without leaking it",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/access-tokens/access-tokens.controller.ts:POST /access-tokens"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "rename named token without changing secret",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/access-tokens/access-tokens.controller.ts:PUT /access-tokens/:id"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "delete named token",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/access-tokens/access-tokens.controller.ts:DELETE /access-tokens/:id"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "read default logging preferences",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/logging/logging.controller.ts:GET /logs/settings"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "save log limits",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/logging/logging.controller.ts:PUT /logs/settings"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "report renderer diagnostic",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/logging/logging.controller.ts:POST /logs/client"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "read actual diagnostic from history",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/logging/logging.controller.ts:GET /logs/recent"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "read AI commit defaults",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/ai/ai.controller.ts:GET /ai/settings"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "save provider without sending a network request",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/ai/ai.controller.ts:POST /ai/providers"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "update model display name",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/ai/ai.controller.ts:PUT /ai/providers/:id"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "select model for commit drafts",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/ai/ai.controller.ts:PUT /ai/commit-settings"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "remove offline SSH profile",
+      "assertion": "P0 HTTP and candidate frontend + isolated UI-host Agent with explicitly isolated file-secret storage, no provider network calls; compare observable business fields, not generated IDs/revisions/times",
+      "entries": [
+        "http:apps/server/src/connection/connection.controller.ts:DELETE /connections/:id"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-settings.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "remote detection",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-requests.controller.ts:GET /repositories/:id/pull-requests/remotes"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "bind token to repository and exact origin",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/token"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "discover registered remotes",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-request-center.controller.ts:POST /pull-request-center/sources"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "cross-repo deduplicated project list",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-request-center.controller.ts:POST /pull-request-center/list"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "discover compatible model list",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/ai/ai.controller.ts:POST /ai/providers/:id/models"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "test selected model",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/ai/ai.controller.ts:POST /ai/providers/:id/test"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "generate from staged bytes only",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/ai/ai.controller.ts:POST /ai/repositories/:id/generate"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "github list",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/list"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "github detail",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/detail"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "github changed files",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/files"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "github discussions",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/discussions"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "github account context",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-request-center.controller.ts:POST /pull-request-center/context"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "github available actions",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/actions"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "github create comment exactly once",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/mutate"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "github preview creation",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/preview"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "github AI review draft",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/ai/ai.controller.ts:POST /ai/repositories/:id/pull-request"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "github create draft on controlled hosting",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/create"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "gitlab list",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/list"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "gitlab detail",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/detail"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "gitlab changed files",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/files"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "gitlab discussions",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/discussions"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "gitlab account context",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-request-center.controller.ts:POST /pull-request-center/context"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "gitlab available actions",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/actions"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "gitlab create comment exactly once",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/mutate"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "gitlab preview creation",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/preview"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "gitlab AI review draft",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/ai/ai.controller.ts:POST /ai/repositories/:id/pull-request"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "gitlab create draft on controlled hosting",
+      "assertion": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+      "entries": [
+        "http:apps/server/src/repository/pull-requests.controller.ts:POST /repositories/:id/pull-requests/create"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-hosted.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "authenticated application readiness",
+      "assertion": "frozen HTTP and Socket.IO against packaged Agent readiness, real Git cancellation and desktop PTY impact; compares stated effects and session identity, not wire envelopes",
+      "entries": [
+        "http:apps/server/src/app.controller.ts:GET /"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-runtime.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "cancel a pending Git fetch without changing refs or index",
+      "assertion": "frozen HTTP and Socket.IO against packaged Agent readiness, real Git cancellation and desktop PTY impact; compares stated effects and session identity, not wire envelopes",
+      "entries": [
+        "http:apps/server/src/git/git.controller.ts:POST /repositories/:id/operation/cancel"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-runtime.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "desktop impact includes the actual running local shell and empties after confirmed close",
+      "assertion": "frozen HTTP and Socket.IO against packaged Agent readiness, real Git cancellation and desktop PTY impact; compares stated effects and session identity, not wire envelopes",
+      "entries": [
+        "http:apps/server/src/terminal/terminal.module.ts:GET /terminals/impact"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-runtime.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "scan identifies actual repository",
+      "assertion": "loopback HTTP proxy, isolated SSH endpoints and same actual filesystem: success and resulting connections, file bytes and Git index",
+      "entries": [
+        "http:apps/server/src/repository/repository.controller.ts:GET /repositories/scan"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-authorized-files.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "verify live SSH connection",
+      "assertion": "loopback HTTP proxy, isolated SSH endpoints and same actual filesystem: success and resulting connections, file bytes and Git index",
+      "entries": [
+        "http:apps/server/src/connection/connection.controller.ts:POST /connections/:id/test"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-authorized-files.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "reconnect using newly saved proxy route",
+      "assertion": "loopback HTTP proxy, isolated SSH endpoints and same actual filesystem: success and resulting connections, file bytes and Git index",
+      "entries": [
+        "http:apps/server/src/proxy/proxy.controller.ts:POST /network-proxy/connections/:id/reconnect"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-authorized-files.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "http probe reaches its test endpoint",
+      "assertion": "loopback HTTP proxy, isolated SSH endpoints and same actual filesystem: success and resulting connections, file bytes and Git index",
+      "entries": [
+        "http:apps/server/src/proxy/proxy.controller.ts:POST /network-proxy/test"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-authorized-files.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "ssh probe reaches its test endpoint",
+      "assertion": "loopback HTTP proxy, isolated SSH endpoints and same actual filesystem: success and resulting connections, file bytes and Git index",
+      "entries": [
+        "http:apps/server/src/proxy/proxy.controller.ts:POST /network-proxy/test"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-authorized-files.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "git probe reaches its test endpoint",
+      "assertion": "loopback HTTP proxy, isolated SSH endpoints and same actual filesystem: success and resulting connections, file bytes and Git index",
+      "entries": [
+        "http:apps/server/src/proxy/proxy.controller.ts:POST /network-proxy/test"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-authorized-files.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "list outside repository after explicit read authorization",
+      "assertion": "loopback HTTP proxy, isolated SSH endpoints and same actual filesystem: success and resulting connections, file bytes and Git index",
+      "entries": [
+        "http:apps/server/src/file/file.controller.ts:GET /files/list"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-authorized-files.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "read outside repository after explicit read authorization",
+      "assertion": "loopback HTTP proxy, isolated SSH endpoints and same actual filesystem: success and resulting connections, file bytes and Git index",
+      "entries": [
+        "http:apps/server/src/file/file.controller.ts:GET /files/read"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-authorized-files.json",
+      "result": "passed"
+    },
+    {
+      "sha": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+      "target": "darwin-arm64",
+      "scenario": "write outside repository after explicit read-write authorization",
+      "assertion": "loopback HTTP proxy, isolated SSH endpoints and same actual filesystem: success and resulting connections, file bytes and Git index",
+      "entries": [
+        "http:apps/server/src/file/file.controller.ts:POST /files/write"
+      ],
+      "proof": "https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/9b26c61-authorized-files.json",
+      "result": "passed"
+    }
+  ]
+}

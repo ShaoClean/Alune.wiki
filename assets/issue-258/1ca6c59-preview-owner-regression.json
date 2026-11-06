@@ -1,0 +1,10 @@
+{
+  "baselineCode": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
+  "test": "switching files cannot display previous ready/loading/error data under the newly selected path",
+  "beforeExitCode": 1,
+  "afterExitCode": 0,
+  "assertionsUnchanged": true,
+  "candidateCode": "e97dd08",
+  "finalCandidate": "1ca6c5978f0816a4db62fdb943397b9f85ed22d3",
+  "staticNoticeRegression": "1ca6c59 adds non-file aria-busy=false coverage; assertions preserve all previous Markdown checks"
+}

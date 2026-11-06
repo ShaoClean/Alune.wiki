@@ -1,0 +1,198 @@
+{
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "candidate": "9b26c6188bcf5c44b7d72069a2a8c6880c58acf1",
+  "target": "darwin-arm64",
+  "scope": "real Git, original HTTP and candidate frontend/Agent; frozen controlled GitHub/GitLab/AI providers, no hosted project writes",
+  "rows": [
+    {
+      "scenario": "remote detection",
+      "route": "GET /repositories/:id/pull-requests/remotes",
+      "result": "equal",
+      "sha256": "c4e80c50e6acb5521b81972daf0fd7c2850d9900fbe6e3e0ce865e8be099ed96",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "bind token to repository and exact origin",
+      "route": "POST /repositories/:id/pull-requests/token",
+      "result": "equal",
+      "sha256": "314ba89d08754498c85d76c4ed108138561e35875a7fb3a3287cb9a9bb080490",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "discover registered remotes",
+      "route": "POST /pull-request-center/sources",
+      "result": "equal",
+      "sha256": "6e5cd3e14f6a34f1374d6f863ecdbffd0533167815dad1c54f623b8ee3070e7c",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "cross-repo deduplicated project list",
+      "route": "POST /pull-request-center/list",
+      "result": "equal",
+      "sha256": "4895de744fb47af4be47bf2462e1d3b9279f74085cfc47ba779b78e99573b321",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "discover compatible model list",
+      "route": "POST /ai/providers/:id/models",
+      "result": "equal",
+      "sha256": "ab318187830135e7f35d82d2d3dd941b169e0b265f6904bb10f0edaf4c8543df",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "test selected model",
+      "route": "POST /ai/providers/:id/test",
+      "result": "equal",
+      "observation": "连接成功，已验证模型 fixture-model。",
+      "sha256": "ec9b273b3ede7157f8102bdbde052fd7d589d472074e79e06daec5148a0bd169",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "generate from staged bytes only",
+      "route": "POST /ai/repositories/:id/generate",
+      "result": "equal",
+      "sha256": "3f140055b3adea79b5f0eef3f94f43aed67fbcd87b7cbf9eb57cec1118361a09",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "github list",
+      "route": "POST /repositories/:id/pull-requests/list",
+      "result": "equal",
+      "sha256": "314479011f49819522a1f4ed6c74fac52ab3d4a6465dde27669722937396d13f",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "github detail",
+      "route": "POST /repositories/:id/pull-requests/detail",
+      "result": "equal",
+      "sha256": "5ea38c95ab96dd48e4384ea983f6c16d8ca92518cda45851a17f5fdccf81bf49",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "github changed files",
+      "route": "POST /repositories/:id/pull-requests/files",
+      "result": "equal",
+      "sha256": "3db9f600ad30a8051b782fa74e5fb1e959ea83707dd39beb485365c4265cb17c",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "github discussions",
+      "route": "POST /repositories/:id/pull-requests/discussions",
+      "result": "equal",
+      "sha256": "2c9573f52f8a3f4745700007315e8fc2da46e9deb9c4d52be08e32ad0e52cfe5",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "github account context",
+      "route": "POST /pull-request-center/context",
+      "result": "equal",
+      "sha256": "9391da9509b0f6333ee714b3125e91215ba2cc9872324d276a4c616f0aec64fe",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "github available actions",
+      "route": "POST /repositories/:id/pull-requests/actions",
+      "result": "equal",
+      "sha256": "aa0a71eeeeb987de4c0f929f9ecbd49e4b8768e921c757d102a57fd808340522",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "github create comment exactly once",
+      "route": "POST /repositories/:id/pull-requests/mutate",
+      "result": "equal",
+      "sha256": "d49d72ad83de0df693a5ef014dddcc03371df1c9816385449d82edf2da54c741",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "github preview creation",
+      "route": "POST /repositories/:id/pull-requests/preview",
+      "result": "equal",
+      "sha256": "31e6864bc63cf070f3d7cc74daa5016ab65611beb2acba97503599e04e6c0e7c",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "github AI review draft",
+      "route": "POST /ai/repositories/:id/pull-request",
+      "result": "equal",
+      "sha256": "95c696627d6e4434367b25371e309f12b50902d9394a0bd1dfcd154851baf431",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "github create draft on controlled hosting",
+      "route": "POST /repositories/:id/pull-requests/create",
+      "result": "equal",
+      "sha256": "e83206b6842e018485381462fe89c6e1deb445169a38980cf9c464dcdbe30022",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "gitlab list",
+      "route": "POST /repositories/:id/pull-requests/list",
+      "result": "equal",
+      "sha256": "16a7a8f106aebab3946a9a4cb13a37d970773f1eac1f51c94977cd3cf6a95df7",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "gitlab detail",
+      "route": "POST /repositories/:id/pull-requests/detail",
+      "result": "equal",
+      "sha256": "5751a9ab0fbaf602c7df4545dfd0a094c1a3dbad4a52e6efd29a8bb1a47f9c19",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "gitlab changed files",
+      "route": "POST /repositories/:id/pull-requests/files",
+      "result": "equal",
+      "sha256": "5a7028882b36781e40adb571e089d4d4984e3771934ae8242018aed3d0b1e6a4",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "gitlab discussions",
+      "route": "POST /repositories/:id/pull-requests/discussions",
+      "result": "equal",
+      "sha256": "216992b02c32e053b23e6c44e14a2f1da317816aa201cb251d894e6fb1559f93",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "gitlab account context",
+      "route": "POST /pull-request-center/context",
+      "result": "equal",
+      "sha256": "ee9e2c8360b94e9f80c31c0a5db0585d4a12e79531ba6fac88e0dfae2d6fcc28",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "gitlab available actions",
+      "route": "POST /repositories/:id/pull-requests/actions",
+      "result": "equal",
+      "sha256": "862ef6011bb67ff2f2114bf099816b73e9371c7c7b75ca8304f73fd79724adb3",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "gitlab create comment exactly once",
+      "route": "POST /repositories/:id/pull-requests/mutate",
+      "result": "equal",
+      "sha256": "997f61e05ff55097a5fc8f518585e4ea5d19e4105b2238a26d7ef7f6782588d3",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "gitlab preview creation",
+      "route": "POST /repositories/:id/pull-requests/preview",
+      "result": "equal",
+      "sha256": "ceef990bc230c72ea582637ee54e364659e95599cfaf4987b5c4920623e56a2a",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "gitlab AI review draft",
+      "route": "POST /ai/repositories/:id/pull-request",
+      "result": "equal",
+      "sha256": "6e80d12f769ce471e7c65f16941e6ed238cd2665b48ece8a0134caa6cc14f3f6",
+      "observedFrozenMethods": []
+    },
+    {
+      "scenario": "gitlab create draft on controlled hosting",
+      "route": "POST /repositories/:id/pull-requests/create",
+      "result": "equal",
+      "sha256": "73303192e4e0bea8a76b813633325d973aad4071428cb55f25fc59835186635e",
+      "observedFrozenMethods": []
+    }
+  ]
+}

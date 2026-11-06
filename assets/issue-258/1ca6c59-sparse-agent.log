@@ -1,0 +1,732 @@
+
+> @alune/agent@0.0.1 test
+> npm run build && node --test --test-concurrency=2 tests/*.test.cjs
+
+
+> @alune/agent@0.0.1 build
+> tsc -b && node scripts/version.cjs && node scripts/native-secrets.mjs
+
+TAP version 13
+# Subtest: Agent token ciphertext is bound to stable IDs and target changes cannot revive credentials
+ok 1 - Agent token ciphertext is bound to stable IDs and target changes cannot revive credentials
+  ---
+  duration_ms: 367.945792
+  type: 'test'
+  ...
+# Subtest: token replacement invalidates active snapshots and deletion removes secrets and bindings
+ok 2 - token replacement invalidates active snapshots and deletion removes secrets and bindings
+  ---
+  duration_ms: 41.863375
+  type: 'test'
+  ...
+# Subtest: a failed transactional token save rolls back all rows and never reports raw storage errors
+ok 3 - a failed transactional token save rolls back all rows and never reports raw storage errors
+  ---
+  duration_ms: 49.975208
+  type: 'test'
+  ...
+# Subtest: missing token revision does not reset existing tokens or retain a failed kernel writer lock
+ok 4 - missing token revision does not reset existing tokens or retain a failed kernel writer lock
+  ---
+  duration_ms: 45.475833
+  type: 'test'
+  ...
+# Subtest: Windows CRLF checkout plus npm shebang normalization leaves the Agent bin clean
+ok 5 - Windows CRLF checkout plus npm shebang normalization leaves the Agent bin clean
+  ---
+  duration_ms: 121.580167
+  type: 'test'
+  ...
+# Subtest: stdio collaboration keeps staged data and credentials scoped; an ambiguous platform write cannot replay after restart
+ok 6 - stdio collaboration keeps staged data and credentials scoped; an ambiguous platform write cannot replay after restart
+  ---
+  duration_ms: 583.481417
+  type: 'test'
+  ...
+# Subtest: logging settings use durable revisions and reject stale or invalid saves
+ok 7 - logging settings use durable revisions and reject stale or invalid saves
+  ---
+  duration_ms: 221.978084
+  type: 'test'
+  ...
+# Subtest: immutable log snapshots cross UTF-8 chunk boundaries, redact ciphertext and publish bounded invalidations
+ok 8 - immutable log snapshots cross UTF-8 chunk boundaries, redact ciphertext and publish bounded invalidations
+  ---
+  duration_ms: 155.892209
+  type: 'test'
+  ...
+# Subtest: renderer log flood is rate limited and stale snapshot handles fail explicitly
+ok 9 - renderer log flood is rate limited and stale snapshot handles fail explicitly
+  ---
+  duration_ms: 182.987
+  type: 'test'
+  ...
+# Subtest: corrupt logging configuration stays intact and valid replacement is refused until recovery
+ok 10 - corrupt logging configuration stays intact and valid replacement is refused until recovery
+  ---
+  duration_ms: 29.609041
+  type: 'test'
+  ...
+# Subtest: worktree diff overlaps index validation and drains both reads before returning a validation error
+ok 11 - worktree diff overlaps index validation and drains both reads before returning a validation error
+  ---
+  duration_ms: 2.764667
+  type: 'test'
+  ...
+# Subtest: speculative diff failures retain preview limits and Git errors after successful index validation
+ok 12 - speculative diff failures retain preview limits and Git errors after successful index validation
+  ---
+  duration_ms: 0.409541
+  type: 'test'
+  ...
+# Subtest: untracked previews still check file state and permissions then use no-index
+ok 13 - untracked previews still check file state and permissions then use no-index
+  ---
+  duration_ms: 0.235709
+  type: 'test'
+  ...
+# Subtest: staged previews check blob size before starting the diff
+ok 14 - staged previews check blob size before starting the diff
+  ---
+  duration_ms: 0.428458
+  type: 'test'
+  ...
+# Subtest: bounded reliable queue blocks on ACK and rejects overload without dropping data
+ok 15 - bounded reliable queue blocks on ACK and rejects overload without dropping data
+  ---
+  duration_ms: 1.249125
+  type: 'test'
+  ...
+# Subtest: state coalescing is bounded, owns payloads and announces resync
+ok 16 - state coalescing is bounded, owns payloads and announces resync
+  ---
+  duration_ms: 5.00675
+  type: 'test'
+  ...
+# Subtest: cancelled queued reliable writes are removed; delivered writes keep ACK accounting
+ok 17 - cancelled queued reliable writes are removed; delivered writes keep ACK accounting
+  ---
+  duration_ms: 0.438625
+  type: 'test'
+  ...
+# Subtest: missing ACK terminates stream instead of retaining data forever
+ok 18 - missing ACK terminates stream instead of retaining data forever
+  ---
+  duration_ms: 22.607209
+  type: 'test'
+  ...
+# Subtest: explicit session grants preserve outside-repository text access and isolate authority
+ok 19 - explicit session grants preserve outside-repository text access and isolate authority
+  ---
+  duration_ms: 84.884291
+  type: 'test'
+  ...
+# Subtest: replacing an authorized directory does not transfer its authority
+ok 20 - replacing an authorized directory does not transfer its authority
+  ---
+  duration_ms: 2.172875
+  type: 'test'
+  ...
+# Subtest: host passwords are encrypted and bound to both profile and destination
+ok 21 - host passwords are encrypted and bound to both profile and destination
+  ---
+  duration_ms: 54.710625
+  type: 'test'
+  ...
+# Subtest: key passphrases require explicit replacement for another key path and host deletion preserves repository references
+ok 22 - key passphrases require explicit replacement for another key path and host deletion preserves repository references
+  ---
+  duration_ms: 42.824333
+  type: 'test'
+  ...
+# Subtest: legacy-import CLI supports standalone source keys and duplicate execution reports the existing receipt
+ok 23 - legacy-import CLI supports standalone source keys and duplicate execution reports the existing receipt
+  ---
+  duration_ms: 370.453625
+  type: 'test'
+  ...
+# Subtest: desktop safeStorage migration uses only the dedicated inherited IPC channel and exact ciphertext allowlist
+ok 24 - desktop safeStorage migration uses only the dedicated inherited IPC channel and exact ciphertext allowlist
+  ---
+  duration_ms: 408.299375
+  type: 'test'
+  ...
+# Subtest: loss of the trusted old host cancels private import without partial business data
+ok 25 - loss of the trusted old host cancels private import without partial business data
+  ---
+  duration_ms: 218.375625
+  type: 'test'
+  ...
+# Subtest: legacy import preserves IDs, all credentials, UI references and Git content without modifying its source
+ok 26 - legacy import preserves IDs, all credentials, UI references and Git content without modifying its source
+  ---
+  duration_ms: 267.329333
+  type: 'test'
+  ...
+# Subtest: corrupt JSON, missing source key and pre-cancel never replace old data or partially import
+ok 27 - corrupt JSON, missing source key and pre-cancel never replace old data or partially import
+  ---
+  duration_ms: 152.855125
+  type: 'test'
+  ...
+# Subtest: safeStorage values require an explicit private decryptor and an interrupted import stays atomic
+ok 28 - safeStorage values require an explicit private decryptor and an interrupted import stays atomic
+  ---
+  duration_ms: 190.724459
+  type: 'test'
+  ...
+# Subtest: a target with existing configuration cannot be overwritten by legacy import
+ok 29 - a target with existing configuration cannot be overwritten by legacy import
+  ---
+  duration_ms: 92.133833
+  type: 'test'
+  ...
+# Subtest: an importer process crash inside the target transaction leaves no partial rows and can resume explicitly
+ok 30 - an importer process crash inside the target transaction leaves no partial rows and can resume explicitly
+  ---
+  duration_ms: 208.562292
+  type: 'test'
+  ...
+# Subtest: source changes while credentials are decrypted abort import before business writes
+ok 31 - source changes while credentials are decrypted abort import before business writes
+  ---
+  duration_ms: 108.079166
+  type: 'test'
+  ...
+# Subtest: future source versions and unsupported columns are retained instead of partially imported
+ok 32 - future source versions and unsupported columns are retained instead of partially imported
+  ---
+  duration_ms: 94.0095
+  type: 'test'
+  ...
+# Subtest: legacy imports read existing AES credentials without creating or replacing source keys
+ok 33 - legacy imports read existing AES credentials without creating or replacing source keys
+  ---
+  duration_ms: 13.298042
+  type: 'test'
+  ...
+# Subtest: Agent file cipher uses a separate key and an explicit create decision
+ok 34 - Agent file cipher uses a separate key and an explicit create decision
+  ---
+  duration_ms: 14.57925
+  type: 'test'
+  ...
+# Subtest: checked desktop import source never creates a missing key or repairs unsafe permissions
+ok 35 - checked desktop import source never creates a missing key or repairs unsafe permissions
+  ---
+  duration_ms: 12.992667
+  type: 'test'
+  ...
+# Subtest: diagnostics never expose ciphertext or master material and keep valid JSON values
+ok 36 - diagnostics never expose ciphertext or master material and keep valid JSON values
+  ---
+  duration_ms: 2.016833
+  type: 'test'
+  ...
+# Subtest: the real disk log and live listener receive only redacted entries
+ok 37 - the real disk log and live listener receive only redacted entries
+  ---
+  duration_ms: 6.215875
+  type: 'test'
+  ...
+# Subtest: older on-disk entries are redacted again before being returned to a client
+ok 38 - older on-disk entries are redacted again before being returned to a client
+  ---
+  duration_ms: 4.5825
+  type: 'test'
+  ...
+# Subtest: versioned Agent ciphertext is removed from free-form messages
+ok 39 - versioned Agent ciphertext is removed from free-form messages
+  ---
+  duration_ms: 0.104417
+  type: 'test'
+  ...
+# Subtest: native file port bounds reads and closes cancelled reads before returning
+ok 40 - native file port bounds reads and closes cancelled reads before returning
+  ---
+  duration_ms: 5.715167
+  type: 'test'
+  ...
+# Subtest: explicit fetch and updater bridge fail closed when proxy authentication fails
+ok 41 - explicit fetch and updater bridge fail closed when proxy authentication fails
+  ---
+  duration_ms: 94.501875
+  type: 'test'
+  ...
+# Subtest: Agent updater port is scoped to its host and closes with the owning process
+ok 42 - Agent updater port is scoped to its host and closes with the owning process
+  ---
+  duration_ms: 123.029
+  type: 'test'
+  ...
+# Subtest: macOS Keychain holds an immutable master key across child processes and fails closed while locked
+ok 43 - macOS Keychain holds an immutable master key across child processes and fails closed while locked
+  ---
+  duration_ms: 686.382375
+  type: 'test'
+  ...
+# Subtest: Windows DPAPI protects material for the current user and binds it to scope
+ok 44 - Windows DPAPI protects material for the current user and binds it to scope # SKIP
+  ---
+  duration_ms: 0.126917
+  type: 'test'
+  ...
+# Subtest: headless CLI selects its platform protection without a desktop process
+ok 45 - headless CLI selects its platform protection without a desktop process # SKIP
+  ---
+  duration_ms: 0.280875
+  type: 'test'
+  ...
+# Subtest: in-flight input budget rejects excess before execution and async validators cannot bypass it
+ok 46 - in-flight input budget rejects excess before execution and async validators cannot bypass it
+  ---
+  duration_ms: 342.951875
+  type: 'test'
+  ...
+# Subtest: standalone CLI handshake, identity persistence, core methods and EOF cleanup
+ok 47 - standalone CLI handshake, identity persistence, core methods and EOF cleanup
+  ---
+  duration_ms: 240.03375
+  type: 'test'
+  ...
+# Subtest: out-of-order responses, validation and cancellation races use real stdio
+ok 48 - out-of-order responses, validation and cancellation races use real stdio
+  ---
+  duration_ms: 203.344
+  type: 'test'
+  ...
+# Subtest: disconnect after mutation is unknown and never replayed; cancellation does not undo a write
+ok 49 - disconnect after mutation is unknown and never replayed; cancellation does not undo a write
+  ---
+  duration_ms: 93.897584
+  type: 'test'
+  ...
+# Subtest: reliable output awaits consumer ACK and state overflow requests resync
+ok 50 - reliable output awaits consumer ACK and state overflow requests resync
+  ---
+  duration_ms: 108.641167
+  type: 'test'
+  ...
+# Subtest: EOF aborts running tasks and invokes resource disposal
+ok 51 - EOF aborts running tasks and invokes resource disposal
+  ---
+  duration_ms: 46.0255
+  type: 'test'
+  ...
+# Subtest: duplicate request IDs cannot execute a mutation twice
+ok 52 - duplicate request IDs cannot execute a mutation twice
+  ---
+  duration_ms: 51.359
+  type: 'test'
+  ...
+# Subtest: doctor performs real Node ABI SQLite and PTY checks
+ok 53 - doctor performs real Node ABI SQLite and PTY checks
+  ---
+  duration_ms: 689.888417
+  type: 'test'
+  ...
+# Subtest: timed-out request ID can be reconciled within its session without replay
+ok 54 - timed-out request ID can be reconciled within its session without replay
+  ---
+  duration_ms: 158.1185
+  type: 'test'
+  ...
+# Subtest: real process rejects pre-init, incompatible versions, unknown methods and bad core params
+ok 55 - real process rejects pre-init, incompatible versions, unknown methods and bad core params
+  ---
+  duration_ms: 158.452166
+  type: 'test'
+  ...
+# Subtest: truncated input ends the process instead of keeping a half-open session
+ok 56 - truncated input ends the process instead of keeping a half-open session
+  ---
+  duration_ms: 118.322792
+  type: 'test'
+  ...
+# Subtest: late cancellation and session close never abort an already completed mutation
+ok 57 - late cancellation and session close never abort an already completed mutation
+  ---
+  duration_ms: 45.209375
+  type: 'test'
+  ...
+# Subtest: long-lived sessions do not accumulate IDs or impose a 4096-request disconnect
+ok 58 - long-lived sessions do not accumulate IDs or impose a 4096-request disconnect
+  ---
+  duration_ms: 319.025167
+  type: 'test'
+  ...
+# Subtest: control queries and cancellation remain available when business concurrency is full
+ok 59 - control queries and cancellation remain available when business concurrency is full
+  ---
+  duration_ms: 55.486208
+  type: 'test'
+  ...
+# Subtest: protected credentials survive reopen and authenticate ciphertext; closed stores cannot access keys
+ok 60 - protected credentials survive reopen and authenticate ciphertext; closed stores cannot access keys
+  ---
+  duration_ms: 42.613959
+  type: 'test'
+  ...
+# Subtest: ready credentials never regenerate missing, truncated or mismatched keys
+ok 61 - ready credentials never regenerate missing, truncated or mismatched keys
+  ---
+  duration_ms: 46.101625
+  type: 'test'
+  ...
+# Subtest: interrupted initialization resumes the persisted key intent without replacing the key
+ok 62 - interrupted initialization resumes the persisted key intent without replacing the key
+  ---
+  duration_ms: 34.761791
+  type: 'test'
+  ...
+# Subtest: missing or corrupt descriptors and fixed backend mismatches fail without overwriting state
+ok 63 - missing or corrupt descriptors and fixed backend mismatches fail without overwriting state
+  ---
+  duration_ms: 33.622666
+  type: 'test'
+  ...
+# Subtest: credential ciphertext is bound to the Agent identity even with identical master bytes
+ok 64 - credential ciphertext is bound to the Agent identity even with identical master bytes
+  ---
+  duration_ms: 33.406792
+  type: 'test'
+  ...
+# Subtest: credential key paths reject links and cancellation leaves no initialized descriptor
+ok 65 - credential key paths reject links and cancellation leaves no initialized descriptor
+  ---
+  duration_ms: 38.803041
+  type: 'test'
+  ...
+# Subtest: minor 0 keeps core methods but cannot invoke minor 1 state handlers or receive unknown error kinds
+ok 66 - minor 0 keeps core methods but cannot invoke minor 1 state handlers or receive unknown error kinds
+  ---
+  duration_ms: 3.414375
+  type: 'test'
+  ...
+# Subtest: recovery CLI reads passphrases only from stdin and restores identity and public state
+ok 67 - recovery CLI reads passphrases only from stdin and restores identity and public state
+  ---
+  duration_ms: 645.629708
+  type: 'test'
+  ...
+# Subtest: native credential recovery creates a fresh local protection record after the original is lost or damaged
+ok 68 - native credential recovery creates a fresh local protection record after the original is lost or damaged
+  ---
+  duration_ms: 707.210333
+  type: 'test'
+  ...
+# Subtest: encrypted recovery restores identity, database and every credential after original keys and identity are lost
+ok 69 - encrypted recovery restores identity, database and every credential after original keys and identity are lost
+  ---
+  duration_ms: 380.842625
+  type: 'test'
+  ...
+# Subtest: wrong passphrases, tampering and cancellation cannot publish recovery state
+ok 70 - wrong passphrases, tampering and cancellation cannot publish recovery state
+  ---
+  duration_ms: 355.562
+  type: 'test'
+  ...
+# Subtest: full recovery respects writer ownership and refuses a different Agent identity
+ok 71 - full recovery respects writer ownership and refuses a different Agent identity
+  ---
+  duration_ms: 407.931541
+  type: 'test'
+  ...
+# Subtest: a relayed file write blocks host removal until its terminal reply, without replay
+ok 72 - a relayed file write blocks host removal until its terminal reply, without replay
+  ---
+  duration_ms: 39.535417
+  type: 'test'
+  ...
+# Subtest: desktop pins gate SSH downloads: no download on reconnect, redirect allowlist, checksum before upload
+ok 73 - desktop pins gate SSH downloads: no download on reconnect, redirect allowlist, checksum before upload
+  ---
+  duration_ms: 21.198458
+  type: 'test'
+  ...
+# Subtest: repository RPC reads real Git and native files, preserves index and returns bounded snapshots
+ok 74 - repository RPC reads real Git and native files, preserves index and returns bounded snapshots
+  ---
+  duration_ms: 1631.684125
+  type: 'test'
+  ...
+# Subtest: coalesced status cancellation has separate owners; invalidation rejects stale work
+ok 75 - coalesced status cancellation has separate owners; invalidation rejects stale work
+  ---
+  duration_ms: 2.763416
+  type: 'test'
+  ...
+# Subtest: completed native reads invalidated before delivery identify the exact resource
+ok 76 - completed native reads invalidated before delivery identify the exact resource
+  ---
+  duration_ms: 327.110625
+  type: 'test'
+  ...
+# Subtest: frozen pre-P3 implementation matches Agent query results on an isolated repository
+ok 77 - frozen pre-P3 implementation matches Agent query results on an isolated repository # SKIP
+  ---
+  duration_ms: 0.11975
+  type: 'test'
+  ...
+# Subtest: offline repository reads do not unlock or repair missing unrelated credentials
+ok 78 - offline repository reads do not unlock or repair missing unrelated credentials
+  ---
+  duration_ms: 420.255958
+  type: 'test'
+  ...
+# Subtest: metadata stays offline in promisor repositories while object reads retain proxy failure boundaries
+ok 79 - metadata stays offline in promisor repositories while object reads retain proxy failure boundaries
+  ---
+  duration_ms: 175.893666
+  type: 'test'
+  ...
+# Subtest: analytics retains cached failure markers and invalidation cannot resurrect old data
+ok 80 - analytics retains cached failure markers and invalidation cannot resurrect old data
+  ---
+  duration_ms: 0.97525
+  type: 'test'
+  ...
+# Subtest: disabled proxy hint is read per command and never retained after configuration changes
+ok 81 - disabled proxy hint is read per command and never retained after configuration changes
+  ---
+  duration_ms: 162.730917
+  type: 'test'
+  ...
+# Subtest: diff revisions cannot turn a read into Git output-file writes
+ok 82 - diff revisions cannot turn a read into Git output-file writes
+  ---
+  duration_ms: 290.331125
+  type: 'test'
+  ...
+# Subtest: Agent checks file bytes, index and shared refs and never replays a committed operation after restart
+ok 83 - Agent checks file bytes, index and shared refs and never replays a committed operation after restart
+  ---
+  duration_ms: 2218.194417
+  type: 'test'
+  ...
+# Subtest: file operations protect staged bytes, stale previews, literal paths, and confirmation scope
+ok 84 - file operations protect staged bytes, stale previews, literal paths, and confirmation scope
+  ---
+  duration_ms: 2772.541625
+  type: 'test'
+  ...
+# Subtest: Agent drives refs, stash, remote pushes, linked worktree catalog and conflict recovery with real Git
+ok 85 - Agent drives refs, stash, remote pushes, linked worktree catalog and conflict recovery with real Git
+  ---
+  duration_ms: 5371.798709
+  type: 'test'
+  ...
+# Subtest: shared worktree lock rejects another writer; cancellation targets its operation ID and durable outcome
+ok 86 - shared worktree lock rejects another writer; cancellation targets its operation ID and durable outcome
+  ---
+  duration_ms: 1364.082084
+  type: 'test'
+  ...
+# Subtest: interactive rebase rechecks its preview; detached checkout, reword, and reset preserve the requested history
+ok 87 - interactive rebase rechecks its preview; detached checkout, reword, and reset preserve the requested history
+  ---
+  duration_ms: 2437.298625
+  type: 'test'
+  ...
+# Subtest: disconnect during a real commit hook leaves a queryable unknown receipt and cannot replay
+ok 88 - disconnect during a real commit hook leaves a queryable unknown receipt and cannot replay
+  ---
+  duration_ms: 807.102375
+  type: 'test'
+  ...
+# Subtest: settings RPC persists revisions, encrypts credentials and exposes no credential read capability
+ok 89 - settings RPC persists revisions, encrypts credentials and exposes no credential read capability
+  ---
+  duration_ms: 221.055583
+  type: 'test'
+  ...
+# Subtest: missing credential keys leave settings readable but reject replacement and preserve recovery material
+ok 90 - missing credential keys leave settings readable but reject replacement and preserve recovery material
+  ---
+  duration_ms: 312.42475
+  type: 'test'
+  ...
+# Subtest: named token RPC keeps IDs and revisions across restart, masks events, and rejects stale deletion
+ok 91 - named token RPC keeps IDs and revisions across restart, masks events, and rejects stale deletion
+  ---
+  duration_ms: 236.835625
+  type: 'test'
+  ...
+# Subtest: host profile RPC preserves stable identity and never returns connection passwords
+ok 92 - host profile RPC preserves stable identity and never returns connection passwords
+  ---
+  duration_ms: 227.534792
+  type: 'test'
+  ...
+# Subtest: closing an event subscriber after a completed write exits cleanly with its durable receipt intact
+ok 93 - closing an event subscriber after a completed write exits cleanly with its durable receipt intact
+  ---
+  duration_ms: 1128.251917
+  type: 'test'
+  ...
+# Subtest: AI settings persist through the document port and never expose or resurrect cleared credentials
+ok 94 - AI settings persist through the document port and never expose or resurrect cleared credentials
+  ---
+  duration_ms: 44.931666
+  type: 'test'
+  ...
+# Subtest: document CAS refreshes stale settings without replacing the newer revision
+ok 95 - document CAS refreshes stale settings without replacing the newer revision
+  ---
+  duration_ms: 33.283375
+  type: 'test'
+  ...
+# Subtest: proxy authentication remains bound to destination and failure never becomes direct access
+ok 96 - proxy authentication remains bound to destination and failure never becomes direct access
+  ---
+  duration_ms: 35.274042
+  type: 'test'
+  ...
+# Subtest: JSON null is damaged settings, distinct from an absent document
+ok 97 - JSON null is damaged settings, distinct from an absent document
+  ---
+  duration_ms: 31.431417
+  type: 'test'
+  ...
+# Subtest: malformed AI public data cannot be read or replaced through valid settings writes
+ok 98 - malformed AI public data cannot be read or replaced through valid settings writes
+  ---
+  duration_ms: 33.939584
+  type: 'test'
+  ...
+# Subtest: source key permission checks never repair or replace unsafe legacy keys
+ok 99 - source key permission checks never repair or replace unsafe legacy keys
+  ---
+  duration_ms: 3.429334
+  type: 'test'
+  ...
+# Subtest: CLI owns a single state writer and backup/restore preserve Agent identity
+ok 100 - CLI owns a single state writer and backup/restore preserve Agent identity
+  ---
+  duration_ms: 490.327958
+  type: 'test'
+  ...
+# Subtest: an existing state directory with a missing identity never gets a replacement UUID
+ok 101 - an existing state directory with a missing identity never gets a replacement UUID
+  ---
+  duration_ms: 198.09275
+  type: 'test'
+  ...
+# Subtest: state documents use revision CAS and resource IDs survive a restart
+ok 102 - state documents use revision CAS and resource IDs survive a restart
+  ---
+  duration_ms: 35.929958
+  type: 'test'
+  ...
+# Subtest: real process crash releases the writer and marks unfinished operations unknown
+ok 103 - real process crash releases the writer and marks unfinished operations unknown
+  ---
+  duration_ms: 81.069375
+  type: 'test'
+  ...
+# Subtest: backup/restore publishes a new generation, retains the previous data and never touches repository files
+ok 104 - backup/restore publishes a new generation, retains the previous data and never touches repository files
+  ---
+  duration_ms: 192.539625
+  type: 'test'
+  ...
+# Subtest: damaged database and pointer are retained and recover only through explicit validated restore
+ok 105 - damaged database and pointer are retained and recover only through explicit validated restore
+  ---
+  duration_ms: 63.8935
+  type: 'test'
+  ...
+# Subtest: empty active databases and unsupported schemas are not silently initialized
+ok 106 - empty active databases and unsupported schemas are not silently initialized
+  ---
+  duration_ms: 29.604166
+  type: 'test'
+  ...
+# Subtest: checksum mismatch and foreign identity cannot replace active state
+ok 107 - checksum mismatch and foreign identity cannot replace active state
+  ---
+  duration_ms: 41.565625
+  type: 'test'
+  ...
+# Subtest: backup cancellation cleans partial snapshots and repeated close waits for the same work
+ok 108 - backup cancellation cleans partial snapshots and repeated close waits for the same work
+  ---
+  duration_ms: 69.410917
+  type: 'test'
+  ...
+# Subtest: private state permissions are real POSIX modes or a protected Windows DACL
+ok 109 - private state permissions are real POSIX modes or a protected Windows DACL
+  ---
+  duration_ms: 25.567916
+  type: 'test'
+  ...
+# Subtest: directory junctions and hardlinked databases cannot escape private state ownership
+ok 110 - directory junctions and hardlinked databases cannot escape private state ownership
+  ---
+  duration_ms: 28.1045
+  type: 'test'
+  ...
+# Subtest: mutation receipts survive process restart without storing parameters or operation results
+ok 111 - mutation receipts survive process restart without storing parameters or operation results
+  ---
+  duration_ms: 200.223
+  type: 'test'
+  ...
+# Subtest: crashed mutations become unknown and an identical request is never executed again
+ok 112 - crashed mutations become unknown and an identical request is never executed again
+  ---
+  duration_ms: 284.828375
+  type: 'test'
+  ...
+# Subtest: failed durable finalization is immediately reported as unknown instead of stale running state
+ok 113 - failed durable finalization is immediately reported as unknown instead of stale running state
+  ---
+  duration_ms: 2.614375
+  type: 'test'
+  ...
+# Subtest: real stdio PTYs: cwd, independent parser ACKs, input, resize, confirmation and exit
+ok 114 - real stdio PTYs: cwd, independent parser ACKs, input, resize, confirmation and exit
+  ---
+  duration_ms: 606.9565
+  type: 'test'
+  ...
+# Subtest: foreground process is reaped after stdio EOF; restart cannot recover its session
+ok 115 - foreground process is reaped after stdio EOF; restart cannot recover its session
+  ---
+  duration_ms: 337.307125
+  type: 'test'
+  ...
+# Subtest: foreground process is reaped after abrupt Agent death; restart cannot recover its session
+ok 116 - foreground process is reaped after abrupt Agent death; restart cannot recover its session
+  ---
+  duration_ms: 354.047667
+  type: 'test'
+  ...
+# Subtest: UI IPC preserves escaped Unicode data across bounded repository chunks
+ok 117 - UI IPC preserves escaped Unicode data across bounded repository chunks
+  ---
+  duration_ms: 207.906167
+  type: 'test'
+  ...
+# Subtest: two windows share committed state, not terminal ownership, request IDs or native authority
+ok 118 - two windows share committed state, not terminal ownership, request IDs or native authority
+  ---
+  duration_ms: 489.544583
+  type: 'test'
+  ...
+# Subtest: a fresh channel restarts a crashed UI host without changing owner or replaying its writes
+ok 119 - a fresh channel restarts a crashed UI host without changing owner or replaying its writes
+  ---
+  duration_ms: 376.775417
+  type: 'test'
+  ...
+1..119
+# tests 119
+# suites 0
+# pass 116
+# fail 0
+# cancelled 0
+# skipped 3
+# todo 0
+# duration_ms 21191.290667
