@@ -175,3 +175,7 @@ acd7380 的[176 个冻结共享导出](https://raw.githubusercontent.com/wiki/Sh
 包内 Agent 的真实 stdio 握手暴露了两处未标版本的入口：1.0 客户端会获得 network.testProxy、workspace.remove；在一次性数据目录传入无效参数，旧包实际进入参数校验。设为最低 1.6 后，1.0 不再声明或调度它们。[旧/新包握手与越级调用对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/d446773-old-client-boundary.json)，没有操作任何真实用户配置。
 
 [四平台协议回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/d446773-protocol-matrix.json)：1.0～1.6 分别公开 7、29、42、46、52、70、79 个方法；每个平台执行 228 次较低版本调用被隐藏方法的拒绝检查，全部在业务执行前返回 unknown-method。未来 minor 99 协商为 6，major 2 拒绝且握手前不能读取健康信息。现行协议文档及逐方法清单已更新；该矩阵描述普通 serve 的本机 stdio，会话权限还由宿主角色约束，不宣称不同角色能力相同。
+
+## f841f2a：现行四平台安装器复验
+
+[f841f2a 的四平台安装器](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/f841f2a-native-release-cycle.json)从无旧服务源码的检出构建，分别完成真实安装、升级、应用内更新和回退。此前 Intel macOS 普通桌面的更新设置回放，在 AI 设置页由 390px 恢复宽屏后失去后续导航；本轮测试等待真实 Chromium 视口和响应式布局恢复后才继续快捷键。普通桌面全量冒烟及进程重启在本机通过；四平台桌面 UI 的最终结论仍以具体 CI 作业为准，安装器成功不代替 UI 通过。

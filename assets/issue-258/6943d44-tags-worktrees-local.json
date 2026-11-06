@@ -1,0 +1,280 @@
+{
+  "source": "6943d4498bb0412fd0094f0c8ac1f9b6a0ded039",
+  "scope": "macOS arm64 actual candidate window, isolated Git and bare remotes; local result, not four-platform approval",
+  "groups": {
+    "UI-013": {
+      "total": 5,
+      "executed": 5
+    },
+    "UI-045": {
+      "total": 21,
+      "executed": 21
+    },
+    "UI-052": {
+      "total": 4,
+      "executed": 4
+    },
+    "UI-053": {
+      "total": 14,
+      "executed": 13
+    }
+  },
+  "scenarios": [
+    {
+      "ui": [
+        "UI-006",
+        "UI-045",
+        "UI-072"
+      ],
+      "scenario": "create and switch branch with staged edits; registered tag retains the original commit",
+      "executed": [],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-013",
+        "UI-045"
+      ],
+      "scenario": "create a tag at HEAD, push only to a disposable bare repository and filter tags",
+      "executed": [
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:144",
+        "ui-handler:apps/web/src/components/CreateTagDialog.tsx:Input.onChange:90",
+        "ui-handler:apps/web/src/components/CreateTagDialog.tsx:AluneModal.onOk:73",
+        "ui-handler:apps/web/src/components/TagsView.tsx:CreateTagDialog.onCreated:280",
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:252",
+        "ui-handler:apps/web/src/components/TagsView.tsx:Input.onChange:156"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-013",
+        "UI-045"
+      ],
+      "scenario": "reject duplicate and invalid tag names, cancel without changing refs, create a real annotated tag and filter by its annotation and commit hash",
+      "executed": [
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:144",
+        "ui-handler:apps/web/src/components/CreateTagDialog.tsx:Input.onChange:90",
+        "ui-handler:apps/web/src/components/CreateTagDialog.tsx:AluneModal.onOk:73",
+        "ui-handler:apps/web/src/components/TagsView.tsx:CreateTagDialog.onCreated:280",
+        "ui-handler:apps/web/src/components/TagsView.tsx:Input.onChange:156",
+        "ui-handler:apps/web/src/components/CreateTagDialog.tsx:AluneModal.onCancel:74",
+        "ui-handler:apps/web/src/components/TagsView.tsx:CreateTagDialog.onCancel:279",
+        "ui-handler:apps/web/src/components/CreateTagDialog.tsx:Select.onChange:102",
+        "ui-handler:apps/web/src/components/CreateTagDialog.tsx:Input.TextArea.onChange:118"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-045"
+      ],
+      "scenario": "a malformed local ref makes tag reading fail visibly; after repairing only that temporary ref, explicit retry restores the original list without changing HEAD or valid tag objects",
+      "executed": [
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:133",
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:178"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-045"
+      ],
+      "scenario": "cancel then confirm pushing all tags to the selected isolated remote; compare tag objects and prove the original remote is unchanged",
+      "executed": [
+        "ui-handler:apps/web/src/components/TagsView.tsx:Select.onChange:164",
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:170",
+        "ui-handler:apps/web/src/components/TagsView.tsx:AluneModal.onCancel:387",
+        "ui-handler:apps/web/src/components/TagsView.tsx:AluneModal.onOk:388"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-045"
+      ],
+      "scenario": "the selected remote becomes unavailable: local tag remains visible with unknown remote state; explicit retry after recovery reads the same remote object",
+      "executed": [
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:133",
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:186"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-045",
+        "UI-006"
+      ],
+      "scenario": "cancel tag checkout, create a branch at the tag, explicitly enter detached HEAD and switch back without changing the original branch or worktree",
+      "executed": [
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:241",
+        "ui-handler:apps/web/src/components/TagsView.tsx:Input.onChange:370",
+        "ui-handler:apps/web/src/components/TagsView.tsx:AluneModal.onCancel:339",
+        "ui-handler:apps/web/src/components/TagsView.tsx:AluneModal.onOk:340",
+        "ui-handler:apps/web/src/components/TagsView.tsx:Select.onChange:358"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-045"
+      ],
+      "scenario": "cancel tag deletion, then remove only the local tag; the remote annotation object and commit stay intact",
+      "executed": [
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:267",
+        "ui-handler:apps/web/src/components/TagsView.tsx:AluneModal.onCancel:296",
+        "ui-handler:apps/web/src/components/TagsView.tsx:AluneModal.onOk:297"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-045"
+      ],
+      "scenario": "a remote tag changed after confirmation opened: the lease rejects deletion, both refs remain intact and refreshing reports the conflicting object",
+      "executed": [
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:133",
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:267",
+        "ui-handler:apps/web/src/components/TagsView.tsx:AluneModal.onCancel:296",
+        "ui-handler:apps/web/src/components/TagsView.tsx:AluneModal.onOk:297",
+        "ui-handler:apps/web/src/components/TagsView.tsx:input.onChange:320"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-045"
+      ],
+      "scenario": "re-read an externally restored tag then confirm local and remote deletion; both refs disappear while HEAD and the other remote remain intact",
+      "executed": [
+        "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:267",
+        "ui-handler:apps/web/src/components/TagsView.tsx:AluneModal.onOk:297",
+        "ui-handler:apps/web/src/components/TagsView.tsx:input.onChange:320"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-052",
+        "UI-053"
+      ],
+      "scenario": "open the Worktree panel from the keyboard, Escape closes it and returns focus to the toolbar",
+      "executed": [
+        "ui-handler:apps/web/src/components/WorktreesMenu.tsx:Popover.onOpenChange:27",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Button.onClick:314",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Input.onChange:384",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Input.onChange:394",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:AluneModal.onOk:370",
+        "ui-handler:apps/web/src/components/WorktreesMenu.tsx:WorktreesPanel.onOpened:36",
+        "ui-handler:apps/web/src/components/WorktreesMenu.tsx:ToolbarButton.onKeyDown:48",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:section.onKeyDown:275",
+        "ui-handler:apps/web/src/components/WorktreesMenu.tsx:WorktreesPanel.onDismiss:37"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-053",
+        "UI-052"
+      ],
+      "scenario": "cancel creation without a branch or directory, create and open a real worktree, then refresh a Git lock and verify directory removal is unavailable while locked",
+      "executed": [
+        "ui-handler:apps/web/src/components/WorktreesMenu.tsx:Popover.onOpenChange:27",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Button.onClick:314",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Input.onChange:384",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Input.onChange:394",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:AluneModal.onOk:370",
+        "ui-handler:apps/web/src/components/WorktreesMenu.tsx:WorktreesPanel.onOpened:36",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:AluneModal.onCancel:369",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Button.onClick:305"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-053"
+      ],
+      "scenario": "dismiss the worktree menu with Escape and preserve focus; cancel removal and reject acknowledged removal of an untracked file without changing its bytes or branch",
+      "executed": [
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Dropdown.onOpenChange:220",
+        "ui-object-handler:apps/web/src/components/WorktreesPanel.tsx:onKeyDown:224",
+        "ui-object-handler:apps/web/src/components/WorktreesPanel.tsx:onClick:239",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:AluneModal.onCancel:430",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:AluneModal.onOk:431"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-053",
+        "UI-025"
+      ],
+      "scenario": "after removing only the test sentinel, explicitly remove the clean directory; Git registration and its tab disappear, while its branch, the other worktree and the original selected repository survive",
+      "executed": [
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Button.onClick:305",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Dropdown.onOpenChange:220",
+        "ui-object-handler:apps/web/src/components/WorktreesPanel.tsx:onClick:239",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:AluneModal.onOk:431",
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:button.onClick:178"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-052",
+        "UI-053",
+        "UI-041"
+      ],
+      "scenario": "create and open a linked Worktree; switching back lists both real registrations at the same commit",
+      "executed": [
+        "ui-handler:apps/web/src/components/WorktreesMenu.tsx:Popover.onOpenChange:27"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    }
+  ]
+}
