@@ -179,3 +179,7 @@ acd7380 的[176 个冻结共享导出](https://raw.githubusercontent.com/wiki/Sh
 ## f841f2a：现行四平台安装器复验
 
 [f841f2a 的四平台安装器](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/f841f2a-native-release-cycle.json)从无旧服务源码的检出构建，分别完成真实安装、升级、应用内更新和回退。此前 Intel macOS 普通桌面的更新设置回放，在 AI 设置页由 390px 恢复宽屏后失去后续导航；本轮测试等待真实 Chromium 视口和响应式布局恢复后才继续快捷键。普通桌面全量冒烟及进程重启在本机通过；四平台桌面 UI 的最终结论仍以具体 CI 作业为准，安装器成功不代替 UI 通过。
+
+**f841f2a 完整检查：**[50 项通过、1 项官网部署跳过](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/f841f2a-pr-checks.json)，其四平台 UI、安装、协议/SSH 独立包均已返回成功。
+
+**6943d44 首轮性能未放行。**同机原条件 20 冷/20 热、small/many-files/large-file/LFS，[原始数据](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/6943d44-performance.json)和[阈值结果](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/6943d44-performance-comparison.json)保留。79/80 通过；small 冷态 64 KiB 终端输出 p95 候选 107.57 ms，旧版 72.87 ms，上限 87.44 ms。中位数为 42.24/50.80 ms，原始最大值为 151.45/177.16 ms。仅凭这轮不能分辨实现尾延迟和运行抖动。预先固定三轮 small 诊断，仅中间轮反转冷态成对顺序，再进行一次完整复核；使用同一包、worker、样本量和阈值，结果不取代或隐藏首轮失败。

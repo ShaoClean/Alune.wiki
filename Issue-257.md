@@ -111,3 +111,5 @@ acd7380 的四平台[桌面写入与重启恢复作业](https://github.com/ShaoC
 标签场景核对实际附注对象、HEAD、分支、选中裸远端与另一个未选中远端。取消创建/检出/推送/删除不改引用；从标签创建分支、进入游离 HEAD 后可返回原分支。远端不可用时显示未知状态而保留本地标签，恢复后的显式重试读回同一对象。确认框打开后另行推进远端标签，删除被 force-with-lease 拒绝，原本地标签与新远端对象都保留；重新读取差异并再次确认才删除。临时损坏一个本地 ref 的缺失对象使标签列表明确报错，修复该 ref 后显式重试恢复原列表；有效标签和 HEAD 不变。
 
 Worktree 场景通过面板取消创建、实际创建新分支与磁盘目录、打开已有登记、键盘打开和 Escape 返回。Git 锁定目录没有删除入口；取消删除保留目录；有未跟踪文件时，勾选确认也被后端拒绝。仅删除测试生成的未跟踪文件后，再次确认才移除干净目录和对应登记/标签，保留分支、其他 Worktree 和原活动仓库。下拉菜单回放显式将焦点放入已展开菜单再验证 Escape；不将此结果作为自动聚焦时序的证明。
+
+**f841f2a 四平台结论已返回：**[Windows、Linux、macOS arm64/x64 共 324 条真实回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/f841f2a-ui-receipts.json)关联 395/888 个不同原回调，372 个在四个平台都执行；仍有 493 个未关联。[逐项汇总](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/f841f2a-ui-summary.json)。此前 Intel 的普通桌面预览/视口等待问题已经在这轮完整桌面作业通过，未跳过旧回归。此记录不包含后续 6943d44 新加的 Worktree 删除保护与本地标签损坏重试。
