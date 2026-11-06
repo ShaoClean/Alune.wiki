@@ -127,3 +127,13 @@ Linux 的配置读取在变更期间报告 Task cancelled，已做固定时序�
 6410cb5 的四平台桌面/安装回归已全部通过：[360 条场景回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/6410cb5-ui-receipts.json)对应 422/888 个不同原回调，399 个在四个平台都有记录；[466 个尚未关联的条目](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/6410cb5-ui-summary.json)继续保留。来源代码与 CI 合成提交的 Git tree 已核对相同。不能把静态可识别的 888 个都记成已操作通过。
 
 1642bbb 在真实候选窗口另使用独立的 file:// 浅克隆，保留不同的已暂存与未暂存文本。[作者与仓库提示的本机 9/9 个回调](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1642bbb-context-local.json)有以下证据：取消不写 user.name/user.email；保存后只改变该仓库本地配置，隔离的全局配置逐字节未变；重新打开配置生效。临时损坏本地配置后出现真实读取错误，恢复原字节并点击重试才恢复。暂时移走裸上游使补齐历史失败，检查 HEAD/index/工作区未变后，恢复上游并显式重试，浅克隆标记消失且历史从 1 条增长。移除远端后通过提示进入远端表单并恢复地址。最后只移除应用登记，保留所有 Git 数据。合并本机回放共 84 个场景；这部分尚不计为四平台通过。
+
+## 1642bbb 四平台结果；44746bb 列表错误与远端/储藏补验
+
+1642bbb 的全部候选检查完成：[50 成功、1 官网部署跳过](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1642bbb-pr-checks.json)。[376 条四平台回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1642bbb-ui-receipts.json)关联 433/888 个不同原回调，410 个在四个平台都有记录，[455 个未关联条目](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1642bbb-ui-summary.json)仍保留。代码和 CI 合成提交的 tree 已核对一致。
+
+44746bb 的真实损坏引用回放发现：分支、储藏、远端共用一个 error/errorPanel，标签视图并发请求远端时会覆盖分支读取错误，让“读取失败”变成“未找到分支”。改为工作区内按列表分别记录错误，只有该列表的成功重试清除自身错误；历史和 Diff 的独立错误不变。单测覆盖三个同时失败、只重试其中一个、旧请求失败晚到不得覆盖新结果，以及标签页隔离；全套 Web 338 项通过。实际窗口在原错误丢失场景下能看到正确错误，恢复原字节后通过对应列表的重试入口恢复。附近条件变化使一个储藏按钮的旧 token 锚点失配，已逐段核对其与空列表按钮的区别并固定新锚点，仍保留原 888 条且只作为静态可追踪说明。
+
+[本机 94 个工作区场景及列表回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/44746bb-list-recovery-local.json)：分支 18/18、储藏 14/14 个原回调实际触发；远端表单/列表/复制回调 10/10，但本机复制仅记录调用的文本值，不写用户系统剪贴板。托管的四个平台会真实写入/读回系统剪贴板并要求与 Git 配置相同；未取得那些结果前不计为原生剪贴板通过。
+
+远端案例包含地址前缀保留仓库路径、取消、重复名称拒绝、独立获取/推送地址、外部移除后的刷新，以及真实配置读取失败和修复后的重试；没有新增 UI 删除远端功能。储藏包含取消创建、包含未跟踪文件、只读预览的焦点/Escape、应用保留原 stash 对象、取消/确认删除只删除快照而保留文件、损坏 stash 引用后的显式重试。直接核对 HEAD、索引对象、工作文件和实际 refs；测试只修复自己写入的损坏字节。

@@ -189,3 +189,5 @@ acd7380 的[176 个冻结共享导出](https://raw.githubusercontent.com/wiki/Sh
 6943d44 的 Linux/macOS arm64 桌面回放在新加入的损坏标签读错误断言失败。Linux 原生 Git 输出 double free，macOS arm64 显示“标签操作失败”；旧断言仅接受 missing object 文案。后续测试核对可见错误、禁用标签修改、有效引用/HEAD 保留以及修复后显式重试恢复，不要求各版本 Git 的 stderr 字句一致。该改变没有跳过平台或错误处理场景。
 
 **6410cb5 完整候选检查：**[50 项成功、1 项官网部署按策略跳过](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/6410cb5-pr-checks.json)。[四平台安装器、哈希和实际升级/回退回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/6410cb5-native-release-cycle.json)均通过；独立 Agent 与包内版本矩阵同时通过。当前源码继续补验 UI，未把这些结果标为删旧后的第二轮，也没有放行三个未登记目录的文件接口或切换默认入口。
+
+**1642bbb 四平台安装/回退：**[独立检出的安装器、哈希和升级/回退回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1642bbb-native-release-cycle.json)均成功，连同协议、独立运行包和桌面回放一起达到该候选的 50 个检查成功。仍不是删旧后放行；未改变三个文件接口的仓库外授权策略。

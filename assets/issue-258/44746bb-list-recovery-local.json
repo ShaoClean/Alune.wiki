@@ -1,0 +1,329 @@
+{
+  "source": "44746bb3d645f1be4617d7e0a29add0d4ac1e721",
+  "scope": "local macOS arm64 candidate renderer with actual Git corruption/recovery; clipboard is a controlled renderer sink locally, not an OS round trip",
+  "totalWorkbenchScenarios": 94,
+  "groups": {
+    "UI-006": {
+      "total": 18,
+      "executed": 18
+    },
+    "UI-034": {
+      "total": 10,
+      "executed": 10
+    },
+    "UI-044": {
+      "total": 14,
+      "executed": 14
+    }
+  },
+  "scenarios": [
+    {
+      "ui": [
+        "UI-006",
+        "UI-045",
+        "UI-072"
+      ],
+      "scenario": "create and switch branch with staged edits; registered tag retains the original commit",
+      "executed": [
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:331",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Input.onChange:100",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onChange:418",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onOk:72",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onCreate:419",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:284"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-044",
+        "UI-072"
+      ],
+      "scenario": "stash create, preview and pop restore original bytes without an extra stash entry",
+      "executed": [
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:270",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Input.onChange:434",
+        "ui-handler:apps/web/src/components/StashesView.tsx:AluneModal.onOk:423",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:314",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:404",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:329"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-044"
+      ],
+      "scenario": "open creation from the empty state, select untracked files and cancel without changes; create the stash and verify its real tracked and untracked blobs",
+      "executed": [
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:270",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Input.onChange:434",
+        "ui-handler:apps/web/src/components/StashesView.tsx:AluneModal.onOk:423",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:263",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:291",
+        "ui-handler:apps/web/src/components/StashesView.tsx:CheckCard.onChange:439",
+        "ui-handler:apps/web/src/components/StashesView.tsx:AluneModal.onCancel:422"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-044"
+      ],
+      "scenario": "Escape closes the read-only stash preview; applying restores tracked and untracked content while retaining the exact stash object and original HEAD/index",
+      "executed": [
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:314",
+        "ui-handler:apps/web/src/components/StashesView.tsx:AluneModal.onCancel:390",
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:320"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-044"
+      ],
+      "scenario": "cancel dropping a stash then confirm: the stash ref disappears, but the applied files, index and HEAD are preserved",
+      "executed": [
+        "ui-handler:apps/web/src/components/StashesView.tsx:AlunePopconfirm.onConfirm:354"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-044"
+      ],
+      "scenario": "a missing stash object fails the initial list without breaking repository status; remove only that test ref and explicitly retry to recover the empty stash list with HEAD, index and working bytes intact",
+      "executed": [
+        "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:263",
+        "ui-handler:apps/web/src/components/StashesView.tsx:ErrorState.onRetry:281"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-045",
+        "UI-006"
+      ],
+      "scenario": "cancel tag checkout, create a branch at the tag, explicitly enter detached HEAD and switch back without changing the original branch or worktree",
+      "executed": [
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:284",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:TagsView.onRefresh:364"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-006"
+      ],
+      "scenario": "reject duplicate branch names and cancel without refs; create and switch, cancel renaming, then rename the active branch while preserving its commit, upstream and worktree",
+      "executed": [
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:331",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Input.onChange:100",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onChange:418",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onOk:72",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onCreate:419",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:TagsView.onRefresh:364",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onCancel:73",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onCancel:420",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:323",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:268",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Input.onChange:409",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onCancel:381",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onOk:380"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-006"
+      ],
+      "scenario": "cancel branch deletion, then confirm deleting an unmerged branch: Git rejects it and both branch refs retain their original commits",
+      "executed": [
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:323",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AlunePopconfirm.onConfirm:296"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-006"
+      ],
+      "scenario": "cancel merge then merge the real source commit and file into the selected branch; delete the merged source ref while preserving its commit and the untouched main branch",
+      "executed": [
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AlunePopconfirm.onConfirm:296",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AlunePopconfirm.onConfirm:242"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-006",
+        "UI-072"
+      ],
+      "scenario": "the branch row opens PR/MR creation with its exact source branch without changing Git refs",
+      "executed": [
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:253"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-006",
+        "UI-072"
+      ],
+      "scenario": "malformed packed refs fail the initial branch list; restore the exact original bytes and explicitly retry, preserving main, the renamed branch and working content",
+      "executed": [
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:284",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:ErrorState.onRetry:343"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-035",
+        "UI-034"
+      ],
+      "scenario": "the missing-remote notice opens remote management; add the isolated upstream through its form and preserve the original Git content",
+      "executed": [
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Button.onClick:97",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Input.onChange:194",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:AluneModal.onOk:169"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-034"
+      ],
+      "scenario": "add a named local remote and verify its address in the actual Git config",
+      "executed": [
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Button.onClick:97",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Input.onChange:194",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:AluneModal.onOk:169",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Input.onChange:181"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-034"
+      ],
+      "scenario": "change remote URL prefixes while retaining its repository path and input focus; cancel the form and verify no remote configuration or Git ref changed",
+      "executed": [
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Button.onClick:97",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Input.onChange:194",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Input.onChange:181",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Button.onClick:204",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:AluneModal.onCancel:168"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-034"
+      ],
+      "scenario": "reject a duplicate remote without overwriting origin; save a trimmed name and local URL, then refresh an independently changed push URL",
+      "executed": [
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Button.onClick:97",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Input.onChange:194",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:AluneModal.onOk:169",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Input.onChange:181",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:AluneModal.onCancel:168",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Button.onClick:92"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-034"
+      ],
+      "scenario": "copy fetch and push callbacks emit the independently configured values to a controlled renderer sink; the local OS clipboard is untouched",
+      "facts": {
+        "clipboard": "controlled renderer sink; no local OS clipboard touched"
+      },
+      "executed": [
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Button.onClick:131",
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Button.onClick:144"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-034"
+      ],
+      "scenario": "refresh after externally removing only the test remote; its card disappears and all original remotes and Git content are preserved",
+      "executed": [
+        "ui-handler:apps/web/src/components/RemotesView.tsx:Button.onClick:92"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-034",
+        "UI-072"
+      ],
+      "scenario": "invalid local Git configuration fails the initial remote list; restore its exact bytes and explicitly retry to recover both original endpoints without altering Git content",
+      "executed": [
+        "ui-handler:apps/web/src/components/RemotesView.tsx:ErrorState.onRetry:107"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    }
+  ]
+}
