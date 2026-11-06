@@ -167,3 +167,11 @@ acd7380 的[176 个冻结共享导出](https://raw.githubusercontent.com/wiki/Sh
 83ed72c 的[四份独立源码安装器](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/83ed72c-native-release-cycle.json)均完成安装、升级、原生更新和回退；该次桌面 UI 不能算四平台通过。Intel macOS 的[桌面回放](https://github.com/ShaoClean/Alune/actions/runs/42101196234/job/127504126001)在变基期间收到“无法读取仓库状态 / Task cancelled”。[另一项独立打包作业](https://github.com/ShaoClean/Alune/actions/runs/42101196194/job/127504125999)在 Web 和网关测试通过后，下载 Node 官方校验清单三次连接超时。Linux 此轮已通过此前崩溃的真实网关测试；没有证据确认上次 SIGSEGV 的根因。
 
 8bb46a0 使用 Node 官方发布密钥验证了 22.22.0 的签名清单，核对四份原始归档，并固定每个平台的可执行文件及许可证的长度、SHA-256。构建机仅在两份文件均匹配时复用；否则下载官方归档，再验证归档和提取后的两份文件。本机拒绝单字节篡改；断开下载仍能用已核验的发行包构建，两种输入生成相同清单。[签名密钥、四个平台指纹与本机稀疏检出实测](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/8bb46a0-runtime-inputs.json)。本机独立包核验 1,813 个文件；Web 单测 333 项通过，包内 SSH/PTY/代理通过。[冻结版 159 个对照场景](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/8bb46a0-http-receipts.json)仍覆盖 124/127 个 HTTP 操作；跨未登记目录三项的权限边界没有变更。
+
+## d446773：真实安装包的 1.0–1.6 协商矩阵
+
+[8bb46a0 四个原生独立作业](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/8bb46a0-native-inputs.json)均通过，且四个平台实际复用了已核对可执行文件和 LICENSE 的官方 Node；不再要求重复下载相同字节。d446773 的[四份安装器及升级/回退](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/d446773-native-release-cycle.json)也全部通过，但桌面 UI 的 Intel 缺口另计。
+
+包内 Agent 的真实 stdio 握手暴露了两处未标版本的入口：1.0 客户端会获得 network.testProxy、workspace.remove；在一次性数据目录传入无效参数，旧包实际进入参数校验。设为最低 1.6 后，1.0 不再声明或调度它们。[旧/新包握手与越级调用对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/d446773-old-client-boundary.json)，没有操作任何真实用户配置。
+
+[四平台协议回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/d446773-protocol-matrix.json)：1.0～1.6 分别公开 7、29、42、46、52、70、79 个方法；每个平台执行 228 次较低版本调用被隐藏方法的拒绝检查，全部在业务执行前返回 unknown-method。未来 minor 99 协商为 6，major 2 拒绝且握手前不能读取健康信息。现行协议文档及逐方法清单已更新；该矩阵描述普通 serve 的本机 stdio，会话权限还由宿主角色约束，不宣称不同角色能力相同。

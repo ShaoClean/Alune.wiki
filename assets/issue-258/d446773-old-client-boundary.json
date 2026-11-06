@@ -1,0 +1,43 @@
+{
+  "scope": "only invalid parameter objects on disposable local data; no credential, repository or host was changed",
+  "rows": [
+    {
+      "sha": "8bb46a0651f55d248aac67180bd0b916aecec102",
+      "negotiated": {
+        "major": 1,
+        "minor": 0
+      },
+      "checks": [
+        {
+          "method": "workspace.remove",
+          "advertised": true,
+          "error": -32602
+        },
+        {
+          "method": "network.testProxy",
+          "advertised": true,
+          "error": -32602
+        }
+      ]
+    },
+    {
+      "sha": "d446773ba0f0440cac58ebf068438f864396ae08",
+      "negotiated": {
+        "major": 1,
+        "minor": 0
+      },
+      "checks": [
+        {
+          "method": "workspace.remove",
+          "advertised": false,
+          "error": -32601
+        },
+        {
+          "method": "network.testProxy",
+          "advertised": false,
+          "error": -32601
+        }
+      ]
+    }
+  ]
+}

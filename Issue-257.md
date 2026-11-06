@@ -95,3 +95,11 @@ acd7380 的四平台[桌面写入与重启恢复作业](https://github.com/ShaoC
 从侧栏切换实际 Git 仓库、折叠并重新打开分组、搜索与清除、键盘和拖动排序、取消拖动、按 Escape 关闭菜单并返回触发按钮；分别验证登记、原生会话和工作树。新增的临时仓库有不同的 HEAD、暂存区和工作文件内容。取消移除后仍为活动登记；确认移除后登记与标签消失，Git 三份内容均保留。[本机五个场景的实际回调](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/8bb46a0-sidebar-local.json)，仅 macOS arm64，不计作四平台通过。
 
 旧版在确认移除当前仓库后立即选中其他仓库时，删除完成会把界面切回旧的相邻标签。改为只在当前 URL 的登记被删除时才跳转，并从删除后保留下来的真实会话取目标；同组原生窗口操作在修改前失败，修改后通过。另补了 Git 状态读和写入正好重叠的取消回归：读已被仓库变更事件取消时重新查询相同执行端，不重放写操作；用户主动取消和后端错误仍正常返回。[当前桌面作业](https://github.com/ShaoClean/Alune/actions/runs/42104177919)。
+
+## d446773：三平台新增场景与 Intel macOS 待补齐
+
+[Windows、Linux、macOS arm64 的 222 条通过回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/d446773-ui-three-platforms.json)关联 375 个不同的原回调；[逐项汇总](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/d446773-ui-three-platform-summary.json)分别为 355、373、371 个。Intel macOS 在先行的普通桌面弹窗测试退出，未到达候选工作区回放。这份三平台记录不能写为四平台通过，也不覆盖之前 1498fe2 的四平台快照。
+
+侧栏主机排序另验证：本机仓库不能被拖进离线 SSH 主机而改变归属；主机分组可排序、保存并重开。候选只创建回环地址的测试配置，没有对用户服务器建立连接。
+
+83c5106 修正普通/候选共用的弹窗回放等待条件。旧脚本把提交按钮的 aria-busy 当成 Git 预览已完成，取消按钮聚焦时预览仍可能在读。以临时 Git fsmonitor 延迟真实状态读取，旧脚本稳定在找不到确认框处失败；修正版等待实际确认框、仍验证勾选前危险按钮禁用，完成 Enter、Escape、焦点恢复、动画及 390px 布局。没有跳过预览断言或对真实仓库执行放弃操作。[最新四平台回归](https://github.com/ShaoClean/Alune/actions/runs/42140642784)。

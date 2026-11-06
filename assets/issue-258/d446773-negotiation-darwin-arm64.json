@@ -1,0 +1,138 @@
+{
+  "source": "d446773ba0f0440cac58ebf068438f864396ae08",
+  "target": "darwin-arm64",
+  "protocol": "1.6",
+  "mode": "local stdio",
+  "futureMinorNegotiates": 6,
+  "incompatibleMajorRejected": true,
+  "levels": [
+    {
+      "minor": 0,
+      "added": [
+        "agent.capabilities",
+        "agent.health",
+        "agent.version",
+        "events.ack",
+        "events.subscribe",
+        "requests.cancel",
+        "tasks.get"
+      ],
+      "total": 7,
+      "unknownMethodsChecked": 72
+    },
+    {
+      "minor": 1,
+      "added": [
+        "accounts.hosts.delete",
+        "accounts.hosts.list",
+        "accounts.hosts.save",
+        "accounts.tokens.delete",
+        "accounts.tokens.list",
+        "accounts.tokens.save",
+        "diagnostics.logs.chunk",
+        "diagnostics.logs.client",
+        "diagnostics.logs.release",
+        "diagnostics.logs.saveSettings",
+        "diagnostics.logs.settings",
+        "diagnostics.logs.snapshot",
+        "network.updaterBridge",
+        "settings.ai.get",
+        "settings.ai.saveCommit",
+        "settings.ai.saveModels",
+        "settings.ai.saveProvider",
+        "settings.credentials.prepare",
+        "settings.proxy.get",
+        "settings.proxy.save",
+        "storage.backupDatabase",
+        "storage.status"
+      ],
+      "total": 29,
+      "unknownMethodsChecked": 50
+    },
+    {
+      "minor": 2,
+      "added": [
+        "repositories.analytics",
+        "repositories.chunk",
+        "repositories.discover",
+        "repositories.get",
+        "repositories.inspect",
+        "repositories.invalidate",
+        "repositories.list",
+        "repositories.openRelated",
+        "repositories.pin",
+        "repositories.read",
+        "repositories.register",
+        "repositories.release",
+        "repositories.unregister"
+      ],
+      "total": 42,
+      "unknownMethodsChecked": 37
+    },
+    {
+      "minor": 3,
+      "added": [
+        "repositories.cancelWrite",
+        "repositories.operation",
+        "repositories.prepareWrite",
+        "repositories.write"
+      ],
+      "total": 46,
+      "unknownMethodsChecked": 33
+    },
+    {
+      "minor": 4,
+      "added": [
+        "terminals.ack",
+        "terminals.close",
+        "terminals.create",
+        "terminals.input",
+        "terminals.list",
+        "terminals.resize"
+      ],
+      "total": 52,
+      "unknownMethodsChecked": 27
+    },
+    {
+      "minor": 5,
+      "added": [
+        "ai.generate",
+        "ai.generatePullRequest",
+        "ai.models",
+        "ai.test",
+        "catalog.reviews.context",
+        "catalog.reviews.list",
+        "catalog.reviews.sources",
+        "reviews.actions",
+        "reviews.applyToken",
+        "reviews.create",
+        "reviews.detail",
+        "reviews.discussions",
+        "reviews.files",
+        "reviews.list",
+        "reviews.mutate",
+        "reviews.preview",
+        "reviews.remotes",
+        "workspace.groups"
+      ],
+      "total": 70,
+      "unknownMethodsChecked": 9
+    },
+    {
+      "minor": 6,
+      "added": [
+        "hosts.bindRepository",
+        "hosts.catalog",
+        "hosts.disconnect",
+        "hosts.legacyPath",
+        "hosts.open",
+        "hosts.receive",
+        "hosts.send",
+        "network.testProxy",
+        "workspace.remove"
+      ],
+      "total": 79,
+      "unknownMethodsChecked": 0
+    }
+  ]
+}
