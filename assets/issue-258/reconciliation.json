@@ -96565,5 +96565,38 @@
     "onEveryTarget": 410,
     "traceable": 888
   },
-  "initialCiCommit": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69"
+  "initialCiCommit": "c0954eab9f8e8689a6d04a07cb74fd60d11c2d69",
+  "latestAttempt": {
+    "source": "b40ab2c87d9902c9a38ab1058618abcad846188d",
+    "run": 42188119007,
+    "scope": "before-retirement; only Windows completed UI replay; do not replace the latest complete four-platform audit",
+    "uiSummary": {
+      "total": 888,
+      "traceable": 888,
+      "any": 462,
+      "allFour": 0,
+      "remaining": 426,
+      "byTarget": {
+        "darwin-arm64": 0,
+        "darwin-x64": 0,
+        "linux-x64": 0,
+        "win32-x64": 462
+      },
+      "groupsWithAtLeastOneReceipt": 57,
+      "scenarioReceipts": 122
+    },
+    "proof": "assets/issue-258/b40ab2c-ui-receipts.json",
+    "nativeReleaseCycle": "assets/issue-258/b40ab2c-native-release-cycle.json",
+    "failedUiTargets": [
+      "linux-x64",
+      "darwin-arm64",
+      "darwin-x64"
+    ]
+  },
+  "fileScopeDecision": {
+    "date": "2026-11-06",
+    "policy": "explicit session directory grants, read or read-write, revocable, bound to Agent identity and SSH session",
+    "status": "implementation under verification; original 124/127 parity count retained",
+    "realProviderWrites": "reuse P6 real GitHub/GitLab evidence with current isolated regression"
+  }
 }

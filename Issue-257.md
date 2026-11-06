@@ -151,3 +151,11 @@ Linux 的配置读取在变更期间报告 Task cancelled，已做固定时序�
 分隔条验证既检查键盘上下界，也通过 Electron 原生鼠标事件完成指针捕获、移动、释放。实际图区域由 180px 变为 240px，详情区域由 567px 变为 507px，所选提交未变。测试窗口保持可见直到后续场景结束，避免隐藏 Chromium 后把暂停绘制误判为终端或分页错误；焦点/鼠标只作用于测试窗口。最终本机完整回放 104 场景通过，UI-020 为 11/11，UI-022 为 16/20；未关联的异常恢复控制仍保留。
 
 一次完整恢复回放未观察到替换后的测试令牌。检查发现原等待条件是“保存令牌”按钮消失，按钮切换为“正在保存”就会满足，可能在提交结束前重载页面。现在必须等编辑器真正关闭，失败反馈直接报错，再要求测试服务收到一次新的替换凭据请求。完整前后进程回放及独立服务验证通过，不自动重放保存写入。
+
+## b40ab2c：Windows 最新回放与四平台安装证据（2026-11-06）
+
+[实际四平台作业](https://github.com/ShaoClean/Alune/actions/runs/42188119007)全部结束。四份原生安装、升级/回退成功，[安装器与哈希记录](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/b40ab2c-native-release-cycle.json)已归档；最新独立 Agent 作业亦四平台通过。桌面回放仅 Windows 完成，Linux 的 Worktree Escape 焦点、arm64 历史滚动恢复、Intel 标签并发保护场景失败，均保留失败结论。
+
+[Windows 122 条通过回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/b40ab2c-ui-receipts.json)关联 462/888 个原回调；此轮只含一个成功平台，四平台交集为 0，不能替换上一份完整四平台的 433/888、410 交集。[本轮逐项缺口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/b40ab2c-ui-summary.json)与源/CI tree 已核对，不是项目完成率。后续修复待独立复验。
+
+维护者已决定保留仓库外文件访问，采用[明确目录授权](Issue-258-File-Scope)，区分读取/读写、可撤销并绑定连接。真实托管平台写入复用 P6，结合本轮隔离回归。此决策尚不代表三条接口或退役门槛通过。

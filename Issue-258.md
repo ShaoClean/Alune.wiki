@@ -197,3 +197,11 @@ acd7380 的[176 个冻结共享导出](https://raw.githubusercontent.com/wiki/Sh
 **e6c721f 本机独立包：**[包内 Node、1,813 个文件、SDK/SSH/PTY/代理和协议矩阵](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/e6c721f-local-package.json)均通过，源树 clean；校验在仓库外的独立目录运行，没有从开发工作区解析 Electron 或旧服务。新的四平台矩阵仍以实际 CI 返回为准，默认入口和退役条件没有改变。
 
 **e6c721f Intel macOS 的总验收时限：**作业已完成 99 个工作区场景后，在继续后续检查时达到候选 write 阶段原 300 秒总限并被终止。37b80d5 将扩展候选回放的整体上限设为 600 秒，普通桌面仍为 150 秒；单个界面断言、Git 条件与业务操作的等待上限不变，没有删减场景。该轮超时仍计失败，不把已打印的工作区成功当作整轮通过。新的完整 CI 另行保存结果。
+
+## b40ab2c：Windows 最新回放与四平台安装证据（2026-11-06）
+
+[实际四平台作业](https://github.com/ShaoClean/Alune/actions/runs/42188119007)全部结束。四份原生安装、升级/回退成功，[安装器与哈希记录](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/b40ab2c-native-release-cycle.json)已归档；最新独立 Agent 作业亦四平台通过。桌面回放仅 Windows 完成，Linux 的 Worktree Escape 焦点、arm64 历史滚动恢复、Intel 标签并发保护场景失败，均保留失败结论。
+
+[Windows 122 条通过回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/b40ab2c-ui-receipts.json)关联 462/888 个原回调；此轮只含一个成功平台，四平台交集为 0，不能替换上一份完整四平台的 433/888、410 交集。[本轮逐项缺口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/b40ab2c-ui-summary.json)与源/CI tree 已核对，不是项目完成率。后续修复待独立复验。
+
+维护者已决定保留仓库外文件访问，采用[明确目录授权](Issue-258-File-Scope)，区分读取/读写、可撤销并绑定连接。真实托管平台写入复用 P6，结合本轮隔离回归。此决策尚不代表三条接口或退役门槛通过。
