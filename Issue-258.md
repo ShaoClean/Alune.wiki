@@ -225,3 +225,15 @@ acd7380 的[176 个冻结共享导出](https://raw.githubusercontent.com/wiki/Sh
 [四平台安装器、升级及回退](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/177949d-native-release-cycle.json)、[实际 SSH 与授权窗口的读取/读写、撤销及重连失效](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/177949d-file-access-native.json)、[1.0–1.7 包内协商矩阵](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/177949d-protocol-matrix.json)均通过。HTTP 127/127 成对对照的授权策略与范围见 2d28c0f 记录；正式默认入口、退役及删旧后第二轮尚未执行。
 
 3abaf87 另补了[分支总览的本机实际回放](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/3abaf87-branch-overview-local.json)：读取/筛选与空态清除、故意损坏 Git 配置后的缓存分支标识、恢复原字节后显式刷新、详情及键盘打开，直接核对 refs/index/工作字节不变。本机合并工作区 116 场景通过，后续设置套件在原生焦点前置条件停止；该次不计完整桌面或四平台通过。
+
+## 后续验证与修复：97de189、ebd76e3、4681b53、53a3a6c
+
+97de189 的[三平台回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/97de189-ui-receipts.json)关联 505/888 个原回调；Intel 停在打开确认时远端状态尚未读取完，旧快照为空导致远端删除选项一直禁用。修复允许等待实际读取完成后由用户明确勾选，并在勾选时固定对象；不会让后台刷新替换已确认的对象。控制的本机 Git 传输屏障使用真实 bare refs，不是对真实用户 SSH 主机的连接测试。
+
+ebd76e3 的[Linux/Windows 回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/ebd76e3-ui-receipts.json)关联 513/888 个原回调；两种 macOS 分别在日期筛选/分页交界和缓存历史滚动恢复停止。其[162 个成对场景](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/ebd76e3-http-receipts.json)仍覆盖 127/127 个旧 HTTP 操作，保留明确授权策略和比较范围。
+
+4681b53 的[三平台回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4681b53-ui-receipts.json)关联 512/888 个原回调；历史滚动保护、日期提交及分页就绪检查在这些平台通过。Intel 在读取屏障的测试前置条件等待了自己的加载按钮；后续先确认已有读取结束，并接受已进入屏障的后台读取。[延迟帧的前后对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4681b53-history-frame-regression.json)明确是受控渲染时序，未修改 Git store：原组件恢复 80px 失败，修复后同一断言与所选提交通过。分页仍逐哈希对照 Git，无重复或省略。
+
+53a3a6c 还收口两条文件授权生命周期路径：[本机前后对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/53a3a6c-host-lifecycle-local.json)。实际文件写入已发生但回复未交付时，移除主机必须 busy；终态回复后才允许，且只发出一次写入。关闭应用的运行中任务提示现在包含文件写入。删除连接也清除其旧归属缓存，重建新配置时须重新确认指纹，不继承旧授权；启动时忽略旧版本遗留的已删配置缓存。实际 SSH 隔离包和 111 项 Agent 测试通过，3 条件跳过单独记录。
+
+最新完整四平台头部仍为 177949d 的 484/888、461 交集；上述部分平台结果不覆盖它。53a3a6c 新矩阵继续收集，macOS arm64 首轮在只读 hdiutil attach 返回“资源暂时不可用”，保留失败；未删除任何断言或平台。默认切换、退役和第二轮验收尚未执行。

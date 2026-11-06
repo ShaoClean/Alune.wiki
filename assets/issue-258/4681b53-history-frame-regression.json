@@ -1,0 +1,10 @@
+{
+  "scope": "local macOS arm64 controlled renderer timing; no Git store was patched; not a four-platform or full desktop receipt",
+  "beforeSource": "ebd76e35be993758b3a479e20adcaf1249444517",
+  "afterSource": "4681b530c8c8f93d21ff6f1200b0e6ea302e0875",
+  "scenario": "late visibility scroll clamp before a delayed renderer frame",
+  "beforeResult": "failed to restore scrollTop 80",
+  "afterResult": "restored the same scrollTop and selected commit",
+  "originalAssertionUnchanged": true,
+  "historyReplay": "full real Git pagination/date/filter replay and nine recovery scenarios passed locally"
+}

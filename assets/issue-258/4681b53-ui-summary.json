@@ -1,0 +1,5697 @@
+{
+  "ciCommit": "93e915658c8144bbb998709d5cfad02d1d142616",
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "scope": "before retirement; static mapping is not proof of execution; noReceipt is unverified, not necessarily broken",
+  "summary": {
+    "total": 888,
+    "traceable": 888,
+    "any": 512,
+    "allFour": 0,
+    "remaining": 376,
+    "byTarget": {
+      "darwin-arm64": 509,
+      "darwin-x64": 0,
+      "linux-x64": 509,
+      "win32-x64": 493
+    },
+    "groupsWithAtLeastOneReceipt": 63,
+    "scenarioReceipts": 405
+  },
+  "groups": {
+    "UI-002": {
+      "file": "apps/web/src/components/AlunePopconfirm.tsx",
+      "total": 2,
+      "traceable": 2,
+      "any": 2,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 2,
+        "darwin-x64": 0,
+        "linux-x64": 2,
+        "win32-x64": 2
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/AlunePopconfirm.tsx:AlunePopconfirm.onConfirm:32",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/AlunePopconfirm.tsx:AlunePopconfirm.onOpenChange:33",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-003": {
+      "file": "apps/web/src/components/AmendCommitDialog.tsx",
+      "total": 4,
+      "traceable": 4,
+      "any": 2,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 2,
+        "darwin-x64": 0,
+        "linux-x64": 2,
+        "win32-x64": 2
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/AmendCommitDialog.tsx:AluneModal.onCancel:62",
+        "ui-handler:apps/web/src/components/AmendCommitDialog.tsx:Button.onClick:74"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/AmendCommitDialog.tsx:AluneModal.onOk:63",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/AmendCommitDialog.tsx:Input.TextArea.onChange:86",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-004": {
+      "file": "apps/web/src/components/BlameView.tsx",
+      "total": 13,
+      "traceable": 13,
+      "any": 5,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 5,
+        "darwin-x64": 0,
+        "linux-x64": 5,
+        "win32-x64": 5
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/BlameView.tsx:Button.onClick:90",
+        "ui-handler:apps/web/src/components/BlameView.tsx:Button.onClick:110",
+        "ui-handler:apps/web/src/components/BlameView.tsx:Popover.onOpenChange:123",
+        "ui-handler:apps/web/src/components/BlameView.tsx:input.onChange:244",
+        "ui-handler:apps/web/src/components/BlameView.tsx:input.onChange:252",
+        "ui-handler:apps/web/src/components/BlameView.tsx:Button.onClick:261",
+        "ui-handler:apps/web/src/components/BlameView.tsx:FeedbackNotice.onAction:285",
+        "ui-handler:apps/web/src/components/BlameView.tsx:ErrorState.onRetry:292"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/BlameView.tsx:button.onClick:136",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BlameView.tsx:button.onClick:160",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BlameView.tsx:Button.onClick:258",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BlameView.tsx:BlameBlock.onSelectCommit:314",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BlameView.tsx:BlameBlock.onPrevious:315",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-005": {
+      "file": "apps/web/src/components/BranchPicker.tsx",
+      "total": 13,
+      "traceable": 13,
+      "any": 4,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 4,
+        "darwin-x64": 0,
+        "linux-x64": 4,
+        "win32-x64": 4
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/BranchPicker.tsx:div.onMouseDown:143",
+        "ui-handler:apps/web/src/components/BranchPicker.tsx:div.onMouseMove:144",
+        "ui-handler:apps/web/src/components/BranchPicker.tsx:div.onClick:147",
+        "ui-handler:apps/web/src/components/BranchPicker.tsx:Popover.onOpenChange:166",
+        "ui-handler:apps/web/src/components/BranchPicker.tsx:button.onClick:260",
+        "ui-handler:apps/web/src/components/BranchPicker.tsx:button.onClick:273",
+        "ui-handler:apps/web/src/components/BranchPicker.tsx:NewBranchDialog.onChange:315",
+        "ui-handler:apps/web/src/components/BranchPicker.tsx:NewBranchDialog.onCreate:316",
+        "ui-handler:apps/web/src/components/BranchPicker.tsx:NewBranchDialog.onCancel:317"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/BranchPicker.tsx:section.onKeyDown:179",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchPicker.tsx:Input.onChange:200",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchPicker.tsx:Input.onKeyDown:201",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchPicker.tsx:ToolbarButton.onKeyDown:295",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-006": {
+      "file": "apps/web/src/components/BranchesView.tsx",
+      "total": 18,
+      "traceable": 18,
+      "any": 18,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 18,
+        "darwin-x64": 0,
+        "linux-x64": 18,
+        "win32-x64": 17
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onOk:72",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onCancel:73",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchesView.tsx:Input.onChange:100",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchesView.tsx:AlunePopconfirm.onConfirm:242",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:253",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:268",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:284",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchesView.tsx:AlunePopconfirm.onConfirm:296",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:323",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:331",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchesView.tsx:ErrorState.onRetry:343",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchesView.tsx:TagsView.onRefresh:364",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onOk:380",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onCancel:381",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchesView.tsx:Input.onChange:409",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onChange:418",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onCreate:419",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onCancel:420",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-007": {
+      "file": "apps/web/src/components/ChangesView.tsx",
+      "total": 40,
+      "traceable": 40,
+      "any": 15,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 15,
+        "darwin-x64": 0,
+        "linux-x64": 15,
+        "win32-x64": 15
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:442",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:454",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:481",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:493",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:CheckCard.onChange:524",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:AlunePopconfirm.onOpenChange:529",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:AlunePopconfirm.onConfirm:536",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:583",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:615",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:AluneModal.onCancel:641",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:651",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:655",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:OrbButton.onClick:663",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:AluneModal.onCancel:701",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:AluneModal.onOk:702",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:727",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Input.onChange:766",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:ConflictOperationBar.onChanged:778",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:ErrorState.onRetry:787",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:802",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:AmendCommitDialog.onClose:826",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:883",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:FeedbackNotice.onAction:896",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:FeedbackNotice.onAction:904",
+        "ui-object-handler:apps/web/src/components/ChangesView.tsx:onOk:314"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:380",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:466",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:563",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:602",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/ChangesView.tsx:DiscardChangesDialog.onClose:742",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/ChangesView.tsx:DeleteNewFileDialog.onClose:754",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/ChangesView.tsx:DeleteNewFileDialog.onFileChanged:755",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/ChangesView.tsx:ConflictOperationBar.onBusyChange:777",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/ChangesView.tsx:AmendCommitDialog.onCommitted:827",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:837",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/ChangesView.tsx:Input.onChange:850",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:858",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/ChangesView.tsx:Input.TextArea.onChange:870",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:908",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:918",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-008": {
+      "file": "apps/web/src/components/CodeView.tsx",
+      "total": 1,
+      "traceable": 1,
+      "any": 0,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 0,
+        "darwin-x64": 0,
+        "linux-x64": 0,
+        "win32-x64": 0
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/CodeView.tsx:div.onScroll:100"
+      ],
+      "onlySomePlatforms": []
+    },
+    "UI-009": {
+      "file": "apps/web/src/components/CollectionViewSwitch.tsx",
+      "total": 3,
+      "traceable": 3,
+      "any": 3,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 3,
+        "darwin-x64": 0,
+        "linux-x64": 3,
+        "win32-x64": 3
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:19",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:28",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/CollectionViewSwitch.tsx:button.onClick:38",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-010": {
+      "file": "apps/web/src/components/ConflictOperationBar.tsx",
+      "total": 5,
+      "traceable": 5,
+      "any": 1,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 1,
+        "darwin-x64": 0,
+        "linux-x64": 1,
+        "win32-x64": 1
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/ConflictOperationBar.tsx:Button.onClick:159",
+        "ui-handler:apps/web/src/components/ConflictOperationBar.tsx:Button.onClick:163",
+        "ui-object-handler:apps/web/src/components/ConflictOperationBar.tsx:onOk:96",
+        "ui-object-handler:apps/web/src/components/ConflictOperationBar.tsx:onOk:116"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/ConflictOperationBar.tsx:Button.onClick:153",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-011": {
+      "file": "apps/web/src/components/ConflictResolver.tsx",
+      "total": 7,
+      "traceable": 7,
+      "any": 2,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 2,
+        "darwin-x64": 0,
+        "linux-x64": 2,
+        "win32-x64": 2
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/ConflictResolver.tsx:button.onClick:98",
+        "ui-handler:apps/web/src/components/ConflictResolver.tsx:Button.onClick:310",
+        "ui-handler:apps/web/src/components/ConflictResolver.tsx:Button.onClick:319",
+        "ui-handler:apps/web/src/components/ConflictResolver.tsx:AlunePopconfirm.onConfirm:342",
+        "ui-object-handler:apps/web/src/components/ConflictResolver.tsx:onOk:84"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/ConflictResolver.tsx:Button.onClick:256",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/ConflictResolver.tsx:Button.onClick:360",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-012": {
+      "file": "apps/web/src/components/CreatePullRequestDialog.tsx",
+      "total": 14,
+      "traceable": 14,
+      "any": 4,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 4,
+        "darwin-x64": 0,
+        "linux-x64": 4,
+        "win32-x64": 4
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:AluneModal.onCancel:185",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Input.onChange:200",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Button.onClick:211",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Button.onClick:230",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Button.onClick:237",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Button.onClick:298",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Button.onClick:304",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Button.onClick:324",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Button.onClick:332",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Select.onChange:363"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:AluneModal.onOk:184",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Input.onChange:276",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Input.TextArea.onChange:286",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:input.onChange:343",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-013": {
+      "file": "apps/web/src/components/CreateTagDialog.tsx",
+      "total": 5,
+      "traceable": 5,
+      "any": 5,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 5,
+        "darwin-x64": 0,
+        "linux-x64": 5,
+        "win32-x64": 5
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/CreateTagDialog.tsx:AluneModal.onOk:73",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/CreateTagDialog.tsx:AluneModal.onCancel:74",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/CreateTagDialog.tsx:Input.onChange:90",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/CreateTagDialog.tsx:Select.onChange:102",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/CreateTagDialog.tsx:Input.TextArea.onChange:118",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-014": {
+      "file": "apps/web/src/components/DeleteNewFileDialog.tsx",
+      "total": 3,
+      "traceable": 3,
+      "any": 3,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 3,
+        "darwin-x64": 0,
+        "linux-x64": 3,
+        "win32-x64": 3
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/DeleteNewFileDialog.tsx:AluneModal.onCancel:107",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/DeleteNewFileDialog.tsx:AluneModal.onOk:110",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/DeleteNewFileDialog.tsx:Button.onClick:119",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-015": {
+      "file": "apps/web/src/components/DiffViewer.tsx",
+      "total": 10,
+      "traceable": 10,
+      "any": 7,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 7,
+        "darwin-x64": 0,
+        "linux-x64": 7,
+        "win32-x64": 7
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:dialog.onKeyDown:511",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:dialog.onCancel:515",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Segmented.onChange:590"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/DiffViewer.tsx:dialog.onClose:516",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:546",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:558",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:580",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:607",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:618",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/DiffViewer.tsx:Button.onClick:626",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-016": {
+      "file": "apps/web/src/components/DiscardChangesDialog.tsx",
+      "total": 5,
+      "traceable": 5,
+      "any": 2,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 2,
+        "darwin-x64": 0,
+        "linux-x64": 2,
+        "win32-x64": 2
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/DiscardChangesDialog.tsx:AluneModal.onOk:145",
+        "ui-handler:apps/web/src/components/DiscardChangesDialog.tsx:Button.onClick:170",
+        "ui-handler:apps/web/src/components/DiscardChangesDialog.tsx:CheckCard.onChange:220"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/DiscardChangesDialog.tsx:AluneModal.onCancel:144",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/DiscardChangesDialog.tsx:CheckCard.onChange:236",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-017": {
+      "file": "apps/web/src/components/FilesView.tsx",
+      "total": 24,
+      "traceable": 24,
+      "any": 12,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 12,
+        "darwin-x64": 0,
+        "linux-x64": 12,
+        "win32-x64": 12
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/FilesView.tsx:CommandButton.onClick:445",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FeedbackNotice.onAction:473",
+        "ui-handler:apps/web/src/components/FilesView.tsx:div.onKeyDown:483",
+        "ui-handler:apps/web/src/components/FilesView.tsx:TreeNotice.onRetry:510",
+        "ui-handler:apps/web/src/components/FilesView.tsx:PanelResizeHandle.onChange:526",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onRetry:541",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FeedbackNotice.onAction:674",
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:706",
+        "ui-handler:apps/web/src/components/FilesView.tsx:CommandButton.onClick:814",
+        "ui-handler:apps/web/src/components/FilesView.tsx:PreviewBody.onRetry:844",
+        "ui-object-handler:apps/web/src/components/FilesView.tsx:onClick:455",
+        "ui-object-handler:apps/web/src/components/FilesView.tsx:onClick:906"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/FilesView.tsx:RepositoryExtensions.onChanged:434",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/FilesView.tsx:TreeItem.onOpen:503",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onSelectCommit:532",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onMarkdownModeChange:537",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onOpenFile:538",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/FilesView.tsx:div.onClick:596",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:794",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:806",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/FilesView.tsx:BlameView.onVersionChange:829",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/FilesView.tsx:BlameView.onSelectCommit:830",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/FilesView.tsx:PreviewBody.onOpenFile:841",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/FilesView.tsx:MarkdownPreview.onOpenFile:941",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-018": {
+      "file": "apps/web/src/components/FindWidget.tsx",
+      "total": 9,
+      "traceable": 9,
+      "any": 9,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 9,
+        "darwin-x64": 0,
+        "linux-x64": 9,
+        "win32-x64": 9
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/FindWidget.tsx:input.onChange:123",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/FindWidget.tsx:input.onKeyDown:124",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/FindWidget.tsx:button.onClick:139",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/FindWidget.tsx:button.onClick:154",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/FindWidget.tsx:button.onClick:164",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/FindWidget.tsx:button.onClick:173",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/FindWidget.tsx:FindWidget.onClose:238",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-listener:apps/web/src/components/FindWidget.tsx:window.addEventListener:95",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-listener:apps/web/src/components/FindWidget.tsx:window.addEventListener:223",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-019": {
+      "file": "apps/web/src/components/GitOperationNotice.tsx",
+      "total": 1,
+      "traceable": 1,
+      "any": 0,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 0,
+        "darwin-x64": 0,
+        "linux-x64": 0,
+        "win32-x64": 0
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/GitOperationNotice.tsx:FeedbackNotice.onAction:112"
+      ],
+      "onlySomePlatforms": []
+    },
+    "UI-020": {
+      "file": "apps/web/src/components/HistoryFilterBar.tsx",
+      "total": 11,
+      "traceable": 11,
+      "any": 11,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 11,
+        "darwin-x64": 0,
+        "linux-x64": 11,
+        "win32-x64": 11
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onChange:69",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onPressEnter:70",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onChange:80",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onPressEnter:81",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onChange:91",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onChange:101",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onChange:113",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onPressEnter:114",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Switch.onChange:121",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Segmented.onChange:133",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Button.onClick:139",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-021": {
+      "file": "apps/web/src/components/HistoryView.tsx",
+      "total": 11,
+      "traceable": 11,
+      "any": 11,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 11,
+        "darwin-x64": 0,
+        "linux-x64": 11,
+        "win32-x64": 11
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryView.tsx:Button.onClick:279",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryView.tsx:FeedbackNotice.onAction:291",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryView.tsx:InteractiveRebaseDialog.onClose:305",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryView.tsx:FeedbackNotice.onAction:314",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryView.tsx:ErrorState.onRetry:333",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryView.tsx:Button.onClick:339",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryView.tsx:div.onScroll:348",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryView.tsx:div.onKeyDown:357",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryView.tsx:div.onClick:398",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-listener:apps/web/src/components/HistoryView.tsx:element.addEventListener:220",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-object-handler:apps/web/src/components/HistoryView.tsx:onClick:382",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-022": {
+      "file": "apps/web/src/components/HistoryWorkspace.tsx",
+      "total": 20,
+      "traceable": 20,
+      "any": 20,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 20,
+        "darwin-x64": 0,
+        "linux-x64": 20,
+        "win32-x64": 20
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:FeedbackNotice.onAction:177",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:Button.onClick:182",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:HistoryView.onSelectCommit:193",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:div.onPointerDown:212",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:div.onPointerMove:219",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:div.onPointerUp:228",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:div.onLostPointerCapture:232",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:div.onKeyDown:235",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:Button.onClick:263",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:Button.onClick:273",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:Button.onClick:282",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:Button.onClick:296",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:Button.onClick:312",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:FeedbackNotice.onAction:324",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:ErrorState.onRetry:331",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:button.onClick:343",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:DiffViewer.onFullFileChange:370",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:DiffViewer.onFocus:384",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:CreateTagDialog.onCancel:397",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:CreateTagDialog.onCreated:398",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-023": {
+      "file": "apps/web/src/components/ImageDiffView.tsx",
+      "total": 2,
+      "traceable": 2,
+      "any": 2,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 2,
+        "darwin-x64": 0,
+        "linux-x64": 2,
+        "win32-x64": 2
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/ImageDiffView.tsx:img.onLoad:91",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/ImageDiffView.tsx:img.onError:98",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-024": {
+      "file": "apps/web/src/components/InteractiveRebaseDialog.tsx",
+      "total": 14,
+      "traceable": 14,
+      "any": 13,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 13,
+        "darwin-x64": 0,
+        "linux-x64": 13,
+        "win32-x64": 13
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/InteractiveRebaseDialog.tsx:Button.onClick:171"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/InteractiveRebaseDialog.tsx:AluneModal.onCancel:155",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/InteractiveRebaseDialog.tsx:AluneModal.onOk:158",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/InteractiveRebaseDialog.tsx:Button.onClick:167",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/InteractiveRebaseDialog.tsx:input.onChange:197",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/InteractiveRebaseDialog.tsx:li.onKeyDown:242",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/InteractiveRebaseDialog.tsx:li.onDragOver:249",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/InteractiveRebaseDialog.tsx:li.onDrop:252",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/InteractiveRebaseDialog.tsx:button.onDragStart:264",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/InteractiveRebaseDialog.tsx:button.onDragEnd:268",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/InteractiveRebaseDialog.tsx:select.onChange:278",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/InteractiveRebaseDialog.tsx:Button.onClick:299",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/InteractiveRebaseDialog.tsx:Button.onClick:307",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/InteractiveRebaseDialog.tsx:Input.TextArea.onChange:319",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-025": {
+      "file": "apps/web/src/components/Layout.tsx",
+      "total": 26,
+      "traceable": 26,
+      "any": 16,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 16,
+        "darwin-x64": 0,
+        "linux-x64": 16,
+        "win32-x64": 15
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/Layout.tsx:DesktopUpdateFeedback.onUpdates:344",
+        "ui-handler:apps/web/src/components/Layout.tsx:RepositoryTabs.onOpenRepository:410",
+        "ui-handler:apps/web/src/components/Layout.tsx:PanelToggle.onClick:425",
+        "ui-handler:apps/web/src/components/Layout.tsx:Button.onClick:464",
+        "ui-handler:apps/web/src/components/Layout.tsx:PanelToggle.onClick:473",
+        "ui-handler:apps/web/src/components/Layout.tsx:button.onClick:510",
+        "ui-handler:apps/web/src/components/Layout.tsx:button.onClick:557",
+        "ui-handler:apps/web/src/components/Layout.tsx:SettingsCenter.onSelect:604",
+        "ui-handler:apps/web/src/components/Layout.tsx:WorkspaceStatusBar.onUpdates:615",
+        "ui-listener:apps/web/src/components/Layout.tsx:sidebar.addEventListener:262"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/Layout.tsx:div.onFocusCapture:359",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/Layout.tsx:PanelToggle.onClick:373",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/Layout.tsx:Button.onClick:386",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/Layout.tsx:RepositoryTabs.onSelect:403",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/Layout.tsx:RepositoryTabs.onMove:407",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/Layout.tsx:RepositoryTabs.onClose:408",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/Layout.tsx:RepositoryTabs.onCloseMany:409",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/Layout.tsx:Button.onClick:454",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/Layout.tsx:SettingsNavigation.onSelect:481",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/Layout.tsx:div.onScroll:489",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/Layout.tsx:Input.onChange:500",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/Layout.tsx:WorkspaceTree.onOpenRepository:533",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/Layout.tsx:WorkspaceTree.onDeleteRepository:534",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/Layout.tsx:PanelResizeHandle.onChange:548",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/Layout.tsx:WorkspaceStatusBar.onSettings:614",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-listener:apps/web/src/components/Layout.tsx:window.addEventListener:225",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-026": {
+      "file": "apps/web/src/components/LayoutSettings.tsx",
+      "total": 14,
+      "traceable": 14,
+      "any": 6,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 6,
+        "darwin-x64": 0,
+        "linux-x64": 6,
+        "win32-x64": 6
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/LayoutSettings.tsx:AluneModal.onCancel:22",
+        "ui-handler:apps/web/src/components/LayoutSettings.tsx:Button.onClick:30",
+        "ui-handler:apps/web/src/components/LayoutSettings.tsx:Button.onClick:33",
+        "ui-handler:apps/web/src/components/LayoutSettings.tsx:Switch.onChange:53",
+        "ui-handler:apps/web/src/components/LayoutSettings.tsx:Switch.onChange:66",
+        "ui-handler:apps/web/src/components/LayoutSettings.tsx:input.onChange:85",
+        "ui-handler:apps/web/src/components/LayoutSettings.tsx:input.onChange:98",
+        "ui-handler:apps/web/src/components/LayoutSettings.tsx:Segmented.onChange:113"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/LayoutSettings.tsx:Switch.onChange:133",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/LayoutSettings.tsx:Switch.onChange:143",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/LayoutSettings.tsx:input.onChange:158",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/LayoutSettings.tsx:input.onChange:169",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/LayoutSettings.tsx:Segmented.onChange:186",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/LayoutSettings.tsx:Button.onClick:190",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-027": {
+      "file": "apps/web/src/components/MarkdownPreview.tsx",
+      "total": 3,
+      "traceable": 3,
+      "any": 1,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 1,
+        "darwin-x64": 0,
+        "linux-x64": 1,
+        "win32-x64": 1
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/MarkdownPreview.tsx:img.onError:69",
+        "ui-handler:apps/web/src/components/MarkdownPreview.tsx:button.onClick:95"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/MarkdownPreview.tsx:a.onClick:171",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-028": {
+      "file": "apps/web/src/components/OpenLocalRepository.tsx",
+      "total": 6,
+      "traceable": 6,
+      "any": 3,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 3,
+        "darwin-x64": 0,
+        "linux-x64": 3,
+        "win32-x64": 3
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:AluneModal.onCancel:105",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:Button.onClick:130",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:Input.onPressEnter:142"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:AluneModal.onOk:104",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:Input.onChange:141",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:Button.onClick:151",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-029": {
+      "file": "apps/web/src/components/PanelResizeHandle.tsx",
+      "total": 5,
+      "traceable": 5,
+      "any": 0,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 0,
+        "darwin-x64": 0,
+        "linux-x64": 0,
+        "win32-x64": 0
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/PanelResizeHandle.tsx:div.onPointerDown:40",
+        "ui-handler:apps/web/src/components/PanelResizeHandle.tsx:div.onPointerMove:48",
+        "ui-handler:apps/web/src/components/PanelResizeHandle.tsx:div.onPointerUp:60",
+        "ui-handler:apps/web/src/components/PanelResizeHandle.tsx:div.onLostPointerCapture:64",
+        "ui-handler:apps/web/src/components/PanelResizeHandle.tsx:div.onKeyDown:68"
+      ],
+      "onlySomePlatforms": []
+    },
+    "UI-030": {
+      "file": "apps/web/src/components/PullRequestActions.tsx",
+      "total": 10,
+      "traceable": 10,
+      "any": 5,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 5,
+        "darwin-x64": 0,
+        "linux-x64": 5,
+        "win32-x64": 5
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/PullRequestActions.tsx:AluneModal.onOk:371",
+        "ui-handler:apps/web/src/components/PullRequestActions.tsx:Segmented.onChange:427",
+        "ui-handler:apps/web/src/components/PullRequestActions.tsx:CheckCard.onChange:459",
+        "ui-handler:apps/web/src/components/PullRequestActions.tsx:Button.onClick:505",
+        "ui-handler:apps/web/src/components/PullRequestActions.tsx:Button.onClick:542"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestActions.tsx:Button.onClick:258",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestActions.tsx:AluneModal.onCancel:359",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestActions.tsx:form.onSubmit:488",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestActions.tsx:Input.TextArea.onChange:516",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-object-handler:apps/web/src/components/PullRequestActions.tsx:onClick:277",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-031": {
+      "file": "apps/web/src/components/PullRequestDetails.tsx",
+      "total": 16,
+      "traceable": 16,
+      "any": 9,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 9,
+        "darwin-x64": 0,
+        "linux-x64": 9,
+        "win32-x64": 9
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:98",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:248",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:nav.onKeyDown:704",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Tabs.onChange:764",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:866",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Select.onChange:952",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:972"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestDetails.tsx:button.onClick:163",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestDetails.tsx:button.onClick:354",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestDetails.tsx:PullRequestPatch.onSelect:407",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:737",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:748",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Files.onFileChange:795",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:944",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestDetails.tsx:DetailContent.onChanged:990",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestDetails.tsx:DetailContent.onTabChange:998",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-032": {
+      "file": "apps/web/src/components/PullRequestsView.tsx",
+      "total": 29,
+      "traceable": 29,
+      "any": 10,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 10,
+        "darwin-x64": 0,
+        "linux-x64": 10,
+        "win32-x64": 10
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestDetails.onOpen:293",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestDetails.onChanged:298",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:CreatePullRequestDialog.onClose:318",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:CreatePullRequestDialog.onExisting:319",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:356",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:413",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:460",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:FeedbackNotice.onAction:486",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:FeedbackNotice.onAction:495",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:FeedbackNotice.onAction:504",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Segmented.onChange:521",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:FeedbackNotice.onAction:549",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:ErrorState.onRetry:563",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:589",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:594",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Select.onChange:673",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:685",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:FeedbackNotice.onAction:699",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:ErrorState.onRetry:706"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestsView.tsx:button.onClick:53",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestDetails.onBack:294",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestsView.tsx:CreatePullRequestDialog.onCreated:323",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestsView.tsx:Select.onChange:373",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestsView.tsx:Select.onChange:386",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:409",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestsView.tsx:form.onSubmit:443",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestsView.tsx:Input.Password.onChange:453",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:535",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestRow.onOpen:573",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-033": {
+      "file": "apps/web/src/components/RebaseOperationNotice.tsx",
+      "total": 19,
+      "traceable": 19,
+      "any": 13,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 13,
+        "darwin-x64": 0,
+        "linux-x64": 13,
+        "win32-x64": 13
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:AluneModal.onCancel:87",
+        "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:Button.onClick:104",
+        "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:Button.onClick:117",
+        "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:Button.onClick:133",
+        "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:Button.onClick:170",
+        "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:Button.onClick:280"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:Button.onClick:92",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:Button.onClick:146",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:Input.TextArea.onChange:160",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:Button.onClick:166",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:Button.onClick:298",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:Button.onClick:307",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:Button.onClick:311",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:Button.onClick:316",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:ConflictDialog.onChange:331",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:ConflictDialog.onClose:332",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:AluneModal.onCancel:354",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:AluneModal.onOk:357",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-listener:apps/web/src/components/RebaseOperationNotice.tsx:window.addEventListener:241",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-034": {
+      "file": "apps/web/src/components/RemotesView.tsx",
+      "total": 10,
+      "traceable": 10,
+      "any": 10,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 10,
+        "darwin-x64": 0,
+        "linux-x64": 10,
+        "win32-x64": 10
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/RemotesView.tsx:Button.onClick:92",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RemotesView.tsx:Button.onClick:97",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RemotesView.tsx:ErrorState.onRetry:107",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RemotesView.tsx:Button.onClick:131",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RemotesView.tsx:Button.onClick:144",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RemotesView.tsx:AluneModal.onCancel:168",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RemotesView.tsx:AluneModal.onOk:169",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RemotesView.tsx:Input.onChange:181",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RemotesView.tsx:Input.onChange:194",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RemotesView.tsx:Button.onClick:204",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-035": {
+      "file": "apps/web/src/components/RepositoryContextNotice.tsx",
+      "total": 9,
+      "traceable": 9,
+      "any": 9,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 9,
+        "darwin-x64": 0,
+        "linux-x64": 9,
+        "win32-x64": 9
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryContextNotice.tsx:FeedbackNotice.onAction:93",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryContextNotice.tsx:FeedbackNotice.onAction:111",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryContextNotice.tsx:FeedbackNotice.onAction:124",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryContextNotice.tsx:FeedbackNotice.onAction:140",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryContextNotice.tsx:FeedbackNotice.onAction:148",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryContextNotice.tsx:AluneModal.onCancel:158",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryContextNotice.tsx:AluneModal.onOk:159",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryContextNotice.tsx:Input.onChange:177",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryContextNotice.tsx:Input.onChange:209",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-036": {
+      "file": "apps/web/src/components/RepositoryDetailStrip.tsx",
+      "total": 2,
+      "traceable": 2,
+      "any": 2,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 2,
+        "darwin-x64": 0,
+        "linux-x64": 2,
+        "win32-x64": 2
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryDetailStrip.tsx:Button.onClick:44",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryDetailStrip.tsx:Button.onClick:46",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-037": {
+      "file": "apps/web/src/components/RepositoryExtensions.tsx",
+      "total": 4,
+      "traceable": 4,
+      "any": 4,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 4,
+        "darwin-x64": 0,
+        "linux-x64": 4,
+        "win32-x64": 4
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryExtensions.tsx:Button.onClick:103",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryExtensions.tsx:Button.onClick:114",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryExtensions.tsx:Button.onClick:117",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryExtensions.tsx:Button.onClick:136",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-038": {
+      "file": "apps/web/src/components/RepositoryIdentity.tsx",
+      "total": 3,
+      "traceable": 3,
+      "any": 0,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 0,
+        "darwin-x64": 0,
+        "linux-x64": 0,
+        "win32-x64": 0
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/RepositoryIdentity.tsx:Tooltip.onOpenChange:63",
+        "ui-listener:apps/web/src/components/RepositoryIdentity.tsx:document.addEventListener:57",
+        "ui-object-handler:apps/web/src/components/RepositoryIdentity.tsx:onClick:101"
+      ],
+      "onlySomePlatforms": []
+    },
+    "UI-039": {
+      "file": "apps/web/src/components/RepositoryOverview.tsx",
+      "total": 22,
+      "traceable": 22,
+      "any": 13,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 13,
+        "darwin-x64": 0,
+        "linux-x64": 13,
+        "win32-x64": 9
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Button.onClick:134",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Pagination.onChange:153",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Button.onClick:270",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:button.onClick:469",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:RepositoryRows.onRetry:625",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:AluneModal.onCancel:651",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:RepositoryRows.onRetry:655",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:AluneModal.onCancel:673",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Button.onClick:674"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Button.onClick:124",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryOverview.tsx:button.onClick:255",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Button.onClick:266",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryOverview.tsx:button.onClick:328",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryOverview.tsx:button.onClick:418",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryOverview.tsx:circle.onClick:452",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryOverview.tsx:button.onClick:488",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryOverview.tsx:button.onClick:515",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryOverview.tsx:button.onClick:546",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryOverview.tsx:button.onClick:579",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryOverview.tsx:button.onClick:618",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Button.onClick:652",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryOverview.tsx:button.onClick:697",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64"
+          ]
+        }
+      ]
+    },
+    "UI-040": {
+      "file": "apps/web/src/components/RepositorySwitcher.tsx",
+      "total": 10,
+      "traceable": 10,
+      "any": 3,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 3,
+        "darwin-x64": 0,
+        "linux-x64": 3,
+        "win32-x64": 3
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:section.onKeyDown:256",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:Input.onChange:290",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:Input.onKeyDown:291",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:button.onClick:320",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:a.onClick:342",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:button.onKeyDown:372",
+        "ui-object-handler:apps/web/src/components/RepositorySwitcher.tsx:onClick:209"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:Dropdown.onOpenChange:246",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:button.onClick:311",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:button.onClick:330",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-041": {
+      "file": "apps/web/src/components/RepositoryTabs.tsx",
+      "total": 19,
+      "traceable": 19,
+      "any": 17,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 17,
+        "darwin-x64": 0,
+        "linux-x64": 17,
+        "win32-x64": 17
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/RepositoryTabs.tsx:button.onClick:531",
+        "ui-listener:apps/web/src/components/RepositoryTabs.tsx:container.addEventListener:166"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryTabs.tsx:div.onDragEnter:393",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryTabs.tsx:div.onDragOver:396",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryTabs.tsx:div.onDrop:397",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryTabs.tsx:div.onDragLeave:398",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryTabs.tsx:div.onClickCapture:410",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryTabs.tsx:div.onContextMenu:417",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryTabs.tsx:div.onDragStart:437",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryTabs.tsx:div.onDragEnd:438",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryTabs.tsx:div.onContextMenu:439",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryTabs.tsx:div.onKeyDown:443",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryTabs.tsx:button.onClick:457",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryTabs.tsx:button.onKeyDown:458",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryTabs.tsx:button.onClick:479",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryTabs.tsx:Dropdown.onOpenChange:496",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-listener:apps/web/src/components/RepositoryTabs.tsx:document.addEventListener:140",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-object-handler:apps/web/src/components/RepositoryTabs.tsx:onClick:505",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-object-handler:apps/web/src/components/RepositoryTabs.tsx:onKeyDown:509",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-042": {
+      "file": "apps/web/src/components/RepositoryToolbar.tsx",
+      "total": 19,
+      "traceable": 19,
+      "any": 14,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 14,
+        "darwin-x64": 0,
+        "linux-x64": 14,
+        "win32-x64": 14
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:nav.onWheel:221",
+        "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:nav.onScroll:222",
+        "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:BranchPicker.onSwitched:259",
+        "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:ToolbarButton.onClick:290",
+        "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:ToolbarButton.onClick:300"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:nav.onKeyDown:220",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:ToolbarButton.onClick:243",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:ToolbarButton.onClick:271",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:SigningSettingsDialog.onClose:279",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:ToolbarButton.onClick:321",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:ToolbarButton.onClick:348",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:Dropdown.onOpenChange:360",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:ToolbarButton.onKeyDown:416",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-object-handler:apps/web/src/components/RepositoryToolbar.tsx:onClick:371",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-object-handler:apps/web/src/components/RepositoryToolbar.tsx:onClick:378",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-object-handler:apps/web/src/components/RepositoryToolbar.tsx:onClick:385",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-object-handler:apps/web/src/components/RepositoryToolbar.tsx:onClick:395",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-object-handler:apps/web/src/components/RepositoryToolbar.tsx:onClick:398",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-object-handler:apps/web/src/components/RepositoryToolbar.tsx:onKeyDown:399",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-043": {
+      "file": "apps/web/src/components/SigningSettingsDialog.tsx",
+      "total": 6,
+      "traceable": 6,
+      "any": 4,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 4,
+        "darwin-x64": 0,
+        "linux-x64": 4,
+        "win32-x64": 4
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/SigningSettingsDialog.tsx:Button.onClick:59",
+        "ui-handler:apps/web/src/components/SigningSettingsDialog.tsx:Switch.onChange:78"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/SigningSettingsDialog.tsx:AluneModal.onCancel:50",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/SigningSettingsDialog.tsx:AluneModal.onOk:51",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/SigningSettingsDialog.tsx:Select.onChange:86",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/SigningSettingsDialog.tsx:Input.onChange:117",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-044": {
+      "file": "apps/web/src/components/StashesView.tsx",
+      "total": 14,
+      "traceable": 14,
+      "any": 14,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 14,
+        "darwin-x64": 0,
+        "linux-x64": 14,
+        "win32-x64": 12
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:263",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:270",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/StashesView.tsx:ErrorState.onRetry:281",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:291",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:314",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:320",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:329",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/StashesView.tsx:AlunePopconfirm.onConfirm:354",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/StashesView.tsx:AluneModal.onCancel:390",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/StashesView.tsx:Button.onClick:404",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/StashesView.tsx:AluneModal.onCancel:422",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/StashesView.tsx:AluneModal.onOk:423",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/StashesView.tsx:Input.onChange:434",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/StashesView.tsx:CheckCard.onChange:439",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-045": {
+      "file": "apps/web/src/components/TagsView.tsx",
+      "total": 21,
+      "traceable": 21,
+      "any": 21,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 21,
+        "darwin-x64": 0,
+        "linux-x64": 21,
+        "win32-x64": 20
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:133",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:144",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:Input.onChange:156",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:Select.onChange:164",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:170",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:178",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:186",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:241",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:252",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:Button.onClick:267",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:CreateTagDialog.onCancel:279",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:CreateTagDialog.onCreated:280",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:AluneModal.onCancel:296",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:AluneModal.onOk:297",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:input.onChange:320",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:AluneModal.onCancel:339",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:AluneModal.onOk:340",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:Select.onChange:358",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:Input.onChange:370",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:AluneModal.onCancel:387",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TagsView.tsx:AluneModal.onOk:388",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-046": {
+      "file": "apps/web/src/components/TerminalWorkspace.tsx",
+      "total": 25,
+      "traceable": 25,
+      "any": 9,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 9,
+        "darwin-x64": 0,
+        "linux-x64": 9,
+        "win32-x64": 7
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:AluneModal.onCancel:155",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:193",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:div.onKeyDown:349",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:div.onPointerDown:360",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:div.onPointerMove:364",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:div.onPointerUp:369",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:button.onClick:490",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:536",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:562",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:button.onClick:573",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:button.onClick:583",
+        "ui-listener:apps/web/src/components/TerminalWorkspace.tsx:window.addEventListener:117",
+        "ui-object-handler:apps/web/src/components/TerminalWorkspace.tsx:onClick:385",
+        "ui-object-handler:apps/web/src/components/TerminalWorkspace.tsx:onClick:391",
+        "ui-object-handler:apps/web/src/components/TerminalWorkspace.tsx:onClick:400",
+        "ui-object-handler:apps/web/src/components/TerminalWorkspace.tsx:onClick:407"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:TerminalPanel.onClose:148",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:button.onClick:166",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:423",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:434",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:442",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:450",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:div.onKeyDown:461",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:button.onClick:506",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-listener:apps/web/src/components/TerminalWorkspace.tsx:window.addEventListener:115",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-047": {
+      "file": "apps/web/src/components/UpdatePanel.tsx",
+      "total": 12,
+      "traceable": 12,
+      "any": 0,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 0,
+        "darwin-x64": 0,
+        "linux-x64": 0,
+        "win32-x64": 0
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:FeedbackNotice.onAction:103",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:AluneModal.onCancel:133",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:151",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:156",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:OrbButton.onClick:165",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:OrbButton.onClick:171",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:177",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:187",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:320",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:328",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:334",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:340"
+      ],
+      "onlySomePlatforms": []
+    },
+    "UI-048": {
+      "file": "apps/web/src/components/WorkspaceFileMenu.tsx",
+      "total": 15,
+      "traceable": 15,
+      "any": 12,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 12,
+        "darwin-x64": 0,
+        "linux-x64": 12,
+        "win32-x64": 12
+      },
+      "noReceipt": [
+        "ui-listener:apps/web/src/components/WorkspaceFileMenu.tsx:window.addEventListener:87",
+        "ui-listener:apps/web/src/components/WorkspaceFileMenu.tsx:window.addEventListener:88",
+        "ui-object-handler:apps/web/src/components/WorkspaceFileMenu.tsx:onKeyDown:223"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:Dropdown.onOpenChange:162",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:WorkspaceFileDialog.onRetry:249",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:WorkspaceFileDialog.onChanged:250",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:WorkspaceFileDialog.onClose:251",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:AluneModal.onCancel:349",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:AluneModal.onOk:354",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:Button.onClick:366",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:Input.onFocus:399",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:Input.onChange:400",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-object-handler:apps/web/src/components/WorkspaceFileMenu.tsx:onContextMenu:120",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-object-handler:apps/web/src/components/WorkspaceFileMenu.tsx:onKeyDown:121",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-object-handler:apps/web/src/components/WorkspaceFileMenu.tsx:onClick:216",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-049": {
+      "file": "apps/web/src/components/WorkspaceRepositoryActions.tsx",
+      "total": 6,
+      "traceable": 6,
+      "any": 5,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 5,
+        "darwin-x64": 0,
+        "linux-x64": 5,
+        "win32-x64": 5
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/WorkspaceRepositoryActions.tsx:button.onClick:56"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceRepositoryActions.tsx:Popover.onOpenChange:41",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceRepositoryActions.tsx:RemoveRepositoryConfirm.onOpenChange:73",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceRepositoryActions.tsx:RemoveRepositoryConfirm.onConfirm:74",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceRepositoryActions.tsx:button.onClick:95",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-listener:apps/web/src/components/WorkspaceRepositoryActions.tsx:document.addEventListener:32",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-050": {
+      "file": "apps/web/src/components/WorkspaceStatusBar.tsx",
+      "total": 7,
+      "traceable": 7,
+      "any": 2,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 2,
+        "darwin-x64": 0,
+        "linux-x64": 2,
+        "win32-x64": 2
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:RepositorySwitcher.onSelect:65",
+        "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:RepositorySwitcher.onConnections:67",
+        "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:StatusButton.onClick:90",
+        "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:StatusButton.onClick:99",
+        "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:FeedbackStatusButton.onUpdates:107"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:RepositorySwitcher.onBrowse:66",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:RepositorySwitcher.onSettings:68",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-051": {
+      "file": "apps/web/src/components/WorkspaceTree.tsx",
+      "total": 16,
+      "traceable": 16,
+      "any": 15,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 15,
+        "darwin-x64": 0,
+        "linux-x64": 15,
+        "win32-x64": 15
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:FeedbackNotice.onAction:253"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceTree.tsx:button.onDragStart:211",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceTree.tsx:button.onDragEnd:212",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceTree.tsx:button.onClick:213",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceTree.tsx:button.onKeyDown:214",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceTree.tsx:div.onDragOverCapture:233",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceTree.tsx:div.onDragLeave:234",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceTree.tsx:div.onClickCapture:240",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceTree.tsx:div.onDragOver:274",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceTree.tsx:div.onDrop:275",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceTree.tsx:button.onClick:284",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceTree.tsx:div.onDragOver:326",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceTree.tsx:div.onDrop:327",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceTree.tsx:button.onClick:339",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorkspaceTree.tsx:WorkspaceRepositoryActions.onRemove:350",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-listener:apps/web/src/components/WorkspaceTree.tsx:document.addEventListener:96",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-052": {
+      "file": "apps/web/src/components/WorktreesMenu.tsx",
+      "total": 4,
+      "traceable": 4,
+      "any": 4,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 4,
+        "darwin-x64": 0,
+        "linux-x64": 4,
+        "win32-x64": 4
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/WorktreesMenu.tsx:Popover.onOpenChange:27",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorktreesMenu.tsx:WorktreesPanel.onOpened:36",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorktreesMenu.tsx:WorktreesPanel.onDismiss:37",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorktreesMenu.tsx:ToolbarButton.onKeyDown:48",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-053": {
+      "file": "apps/web/src/components/WorktreesPanel.tsx",
+      "total": 14,
+      "traceable": 14,
+      "any": 13,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 13,
+        "darwin-x64": 0,
+        "linux-x64": 13,
+        "win32-x64": 13
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:FeedbackNotice.onAction:336"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/WorktreesPanel.tsx:button.onClick:178",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Dropdown.onOpenChange:220",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorktreesPanel.tsx:section.onKeyDown:275",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Button.onClick:305",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Button.onClick:314",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorktreesPanel.tsx:AluneModal.onCancel:369",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorktreesPanel.tsx:AluneModal.onOk:370",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Input.onChange:384",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorktreesPanel.tsx:Input.onChange:394",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorktreesPanel.tsx:AluneModal.onCancel:430",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/WorktreesPanel.tsx:AluneModal.onOk:431",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-object-handler:apps/web/src/components/WorktreesPanel.tsx:onKeyDown:224",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-object-handler:apps/web/src/components/WorktreesPanel.tsx:onClick:239",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-054": {
+      "file": "apps/web/src/components/settings/AccessTokenSettings.tsx",
+      "total": 20,
+      "traceable": 20,
+      "any": 14,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 14,
+        "darwin-x64": 0,
+        "linux-x64": 14,
+        "win32-x64": 13
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:Button.onClick:186",
+        "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:FeedbackNotice.onAction:197",
+        "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:Button.onClick:201",
+        "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:Button.onClick:397",
+        "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:Button.onClick:445",
+        "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:AluneModal.onCancel:466"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:Button.onClick:222",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:Input.onChange:238",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:Button.onClick:255",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:Button.onClick:265",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:Button.onClick:274",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:AluneModal.onCancel:299",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:AluneModal.onOk:300",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:Input.onChange:317",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:Input.onChange:342",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:button.onClick:351",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:Button.onClick:383",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:AluneModal.onCancel:414",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:AluneModal.onOk:420",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:Button.onClick:475",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-055": {
+      "file": "apps/web/src/components/settings/AppearanceSettings.tsx",
+      "total": 2,
+      "traceable": 2,
+      "any": 2,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 2,
+        "darwin-x64": 0,
+        "linux-x64": 2,
+        "win32-x64": 2
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/settings/AppearanceSettings.tsx:Radio.Group.onChange:19",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/AppearanceSettings.tsx:Switch.onChange:31",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-056": {
+      "file": "apps/web/src/components/settings/CodeAppearanceSettings.tsx",
+      "total": 10,
+      "traceable": 10,
+      "any": 4,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 4,
+        "darwin-x64": 0,
+        "linux-x64": 4,
+        "win32-x64": 4
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Button.onClick:81",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:FeedbackNotice.onAction:100",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Input.onBlur:150",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Select.onChange:192",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Button.onClick:210",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Button.onClick:264"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Select.onChange:109",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Input.onChange:146",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:InputNumber.onChange:174",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:input.onChange:219",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-057": {
+      "file": "apps/web/src/components/settings/CommitSettings.tsx",
+      "total": 9,
+      "traceable": 9,
+      "any": 7,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 7,
+        "darwin-x64": 0,
+        "linux-x64": 7,
+        "win32-x64": 6
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/settings/CommitSettings.tsx:button.onClick:57",
+        "ui-handler:apps/web/src/components/settings/CommitSettings.tsx:FeedbackNotice.onAction:171"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/settings/CommitSettings.tsx:form.onSubmit:47",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/CommitSettings.tsx:Select.onChange:72",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/CommitSettings.tsx:Select.onChange:85",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/CommitSettings.tsx:button.onClick:93",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/CommitSettings.tsx:Select.onChange:110",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/CommitSettings.tsx:Select.onChange:124",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/CommitSettings.tsx:Input.TextArea.onChange:137",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-058": {
+      "file": "apps/web/src/components/settings/LoggingSettings.tsx",
+      "total": 11,
+      "traceable": 11,
+      "any": 4,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 4,
+        "darwin-x64": 0,
+        "linux-x64": 4,
+        "win32-x64": 4
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/settings/LoggingSettings.tsx:Button.onClick:66",
+        "ui-handler:apps/web/src/components/settings/LoggingSettings.tsx:Button.onClick:141",
+        "ui-handler:apps/web/src/components/settings/LoggingSettings.tsx:Button.onClick:145",
+        "ui-handler:apps/web/src/components/settings/LoggingSettings.tsx:Button.onClick:149",
+        "ui-handler:apps/web/src/components/settings/LoggingSettings.tsx:Button.onClick:188",
+        "ui-handler:apps/web/src/components/settings/LoggingSettings.tsx:Button.onClick:195",
+        "ui-handler:apps/web/src/components/settings/LoggingSettings.tsx:Select.onChange:213"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/settings/LoggingSettings.tsx:form.onSubmit:157",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/LoggingSettings.tsx:Input.onChange:183",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/LoggingSettings.tsx:InputNumber.onChange:227",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/LoggingSettings.tsx:InputNumber.onChange:242",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-059": {
+      "file": "apps/web/src/components/settings/ProviderSettings.tsx",
+      "total": 28,
+      "traceable": 28,
+      "any": 20,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 20,
+        "darwin-x64": 0,
+        "linux-x64": 20,
+        "win32-x64": 20
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Switch.onChange:319",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Select.onChange:353",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Input.onChange:388",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:button.onClick:395",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:button.onClick:412",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Select.onChange:432",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:FeedbackNotice.onAction:479",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:AluneModal.onCancel:587"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Input.onChange:77",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:button.onClick:89",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Button.onClick:104",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Button.onClick:115",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:ProviderForm.onCreated:124",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:form.onSubmit:324",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Input.onChange:343",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Input.onChange:369",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Button.onClick:452",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Button.onClick:487",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Button.onClick:508",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Button.onClick:515",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Button.onClick:537",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Button.onClick:546",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Switch.onChange:552",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:AluneModal.onOk:588",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Input.onChange:611",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Input.onChange:632",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:AluneModal.onCancel:664",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:AluneModal.onOk:665",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-060": {
+      "file": "apps/web/src/components/settings/ProxySettings.tsx",
+      "total": 29,
+      "traceable": 29,
+      "any": 11,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 11,
+        "darwin-x64": 0,
+        "linux-x64": 10,
+        "win32-x64": 11
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:FeedbackNotice.onAction:276",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:FeedbackNotice.onAction:287",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:292",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:form.onSubmit:299",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Switch.onChange:365",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:373",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:381",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Input.onChange:405",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:button.onClick:429",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Input.onChange:441",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Select.onChange:509",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:520",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Select.onChange:533",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:545",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:590",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:632",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:AluneModal.onCancel:682",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:AluneModal.onOk:683"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Switch.onChange:312",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Select.onChange:325",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Input.onChange:340",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Input.onChange:353",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Input.onChange:487",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:496",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:653",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:664",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:699",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:706",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-listener:apps/web/src/components/settings/ProxySettings.tsx:window.addEventListener:169",
+          "targets": [
+            "darwin-arm64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-061": {
+      "file": "apps/web/src/components/settings/SettingsCenter.tsx",
+      "total": 4,
+      "traceable": 4,
+      "any": 1,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 1,
+        "darwin-x64": 0,
+        "linux-x64": 1,
+        "win32-x64": 1
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/settings/SettingsCenter.tsx:FeedbackNotice.onAction:132",
+        "ui-handler:apps/web/src/components/settings/SettingsCenter.tsx:Button.onClick:140",
+        "ui-handler:apps/web/src/components/settings/SettingsCenter.tsx:CommitSettings.onProviders:149"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/settings/SettingsCenter.tsx:button.onClick:59",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-063": {
+      "file": "apps/web/src/components/usePartialDiff.tsx",
+      "total": 13,
+      "traceable": 13,
+      "any": 8,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 5,
+        "darwin-x64": 0,
+        "linux-x64": 7,
+        "win32-x64": 5
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:input.onKeyDown:149",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:163",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:168",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:301",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:335"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/components/usePartialDiff.tsx:input.onChange:148",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:195",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:231",
+          "targets": [
+            "linux-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:239",
+          "targets": [
+            "linux-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:245",
+          "targets": [
+            "linux-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/usePartialDiff.tsx:div.onKeyDown:320",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:338",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-object-handler:apps/web/src/components/usePartialDiff.tsx:onClick:280",
+          "targets": [
+            "darwin-arm64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-067": {
+      "file": "apps/web/src/pages/ConnectionsPage.tsx",
+      "total": 11,
+      "traceable": 11,
+      "any": 8,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 8,
+        "darwin-x64": 0,
+        "linux-x64": 8,
+        "win32-x64": 7
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:Button.onClick:171",
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:Button.onClick:239",
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:AluneModal.onCancel:356"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:OptionCards.onChange:73",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:Button.onClick:162",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:DeleteConnectionConfirm.onConfirm:177",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:Button.onClick:201",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:Button.onClick:205",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:AluneModal.onOk:355",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:AlunePopconfirm.onOpenChange:504",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:AlunePopconfirm.onConfirm:507",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-068": {
+      "file": "apps/web/src/pages/LogViewerPage.tsx",
+      "total": 12,
+      "traceable": 12,
+      "any": 9,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 9,
+        "darwin-x64": 0,
+        "linux-x64": 9,
+        "win32-x64": 9
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Button.onClick:378",
+        "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Button.onClick:388",
+        "ui-listener:apps/web/src/pages/LogViewerPage.tsx:window.addEventListener:293"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/pages/LogViewerPage.tsx:button.onClick:87",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/LogViewerPage.tsx:button.onClick:322",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Select.onChange:336",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Input.onChange:351",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Button.onClick:360",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Button.onClick:369",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/LogViewerPage.tsx:div.onScroll:402",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/LogViewerPage.tsx:LogLine.onToggle:414",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Button.onClick:436",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-069": {
+      "file": "apps/web/src/pages/PullRequestCenterPage.tsx",
+      "total": 49,
+      "traceable": 49,
+      "any": 12,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 12,
+        "darwin-x64": 0,
+        "linux-x64": 12,
+        "win32-x64": 10
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Select.onChange:120",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Select.onChange:128",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:144",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:149",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Select.onChange:244",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:271",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:272",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:277",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:283",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:284",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Select.onChange:318",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:325",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:331",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:PullRequestDetails.onBack:345",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:PullRequestDetails.onOpen:346",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:PullRequestDetails.onChanged:347",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Select.onChange:462",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Select.onChange:480",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:CenterDetail.onSources:515",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:519",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:528",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:529",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:552",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Segmented.onChange:561",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:582",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:590",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:div.onScroll:596",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:646",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:648",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:650",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:663",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:668",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:690",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:724",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:732",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:SourceConfiguration.onManage:740",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:SourceConfiguration.onApplied:741"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:dialog.onCancel:49",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:dialog.onClick:53",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:62",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:233",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Input.onChange:454",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Select.onChange:469",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Select.onChange:488",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:498",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:546",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:573",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:PullRequestRow.onOpen:618",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:CenterDrawer.onClose:683",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-070": {
+      "file": "apps/web/src/pages/RepositoriesPage.tsx",
+      "total": 21,
+      "traceable": 21,
+      "any": 3,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 3,
+        "darwin-x64": 0,
+        "linux-x64": 3,
+        "win32-x64": 3
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:174",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:185",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:217",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:223",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Select.onChange:237",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Select.onChange:251",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Input.onChange:263",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:ErrorState.onRetry:272",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:290",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:298",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:326",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:331",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:AluneModal.onOk:445",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:AluneModal.onCancel:448",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:462",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Input.onChange:470",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:479",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:517"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:RemoveRepositoryConfirm.onConfirm:189",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:213",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:OpenLocalRepository.onClose:427",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-071": {
+      "file": "apps/web/src/pages/RepositoryBranchesPage.tsx",
+      "total": 9,
+      "traceable": 9,
+      "any": 8,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 8,
+        "darwin-x64": 0,
+        "linux-x64": 8,
+        "win32-x64": 8
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:ErrorState.onRetry:209"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:Input.onChange:186",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:Select.onChange:194",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:Button.onClick:200",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:CompactTable.onSelect:227",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:CompactTable.onActivate:228",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:Button.onClick:241",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:RepositoryDetailStrip.onOpen:259",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:RepositoryDetailStrip.onRefresh:260",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-072": {
+      "file": "apps/web/src/pages/RepositoryDetailPage.tsx",
+      "total": 45,
+      "traceable": 45,
+      "any": 14,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 14,
+        "darwin-x64": 0,
+        "linux-x64": 13,
+        "win32-x64": 14
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ErrorState.onRetry:590",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ErrorState.onRetry:599",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ChangesView.onRefresh:609",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ChangesView.onSelectFile:610",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ChangesView.onShowHistory:612",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ChangesView.onFileChanged:613",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:FilesView.onShowHistory:628",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:FilesView.onFileChanged:629",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RemotesView.onRefresh:661",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onBranchSwitched:692",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onRemotes:700",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onRefresh:701",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:Button.onClick:708",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:Button.onClick:717",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:FeedbackNotice.onAction:744",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:Button.onClick:752",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:FeedbackNotice.onAction:772",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:AluneModal.onCancel:794",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:AluneModal.onOk:798",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:Select.onChange:817",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:Input.onChange:828",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:Button.onClick:875",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ConflictResolver.onChanged:888",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ConflictResolver.onFocus:889",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ConflictResolver.onClose:892",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:DiffViewer.onFullFileChange:901",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:DiffViewer.onFocus:947",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:DiffViewer.onClose:950",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:PanelResizeHandle.onChange:996",
+        "ui-object-handler:apps/web/src/pages/RepositoryDetailPage.tsx:onEnable:917",
+        "ui-object-handler:apps/web/src/pages/RepositoryDetailPage.tsx:onChanged:922"
+      ],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:FilesView.onSelectCommit:635",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:BranchesView.onRefresh:656",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:StashesView.onRefresh:660",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onSelect:688",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onSync:689",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onCancelSync:690",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onRefresh:691",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onFinished:725",
+          "targets": [
+            "darwin-arm64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RebaseOperationNotice.onFinished:735",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RebaseOperationNotice.onManagedChange:736",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:FeedbackNotice.onAction:765",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-object-handler:apps/web/src/pages/RepositoryDetailPage.tsx:onOk:567",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-073": {
+      "file": "apps/web/src/pages/RepositoryStartPage.tsx",
+      "total": 1,
+      "traceable": 1,
+      "any": 0,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 0,
+        "darwin-x64": 0,
+        "linux-x64": 0,
+        "win32-x64": 0
+      },
+      "noReceipt": [
+        "ui-handler:apps/web/src/pages/RepositoryStartPage.tsx:Button.onClick:19"
+      ],
+      "onlySomePlatforms": []
+    },
+    "UI-001": {
+      "file": "apps/web/src/appearance.ts",
+      "total": 2,
+      "traceable": 2,
+      "any": 0,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 0,
+        "darwin-x64": 0,
+        "linux-x64": 0,
+        "win32-x64": 0
+      },
+      "noReceipt": [
+        "ui-listener:apps/web/src/appearance.ts:dark.addEventListener:28",
+        "ui-listener:apps/web/src/appearance.ts:reduced.addEventListener:29"
+      ],
+      "onlySomePlatforms": []
+    },
+    "UI-062": {
+      "file": "apps/web/src/components/useDiffChangeNavigation.ts",
+      "total": 1,
+      "traceable": 1,
+      "any": 0,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 0,
+        "darwin-x64": 0,
+        "linux-x64": 0,
+        "win32-x64": 0
+      },
+      "noReceipt": [
+        "ui-listener:apps/web/src/components/useDiffChangeNavigation.ts:body.addEventListener:143"
+      ],
+      "onlySomePlatforms": []
+    },
+    "UI-064": {
+      "file": "apps/web/src/hooks/useToolbarTier.ts",
+      "total": 1,
+      "traceable": 1,
+      "any": 0,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 0,
+        "darwin-x64": 0,
+        "linux-x64": 0,
+        "win32-x64": 0
+      },
+      "noReceipt": [
+        "ui-listener:apps/web/src/hooks/useToolbarTier.ts:window.addEventListener:21"
+      ],
+      "onlySomePlatforms": []
+    },
+    "UI-065": {
+      "file": "apps/web/src/hooks/useWorkspaceLayout.ts",
+      "total": 1,
+      "traceable": 1,
+      "any": 0,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 0,
+        "darwin-x64": 0,
+        "linux-x64": 0,
+        "win32-x64": 0
+      },
+      "noReceipt": [
+        "ui-listener:apps/web/src/hooks/useWorkspaceLayout.ts:window.addEventListener:11"
+      ],
+      "onlySomePlatforms": []
+    },
+    "UI-066": {
+      "file": "apps/web/src/logging/clientErrors.ts",
+      "total": 2,
+      "traceable": 2,
+      "any": 2,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 2,
+        "darwin-x64": 0,
+        "linux-x64": 2,
+        "win32-x64": 2
+      },
+      "noReceipt": [],
+      "onlySomePlatforms": [
+        {
+          "id": "ui-listener:apps/web/src/logging/clientErrors.ts:window.addEventListener:36",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        },
+        {
+          "id": "ui-listener:apps/web/src/logging/clientErrors.ts:window.addEventListener:37",
+          "targets": [
+            "darwin-arm64",
+            "linux-x64",
+            "win32-x64"
+          ]
+        }
+      ]
+    },
+    "UI-074": {
+      "file": "apps/web/src/stores/terminalStore.ts",
+      "total": 6,
+      "traceable": 6,
+      "any": 0,
+      "allFour": 0,
+      "byTarget": {
+        "darwin-arm64": 0,
+        "darwin-x64": 0,
+        "linux-x64": 0,
+        "win32-x64": 0
+      },
+      "noReceipt": [
+        "ui-listener:apps/web/src/stores/terminalStore.ts:terminal.onResize:160",
+        "ui-listener:apps/web/src/stores/terminalStore.ts:terminal.onData:162",
+        "ui-listener:apps/web/src/stores/terminalStore.ts:terminal.onResize:167",
+        "ui-listener:apps/web/src/stores/terminalStore.ts:terminal.attachCustomKeyEventHandler:174",
+        "ui-listener:apps/web/src/stores/terminalStore.ts:element.addEventListener:202",
+        "ui-listener:apps/web/src/stores/terminalStore.ts:element.addEventListener:205"
+      ],
+      "onlySomePlatforms": []
+    }
+  }
+}

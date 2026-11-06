@@ -1,0 +1,21 @@
+{
+  "source": "53a3a6c2c69b9afe944a5745be6e8745fb0e7ac9",
+  "scope": "local macOS arm64 actual AgentSession/HostRelay, file write and host-removal admission; not a full platform receipt",
+  "before": {
+    "source": "4681b53",
+    "result": "host removal was admitted while a relayed file write had applied bytes but its terminal reply was withheld"
+  },
+  "after": {
+    "result": "removal refused with busy and no profile/cache mutation until terminal reply; exactly one request and one file write; afterwards removal succeeds"
+  },
+  "agentSuite": {
+    "passed": 111,
+    "skipped": 3,
+    "failed": 0
+  },
+  "profileReaddition": {
+    "before": "same pinned SSH peer and persistent Agent rejected a new profile because deleted cache still claimed its identity",
+    "after": "explicit fingerprint confirmation reconnects a fresh profile; old directory grants remain absent"
+  },
+  "isolatedPackage": "clean source, bundled Node/SDK/native modules, legacy deleted-profile cache startup, grants, SSH/PTY/proxy/cancel/reconnect passed without old workspaces"
+}
