@@ -215,3 +215,5 @@ acd7380 的[176 个冻结共享导出](https://raw.githubusercontent.com/wiki/Sh
 [四份安装器、实际升级/回退](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/2d28c0f-native-release-cycle.json)均通过；[检查快照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/2d28c0f-pr-checks.json)为 49 成功、1 Windows 桌面失败、1 官网部署跳过。Linux、macOS arm64/x64 的[366 条 UI 回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/2d28c0f-ui-receipts.json)关联 483/888 个原回调；该轮 Windows 缺失，不能算四平台通过。Windows 在注入缺失提交树后并发出现签名读取错误，回放未处理该已知来源而停止；177949d 只识别包含该测试树完整哈希的签名通知，仍拒绝其它错误，并显式选择提交文件通知执行重试。
 
 177949d 还加入实际 SSH 目录授权窗口的默认读取、明确读写、逐项撤销和真实 renderer 重载/重连后失效回放，并保留 UTF-8 BOM 与 CRLF 字节。当前新一轮结果待返回，默认入口与删旧后第二轮仍未执行。
+
+[默认切换、版本兼容和回退步骤](Issue-258-Cutover)已汇总为独立执行记录，当前明确标记未放行；不将文档准备计为实际切换或删旧后验收完成。
