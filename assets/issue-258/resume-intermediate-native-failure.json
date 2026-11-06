@@ -1,0 +1,10 @@
+{
+  "source": "3e1713eeb7f47646ac042be3298932e7eec7520b",
+  "result": "failed",
+  "stage": "before-retirement",
+  "platform": "darwin-arm64",
+  "scope": "native Electron desktop with bundled Node 22.22.0",
+  "error": "Unable to deserialize cloned data due to invalid or unsupported version.",
+  "cause": "Advanced V8 IPC serialization is incompatible between the installed Electron runtime and bundled Node; reverted in 42faf9034d008d3c93b159e6191dc677a0c40aa5.",
+  "creditedAsPassed": false
+}

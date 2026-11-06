@@ -193,3 +193,8 @@ ebd76e3 的[Linux/Windows 回执](https://raw.githubusercontent.com/wiki/ShaoCle
 ## 后续本机逐项补验
 
 [d5d10da 的本机 117 个工作区场景](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/d5d10da-workbench-local.json)包含：通用面板缩放 5/5、工具栏及布局窗口监听各 1/1、子模块 4/4、新文件删除 3/3、图片加载/解码错误 2/2、分支总览 8/9 及详情栏 2/2 个原回调。指针捕获是真实 Electron 鼠标事件；两侧宽度以实际几何和持久偏好核对，引用、索引及已跟踪工作区差异保持。它是本机逐场景证据，不标为完整桌面套件或四平台通过。
+
+
+## 42faf90 的本机补验（2026-11-07）
+
+当前 JSON IPC 已在真实 Electron 与包内 Node 22.22.0 下完成 write/restore，128 个工作区场景通过。[139 条本机回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-ui-local-receipts.json)关联 513/888 个原回调，375 个仍未关联；不作为新的四平台交集。全新稀疏检出、Web 340 项与独立网关 2 项无失败。[完整结果与未放行门槛](Issue-258#42faf90继续-p9保留性能与-ci-阻塞2026-11-07)见 P9；默认入口未切换。

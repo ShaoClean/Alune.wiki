@@ -1,0 +1,27 @@
+{
+  "source": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
+  "observedAt": "2026-11-06T18:18:59.604161+00:00",
+  "repository": "ShaoClean/Alune",
+  "repositoryMetadataVisibility": "public",
+  "actionsEnabled": true,
+  "allowedActions": "all",
+  "unitWorkflowState": "active",
+  "newHeadWorkflowRuns": 0,
+  "newHeadCheckRuns": 0,
+  "attempts": [
+    "rerun failed jobs through connector: HTTP 404",
+    "gh run rerun 42229278301 --failed: HTTP 404",
+    "two clean source commits pushed; head refs and PR metadata updated",
+    "draft PR closed/reopened as ShaoClean; no Actions jobs generated",
+    "fresh query and Cache-Control no-cache still returned HTTP 404 for the prior run and public release source"
+  ],
+  "publicReleaseSource": {
+    "url": "https://github.com/ShaoClean/Alune/releases.atom",
+    "result": "HTTP 404"
+  },
+  "globalStatusSource": "https://www.githubstatus.com/api/v2/summary.json",
+  "globalStatus": "Actions and Webhooks operational; this does not establish the cause of this repository-specific failure",
+  "rootCause": "unconfirmed; no code-level workaround or passing CI claim",
+  "prFinalState": "open draft",
+  "credentialsAddedToUpdater": false
+}

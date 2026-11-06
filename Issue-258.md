@@ -247,3 +247,42 @@ ebd76e3 的[Linux/Windows 回执](https://raw.githubusercontent.com/wiki/ShaoCle
 随后在干净 `5a2fe73` 源码上按原四组、原样本量执行一次[完整复核](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/5a2fe73-performance-confirm.json)：[79/80](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/5a2fe73-performance-confirm-comparison.json)。large-file 冷 Diff p95 候选 57.58ms，冻结版 26.80ms，门槛 36.80ms，仍判失败。未修改阈值、删掉离群样本或反复取最好一轮。范围为 macOS arm64、官方 Node 22.22.0 的传输/Git/PTY；不含 Chromium 绘制、公网或 OS 冷缓存。
 
 [诊断记录](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/5a2fe73-performance-diagnostic-notes.json)中两次慢 Diff 没有重叠的 Agent GC，首个 Git 子进程阶段约 49ms；启用 Git 内部跟踪时，41 次 Diff 未再出现同样慢样本。计时受诊断插桩影响，暂不作根因结论，也不作为门槛通过。此性能项与完整 P0 条目缺口未解决前，默认入口、旧实现及兼容层保持原状，删旧后的第二轮完整回归仍未执行。
+
+
+## 42faf90：继续 P9，保留性能与 CI 阻塞（2026-11-07）
+
+候选源码 [`42faf90`](https://github.com/ShaoClean/Alune/commit/42faf9034d008d3c93b159e6191dc677a0c40aa5)，工作树干净。[本轮验证总表](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-local-validation.json)。当前仍是删旧前验收；默认切换、旧实现退役及删旧后的第二轮回归均未执行。
+
+工作区 Diff 的索引检查与有界差异读取改为并行，校验失败前等待两个子进程结束；校验通过前不返回差异。提前读取使用 `GIT_OPTIONAL_LOCKS=0`，不更新索引；目录、未跟踪文件、暂存 blob 大小、UTF-8 和输出上限保留原约束。终端输出由 EventQueue 立即验证并取得独立副本，去除进入队列前多余的 JSON 往返；状态事件仍清理 undefined 可选字段。增加并发排空、失败路径、预览限制及大段转义 Unicode 帧回归。
+
+中间候选 `3e1713e` 尝试结构化 IPC，真实 Electron 与包内 Node 22.22.0 报 `Unable to deserialize cloned data due to invalid or unsupported version`。[原生失败记录](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/resume-intermediate-native-failure.json)保留，未计为通过。`42faf90` 已恢复跨版本 JSON IPC，随后实际桌面 write/restore 完整通过。
+
+### 本候选已补齐的本机证据
+
+- [核心验证](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-core.log)：142 通过、0 失败，2 项 Windows 专属条件跳过；指定冻结旧版目录的 Git 读取对照实际执行。
+- [原生桌面 write/restore](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-ui.log)：128 个工作区场景，另含外观、设置、弹窗和重启恢复。使用隔离旧数据库/偏好夹具，不能代替原版安装器升级或真实更新源下载/安装。[139 条本机回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-ui-local-receipts.json)关联 513/888 个原回调，[375 个未关联条目](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-ui-local-summary.json)仍保留。只代表 macOS arm64，未合并为新的四平台通过记录。
+- [全新稀疏检出](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-sparse-local.json)从未检出 apps/server、ssh-client 或 shared，也没有旧 dist：Agent 116 通过/3 条件跳过、协议 13、SDK 11、Web 340、独立 Web 网关 2、运行时下载 4 均无失败，浏览器边界和依赖边界通过。Agent 的第三个跳过是需要冻结旧版目录的对照，该项已在主工作树单独执行。最后源码仍干净。
+- [包内 1,821 个文件、SQLite、PTY、临时 Keychain 与加密恢复](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-packaged.log)、[不依赖旧工作区的真实 SSH/代理/中断写入/重连](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-ssh-isolated.log)、[1.0–1.7 握手和拒绝矩阵](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-protocol.log)均通过。
+- [162 个成对场景覆盖 127/127 个旧 HTTP 操作](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-http-receipts.json)，继续使用真实临时 Git/文件与隔离服务对端；目录授权沿用已确认的策略调整，未宣称无条件 SFTP 元数据等价。真实托管写入仍按既定范围复用 P6。
+- [冻结共享模型](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-model-parity.json)：176/176 个导出双向类型/值签名兼容，31 个运行时导出共 168 个值、结果和错误场景一致。这类证据只覆盖纯模型，不替代 I/O 与界面行为。
+
+### 性能仍未放行
+
+本轮完整矩阵全部保留：[f6b152b 79/80](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/f6b152b-resume-performance-comparison.json)、[中间候选 3e1713e 76/80](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/3e1713e-resume-performance-comparison.json)，以及当前 [`42faf90` 原始数据](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-performance.json)和[76/80 判定](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-performance-comparison.json)。均使用原四组仓库、20 冷/20 热、冻结 P0 阈值，未删失败样本或放宽门槛。当前 Diff 的 16 个阈值单元均通过；余下失败为：
+
+| 场景 | 冻结版 p95 | 候选 p95 | 上限 |
+| --- | ---: | ---: | ---: |
+| large-file 热态 status | 223.96 ms | 370.33 ms | 268.75 ms |
+| large-file 热态 64 KiB 终端输出 | 59.48 ms | 86.46 ms | 71.38 ms |
+| LFS 热态 status | 357.17 ms | 517.75 ms | 428.60 ms |
+| LFS 热态 64 KiB 终端输出 | 84.19 ms | 130.43 ms | 101.03 ms |
+
+[固定 41 轮 LFS 读操作诊断](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-gc-diagnostic.json)中，Agent 最长 GC 2.65 ms，调用方最长 GC 1.57 ms。一次 314.15 ms 的 status 没有重叠 GC，其 Git status 子进程占 312.45 ms；采样时 8 逻辑 CPU 主机的 loadavg 约为 11.36/22.74/23.93。这里只定位到该慢请求的子进程阶段，不能证明所有超限均由系统负载引起，也不把带观察器、没有 PTY 的诊断当成放行数据。
+
+### CI 与完整台账门槛仍未满足
+
+[CI 可用性诊断](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-ci-unavailable.json)：认证 API 可读写公开仓库，Actions 开关开启、工作流 active；此前失败作业的插件/gh 重跑均返回 404。新提交两次推送、草稿 PR 关闭后重新打开，仍未生成本候选的 Actions 作业或 checks。公开 Release Atom 源在普通请求与无缓存请求均为 404；未给更新器注入私有凭据，也没有将更新验收跳过计绿。原因尚未确认，不宣称已修好 CI；GitHub 全局状态 operational 也不能解释本仓库的异常。
+
+[删旧前部分回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-before-retirement-partial.json)与完整 2,758 个 P0 ID 运行同一门槛脚本，实际非零退出。[缺口报告](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-gate-missing.json)：816 个 ID 关联本候选断言，1,942 个未关联；当前源码的四平台原生安装/升级/更新证据未齐，性能门槛失败。这是证据关联状态，不是项目完成率，也不能用先前候选的四平台成功替代。
+
+[当前放行状态](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/release-readiness.json)保持 not-approved。保留普通旧入口、全部旧实现、兼容层及迁移前副本；条件满足后继续按[切换/退役顺序](Issue-258-Cutover)执行，不重新请求已明确的执行授权。

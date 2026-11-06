@@ -1,5 +1,5 @@
 {
-  "candidate": "f6b152ba875e11f921a3263f13e26dfeeceb0319",
+  "candidate": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
   "stage": "before-retirement",
   "status": "not-approved",
   "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
@@ -7,49 +7,77 @@
     "covered": 127,
     "total": 127,
     "pairedCases": 162,
-    "scope": "ordinary response projections and side effects; outside directories require explicitly approved read/read-write grants"
+    "proof": "42faf90-http-receipts.json",
+    "scope": "observable response projections and side effects; explicitly approved directory grants are an intentional authorization strategy change"
+  },
+  "localUi": {
+    "source": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
+    "platform": "darwin-arm64",
+    "scenarioReceipts": 139,
+    "associated": 513,
+    "total": 888,
+    "unassociated": 375,
+    "notProjectCompletionRate": true,
+    "proof": "42faf90-ui-local-summary.json"
   },
   "lastCompleteFourPlatformUi": {
     "source": "177949d",
-    "any": 484,
+    "associated": 484,
     "allFour": 461,
     "total": 888,
-    "remainingUnassociated": 404,
-    "notProjectCompletionRate": true
+    "proof": "177949d-ui-summary.json",
+    "notCurrentCandidate": true
   },
   "latestSameSourceFourPlatformRegression": {
-    "status": "incomplete",
-    "checksSnapshot": {
-      "passed": 35,
-      "failed": 1,
-      "cancelled": 13,
-      "policySkipped": 1
-    },
-    "WindowsInstallerFailure": "published releases.atom returned HTTP 404; native update not proved",
-    "externalState": "recent workflow runs subsequently return HTTP 404 and are absent from Actions list; cause unconfirmed, user clarification pending",
+    "status": "unavailable; no new jobs or checks after push and draft reopen",
+    "proof": "42faf90-ci-unavailable.json",
     "completeFourPlatformPassed": false
   },
   "performance": {
-    "initialComplete": {
-      "source": "d5d10da",
-      "passed": 77,
-      "total": 80
-    },
-    "confirmation": {
-      "source": "5a2fe73",
-      "passed": 79,
-      "total": 80
-    },
-    "openCell": {
-      "profile": "large-file",
-      "mode": "cold",
-      "measure": "diff.p95Ms",
-      "baseline": 26.79525,
-      "candidate": 57.577084,
-      "limit": 36.79525
-    },
-    "status": "failed; no threshold change and all raw failures retained",
-    "scope": "local macOS arm64 transport/Git/PTY, 20 cold/20 warm, no OS-cold cache or renderer timing claim"
+    "source": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
+    "passed": 76,
+    "total": 80,
+    "failures": [
+      {
+        "profile": "large-file",
+        "mode": "warm",
+        "measure": "status.p95Ms",
+        "baseline": 223.96241700000064,
+        "candidate": 370.3273330000002,
+        "limit": 268.75490040000074,
+        "passed": false
+      },
+      {
+        "profile": "large-file",
+        "mode": "warm",
+        "measure": "terminalOutput.p95Ms",
+        "baseline": 59.479458000000704,
+        "candidate": 86.46416700000009,
+        "limit": 71.37534960000085,
+        "passed": false
+      },
+      {
+        "profile": "lfs",
+        "mode": "warm",
+        "measure": "status.p95Ms",
+        "baseline": 357.1650409999993,
+        "candidate": 517.7546249999996,
+        "limit": 428.59804919999914,
+        "passed": false
+      },
+      {
+        "profile": "lfs",
+        "mode": "warm",
+        "measure": "terminalOutput.p95Ms",
+        "baseline": 84.19320900000002,
+        "candidate": 130.43262500000037,
+        "limit": 101.03185080000003,
+        "passed": false
+      }
+    ],
+    "status": "failed; all complete runs preserved, thresholds unchanged",
+    "proof": "42faf90-performance-comparison.json",
+    "diagnostic": "42faf90-gc-diagnostic.json; not gate evidence"
   },
   "realProviderWriteDecision": "reuse P6 original GitHub/self-hosted GitLab evidence with current isolated regression",
   "defaultEntrySwitched": false,
@@ -57,7 +85,40 @@
   "afterRetirementFullRegressionExecuted": false,
   "blockers": [
     "complete P0 acceptance entries remain unassociated",
-    "performance cold large-file Diff p95 exceeds frozen threshold",
-    "latest same-source four-platform jobs cancelled or records removed; actual update verification returned 404"
-  ]
+    "four warm status/terminal latency cells exceed frozen thresholds",
+    "public stable update source returns HTTP 404; current four-platform Actions jobs have not been generated"
+  ],
+  "cleanSparseCheckout": {
+    "source": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
+    "platform": "darwin-arm64",
+    "passed": true,
+    "proof": "42faf90-sparse-local.json",
+    "notAfterRetirement": true
+  },
+  "currentCandidateLedger": {
+    "total": 2758,
+    "associated": 816,
+    "unassociated": 1942,
+    "missingInstalledUpgradePlatforms": [
+      "darwin-arm64",
+      "darwin-x64",
+      "linux-x64",
+      "win32-x64"
+    ],
+    "missingGates": [
+      "performance",
+      "darwin-arm64:native-update",
+      "darwin-x64:native-update",
+      "darwin-x64:clean-checkout",
+      "darwin-x64:packaged-agent",
+      "linux-x64:native-update",
+      "linux-x64:clean-checkout",
+      "linux-x64:packaged-agent",
+      "win32-x64:native-update",
+      "win32-x64:clean-checkout",
+      "win32-x64:packaged-agent"
+    ],
+    "proof": "42faf90-gate-missing.json",
+    "notProjectCompletionRate": true
+  }
 }

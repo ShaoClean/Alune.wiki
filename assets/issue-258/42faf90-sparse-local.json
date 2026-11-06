@@ -1,0 +1,70 @@
+{
+  "source": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
+  "stage": "before-retirement",
+  "target": "darwin-arm64",
+  "beforeInstall": "Independent checkout before-install: no legacy workspaces or prebuilt outputs.",
+  "afterInstall": "Independent checkout after-install: no legacy workspaces or prebuilt outputs.",
+  "oldWorkspacesNeverCheckedOut": true,
+  "dirty": false,
+  "suites": {
+    "download.log": {
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "skipped": 0
+    },
+    "protocol.log": {
+      "tests": 13,
+      "pass": 13,
+      "fail": 0,
+      "skipped": 0
+    },
+    "sdk.log": {
+      "tests": 11,
+      "pass": 11,
+      "fail": 0,
+      "skipped": 0
+    },
+    "agent.log": {
+      "tests": 119,
+      "pass": 116,
+      "fail": 0,
+      "skipped": 3
+    },
+    "web.log": {
+      "tests": 340,
+      "pass": 340,
+      "fail": 0,
+      "skipped": 0
+    },
+    "gateway.log": {
+      "tests": 2,
+      "pass": 2,
+      "fail": 0,
+      "skipped": 0
+    }
+  },
+  "package": {
+    "target": "darwin-arm64",
+    "sourceSha": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
+    "filesVerified": 1821,
+    "protocol": "initialize/health/version/capabilities/subscription/tasks/EOF/restart identity passed",
+    "native": {
+      "sqlite": true,
+      "pty": true
+    },
+    "secretAdapter": "temporary-keychain",
+    "state": "configuration revision and mutation receipt survived restart",
+    "recovery": "encrypted CLI capsule restored identity and public configuration",
+    "terminals": "real repository PTY, independent renderer ACK, input/resize/exit/close passed",
+    "repositories": "packaged registration/status/diff/log/file passed without ssh-client",
+    "node": "v22.22.0",
+    "electron": "not resolvable"
+  },
+  "ssh": "Isolated SSH acceptance passed with the bundled Node, SDK and native modules; no server, shared or legacy SSH workspace.",
+  "browser": "Browser client bundled without Node/native dependencies (107263 bytes).",
+  "boundaries": [
+    "Workspace dependency graph is acyclic (6 packages); domain/protocol have no I/O imports or globals.",
+    "Repository read modules use domain models and Agent ports only."
+  ]
+}

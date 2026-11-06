@@ -1,0 +1,97 @@
+{
+  "source": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
+  "stage": "before-retirement",
+  "platform": "darwin-arm64",
+  "checks": {
+    "core": {
+      "passed": 142,
+      "skipped": 2,
+      "failed": 0,
+      "skips": [
+        "Windows DPAPI protects material for the current user and binds it to scope",
+        "headless CLI selects its platform protection without a desktop process"
+      ]
+    },
+    "nativeWorkspace": {
+      "workbenchScenarios": 128,
+      "write": true,
+      "restore": true,
+      "migrationFixture": "isolated legacy DB/preferences; not an installed v0.11.0 upgrade or real native updater download/install"
+    },
+    "packagedAgent": {
+      "verifiedFiles": 1821,
+      "node": "22.22.0",
+      "sqlite": true,
+      "pty": true,
+      "encryptedRecovery": true,
+      "temporaryKeychain": true
+    },
+    "isolatedSsh": "passed; both Agents, SDK and native modules from package without old workspaces",
+    "protocolMatrix": "1.0-1.7 passed; lower minors reject later methods; incompatible major rejected",
+    "http": {
+      "pairedCases": 162,
+      "differentOldOperations": 127,
+      "scope": "ordinary observable projections and Git/file/platform-fixture side effects; explicit directory authorization is an accepted strategy adjustment"
+    },
+    "performance": {
+      "passed": 76,
+      "total": 80,
+      "releaseGate": "failed"
+    },
+    "ui": {
+      "localReceipts": 139,
+      "associated": 513,
+      "total": 888,
+      "unassociated": 375,
+      "fourPlatformIntersection": 0
+    },
+    "cleanSparseCheckout": {
+      "download.log": {
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "skipped": 0
+      },
+      "protocol.log": {
+        "tests": 13,
+        "pass": 13,
+        "fail": 0,
+        "skipped": 0
+      },
+      "sdk.log": {
+        "tests": 11,
+        "pass": 11,
+        "fail": 0,
+        "skipped": 0
+      },
+      "agent.log": {
+        "tests": 119,
+        "pass": 116,
+        "fail": 0,
+        "skipped": 3
+      },
+      "web.log": {
+        "tests": 340,
+        "pass": 340,
+        "fail": 0,
+        "skipped": 0
+      },
+      "gateway.log": {
+        "tests": 2,
+        "pass": 2,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    "models": {
+      "exports": 176,
+      "compatible": 176,
+      "runtimeExports": 31,
+      "runtimeScenarios": 168,
+      "proof": "42faf90-model-parity.json"
+    }
+  },
+  "defaultEntrySwitched": false,
+  "retired": false,
+  "afterRetirementRegressionExecuted": false
+}

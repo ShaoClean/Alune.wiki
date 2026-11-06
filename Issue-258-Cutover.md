@@ -4,6 +4,8 @@
 
 状态：**未放行**。当前保留旧默认入口、apps/server、packages/ssh-client 与 packages/shared。删旧后的第二轮回归尚未执行。本页给出待执行的步骤；历史四平台安装器回退成功，不等同于正式切换完成。
 
+2026-11-07 当前候选为 `42faf90`。[删旧前实际缺口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/42faf90-gate-missing.json)仍包括完整 P0 逐项回执、性能及当前四平台安装/更新证据。执行顺序已确认，当前保留在证据门槛；不将缺少证据解释为需要再次批准切换。迁移前副本和原版安装器校验记录继续保留，不启用自动过期删除。
+
 ## 版本和权限兼容
 
 桌面捆绑的 Agent 必须与应用版本、平台及架构一致，运行包文件树按 manifest 核验，Node 自带并校验官方指纹。SSH 主机公钥必须确认并固定，远端 Agent 身份不随路径或窗口改变；安装/升级依赖用户明确同意，断线不改走旧 HTTP 写入。
