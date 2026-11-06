@@ -1,0 +1,243 @@
+{
+  "source": "d5d10da1eb92a8e7f2029fabb74e07c6570dc2aa",
+  "scope": "local macOS arm64 candidate, 117 passing workbench scenarios; no complete desktop/settings round or four-platform claim",
+  "groups": {
+    "UI-029": {
+      "total": 5,
+      "executed": 5
+    },
+    "UI-064": {
+      "total": 1,
+      "executed": 1
+    },
+    "UI-065": {
+      "total": 1,
+      "executed": 1
+    },
+    "UI-037": {
+      "total": 4,
+      "executed": 4
+    },
+    "UI-014": {
+      "total": 3,
+      "executed": 3
+    },
+    "UI-023": {
+      "total": 2,
+      "executed": 2
+    },
+    "UI-071": {
+      "total": 9,
+      "executed": 8
+    },
+    "UI-036": {
+      "total": 2,
+      "executed": 2
+    }
+  },
+  "scenarios": [
+    {
+      "ui": [
+        "UI-071"
+      ],
+      "scenario": "branch overview refresh reads the real Git branch; selecting its row exposes the exact path, source/search filters retain it and the empty-state action clears the search",
+      "executed": [
+        "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:Button.onClick:200",
+        "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:CompactTable.onSelect:227",
+        "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:Input.onChange:186",
+        "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:Button.onClick:241",
+        "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:Select.onChange:194"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-071",
+        "UI-036"
+      ],
+      "scenario": "a genuinely malformed Git config leaves the last known branch visibly stale; restoring its exact bytes and explicitly refreshing recovers status, and the detail strip opens that same repository",
+      "executed": [
+        "ui-handler:apps/web/src/components/RepositoryDetailStrip.tsx:Button.onClick:44",
+        "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:RepositoryDetailStrip.onRefresh:260",
+        "ui-handler:apps/web/src/components/RepositoryDetailStrip.tsx:Button.onClick:46",
+        "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:RepositoryDetailStrip.onOpen:259"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-071"
+      ],
+      "scenario": "Enter on the branch overview row opens its exact registered workspace while HEAD, all refs, Git index and working bytes remain unchanged",
+      "executed": [
+        "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:CompactTable.onActivate:228"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-037",
+        "UI-072"
+      ],
+      "scenario": "initialize/update the actual HTTP-backed submodule to the exact recorded commit; verify child bytes, parent HEAD and unchanged gitlink index",
+      "executed": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RebaseOperationNotice.onManagedChange:736",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onContext:699",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:GitOperationNotice.onOperation:726",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onSelect:688",
+        "ui-handler:apps/web/src/components/RepositoryExtensions.tsx:Button.onClick:114"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-037",
+        "UI-025",
+        "UI-017"
+      ],
+      "scenario": "sync only the submodule URL from .gitmodules, then open its registered child in a new tab and read bytes from the expected child commit",
+      "executed": [
+        "ui-handler:apps/web/src/components/FilesView.tsx:div.onClick:596",
+        "ui-handler:apps/web/src/components/FilesView.tsx:TreeItem.onOpen:503",
+        "ui-handler:apps/web/src/components/FilesView.tsx:RepositoryExtensions.onChanged:434",
+        "ui-handler:apps/web/src/components/RepositoryExtensions.tsx:Button.onClick:117",
+        "ui-handler:apps/web/src/components/RepositoryExtensions.tsx:Button.onClick:136"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-037"
+      ],
+      "scenario": "a genuinely malformed child Git config causes a visible extension read failure; restoring its exact bytes and clicking retry restores the same module without changing Git refs or indexes",
+      "executed": [
+        "ui-handler:apps/web/src/components/RepositoryExtensions.tsx:Button.onClick:103"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-023",
+        "UI-015"
+      ],
+      "scenario": "decode the committed PNG into its actual 1×1 dimensions, report the deliberately truncated working PNG as undecodable and preserve both original bytes and Git index",
+      "executed": [
+        "ui-handler:apps/web/src/components/ImageDiffView.tsx:img.onError:98",
+        "ui-handler:apps/web/src/components/ImageDiffView.tsx:img.onLoad:91"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-014",
+        "UI-007"
+      ],
+      "scenario": "the new-file deletion dialog requires acknowledgement; cancellation preserves the different staged and working versions of the same newly added file",
+      "executed": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:563",
+        "ui-handler:apps/web/src/components/DeleteNewFileDialog.tsx:AluneModal.onCancel:107",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:DeleteNewFileDialog.onClose:754"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-014",
+        "UI-007"
+      ],
+      "scenario": "a concurrent edit invalidates the deletion preview without removing either version; explicit reread resets acknowledgement, and a second confirmation removes only the new file and its staged addition",
+      "executed": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:563",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:DeleteNewFileDialog.onClose:754",
+        "ui-handler:apps/web/src/components/DeleteNewFileDialog.tsx:AluneModal.onOk:110",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:DeleteNewFileDialog.onFileChanged:755",
+        "ui-handler:apps/web/src/components/DeleteNewFileDialog.tsx:Button.onClick:119"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-029",
+        "UI-025"
+      ],
+      "scenario": "keyboard limits and native pointer capture resize sidebarWidth to measured/persisted values, then restore its original width",
+      "executed": [
+        "ui-listener:apps/web/src/components/Layout.tsx:window.addEventListener:225",
+        "ui-handler:apps/web/src/components/PanelResizeHandle.tsx:div.onKeyDown:68",
+        "ui-handler:apps/web/src/components/Layout.tsx:PanelResizeHandle.onChange:548",
+        "ui-handler:apps/web/src/components/PanelResizeHandle.tsx:div.onPointerMove:48",
+        "ui-handler:apps/web/src/components/PanelResizeHandle.tsx:div.onPointerDown:40",
+        "ui-handler:apps/web/src/components/PanelResizeHandle.tsx:div.onPointerUp:60",
+        "ui-handler:apps/web/src/components/PanelResizeHandle.tsx:div.onLostPointerCapture:64"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-029",
+        "UI-072"
+      ],
+      "scenario": "keyboard limits and native pointer capture resize changesWidth to measured/persisted values, then restore its original width",
+      "executed": [
+        "ui-handler:apps/web/src/components/PanelResizeHandle.tsx:div.onKeyDown:68",
+        "ui-handler:apps/web/src/components/PanelResizeHandle.tsx:div.onPointerMove:48",
+        "ui-handler:apps/web/src/components/PanelResizeHandle.tsx:div.onPointerDown:40",
+        "ui-handler:apps/web/src/components/PanelResizeHandle.tsx:div.onPointerUp:60",
+        "ui-handler:apps/web/src/components/PanelResizeHandle.tsx:div.onLostPointerCapture:64",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:PanelResizeHandle.onChange:996"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-064",
+        "UI-065",
+        "UI-042",
+        "UI-025",
+        "UI-072"
+      ],
+      "scenario": "native window resize traverses all four toolbar tiers, retains seven accessible view controls and stored panel preferences, and leaves Git refs, index and tracked working bytes unchanged",
+      "executed": [
+        "ui-listener:apps/web/src/hooks/useWorkspaceLayout.ts:window.addEventListener:11",
+        "ui-listener:apps/web/src/hooks/useToolbarTier.ts:window.addEventListener:21"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    }
+  ]
+}

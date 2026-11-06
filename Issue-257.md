@@ -189,3 +189,7 @@ ebd76e3 的[Linux/Windows 回执](https://raw.githubusercontent.com/wiki/ShaoCle
 53a3a6c 还收口两条文件授权生命周期路径：[本机前后对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/53a3a6c-host-lifecycle-local.json)。实际文件写入已发生但回复未交付时，移除主机必须 busy；终态回复后才允许，且只发出一次写入。关闭应用的运行中任务提示现在包含文件写入。删除连接也清除其旧归属缓存，重建新配置时须重新确认指纹，不继承旧授权；启动时忽略旧版本遗留的已删配置缓存。实际 SSH 隔离包和 111 项 Agent 测试通过，3 条件跳过单独记录。
 
 最新完整四平台头部仍为 177949d 的 484/888、461 交集；上述部分平台结果不覆盖它。53a3a6c 新矩阵继续收集，macOS arm64 首轮在只读 hdiutil attach 返回“资源暂时不可用”，保留失败；未删除任何断言或平台。默认切换、退役和第二轮验收尚未执行。
+
+## 后续本机逐项补验
+
+[d5d10da 的本机 117 个工作区场景](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/d5d10da-workbench-local.json)包含：通用面板缩放 5/5、工具栏及布局窗口监听各 1/1、子模块 4/4、新文件删除 3/3、图片加载/解码错误 2/2、分支总览 8/9 及详情栏 2/2 个原回调。指针捕获是真实 Electron 鼠标事件；两侧宽度以实际几何和持久偏好核对，引用、索引及已跟踪工作区差异保持。它是本机逐场景证据，不标为完整桌面套件或四平台通过。

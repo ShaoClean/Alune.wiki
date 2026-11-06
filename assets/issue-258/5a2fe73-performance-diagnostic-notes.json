@@ -1,0 +1,10 @@
+{
+  "scope": "diagnostic only; instrumentation changes timing and is not release threshold evidence",
+  "runtimeSource": "d5d10da",
+  "observations": [
+    "two untraced 55-57ms diff requests overlapped a roughly 49ms first Git child and no GC pause",
+    "with Git trace enabled, 41 diff requests had 12-16ms handler spans; each included ls-files --stage and the requested git diff",
+    "Git trace changes timing; no implementation or OS-cause conclusion is claimed"
+  ],
+  "performanceGate": "77/80 initial complete matrix and 79/80 clean full confirmation; unresolved large-file cold diff p95 remains failed"
+}

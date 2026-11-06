@@ -1,0 +1,52 @@
+{
+  "candidate": "5a2fe73462f843dd70d123602a55943ddffc25ce",
+  "stage": "before-retirement",
+  "status": "not-approved",
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "httpOperations": {
+    "covered": 127,
+    "total": 127,
+    "pairedCases": 162,
+    "scope": "ordinary response projections and side effects; outside directories require explicitly approved read/read-write grants"
+  },
+  "lastCompleteFourPlatformUi": {
+    "source": "177949d",
+    "any": 484,
+    "allFour": 461,
+    "total": 888,
+    "remainingUnassociated": 404,
+    "notProjectCompletionRate": true
+  },
+  "latestSameSourceFourPlatformRegression": "pending final Windows/Intel desktop results",
+  "performance": {
+    "initialComplete": {
+      "source": "d5d10da",
+      "passed": 77,
+      "total": 80
+    },
+    "confirmation": {
+      "source": "5a2fe73",
+      "passed": 79,
+      "total": 80
+    },
+    "openCell": {
+      "profile": "large-file",
+      "mode": "cold",
+      "measure": "diff.p95Ms",
+      "baseline": 26.79525,
+      "candidate": 57.577084,
+      "limit": 36.79525
+    },
+    "status": "failed; no threshold change and all raw failures retained",
+    "scope": "local macOS arm64 transport/Git/PTY, 20 cold/20 warm, no OS-cold cache or renderer timing claim"
+  },
+  "realProviderWriteDecision": "reuse P6 original GitHub/self-hosted GitLab evidence with current isolated regression",
+  "defaultEntrySwitched": false,
+  "legacyImplementationRetired": false,
+  "afterRetirementFullRegressionExecuted": false,
+  "blockers": [
+    "complete P0 acceptance entries remain unassociated",
+    "performance cold large-file Diff p95 exceeds the frozen threshold",
+    "latest same-source four-platform desktop receipts still being collected"
+  ]
+}

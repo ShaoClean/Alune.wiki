@@ -237,3 +237,13 @@ ebd76e3 的[Linux/Windows 回执](https://raw.githubusercontent.com/wiki/ShaoCle
 53a3a6c 还收口两条文件授权生命周期路径：[本机前后对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/53a3a6c-host-lifecycle-local.json)。实际文件写入已发生但回复未交付时，移除主机必须 busy；终态回复后才允许，且只发出一次写入。关闭应用的运行中任务提示现在包含文件写入。删除连接也清除其旧归属缓存，重建新配置时须重新确认指纹，不继承旧授权；启动时忽略旧版本遗留的已删配置缓存。实际 SSH 隔离包和 111 项 Agent 测试通过，3 条件跳过单独记录。
 
 最新完整四平台头部仍为 177949d 的 484/888、461 交集；上述部分平台结果不覆盖它。53a3a6c 新矩阵继续收集，macOS arm64 首轮在只读 hdiutil attach 返回“资源暂时不可用”，保留失败；未删除任何断言或平台。默认切换、退役和第二轮验收尚未执行。
+
+## 当前性能门槛：完整采样 77/80，完整复核 79/80（未放行）
+
+[d5d10da 首轮完整原始数据](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/d5d10da-performance-first.json)与[阈值结果](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/d5d10da-performance-first-comparison.json)为 77/80。large-file 冷/热 Diff p95 和 LFS 热 Diff p95 超限。另保留最早 PATH 缺少 Git LFS 的三组采样，缺组不算完整矩阵。
+
+[固定三轮专项](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/d5d10da-performance-diagnosis.json)只取 large-file/LFS，同一 worker、20 冷/20 热，仅中间轮反转热进程顺序。首轮与第二轮 Diff p95 在各自门槛内，第三轮 LFS 冷/热仍超限。第一轮与本机 UI 调查有重叠，该限制明确保留；专项不替代完整放行，不据此归因实现或系统。
+
+随后在干净 `5a2fe73` 源码上按原四组、原样本量执行一次[完整复核](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/5a2fe73-performance-confirm.json)：[79/80](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/5a2fe73-performance-confirm-comparison.json)。large-file 冷 Diff p95 候选 57.58ms，冻结版 26.80ms，门槛 36.80ms，仍判失败。未修改阈值、删掉离群样本或反复取最好一轮。范围为 macOS arm64、官方 Node 22.22.0 的传输/Git/PTY；不含 Chromium 绘制、公网或 OS 冷缓存。
+
+[诊断记录](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/5a2fe73-performance-diagnostic-notes.json)中两次慢 Diff 没有重叠的 Agent GC，首个 Git 子进程阶段约 49ms；启用 Git 内部跟踪时，41 次 Diff 未再出现同样慢样本。计时受诊断插桩影响，暂不作根因结论，也不作为门槛通过。此性能项与完整 P0 条目缺口未解决前，默认入口、旧实现及兼容层保持原状，删旧后的第二轮完整回归仍未执行。
