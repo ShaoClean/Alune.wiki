@@ -1,0 +1,30 @@
+{
+  "source": "e6c721f1f2a801745c3fa080a98f27cce199211a",
+  "scope": "server real Git read with a controlled delivery barrier; client controlled protocol replies for ordering/error boundaries",
+  "server": [
+    "# pass 2",
+    "# fail 0",
+    "# skipped 0"
+  ],
+  "agent": [
+    "# pass 108",
+    "# fail 0",
+    "# skipped 3"
+  ],
+  "client": [
+    "# pass 14",
+    "# fail 0",
+    "# skipped 0"
+  ],
+  "web": [
+    "# pass 340",
+    "# fail 0",
+    "# skipped 0"
+  ],
+  "checks": [
+    "coalesced read cancellation and completed read invalidation carry READ_INVALIDATED with the exact resourceId",
+    "known owner invalidation refreshes before or after the event is delivered",
+    "another resource, ordinary HISTORY_CHANGED, and unknown outcomes are not refreshed",
+    "a pinned Diff remains rejected even with an owning-resource invalidation marker"
+  ]
+}

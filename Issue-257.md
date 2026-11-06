@@ -137,3 +137,9 @@ Linux 的配置读取在变更期间报告 Task cancelled，已做固定时序�
 [本机 94 个工作区场景及列表回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/44746bb-list-recovery-local.json)：分支 18/18、储藏 14/14 个原回调实际触发；远端表单/列表/复制回调 10/10，但本机复制仅记录调用的文本值，不写用户系统剪贴板。托管的四个平台会真实写入/读回系统剪贴板并要求与 Git 配置相同；未取得那些结果前不计为原生剪贴板通过。
 
 远端案例包含地址前缀保留仓库路径、取消、重复名称拒绝、独立获取/推送地址、外部移除后的刷新，以及真实配置读取失败和修复后的重试；没有新增 UI 删除远端功能。储藏包含取消创建、包含未跟踪文件、只读预览的焦点/Escape、应用保留原 stash 对象、取消/确认删除只删除快照而保留文件、损坏 stash 引用后的显式重试。直接核对 HEAD、索引对象、工作文件和实际 refs；测试只修复自己写入的损坏字节。
+
+## e6c721f：真实历史分页与明确的读取失效
+
+[本机历史场景](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/e6c721f-history-local.json)使用 Git fast-import 创建两个分支、130 个主线提交、真实文件重命名和另一分支的两个提交。在初始 50 条之后推进主线，旧分页停止；显式刷新后跨虚拟列表滚动收集全部 133 个哈希，按序与 Git 对照且无重复。作者、无效日期范围、包含式起止日期、当前分支和跟踪重命名的结果均与 Git 对照。清除筛选恢复之前选中的提交与文件，重命名前的旧路径读取原提交内容；键盘 Home/Enter 选中正确提交，详情分隔条到达可访问的上下界。UI-020 的 11/11 个原筛选回调在本机都有对应断言；其他历史控制仍按记录保留缺口。重新打包 Agent 后合并回放 99 个工作区场景通过。
+
+此前 Intel macOS 在变基时收到“签名验证未完成 / Repository changed during read”。服务端现对合并状态读取被撤销、以及实际 Git 读取完成后资源代次已改变的情况返回 conflict + READ_INVALIDATED 与确切资源 ID。客户端只刷新允许的当前只读视图；明确标识来自同一资源且结果不为 unknown 时，不依赖通知先于错误到达。没有标识的普通取消仍需本地失效证据。历史快照的 HISTORY_CHANGED、错误资源 ID、未知结果和固定 Diff 不会因此重试。[真实 Git 交付屏障与客户端边界检查](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/e6c721f-read-invalidation-tests.json)：Agent 108 通过、3 项条件跳过；Web 340 通过；客户端边界 14 通过，跳过项不计为平台通过。

@@ -1,0 +1,179 @@
+{
+  "source": "e6c721f1f2a801745c3fa080a98f27cce199211a",
+  "scope": "real macOS arm64 candidate renderer, Git-generated 133-commit multi-branch fixture, immutable page snapshots; not four-platform proof",
+  "totalWorkbenchScenarios": 99,
+  "groups": {
+    "UI-020": {
+      "total": 11,
+      "executed": 11
+    },
+    "UI-021": {
+      "total": 11,
+      "executed": 5
+    },
+    "UI-022": {
+      "total": 20,
+      "executed": 5
+    }
+  },
+  "scenarios": [
+    {
+      "ui": [
+        "UI-021",
+        "UI-022"
+      ],
+      "scenario": "history row matches HEAD; selected commit exposes real changed files",
+      "executed": [
+        "ui-handler:apps/web/src/components/HistoryView.tsx:div.onClick:398",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:HistoryView.onSelectCommit:193"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-004",
+        "UI-022",
+        "UI-017",
+        "UI-072"
+      ],
+      "scenario": "Blame follows a changed line to its actual parent commit, returns and opens the matching committed file in history",
+      "executed": [
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:button.onClick:343"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-020",
+        "UI-021",
+        "UI-022"
+      ],
+      "scenario": "filter the Git graph by actual commit hash, clear filters and restore the parent commit row",
+      "executed": [
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:Button.onClick:282",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onChange:69",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onPressEnter:70",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onChange:113",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onPressEnter:114",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Button.onClick:139"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-021"
+      ],
+      "scenario": "advance a real branch between history pages: stale paging stops at its original 50 rows; explicit refresh loads every Git commit without duplicates across virtualized pages",
+      "executed": [
+        "ui-handler:apps/web/src/components/HistoryView.tsx:div.onScroll:348",
+        "ui-handler:apps/web/src/components/HistoryView.tsx:FeedbackNotice.onAction:314"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-020",
+        "UI-021",
+        "UI-022"
+      ],
+      "scenario": "filter real commits by author; clearing the filter restores the selected commit and its exact file Diff",
+      "executed": [
+        "ui-handler:apps/web/src/components/HistoryView.tsx:div.onClick:398",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:HistoryView.onSelectCommit:193",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:button.onClick:343",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Button.onClick:139",
+        "ui-handler:apps/web/src/components/HistoryView.tsx:div.onScroll:348",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onChange:80",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onPressEnter:81"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-020",
+        "UI-021"
+      ],
+      "scenario": "inclusive date filters match Git, an invalid range keeps the last valid rows, and current-branch scope excludes the independent side branch",
+      "executed": [
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Button.onClick:139",
+        "ui-handler:apps/web/src/components/HistoryView.tsx:div.onScroll:348",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onChange:101",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onChange:91",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Segmented.onChange:133"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-020",
+        "UI-021",
+        "UI-022"
+      ],
+      "scenario": "follow a real rename into the old file path, select its original committed bytes, resize graph/detail with keyboard limits and return to all changed files without changing the commit",
+      "executed": [
+        "ui-handler:apps/web/src/components/HistoryView.tsx:div.onClick:398",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:HistoryView.onSelectCommit:193",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:button.onClick:343",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onChange:113",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Input.onPressEnter:114",
+        "ui-handler:apps/web/src/components/HistoryView.tsx:div.onScroll:348",
+        "ui-handler:apps/web/src/components/HistoryFilterBar.tsx:Switch.onChange:121",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:div.onKeyDown:235",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:Button.onClick:312"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-021",
+        "UI-022"
+      ],
+      "scenario": "Home and Enter in the commit grid open the exact newest visible Git commit",
+      "executed": [
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:HistoryView.onSelectCommit:193",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:Button.onClick:282",
+        "ui-handler:apps/web/src/components/HistoryView.tsx:div.onScroll:348",
+        "ui-handler:apps/web/src/components/HistoryView.tsx:div.onKeyDown:357"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-021",
+        "UI-024"
+      ],
+      "scenario": "open a rebase plan from its exact graph commit, change and undo an action, reorder by button and keyboard, edit a message, preview and return without rewriting HEAD",
+      "executed": [
+        "ui-object-handler:apps/web/src/components/HistoryView.tsx:onClick:382"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    }
+  ]
+}

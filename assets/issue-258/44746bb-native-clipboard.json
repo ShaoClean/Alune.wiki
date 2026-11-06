@@ -1,0 +1,35 @@
+{
+  "source": "44746bb3d645f1be4617d7e0a29add0d4ac1e721",
+  "scope": "only the asserted clipboard subscenario; the Intel macOS job failed later and is not full UI acceptance",
+  "run": 42161177902,
+  "platforms": [
+    {
+      "job": "https://github.com/ShaoClean/Alune/actions/runs/42161177902/job/127706952945",
+      "platform": "桌面 write/restore (macos-15-intel)",
+      "overallJob": "failure",
+      "clipboardAssertion": "Verified workbench scenario: copy fetch and push addresses to the real hosted OS clipboard; both round trips match their independent Git configuration",
+      "result": "passed"
+    },
+    {
+      "job": "https://github.com/ShaoClean/Alune/actions/runs/42161177902/job/127706952961",
+      "platform": "桌面 write/restore (ubuntu-22.04)",
+      "overallJob": "success",
+      "clipboardAssertion": "Verified workbench scenario: copy fetch and push addresses to the real hosted OS clipboard; both round trips match their independent Git configuration",
+      "result": "passed"
+    },
+    {
+      "job": "https://github.com/ShaoClean/Alune/actions/runs/42161177902/job/127706953066",
+      "platform": "桌面 write/restore (macos-15)",
+      "overallJob": "success",
+      "clipboardAssertion": "Verified workbench scenario: copy fetch and push addresses to the real hosted OS clipboard; both round trips match their independent Git configuration",
+      "result": "passed"
+    },
+    {
+      "job": "https://github.com/ShaoClean/Alune/actions/runs/42161177902/job/127706953105",
+      "platform": "桌面 write/restore (windows-latest)",
+      "overallJob": "success",
+      "clipboardAssertion": "Verified workbench scenario: copy fetch and push addresses to the real hosted OS clipboard; both round trips match their independent Git configuration",
+      "result": "passed"
+    }
+  ]
+}

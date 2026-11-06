@@ -191,3 +191,7 @@ acd7380 的[176 个冻结共享导出](https://raw.githubusercontent.com/wiki/Sh
 **6410cb5 完整候选检查：**[50 项成功、1 项官网部署按策略跳过](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/6410cb5-pr-checks.json)。[四平台安装器、哈希和实际升级/回退回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/6410cb5-native-release-cycle.json)均通过；独立 Agent 与包内版本矩阵同时通过。当前源码继续补验 UI，未把这些结果标为删旧后的第二轮，也没有放行三个未登记目录的文件接口或切换默认入口。
 
 **1642bbb 四平台安装/回退：**[独立检出的安装器、哈希和升级/回退回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1642bbb-native-release-cycle.json)均成功，连同协议、独立运行包和桌面回放一起达到该候选的 50 个检查成功。仍不是删旧后放行；未改变三个文件接口的仓库外授权策略。
+
+**44746bb 的原生剪贴板子场景已核验：**[四份原生日志证据](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/44746bb-native-clipboard.json)均在实际系统剪贴板写入并读回不同的 fetch/push 地址，与各自 Git 配置一致。Intel macOS 后来在签名读取失效处失败，因此该证明只覆盖剪贴板子场景，不能替代整项 UI 作业通过。
+
+**e6c721f 本机独立包：**[包内 Node、1,813 个文件、SDK/SSH/PTY/代理和协议矩阵](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/e6c721f-local-package.json)均通过，源树 clean；校验在仓库外的独立目录运行，没有从开发工作区解析 Electron 或旧服务。新的四平台矩阵仍以实际 CI 返回为准，默认入口和退役条件没有改变。
