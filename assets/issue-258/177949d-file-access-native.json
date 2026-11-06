@@ -1,0 +1,135 @@
+{
+  "head": "177949db6b25b409f09080233e4a83ddcb7d77d2",
+  "ciCommit": "fb11b3130901201220764831e43aa30f511a990a",
+  "platforms": [
+    {
+      "job": 127815234049,
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42194794896/job/127815234049",
+      "name": "Agent / Node / SQLite / PTY (linux-x64)",
+      "result": "passed",
+      "fileAccessScenario": "explicit read/read-write, traversal, revocation and cross-host rejection"
+    },
+    {
+      "job": 127815234331,
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42194794896/job/127815234331",
+      "name": "Agent / Node / SQLite / PTY (win32-x64)",
+      "result": "passed",
+      "fileAccessScenario": "explicit read/read-write, traversal, revocation and cross-host rejection"
+    },
+    {
+      "job": 127815234345,
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42194794896/job/127815234345",
+      "name": "Agent / Node / SQLite / PTY (darwin-x64)",
+      "result": "passed",
+      "fileAccessScenario": "explicit read/read-write, traversal, revocation and cross-host rejection"
+    },
+    {
+      "job": 127815234630,
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42194794896/job/127815234630",
+      "name": "Agent / Node / SQLite / PTY (darwin-arm64)",
+      "result": "passed",
+      "fileAccessScenario": "explicit read/read-write, traversal, revocation and cross-host rejection"
+    }
+  ],
+  "uiGrantScenarios": [
+    {
+      "sha": "fb11b3130901201220764831e43aa30f511a990a",
+      "target": "darwin-arm64",
+      "scenario": "connect to the disposable pinned SSH peer, then explicitly authorize its exact canonical directory with read-only access by default",
+      "assertion": "connect to the disposable pinned SSH peer, then explicitly authorize its exact canonical directory with read-only access by default",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42194795003",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:Button.onClick:205",
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:OptionCards.onChange:73",
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:AluneModal.onOk:355",
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:Button.onClick:162"
+      ]
+    },
+    {
+      "sha": "fb11b3130901201220764831e43aa30f511a990a",
+      "target": "darwin-arm64",
+      "scenario": "explicitly choose read-write access, revoke the separate read grant and reload the real renderer; reconnecting to the same pinned Agent starts with no inherited directory grants",
+      "assertion": "explicitly choose read-write access, revoke the separate read grant and reload the real renderer; reconnecting to the same pinned Agent starts with no inherited directory grants",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42194795003",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:Button.onClick:162"
+      ]
+    },
+    {
+      "sha": "fb11b3130901201220764831e43aa30f511a990a",
+      "target": "darwin-x64",
+      "scenario": "connect to the disposable pinned SSH peer, then explicitly authorize its exact canonical directory with read-only access by default",
+      "assertion": "connect to the disposable pinned SSH peer, then explicitly authorize its exact canonical directory with read-only access by default",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42194795003",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:Button.onClick:205",
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:OptionCards.onChange:73",
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:AluneModal.onOk:355",
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:Button.onClick:162"
+      ]
+    },
+    {
+      "sha": "fb11b3130901201220764831e43aa30f511a990a",
+      "target": "darwin-x64",
+      "scenario": "explicitly choose read-write access, revoke the separate read grant and reload the real renderer; reconnecting to the same pinned Agent starts with no inherited directory grants",
+      "assertion": "explicitly choose read-write access, revoke the separate read grant and reload the real renderer; reconnecting to the same pinned Agent starts with no inherited directory grants",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42194795003",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:Button.onClick:162"
+      ]
+    },
+    {
+      "sha": "fb11b3130901201220764831e43aa30f511a990a",
+      "target": "linux-x64",
+      "scenario": "connect to the disposable pinned SSH peer, then explicitly authorize its exact canonical directory with read-only access by default",
+      "assertion": "connect to the disposable pinned SSH peer, then explicitly authorize its exact canonical directory with read-only access by default",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42194795003",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:Button.onClick:205",
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:OptionCards.onChange:73",
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:AluneModal.onOk:355",
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:Button.onClick:162"
+      ]
+    },
+    {
+      "sha": "fb11b3130901201220764831e43aa30f511a990a",
+      "target": "linux-x64",
+      "scenario": "explicitly choose read-write access, revoke the separate read grant and reload the real renderer; reconnecting to the same pinned Agent starts with no inherited directory grants",
+      "assertion": "explicitly choose read-write access, revoke the separate read grant and reload the real renderer; reconnecting to the same pinned Agent starts with no inherited directory grants",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42194795003",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:Button.onClick:162"
+      ]
+    },
+    {
+      "sha": "fb11b3130901201220764831e43aa30f511a990a",
+      "target": "win32-x64",
+      "scenario": "connect to the disposable pinned SSH peer, then explicitly authorize its exact canonical directory with read-only access by default",
+      "assertion": "connect to the disposable pinned SSH peer, then explicitly authorize its exact canonical directory with read-only access by default",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42194795003",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:OptionCards.onChange:73",
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:AluneModal.onOk:355",
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:Button.onClick:162"
+      ]
+    },
+    {
+      "sha": "fb11b3130901201220764831e43aa30f511a990a",
+      "target": "win32-x64",
+      "scenario": "explicitly choose read-write access, revoke the separate read grant and reload the real renderer; reconnecting to the same pinned Agent starts with no inherited directory grants",
+      "assertion": "explicitly choose read-write access, revoke the separate read grant and reload the real renderer; reconnecting to the same pinned Agent starts with no inherited directory grants",
+      "proof": "https://github.com/ShaoClean/Alune/actions/runs/42194795003",
+      "result": "passed",
+      "entries": [
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:Button.onClick:162"
+      ]
+    }
+  ]
+}

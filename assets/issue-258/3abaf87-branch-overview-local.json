@@ -1,0 +1,63 @@
+{
+  "source": "3abaf87",
+  "scope": "local macOS arm64, actual candidate window and Git; 116 workbench scenarios passed, later settings native-focus precondition failed; not a full write/restore or four-platform pass",
+  "groups": {
+    "UI-071": {
+      "total": 9,
+      "executed": 8
+    },
+    "UI-036": {
+      "total": 2,
+      "executed": 2
+    }
+  },
+  "scenarios": [
+    {
+      "ui": [
+        "UI-071"
+      ],
+      "scenario": "branch overview refresh reads the real Git branch; selecting its row exposes the exact path, source/search filters retain it and the empty-state action clears the search",
+      "executed": [
+        "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:Button.onClick:200",
+        "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:CompactTable.onSelect:227",
+        "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:Input.onChange:186",
+        "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:Button.onClick:241",
+        "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:Select.onChange:194"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-071",
+        "UI-036"
+      ],
+      "scenario": "a genuinely malformed Git config leaves the last known branch visibly stale; restoring its exact bytes and explicitly refreshing recovers status, and the detail strip opens that same repository",
+      "executed": [
+        "ui-handler:apps/web/src/components/RepositoryDetailStrip.tsx:Button.onClick:44",
+        "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:RepositoryDetailStrip.onRefresh:260",
+        "ui-handler:apps/web/src/components/RepositoryDetailStrip.tsx:Button.onClick:46",
+        "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:RepositoryDetailStrip.onOpen:259"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-071"
+      ],
+      "scenario": "Enter on the branch overview row opens its exact registered workspace while HEAD, all refs, Git index and working bytes remain unchanged",
+      "executed": [
+        "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:CompactTable.onActivate:228"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    }
+  ]
+}

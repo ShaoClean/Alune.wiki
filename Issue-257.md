@@ -169,3 +169,11 @@ Linux 的配置读取在变更期间报告 Task cancelled，已做固定时序�
 [四份安装器、实际升级/回退](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/2d28c0f-native-release-cycle.json)均通过；[检查快照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/2d28c0f-pr-checks.json)为 49 成功、1 Windows 桌面失败、1 官网部署跳过。Linux、macOS arm64/x64 的[366 条 UI 回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/2d28c0f-ui-receipts.json)关联 483/888 个原回调；该轮 Windows 缺失，不能算四平台通过。Windows 在注入缺失提交树后并发出现签名读取错误，回放未处理该已知来源而停止；177949d 只识别包含该测试树完整哈希的签名通知，仍拒绝其它错误，并显式选择提交文件通知执行重试。
 
 177949d 还加入实际 SSH 目录授权窗口的默认读取、明确读写、逐项撤销和真实 renderer 重载/重连后失效回放，并保留 UTF-8 BOM 与 CRLF 字节。当前新一轮结果待返回，默认入口与删旧后第二轮仍未执行。
+
+## 177949d：四平台完整结果已归档
+
+[50 成功、1 官网部署按策略跳过](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/177949d-pr-checks.json)。[496 条四平台 UI 回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/177949d-ui-receipts.json)关联 484/888 个不同原回调，461 个四平台都有记录；[404 个尚未关联条目](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/177949d-ui-summary.json)保留。此轮已包含 Windows 历史异常恢复、导航和真实目录授权窗口；不再沿用 433/888 的旧头部数字，也不将 484 作为项目完成率。源码与 CI 合成提交的 tree 已核对相同。
+
+[四平台安装器、升级及回退](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/177949d-native-release-cycle.json)、[实际 SSH 与授权窗口的读取/读写、撤销及重连失效](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/177949d-file-access-native.json)、[1.0–1.7 包内协商矩阵](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/177949d-protocol-matrix.json)均通过。HTTP 127/127 成对对照的授权策略与范围见 2d28c0f 记录；正式默认入口、退役及删旧后第二轮尚未执行。
+
+3abaf87 另补了[分支总览的本机实际回放](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/3abaf87-branch-overview-local.json)：读取/筛选与空态清除、故意损坏 Git 配置后的缓存分支标识、恢复原字节后显式刷新、详情及键盘打开，直接核对 refs/index/工作字节不变。本机合并工作区 116 场景通过，后续设置套件在原生焦点前置条件停止；该次不计完整桌面或四平台通过。
