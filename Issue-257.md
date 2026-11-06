@@ -159,3 +159,13 @@ Linux 的配置读取在变更期间报告 Task cancelled，已做固定时序�
 [Windows 122 条通过回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/b40ab2c-ui-receipts.json)关联 462/888 个原回调；此轮只含一个成功平台，四平台交集为 0，不能替换上一份完整四平台的 433/888、410 交集。[本轮逐项缺口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/b40ab2c-ui-summary.json)与源/CI tree 已核对，不是项目完成率。后续修复待独立复验。
 
 维护者已决定保留仓库外文件访问，采用[明确目录授权](Issue-258-File-Scope)，区分读取/读写、可撤销并绑定连接。真实托管平台写入复用 P6，结合本轮隔离回归。此决策尚不代表三条接口或退役门槛通过。
+
+## 2d28c0f：显式目录授权、全 HTTP 对照与三平台 UI
+
+[162 个成对场景](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/2d28c0f-http-receipts.json)覆盖 127/127 个旧 HTTP 操作。三个文件入口在明确目录授权后得到相同普通文件内容/写入结果，并保持 Git 索引；授权前、只读写入、撤销后和 symlink 逃逸均拒绝。[可复现对照与边界](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/2d28c0f-authorized-files.json)。授权要求是已接受的策略调整；不宣称无条件、所有 SFTP 元数据或任意大小文件完全等价。
+
+[四个平台实际打包 SSH 的目录授权](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/2d28c0f-file-access-native.json)全部通过，含只读、写入、撤销、越界与跨主机拒绝。[包内协议 1.0–1.7 矩阵](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/2d28c0f-protocol-matrix.json)全部通过：1.6 保持 79 个方法，1.7 新增六个，低版本直接调用被隐藏方法在执行前拒绝。
+
+[四份安装器、实际升级/回退](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/2d28c0f-native-release-cycle.json)均通过；[检查快照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/2d28c0f-pr-checks.json)为 49 成功、1 Windows 桌面失败、1 官网部署跳过。Linux、macOS arm64/x64 的[366 条 UI 回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/2d28c0f-ui-receipts.json)关联 483/888 个原回调；该轮 Windows 缺失，不能算四平台通过。Windows 在注入缺失提交树后并发出现签名读取错误，回放未处理该已知来源而停止；177949d 只识别包含该测试树完整哈希的签名通知，仍拒绝其它错误，并显式选择提交文件通知执行重试。
+
+177949d 还加入实际 SSH 目录授权窗口的默认读取、明确读写、逐项撤销和真实 renderer 重载/重连后失效回放，并保留 UTF-8 BOM 与 CRLF 字节。当前新一轮结果待返回，默认入口与删旧后第二轮仍未执行。

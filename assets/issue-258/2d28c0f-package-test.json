@@ -1,0 +1,23 @@
+{
+  "source": "2d28c0fd502d0f67a43885c5340604d897d5f047",
+  "target": "darwin-arm64",
+  "facts": [
+    {
+      "target": "darwin-arm64",
+      "sourceSha": "2d28c0fd502d0f67a43885c5340604d897d5f047",
+      "filesVerified": 1821,
+      "protocol": "initialize/health/version/capabilities/subscription/tasks/EOF/restart identity passed",
+      "native": {
+        "sqlite": true,
+        "pty": true
+      },
+      "secretAdapter": "temporary-keychain",
+      "state": "configuration revision and mutation receipt survived restart",
+      "recovery": "encrypted CLI capsule restored identity and public configuration",
+      "terminals": "real repository PTY, independent renderer ACK, input/resize/exit/close passed",
+      "repositories": "packaged registration/status/diff/log/file passed without ssh-client",
+      "node": "v22.22.0",
+      "electron": "not resolvable"
+    }
+  ]
+}

@@ -8,4 +8,4 @@
 
 三条旧接口在候选 fileApi 中继续保留：已登记仓库沿用仓库读写；仓库外路径匹配已明确授权目录后使用 files.list/read/write。禁止上级路径、绝对相对混用、符号链接/junction 逃逸和 .git；写入校验最近读取的版本，并按规范目标串行，旧版本冲突拒绝。UTF-8 文本上限 4 MiB、单目录最多 10,000 项；超过限制明确报错，不截断后冒充完整内容。已开始而结果不明的写入不自动重放。
 
-实现仍待完整四平台原生与冻结版复验。授权前拒绝是已决定的权限策略调整，不声明与冻结版无条件访问等价；在取得明确授权后的对照和全部边界证据前，不将原 124/127 改成 127/127。默认入口和旧实现仍保留。
+[2d28c0f 四平台原生授权](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/2d28c0f-file-access-native.json)与[本机冻结版授权后对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/2d28c0f-authorized-files.json)已通过。授权前拒绝是已决定的权限策略调整，不声明与冻结版无条件访问等价；本轮 162 个成对场景覆盖 127/127 个旧 HTTP 操作；该计数包含已接受的授权策略调整，不抹去先前 124/127 的历史记录。授权窗口本身的完整四平台回放继续单独收集。默认入口和旧实现仍保留。

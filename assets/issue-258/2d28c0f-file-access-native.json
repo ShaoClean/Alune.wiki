@@ -1,0 +1,62 @@
+{
+  "head": "2d28c0fd502d0f67a43885c5340604d897d5f047",
+  "ciCommit": "f8c6053f459977a5d2060cc782afdb144685d3eb",
+  "platforms": [
+    {
+      "job": 127807461551,
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42192435336/job/127807461551",
+      "name": "Agent / Node / SQLite / PTY (darwin-x64)",
+      "result": "passed",
+      "assertions": [
+        "explicit read grant",
+        "read-only write refused",
+        "write grant saves exact bytes",
+        "parent traversal refused",
+        "revoked grant refused",
+        "foreign Agent refused"
+      ]
+    },
+    {
+      "job": 127807461659,
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42192435336/job/127807461659",
+      "name": "Agent / Node / SQLite / PTY (darwin-arm64)",
+      "result": "passed",
+      "assertions": [
+        "explicit read grant",
+        "read-only write refused",
+        "write grant saves exact bytes",
+        "parent traversal refused",
+        "revoked grant refused",
+        "foreign Agent refused"
+      ]
+    },
+    {
+      "job": 127807461720,
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42192435336/job/127807461720",
+      "name": "Agent / Node / SQLite / PTY (win32-x64)",
+      "result": "passed",
+      "assertions": [
+        "explicit read grant",
+        "read-only write refused",
+        "write grant saves exact bytes",
+        "parent traversal refused",
+        "revoked grant refused",
+        "foreign Agent refused"
+      ]
+    },
+    {
+      "job": 127807461974,
+      "url": "https://github.com/ShaoClean/Alune/actions/runs/42192435336/job/127807461974",
+      "name": "Agent / Node / SQLite / PTY (linux-x64)",
+      "result": "passed",
+      "assertions": [
+        "explicit read grant",
+        "read-only write refused",
+        "write grant saves exact bytes",
+        "parent traversal refused",
+        "revoked grant refused",
+        "foreign Agent refused"
+      ]
+    }
+  ]
+}
