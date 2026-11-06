@@ -1,0 +1,112 @@
+{
+  "source": "6410cb5a78220ce4d41f20178db930995082e787",
+  "scope": "real macOS arm64 candidate UI, isolated Git repositories and bare upstream; not four-platform proof",
+  "total": 18,
+  "executed": 17,
+  "missing": [
+    "ui-handler:apps/web/src/components/BranchesView.tsx:ErrorState.onRetry:343"
+  ],
+  "scenarios": [
+    {
+      "ui": [
+        "UI-006",
+        "UI-045",
+        "UI-072"
+      ],
+      "scenario": "create and switch branch with staged edits; registered tag retains the original commit",
+      "executed": [
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:331",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Input.onChange:100",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onChange:418",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onOk:72",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onCreate:419",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:284"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-045",
+        "UI-006"
+      ],
+      "scenario": "cancel tag checkout, create a branch at the tag, explicitly enter detached HEAD and switch back without changing the original branch or worktree",
+      "executed": [
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:284",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:TagsView.onRefresh:364"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-006"
+      ],
+      "scenario": "reject duplicate branch names and cancel without refs; create and switch, cancel renaming, then rename the active branch while preserving its commit, upstream and worktree",
+      "executed": [
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:331",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Input.onChange:100",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onChange:418",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onOk:72",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onCreate:419",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onCancel:73",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:NewBranchDialog.onCancel:420",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:323",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:268",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Input.onChange:409",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onCancel:381",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AluneModal.onOk:380"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-006"
+      ],
+      "scenario": "cancel branch deletion, then confirm deleting an unmerged branch: Git rejects it and both branch refs retain their original commits",
+      "executed": [
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:323",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AlunePopconfirm.onConfirm:296"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-006"
+      ],
+      "scenario": "cancel merge then merge the real source commit and file into the selected branch; delete the merged source ref while preserving its commit and the untouched main branch",
+      "executed": [
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AlunePopconfirm.onConfirm:296",
+        "ui-handler:apps/web/src/components/BranchesView.tsx:AlunePopconfirm.onConfirm:242"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "ui": [
+        "UI-006",
+        "UI-072"
+      ],
+      "scenario": "the branch row opens PR/MR creation with its exact source branch without changing Git refs",
+      "executed": [
+        "ui-handler:apps/web/src/components/BranchesView.tsx:Button.onClick:253"
+      ],
+      "sha": null,
+      "proof": null,
+      "platform": "darwin",
+      "arch": "arm64"
+    }
+  ]
+}

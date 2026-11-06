@@ -113,3 +113,11 @@ acd7380 的四平台[桌面写入与重启恢复作业](https://github.com/ShaoC
 Worktree 场景通过面板取消创建、实际创建新分支与磁盘目录、打开已有登记、键盘打开和 Escape 返回。Git 锁定目录没有删除入口；取消删除保留目录；有未跟踪文件时，勾选确认也被后端拒绝。仅删除测试生成的未跟踪文件后，再次确认才移除干净目录和对应登记/标签，保留分支、其他 Worktree 和原活动仓库。下拉菜单回放显式将焦点放入已展开菜单再验证 Escape；不将此结果作为自动聚焦时序的证明。
 
 **f841f2a 四平台结论已返回：**[Windows、Linux、macOS arm64/x64 共 324 条真实回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/f841f2a-ui-receipts.json)关联 395/888 个不同原回调，372 个在四个平台都执行；仍有 493 个未关联。[逐项汇总](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/f841f2a-ui-summary.json)。此前 Intel 的普通桌面预览/视口等待问题已经在这轮完整桌面作业通过，未跳过旧回归。此记录不包含后续 6943d44 新加的 Worktree 删除保护与本地标签损坏重试。
+
+## 6410cb5：分支保护与元数据失效读取
+
+[本机分支回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/6410cb5-branches-local.json)对应 17/18 个原分支回调；分支列表初次读取失败后的重试仍未动态入账。重复名称不可提交，取消创建不生成引用；重命名保留提交、上游和文件。对未合并分支确认删除时，Git 拒绝并保留两个分支；取消合并保留 HEAD，确认合并得到预期提交与文件后可删除已合并源分支，同时保留 main 和提交。分支行打开 PR/MR 创建时验证 sourceBranch 为所选分支，不向公共托管平台提交。本机完整候选工作区回放 80 个场景通过。
+
+较慢的标签操作会显示“创建标签进行中”“从标签检出进行中”等具体标题，测试原先只识别“Git 操作进行中”。现在通过 info 类型、进行中标题和“取消操作”动作识别进度，只关闭提示、不取消任务；成功提示也按 success 类型及本轮已验证操作识别，其他错误仍失败。临时 Git post-checkout hook 延迟实际检出完成，核对恰好三次真实检出；必须等标签操作结束后再切分支，不能用 refs 已移动替代请求已结束。
+
+Linux 的配置读取在变更期间报告 Task cancelled，已做固定时序前后对照。适配层只对列出的当前元数据视图处理本地失效；使用原主机/资源和冻结参数重读。还发现“真正的读取失败与失效通知同到”会被旧逻辑重试，以及调用者修改参数对象会改变后续读取；新增拒绝重试未知结果/真实错误、固定原参数的回归后通过。[12 项适配器测试与 337 项 Web 单测记录](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/6410cb5-live-read-regressions.json)。这些是受控协议单测；文件/Diff 快照、取消、写入不据此重放，不能将它们计为四平台 UI 通过。

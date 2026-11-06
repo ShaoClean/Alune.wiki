@@ -1,0 +1,33 @@
+{
+  "source": "6410cb5a78220ce4d41f20178db930995082e787",
+  "scope": "Node unit-level adapter checks with controlled protocol replies; not a substitute for native IPC/platform tests",
+  "adapterTests": [
+    "ok 1 - query seam preserves plain/full/partial diff shapes and only routes selected repositories",
+    "ok 2 - legacy writes invalidate before and after once, including unknown failures; stale queries never apply",
+    "ok 3 - failed post-write invalidation never replays or falsifies a completed write and blocks next read until refreshed",
+    "ok 4 - resource change/resync rejects pending reads and disposal detaches listeners",
+    "ok 5 - selected P4 write sends the approved revision once, then queries its exact operation on unknown outcome",
+    "ok 6 - history and signature reads repeat only after local invalidation, without accepting stale results",
+    "ok 7 - aborting a superseded read does not dispatch another request",
+    "ok 8 - status cancelled by an observed repository change refreshes the same owner and parameters, but caller cancellation and backend errors remain visible",
+    "ok 9 - context cancelled by an observed repository change refreshes the same owner and parameters, but caller cancellation and backend errors remain visible",
+    "ok 10 - live metadata invalidated before its result arrives refreshes once with the original host and arguments",
+    "ok 11 - a concurrent metadata invalidation cannot turn a genuine failure or unknown outcome into a retry",
+    "ok 12 - a refreshed live read retains the original parameters even if the caller edits its object",
+    "# pass 12",
+    "# fail 0"
+  ],
+  "webTests": [
+    "# pass 337",
+    "# fail 0",
+    "# skipped 0"
+  ],
+  "verified": [
+    "only a locally observed invalidation with known cancellation or its own AbortSignal reason refreshes an allowlisted live metadata read",
+    "resource and original parameters remain fixed across the refresh",
+    "ordinary failures and unknown outcomes arriving with invalidation do not retry",
+    "caller cancellation stops the read; discarded file/Diff snapshots retain existing rejection behavior",
+    "no repository write is replayed by this path"
+  ],
+  "nativeLocalScenarios": 80
+}
