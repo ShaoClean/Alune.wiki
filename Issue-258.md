@@ -183,3 +183,7 @@ acd7380 的[176 个冻结共享导出](https://raw.githubusercontent.com/wiki/Sh
 **f841f2a 完整检查：**[50 项通过、1 项官网部署跳过](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/f841f2a-pr-checks.json)，其四平台 UI、安装、协议/SSH 独立包均已返回成功。
 
 **6943d44 首轮性能未放行。**同机原条件 20 冷/20 热、small/many-files/large-file/LFS，[原始数据](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/6943d44-performance.json)和[阈值结果](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/6943d44-performance-comparison.json)保留。79/80 通过；small 冷态 64 KiB 终端输出 p95 候选 107.57 ms，旧版 72.87 ms，上限 87.44 ms。中位数为 42.24/50.80 ms，原始最大值为 151.45/177.16 ms。仅凭这轮不能分辨实现尾延迟和运行抖动。预先固定三轮 small 诊断，仅中间轮反转冷态成对顺序，再进行一次完整复核；使用同一包、worker、样本量和阈值，结果不取代或隐藏首轮失败。
+
+**6943d44 性能诊断与完整复核已完成。**固定三轮 small 冷态诊断，[全部样本与测量顺序](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/6943d44-cold-diagnostic.json)保留。候选 p95 为 56.22、48.87、47.14 ms，分别低于同轮 112.36、68.37、61.64 ms 上限；第二轮反转每对的先后顺序，其余方法不变。之后按原始四组仓库、20 冷/20 热执行[完整复核](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/6943d44-performance-confirm.json)，[80/80 个阈值单元通过](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/6943d44-performance-confirm-comparison.json)。结论是首轮一个冷态尾延迟超限，三轮专项和完整复核未复现；不能描述成所有轮次都通过，亦未证实抖动的具体系统原因。
+
+6943d44 的 Linux/macOS arm64 桌面回放在新加入的损坏标签读错误断言失败。Linux 原生 Git 输出 double free，macOS arm64 显示“标签操作失败”；旧断言仅接受 missing object 文案。后续测试核对可见错误、禁用标签修改、有效引用/HEAD 保留以及修复后显式重试恢复，不要求各版本 Git 的 stderr 字句一致。该改变没有跳过平台或错误处理场景。

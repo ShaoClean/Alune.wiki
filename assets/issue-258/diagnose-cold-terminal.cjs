@@ -80,7 +80,7 @@ try {
       out,
       JSON.stringify(
         {
-          scope: "small warm terminal diagnostic, not a full benchmark",
+          scope: "small cold terminal diagnostic, not a full benchmark",
           trials: arr,
         },
         null,
