@@ -143,3 +143,11 @@ Linux 的配置读取在变更期间报告 Task cancelled，已做固定时序�
 [本机历史场景](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/e6c721f-history-local.json)使用 Git fast-import 创建两个分支、130 个主线提交、真实文件重命名和另一分支的两个提交。在初始 50 条之后推进主线，旧分页停止；显式刷新后跨虚拟列表滚动收集全部 133 个哈希，按序与 Git 对照且无重复。作者、无效日期范围、包含式起止日期、当前分支和跟踪重命名的结果均与 Git 对照。清除筛选恢复之前选中的提交与文件，重命名前的旧路径读取原提交内容；键盘 Home/Enter 选中正确提交，详情分隔条到达可访问的上下界。UI-020 的 11/11 个原筛选回调在本机都有对应断言；其他历史控制仍按记录保留缺口。重新打包 Agent 后合并回放 99 个工作区场景通过。
 
 此前 Intel macOS 在变基时收到“签名验证未完成 / Repository changed during read”。服务端现对合并状态读取被撤销、以及实际 Git 读取完成后资源代次已改变的情况返回 conflict + READ_INVALIDATED 与确切资源 ID。客户端只刷新允许的当前只读视图；明确标识来自同一资源且结果不为 unknown 时，不依赖通知先于错误到达。没有标识的普通取消仍需本地失效证据。历史快照的 HISTORY_CHANGED、错误资源 ID、未知结果和固定 Diff 不会因此重试。[真实 Git 交付屏障与客户端边界检查](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/e6c721f-read-invalidation-tests.json)：Agent 108 通过、3 项条件跳过；Web 340 通过；客户端边界 14 通过，跳过项不计为平台通过。
+
+## d03bc22：历史详情、真实指针拖动与保存完成边界
+
+[本机详情回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/d03bc22-history-details-local.json)使用当前测试源码和未改变的 e6c721f 运行实现；记录两者及仅测试文件的差异。选中提交的文件内容与 HEAD 不同：完整文件/局部差异、专注阅读/返回、600px 窄屏详情/列表往返均保留同一旧提交及其内容。取消创建标签不新增 ref，确认后 ref 指向选中的历史提交而非 HEAD。离开 Blame 定位的历史范围也保留原提交和 Diff。
+
+分隔条验证既检查键盘上下界，也通过 Electron 原生鼠标事件完成指针捕获、移动、释放。实际图区域由 180px 变为 240px，详情区域由 567px 变为 507px，所选提交未变。测试窗口保持可见直到后续场景结束，避免隐藏 Chromium 后把暂停绘制误判为终端或分页错误；焦点/鼠标只作用于测试窗口。最终本机完整回放 104 场景通过，UI-020 为 11/11，UI-022 为 16/20；未关联的异常恢复控制仍保留。
+
+一次完整恢复回放未观察到替换后的测试令牌。检查发现原等待条件是“保存令牌”按钮消失，按钮切换为“正在保存”就会满足，可能在提交结束前重载页面。现在必须等编辑器真正关闭，失败反馈直接报错，再要求测试服务收到一次新的替换凭据请求。完整前后进程回放及独立服务验证通过，不自动重放保存写入。

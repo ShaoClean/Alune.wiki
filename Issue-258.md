@@ -195,3 +195,5 @@ acd7380 的[176 个冻结共享导出](https://raw.githubusercontent.com/wiki/Sh
 **44746bb 的原生剪贴板子场景已核验：**[四份原生日志证据](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/44746bb-native-clipboard.json)均在实际系统剪贴板写入并读回不同的 fetch/push 地址，与各自 Git 配置一致。Intel macOS 后来在签名读取失效处失败，因此该证明只覆盖剪贴板子场景，不能替代整项 UI 作业通过。
 
 **e6c721f 本机独立包：**[包内 Node、1,813 个文件、SDK/SSH/PTY/代理和协议矩阵](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/e6c721f-local-package.json)均通过，源树 clean；校验在仓库外的独立目录运行，没有从开发工作区解析 Electron 或旧服务。新的四平台矩阵仍以实际 CI 返回为准，默认入口和退役条件没有改变。
+
+**e6c721f Intel macOS 的总验收时限：**作业已完成 99 个工作区场景后，在继续后续检查时达到候选 write 阶段原 300 秒总限并被终止。37b80d5 将扩展候选回放的整体上限设为 600 秒，普通桌面仍为 150 秒；单个界面断言、Git 条件与业务操作的等待上限不变，没有删减场景。该轮超时仍计失败，不把已打印的工作区成功当作整轮通过。新的完整 CI 另行保存结果。
