@@ -1,5 +1,5 @@
 {
-  "candidate": "1025e6d544ff28770b9491521a91a99daa84f0d2",
+  "candidate": "02226c275c8cd79270a5f8c5fcd714a62c4afaed",
   "stage": "before-retirement",
   "status": "not-approved",
   "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
@@ -12,15 +12,15 @@
     "source": "1ca6c5978f0816a4db62fdb943397b9f85ed22d3"
   },
   "localUi": {
-    "source": "1025e6d544ff28770b9491521a91a99daa84f0d2",
+    "source": "02226c275c8cd79270a5f8c5fcd714a62c4afaed",
     "platform": "darwin-arm64",
-    "scenarioReceipts": 149,
-    "workbenchScenarios": 138,
-    "associated": 539,
+    "scenarioReceipts": 161,
+    "workbenchScenarios": 150,
+    "associated": 559,
     "total": 888,
-    "unassociated": 349,
+    "unassociated": 329,
     "notProjectCompletionRate": true,
-    "proof": "1025e6d-ui-local-summary.json"
+    "proof": "02226c2-ui-local-summary.json"
   },
   "lastCompleteFourPlatformUi": {
     "source": "177949d",
@@ -31,11 +31,12 @@
     "notCurrentCandidate": true
   },
   "latestSameSourceFourPlatformRegression": {
-    "status": "blocked: account-level GitHub Actions disablement",
+    "status": "not executed this pass; previous CI unavailability remains recorded",
     "httpStatus": 422,
     "message": "Actions has been disabled for this user.",
     "proof": "1025e6d-dispatch.log",
-    "completeFourPlatformPassed": false
+    "completeFourPlatformPassed": false,
+    "lastObservedSource": "1025e6d"
   },
   "performance": {
     "source": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
@@ -84,7 +85,13 @@
     "diagnostic": "42faf90-gc-diagnostic.json; not gate evidence",
     "latestFullMeasurementSource": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
     "runtimeEquivalenceProof": "1ca6c59-runtime-equivalence.json",
-    "currentCandidatePassClaimed": false
+    "currentCandidatePassClaimed": false,
+    "latestDiagnostic": {
+      "sourcePackage": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
+      "scope": "41 warm cycles each for large-file/LFS, candidate and frozen; extra child timestamps; not release evidence",
+      "proof": "02226c2-terminal-diagnostic-summary.json",
+      "releaseGatePassClaimed": false
+    }
   },
   "realProviderWriteDecision": "reuse P6 original GitHub/self-hosted GitLab evidence with current isolated regression",
   "defaultEntrySwitched": false,
@@ -112,16 +119,16 @@
     "source": "1ca6c5978f0816a4db62fdb943397b9f85ed22d3"
   },
   "currentCandidateLedger": {
-    "source": "1025e6d544ff28770b9491521a91a99daa84f0d2",
+    "source": "02226c275c8cd79270a5f8c5fcd714a62c4afaed",
     "total": 2758,
-    "associated": 539,
-    "unassociated": 2219,
-    "proof": "1025e6d-gate-missing.json",
+    "associated": 559,
+    "unassociated": 2199,
+    "proof": "02226c2-gate-missing.json",
     "scope": "this pass contains native UI receipts only; older non-UI receipts retain their original SHA; counts are not comparable to the prior combined set",
     "notProjectCompletionRate": true
   },
   "currentSourceChange": {
-    "scope": "two desktop acceptance test sources only; production web/Agent/SDK/Git/PTY sources unchanged from 1ca6c59",
-    "proof": "1025e6d-ui-local-raw.json"
+    "scope": "four desktop acceptance test sources only; business/frontend/Agent/SDK/Git/PTY sources unchanged from 1025e6d",
+    "proof": "02226c2-ui-local-raw.json"
   }
 }

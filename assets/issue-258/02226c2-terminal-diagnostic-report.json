@@ -1,0 +1,2056 @@
+{
+  "source": "1d04adf04d98fb0f3dac8cf7aeee105169449304",
+  "scope": "Diagnostic only, not a release gate: added PTY child timestamps, 41 warm cycles including the first; only large-file/LFS, order reversed for second profile; no full cold or four-profile matrix; 25ms process sampler retained. No Chromium/SSH/OS-cold timing.",
+  "node": "v22.22.0",
+  "lfs": "git-lfs/3.8.1 (GitHub; darwin arm64; go 1.27.3; git a662a6db)",
+  "results": [
+    {
+      "name": "large-file",
+      "candidate": true,
+      "loadBefore": [
+        11.25634765625,
+        14.0419921875,
+        12.71044921875
+      ],
+      "loadAfter": [
+        11.13623046875,
+        13.9248046875,
+        12.68408203125
+      ],
+      "rows": [
+        {
+          "status": 156.03687499999995,
+          "diff": 10.576084000000037,
+          "history": 32.722582999999986,
+          "terminalOutput": 59.94462500000009,
+          "terminalPhases": {
+            "childStartupMs": 53.79150390625,
+            "childWriteMs": 3.465576171875,
+            "postWriteTransitMs": 1.32763671875,
+            "completionPollMs": 1.45458984375
+          }
+        },
+        {
+          "status": 161.62770799999998,
+          "diff": 8.479790999999977,
+          "history": 35.516583999999966,
+          "terminalOutput": 41.570542000000046,
+          "terminalPhases": {
+            "childStartupMs": 37.166748046875,
+            "childWriteMs": 3.305908203125,
+            "postWriteTransitMs": 1.05322265625,
+            "completionPollMs": 0.057861328125
+          }
+        },
+        {
+          "status": 157.77441599999997,
+          "diff": 7.504666000000043,
+          "history": 28.536125000000084,
+          "terminalOutput": 43.57991700000002,
+          "terminalPhases": {
+            "childStartupMs": 39.502685546875,
+            "childWriteMs": 3.2802734375,
+            "postWriteTransitMs": 0.76220703125,
+            "completionPollMs": 0.040771484375
+          }
+        },
+        {
+          "status": 162.67879100000005,
+          "diff": 6.6649589999999534,
+          "history": 28.512083000000075,
+          "terminalOutput": 43.125958999999966,
+          "terminalPhases": {
+            "childStartupMs": 38.646484375,
+            "childWriteMs": 2.03271484375,
+            "postWriteTransitMs": 2.392578125,
+            "completionPollMs": 0.061767578125
+          }
+        },
+        {
+          "status": 156.38650000000007,
+          "diff": 8.204375000000027,
+          "history": 27.99054100000012,
+          "terminalOutput": 43.71029200000021,
+          "terminalPhases": {
+            "childStartupMs": 38.107666015625,
+            "childWriteMs": 3.046142578125,
+            "postWriteTransitMs": 1.227294921875,
+            "completionPollMs": 1.339599609375
+          }
+        },
+        {
+          "status": 155.926917,
+          "diff": 7.089584000000059,
+          "history": 26.54970800000001,
+          "terminalOutput": 45.302791999999954,
+          "terminalPhases": {
+            "childStartupMs": 39.836181640625,
+            "childWriteMs": 3.442138671875,
+            "postWriteTransitMs": 0.646240234375,
+            "completionPollMs": 1.389404296875
+          }
+        },
+        {
+          "status": 159.91483299999982,
+          "diff": 7.523208999999952,
+          "history": 30.272417000000132,
+          "terminalOutput": 44.22941600000013,
+          "terminalPhases": {
+            "childStartupMs": 37.9970703125,
+            "childWriteMs": 3.903564453125,
+            "postWriteTransitMs": 1.03271484375,
+            "completionPollMs": 1.30517578125
+          }
+        },
+        {
+          "status": 163.920791,
+          "diff": 10.110583000000133,
+          "history": 32.81433399999969,
+          "terminalOutput": 42.851292000000285,
+          "terminalPhases": {
+            "childStartupMs": 37.631103515625,
+            "childWriteMs": 4.603271484375,
+            "postWriteTransitMs": 0.55078125,
+            "completionPollMs": 0.0732421875
+          }
+        },
+        {
+          "status": 156.80662500000017,
+          "diff": 7.014791999999943,
+          "history": 28.37604199999987,
+          "terminalOutput": 42.741541999999754,
+          "terminalPhases": {
+            "childStartupMs": 37.77978515625,
+            "childWriteMs": 3.739013671875,
+            "postWriteTransitMs": 0.84423828125,
+            "completionPollMs": 0.387451171875
+          }
+        },
+        {
+          "status": 157.15295800000013,
+          "diff": 7.621916999999939,
+          "history": 28.03770799999984,
+          "terminalOutput": 42.25974999999971,
+          "terminalPhases": {
+            "childStartupMs": 37.502197265625,
+            "childWriteMs": 3.33740234375,
+            "postWriteTransitMs": 1.2255859375,
+            "completionPollMs": 0.207763671875
+          }
+        },
+        {
+          "status": 160.19179200000008,
+          "diff": 8.171749999999975,
+          "history": 29.341207999999824,
+          "terminalOutput": 46.09441599999991,
+          "terminalPhases": {
+            "childStartupMs": 40.37255859375,
+            "childWriteMs": 3.043701171875,
+            "postWriteTransitMs": 1.16015625,
+            "completionPollMs": 1.534912109375
+          }
+        },
+        {
+          "status": 154.47304200000008,
+          "diff": 7.394792000000052,
+          "history": 29.7803329999997,
+          "terminalOutput": 52.69950000000017,
+          "terminalPhases": {
+            "childStartupMs": 46.682861328125,
+            "childWriteMs": 3.71826171875,
+            "postWriteTransitMs": 0.896728515625,
+            "completionPollMs": 1.40380859375
+          }
+        },
+        {
+          "status": 163.17183400000022,
+          "diff": 10.560333999999784,
+          "history": 34.46633299999985,
+          "terminalOutput": 43.90666599999986,
+          "terminalPhases": {
+            "childStartupMs": 37.896728515625,
+            "childWriteMs": 2.339111328125,
+            "postWriteTransitMs": 1.633056640625,
+            "completionPollMs": 2.040283203125
+          }
+        },
+        {
+          "status": 156.2731249999997,
+          "diff": 7.669167000000016,
+          "history": 26.33466700000008,
+          "terminalOutput": 45.844458999999915,
+          "terminalPhases": {
+            "childStartupMs": 37.886474609375,
+            "childWriteMs": 5.9091796875,
+            "postWriteTransitMs": 0.6103515625,
+            "completionPollMs": 1.4423828125
+          }
+        },
+        {
+          "status": 155.55695900000046,
+          "diff": 7.450667000000067,
+          "history": 25.425500000000284,
+          "terminalOutput": 47.68154200000026,
+          "terminalPhases": {
+            "childStartupMs": 41.69482421875,
+            "childWriteMs": 2.205078125,
+            "postWriteTransitMs": 2.351806640625,
+            "completionPollMs": 1.432861328125
+          }
+        },
+        {
+          "status": 154.87770799999998,
+          "diff": 7.621082999999999,
+          "history": 25.782083000000057,
+          "terminalOutput": 43.59216699999979,
+          "terminalPhases": {
+            "childStartupMs": 38.7431640625,
+            "childWriteMs": 3.33154296875,
+            "postWriteTransitMs": 1.46923828125,
+            "completionPollMs": 0.0498046875
+          }
+        },
+        {
+          "status": 172.1034579999996,
+          "diff": 8.987334000000374,
+          "history": 35.58362500000021,
+          "terminalOutput": 46.745583000000806,
+          "terminalPhases": {
+            "childStartupMs": 40.700927734375,
+            "childWriteMs": 3.528564453125,
+            "postWriteTransitMs": 0.985595703125,
+            "completionPollMs": 1.53369140625
+          }
+        },
+        {
+          "status": 154.51887499999975,
+          "diff": 8.20129100000031,
+          "history": 28.602624999999534,
+          "terminalOutput": 40.780000000000655,
+          "terminalPhases": {
+            "childStartupMs": 36.2998046875,
+            "childWriteMs": 2.6435546875,
+            "postWriteTransitMs": 1.79248046875,
+            "completionPollMs": 0.04638671875
+          }
+        },
+        {
+          "status": 158.02320800000052,
+          "diff": 7.404291999999259,
+          "history": 26.24279200000001,
+          "terminalOutput": 44.05458400000043,
+          "terminalPhases": {
+            "childStartupMs": 37.823486328125,
+            "childWriteMs": 3.767333984375,
+            "postWriteTransitMs": 1.068603515625,
+            "completionPollMs": 1.397705078125
+          }
+        },
+        {
+          "status": 154.7868750000007,
+          "diff": 7.3151249999991705,
+          "history": 31.568959000000177,
+          "terminalOutput": 42.69995800000015,
+          "terminalPhases": {
+            "childStartupMs": 37.85888671875,
+            "childWriteMs": 2.891845703125,
+            "postWriteTransitMs": 1.760986328125,
+            "completionPollMs": 0.190185546875
+          }
+        },
+        {
+          "status": 154.2384579999998,
+          "diff": 8.673249999999825,
+          "history": 32.3843339999994,
+          "terminalOutput": 47.57549999999992,
+          "terminalPhases": {
+            "childStartupMs": 42.994384765625,
+            "childWriteMs": 2.849609375,
+            "postWriteTransitMs": 1.681884765625,
+            "completionPollMs": 0.052001953125
+          }
+        },
+        {
+          "status": 159.35649999999987,
+          "diff": 7.3474999999998545,
+          "history": 26.647875000000568,
+          "terminalOutput": 42.36012500000015,
+          "terminalPhases": {
+            "childStartupMs": 35.8955078125,
+            "childWriteMs": 2.81396484375,
+            "postWriteTransitMs": 1.89306640625,
+            "completionPollMs": 1.760498046875
+          }
+        },
+        {
+          "status": 155.91733299999942,
+          "diff": 7.735375000000204,
+          "history": 27.541584000000512,
+          "terminalOutput": 47.24733300000025,
+          "terminalPhases": {
+            "childStartupMs": 42.5712890625,
+            "childWriteMs": 2.134033203125,
+            "postWriteTransitMs": 2.4990234375,
+            "completionPollMs": 0.044921875
+          }
+        },
+        {
+          "status": 164.5741250000001,
+          "diff": 11.704083999999966,
+          "history": 43.4197920000006,
+          "terminalOutput": 53.49237499999981,
+          "terminalPhases": {
+            "childStartupMs": 45.915283203125,
+            "childWriteMs": 6.505859375,
+            "postWriteTransitMs": 0.84130859375,
+            "completionPollMs": 0.234130859375
+          }
+        },
+        {
+          "status": 172.23283300000003,
+          "diff": 10.633875000000444,
+          "history": 25.3890420000007,
+          "terminalOutput": 49.43687500000033,
+          "terminalPhases": {
+            "childStartupMs": 43.17822265625,
+            "childWriteMs": 2.130615234375,
+            "postWriteTransitMs": 2.69091796875,
+            "completionPollMs": 1.44189453125
+          }
+        },
+        {
+          "status": 171.9612500000003,
+          "diff": 8.073874999999134,
+          "history": 27.64245899999969,
+          "terminalOutput": 43.48991699999988,
+          "terminalPhases": {
+            "childStartupMs": 37.947021484375,
+            "childWriteMs": 3.245361328125,
+            "postWriteTransitMs": 1.046142578125,
+            "completionPollMs": 1.254150390625
+          }
+        },
+        {
+          "status": 156.06204200000047,
+          "diff": 7.39770899999985,
+          "history": 32.40345800000068,
+          "terminalOutput": 43.95308300000033,
+          "terminalPhases": {
+            "childStartupMs": 37.9296875,
+            "childWriteMs": 1.998291015625,
+            "postWriteTransitMs": 2.48779296875,
+            "completionPollMs": 1.542724609375
+          }
+        },
+        {
+          "status": 157.67062499999975,
+          "diff": 6.615125000000262,
+          "history": 24.99512500000037,
+          "terminalOutput": 43.084249999999884,
+          "terminalPhases": {
+            "childStartupMs": 36.8369140625,
+            "childWriteMs": 3.96923828125,
+            "postWriteTransitMs": 0.854736328125,
+            "completionPollMs": 1.4296875
+          }
+        },
+        {
+          "status": 157.5810420000007,
+          "diff": 7.602916999998342,
+          "history": 35.26770900000156,
+          "terminalOutput": 45.668791000000056,
+          "terminalPhases": {
+            "childStartupMs": 37.538818359375,
+            "childWriteMs": 6.323974609375,
+            "postWriteTransitMs": 0.413330078125,
+            "completionPollMs": 1.3955078125
+          }
+        },
+        {
+          "status": 161.40591700000004,
+          "diff": 7.637040999999954,
+          "history": 35.416958000001614,
+          "terminalOutput": 44.364041999999245,
+          "terminalPhases": {
+            "childStartupMs": 37.538330078125,
+            "childWriteMs": 5.71826171875,
+            "postWriteTransitMs": 1.06103515625,
+            "completionPollMs": 0.04833984375
+          }
+        },
+        {
+          "status": 155.30066699999952,
+          "diff": 7.203332999999475,
+          "history": 26.598250000000917,
+          "terminalOutput": 43.80183299999953,
+          "terminalPhases": {
+            "childStartupMs": 38.939453125,
+            "childWriteMs": 3.4130859375,
+            "postWriteTransitMs": 1.341552734375,
+            "completionPollMs": 0.111328125
+          }
+        },
+        {
+          "status": 173.96700000000055,
+          "diff": 8.069750000000568,
+          "history": 30.55437499999971,
+          "terminalOutput": 44.1294170000001,
+          "terminalPhases": {
+            "childStartupMs": 39.299560546875,
+            "childWriteMs": 3.31591796875,
+            "postWriteTransitMs": 1.46630859375,
+            "completionPollMs": 0.050048828125
+          }
+        },
+        {
+          "status": 155.7228329999998,
+          "diff": 7.703166999999667,
+          "history": 30.772417000000132,
+          "terminalOutput": 43.00862500000039,
+          "terminalPhases": {
+            "childStartupMs": 37.515869140625,
+            "childWriteMs": 3.05517578125,
+            "postWriteTransitMs": 1.271728515625,
+            "completionPollMs": 1.16796875
+          }
+        },
+        {
+          "status": 155.52433399999973,
+          "diff": 8.639124999999694,
+          "history": 34.420874999999796,
+          "terminalOutput": 47.059541999999055,
+          "terminalPhases": {
+            "childStartupMs": 39.18212890625,
+            "childWriteMs": 5.14599609375,
+            "postWriteTransitMs": 1.259033203125,
+            "completionPollMs": 1.478759765625
+          }
+        },
+        {
+          "status": 158.4103329999998,
+          "diff": 7.278833000000304,
+          "history": 29.951375000000553,
+          "terminalOutput": 43.35433399999965,
+          "terminalPhases": {
+            "childStartupMs": 36.6396484375,
+            "childWriteMs": 4.73974609375,
+            "postWriteTransitMs": 0.55859375,
+            "completionPollMs": 1.4189453125
+          }
+        },
+        {
+          "status": 164.81904099999883,
+          "diff": 7.5427920000001905,
+          "history": 27.942125000001397,
+          "terminalOutput": 42.79079100000126,
+          "terminalPhases": {
+            "childStartupMs": 38.012939453125,
+            "childWriteMs": 3.718017578125,
+            "postWriteTransitMs": 0.8623046875,
+            "completionPollMs": 0.200439453125
+          }
+        },
+        {
+          "status": 155.18158399999993,
+          "diff": 8.193707999998878,
+          "history": 34.46116699999948,
+          "terminalOutput": 43.992583999999624,
+          "terminalPhases": {
+            "childStartupMs": 36.961181640625,
+            "childWriteMs": 4.61376953125,
+            "postWriteTransitMs": 0.9462890625,
+            "completionPollMs": 1.47607421875
+          }
+        },
+        {
+          "status": 156.59691700000076,
+          "diff": 7.702207999998791,
+          "history": 29.7103330000009,
+          "terminalOutput": 47.36895799999911,
+          "terminalPhases": {
+            "childStartupMs": 41.56201171875,
+            "childWriteMs": 3.185302734375,
+            "postWriteTransitMs": 1.41357421875,
+            "completionPollMs": 1.210693359375
+          }
+        },
+        {
+          "status": 162.54720799999996,
+          "diff": 8.227499999999054,
+          "history": 28.361666000000696,
+          "terminalOutput": 43.517791000000216,
+          "terminalPhases": {
+            "childStartupMs": 38.606689453125,
+            "childWriteMs": 2.12060546875,
+            "postWriteTransitMs": 2.630126953125,
+            "completionPollMs": 0.16259765625
+          }
+        },
+        {
+          "status": 157.23270800000137,
+          "diff": 10.24358299999949,
+          "history": 29.757959000000483,
+          "terminalOutput": 47.794292000000496,
+          "terminalPhases": {
+            "childStartupMs": 40.52587890625,
+            "childWriteMs": 4.81982421875,
+            "postWriteTransitMs": 1.056396484375,
+            "completionPollMs": 1.3955078125
+          }
+        },
+        {
+          "status": 155.7715419999986,
+          "diff": 8.456208999999944,
+          "history": 26.370207999998456,
+          "terminalOutput": 40.92624999999862,
+          "terminalPhases": {
+            "childStartupMs": 36.681396484375,
+            "childWriteMs": 1.882080078125,
+            "postWriteTransitMs": 2.314208984375,
+            "completionPollMs": 0.05078125
+          }
+        }
+      ],
+      "nodeMaxRssKiB": 66368,
+      "peakRssKiB": 216576,
+      "peakProcesses": 6,
+      "remainingProcesses": []
+    },
+    {
+      "name": "large-file",
+      "candidate": false,
+      "loadBefore": [
+        11.13623046875,
+        13.9248046875,
+        12.68408203125
+      ],
+      "loadAfter": [
+        10.7666015625,
+        13.70068359375,
+        12.625
+      ],
+      "rows": [
+        {
+          "status": 169.16495899999995,
+          "diff": 25.34112499999992,
+          "history": 50.48154199999999,
+          "terminalOutput": 55.09787500000016,
+          "terminalPhases": {
+            "childStartupMs": 38.874755859375,
+            "childWriteMs": 4.698486328125,
+            "postWriteTransitMs": 10.018310546875,
+            "completionPollMs": 1.59228515625
+          }
+        },
+        {
+          "status": 162.29774999999995,
+          "diff": 24.30883300000005,
+          "history": 44.40808300000003,
+          "terminalOutput": 47.04120899999998,
+          "terminalPhases": {
+            "childStartupMs": 34.533203125,
+            "childWriteMs": 5.7392578125,
+            "postWriteTransitMs": 6.654052734375,
+            "completionPollMs": 0.125732421875
+          }
+        },
+        {
+          "status": 163.8465000000001,
+          "diff": 25.36808400000018,
+          "history": 52.585624999999936,
+          "terminalOutput": 47.761584000000084,
+          "terminalPhases": {
+            "childStartupMs": 36.267578125,
+            "childWriteMs": 4.779296875,
+            "postWriteTransitMs": 6.683837890625,
+            "completionPollMs": 0.040283203125
+          }
+        },
+        {
+          "status": 167.03820799999994,
+          "diff": 23.75133300000016,
+          "history": 53.894874999999956,
+          "terminalOutput": 49.62070799999992,
+          "terminalPhases": {
+            "childStartupMs": 35.517578125,
+            "childWriteMs": 4.970458984375,
+            "postWriteTransitMs": 7.63232421875,
+            "completionPollMs": 1.532470703125
+          }
+        },
+        {
+          "status": 160.49237500000027,
+          "diff": 23.028707999999824,
+          "history": 41.85841699999992,
+          "terminalOutput": 47.713209000000006,
+          "terminalPhases": {
+            "childStartupMs": 36.471923828125,
+            "childWriteMs": 4.60791015625,
+            "postWriteTransitMs": 6.061767578125,
+            "completionPollMs": 0.594970703125
+          }
+        },
+        {
+          "status": 164.5878749999997,
+          "diff": 23.09879200000023,
+          "history": 46.87324999999964,
+          "terminalOutput": 48.023125000000164,
+          "terminalPhases": {
+            "childStartupMs": 34.778564453125,
+            "childWriteMs": 4.992431640625,
+            "postWriteTransitMs": 6.75439453125,
+            "completionPollMs": 1.5146484375
+          }
+        },
+        {
+          "status": 262.1353330000002,
+          "diff": 24.649333999999726,
+          "history": 42.45683400000007,
+          "terminalOutput": 48.56833299999971,
+          "terminalPhases": {
+            "childStartupMs": 36.95947265625,
+            "childWriteMs": 2.8427734375,
+            "postWriteTransitMs": 7.244384765625,
+            "completionPollMs": 1.53564453125
+          }
+        },
+        {
+          "status": 169.18504100000018,
+          "diff": 28.04587500000025,
+          "history": 60.60029200000008,
+          "terminalOutput": 49.361917000000176,
+          "terminalPhases": {
+            "childStartupMs": 34.59619140625,
+            "childWriteMs": 2.703369140625,
+            "postWriteTransitMs": 10.537109375,
+            "completionPollMs": 1.542724609375
+          }
+        },
+        {
+          "status": 161.69320900000002,
+          "diff": 26.39679100000012,
+          "history": 54.033082999999806,
+          "terminalOutput": 48.853665999999976,
+          "terminalPhases": {
+            "childStartupMs": 36.163330078125,
+            "childWriteMs": 3.643310546875,
+            "postWriteTransitMs": 7.480224609375,
+            "completionPollMs": 1.58544921875
+          }
+        },
+        {
+          "status": 166.13749999999982,
+          "diff": 23.923124999999345,
+          "history": 49.469584000000395,
+          "terminalOutput": 49.44395899999927,
+          "terminalPhases": {
+            "childStartupMs": 37.53466796875,
+            "childWriteMs": 3.946533203125,
+            "postWriteTransitMs": 6.465576171875,
+            "completionPollMs": 1.512939453125
+          }
+        },
+        {
+          "status": 170.93224999999984,
+          "diff": 23.07470900000044,
+          "history": 45.92029099999945,
+          "terminalOutput": 50.717749999999796,
+          "terminalPhases": {
+            "childStartupMs": 38.756591796875,
+            "childWriteMs": 4.994140625,
+            "postWriteTransitMs": 5.521728515625,
+            "completionPollMs": 1.452880859375
+          }
+        },
+        {
+          "status": 168.49704099999963,
+          "diff": 22.05633300000045,
+          "history": 48.93733299999985,
+          "terminalOutput": 46.996124999999665,
+          "terminalPhases": {
+            "childStartupMs": 35.654541015625,
+            "childWriteMs": 3.027587890625,
+            "postWriteTransitMs": 8.267578125,
+            "completionPollMs": 0.04833984375
+          }
+        },
+        {
+          "status": 170.72875000000022,
+          "diff": 24.03833300000042,
+          "history": 54.743875000000116,
+          "terminalOutput": 45.82600000000002,
+          "terminalPhases": {
+            "childStartupMs": 36.4541015625,
+            "childWriteMs": 3.47021484375,
+            "postWriteTransitMs": 5.770751953125,
+            "completionPollMs": 0.133056640625
+          }
+        },
+        {
+          "status": 162.02708299999995,
+          "diff": 23.825291999999536,
+          "history": 44.96687500000007,
+          "terminalOutput": 45.23041699999976,
+          "terminalPhases": {
+            "childStartupMs": 34.57763671875,
+            "childWriteMs": 3.578857421875,
+            "postWriteTransitMs": 5.557373046875,
+            "completionPollMs": 1.519775390625
+          }
+        },
+        {
+          "status": 169.86579100000017,
+          "diff": 24.76812500000051,
+          "history": 48.74425000000065,
+          "terminalOutput": 45.56212499999947,
+          "terminalPhases": {
+            "childStartupMs": 34.081787109375,
+            "childWriteMs": 3.78955078125,
+            "postWriteTransitMs": 6.259765625,
+            "completionPollMs": 1.43359375
+          }
+        },
+        {
+          "status": 175.09712500000023,
+          "diff": 25.938749999999345,
+          "history": 49.143834000000425,
+          "terminalOutput": 49.89854199999991,
+          "terminalPhases": {
+            "childStartupMs": 35.293701171875,
+            "childWriteMs": 6.831298828125,
+            "postWriteTransitMs": 6.246337890625,
+            "completionPollMs": 1.530517578125
+          }
+        },
+        {
+          "status": 165.60904200000004,
+          "diff": 22.984959000000345,
+          "history": 47.353791999999885,
+          "terminalOutput": 50.325041000000056,
+          "terminalPhases": {
+            "childStartupMs": 37.511962890625,
+            "childWriteMs": 3.497802734375,
+            "postWriteTransitMs": 7.774658203125,
+            "completionPollMs": 1.5439453125
+          }
+        },
+        {
+          "status": 178.4821660000007,
+          "diff": 22.246750000000247,
+          "history": 97.55566700000054,
+          "terminalOutput": 51.16908300000068,
+          "terminalPhases": {
+            "childStartupMs": 40.14794921875,
+            "childWriteMs": 2.880615234375,
+            "postWriteTransitMs": 6.667236328125,
+            "completionPollMs": 1.477783203125
+          }
+        },
+        {
+          "status": 163.86562500000036,
+          "diff": 24.76733299999978,
+          "history": 46.539458000000195,
+          "terminalOutput": 49.63008300000001,
+          "terminalPhases": {
+            "childStartupMs": 38.1728515625,
+            "childWriteMs": 4.325439453125,
+            "postWriteTransitMs": 5.690185546875,
+            "completionPollMs": 1.44482421875
+          }
+        },
+        {
+          "status": 175.75337499999932,
+          "diff": 23.643208000000413,
+          "history": 47.68262499999946,
+          "terminalOutput": 45.770040999999765,
+          "terminalPhases": {
+            "childStartupMs": 35.998046875,
+            "childWriteMs": 3.361328125,
+            "postWriteTransitMs": 6.389404296875,
+            "completionPollMs": 0.0234375
+          }
+        },
+        {
+          "status": 161.8539579999997,
+          "diff": 22.85925000000043,
+          "history": 45.16833399999996,
+          "terminalOutput": 47.07141700000011,
+          "terminalPhases": {
+            "childStartupMs": 38.048828125,
+            "childWriteMs": 3.37109375,
+            "postWriteTransitMs": 5.5361328125,
+            "completionPollMs": 0.1181640625
+          }
+        },
+        {
+          "status": 166.8256250000004,
+          "diff": 24.617040999999517,
+          "history": 44.248875000000226,
+          "terminalOutput": 45.9487079999999,
+          "terminalPhases": {
+            "childStartupMs": 36.751708984375,
+            "childWriteMs": 3.1025390625,
+            "postWriteTransitMs": 5.931396484375,
+            "completionPollMs": 0.1650390625
+          }
+        },
+        {
+          "status": 161.10570899999948,
+          "diff": 23.26208299999962,
+          "history": 48.44279099999949,
+          "terminalOutput": 55.460957999999664,
+          "terminalPhases": {
+            "childStartupMs": 42.85205078125,
+            "childWriteMs": 3.110107421875,
+            "postWriteTransitMs": 7.9365234375,
+            "completionPollMs": 1.568359375
+          }
+        },
+        {
+          "status": 176.13479199999892,
+          "diff": 23.49437500000022,
+          "history": 49.18854199999987,
+          "terminalOutput": 42.075417000000016,
+          "terminalPhases": {
+            "childStartupMs": 33.816650390625,
+            "childWriteMs": 3.03662109375,
+            "postWriteTransitMs": 4.916748046875,
+            "completionPollMs": 0.3076171875
+          }
+        },
+        {
+          "status": 163.2189159999998,
+          "diff": 23.46820899999875,
+          "history": 47.37183399999958,
+          "terminalOutput": 47.07266600000003,
+          "terminalPhases": {
+            "childStartupMs": 36.851318359375,
+            "childWriteMs": 3.13427734375,
+            "postWriteTransitMs": 5.6162109375,
+            "completionPollMs": 1.4736328125
+          }
+        },
+        {
+          "status": 165.15341699999954,
+          "diff": 23.836457999999766,
+          "history": 44.24495899999965,
+          "terminalOutput": 49.03508299999885,
+          "terminalPhases": {
+            "childStartupMs": 35.53271484375,
+            "childWriteMs": 3.58251953125,
+            "postWriteTransitMs": 8.480712890625,
+            "completionPollMs": 1.4423828125
+          }
+        },
+        {
+          "status": 165.64487499999996,
+          "diff": 23.936499999999796,
+          "history": 61.033166999999594,
+          "terminalOutput": 50.90479099999902,
+          "terminalPhases": {
+            "childStartupMs": 38.13232421875,
+            "childWriteMs": 1.97119140625,
+            "postWriteTransitMs": 9.132080078125,
+            "completionPollMs": 1.672607421875
+          }
+        },
+        {
+          "status": 167.75237500000003,
+          "diff": 23.784834000000046,
+          "history": 48.414292000001296,
+          "terminalOutput": 45.98145900000054,
+          "terminalPhases": {
+            "childStartupMs": 35.497314453125,
+            "childWriteMs": 3.74951171875,
+            "postWriteTransitMs": 6.58056640625,
+            "completionPollMs": 0.156494140625
+          }
+        },
+        {
+          "status": 165.23004199999923,
+          "diff": 24.41545799999949,
+          "history": 45.62629199999901,
+          "terminalOutput": 44.3665830000009,
+          "terminalPhases": {
+            "childStartupMs": 35.565673828125,
+            "childWriteMs": 3.647216796875,
+            "postWriteTransitMs": 5.1337890625,
+            "completionPollMs": 0.022216796875
+          }
+        },
+        {
+          "status": 168.3523750000004,
+          "diff": 24.676124999999956,
+          "history": 47.78449999999975,
+          "terminalOutput": 43.70850000000064,
+          "terminalPhases": {
+            "childStartupMs": 35.679443359375,
+            "childWriteMs": 2.813720703125,
+            "postWriteTransitMs": 5.100830078125,
+            "completionPollMs": 0.1181640625
+          }
+        },
+        {
+          "status": 166.13487499999974,
+          "diff": 22.62462499999856,
+          "history": 50.565332999998645,
+          "terminalOutput": 171.05862499999967,
+          "terminalPhases": {
+            "childStartupMs": 137.281982421875,
+            "childWriteMs": 27.49609375,
+            "postWriteTransitMs": 4.860107421875,
+            "completionPollMs": 1.423828125
+          }
+        },
+        {
+          "status": 181.6971250000006,
+          "diff": 26.132332999999562,
+          "history": 45.655249999999796,
+          "terminalOutput": 46.845375000000786,
+          "terminalPhases": {
+            "childStartupMs": 35.16845703125,
+            "childWriteMs": 3.4267578125,
+            "postWriteTransitMs": 6.790283203125,
+            "completionPollMs": 1.462890625
+          }
+        },
+        {
+          "status": 170.18258400000013,
+          "diff": 73.49825000000055,
+          "history": 55.52729200000067,
+          "terminalOutput": 47.713292000000365,
+          "terminalPhases": {
+            "childStartupMs": 34.5595703125,
+            "childWriteMs": 6.360107421875,
+            "postWriteTransitMs": 5.3193359375,
+            "completionPollMs": 1.479736328125
+          }
+        },
+        {
+          "status": 166.9345000000012,
+          "diff": 27.259374999999636,
+          "history": 57.56600000000071,
+          "terminalOutput": 44.30883399999948,
+          "terminalPhases": {
+            "childStartupMs": 35.6103515625,
+            "childWriteMs": 3.321533203125,
+            "postWriteTransitMs": 5.26123046875,
+            "completionPollMs": 0.118896484375
+          }
+        },
+        {
+          "status": 162.57187499999964,
+          "diff": 23.454750000000786,
+          "history": 42.8013749999991,
+          "terminalOutput": 44.92091700000128,
+          "terminalPhases": {
+            "childStartupMs": 34.80224609375,
+            "childWriteMs": 3.404052734375,
+            "postWriteTransitMs": 5.211669921875,
+            "completionPollMs": 1.50830078125
+          }
+        },
+        {
+          "status": 166.89987500000097,
+          "diff": 24.78466600000138,
+          "history": 45.16075000000092,
+          "terminalOutput": 41.955040999999255,
+          "terminalPhases": {
+            "childStartupMs": 33.301513671875,
+            "childWriteMs": 3.12646484375,
+            "postWriteTransitMs": 5.5029296875,
+            "completionPollMs": 0.02734375
+          }
+        },
+        {
+          "status": 162.65683300000092,
+          "diff": 25.499374999999418,
+          "history": 50.36375000000044,
+          "terminalOutput": 46.73091700000077,
+          "terminalPhases": {
+            "childStartupMs": 35.797119140625,
+            "childWriteMs": 3.267333984375,
+            "postWriteTransitMs": 6.24658203125,
+            "completionPollMs": 1.423828125
+          }
+        },
+        {
+          "status": 174.82541700000002,
+          "diff": 23.625083999999333,
+          "history": 41.29862499999945,
+          "terminalOutput": 46.14979200000016,
+          "terminalPhases": {
+            "childStartupMs": 35.750244140625,
+            "childWriteMs": 2.000244140625,
+            "postWriteTransitMs": 6.8447265625,
+            "completionPollMs": 1.559814453125
+          }
+        },
+        {
+          "status": 173.7507080000014,
+          "diff": 22.10466699999961,
+          "history": 51.39966699999968,
+          "terminalOutput": 47.93870900000002,
+          "terminalPhases": {
+            "childStartupMs": 37.904296875,
+            "childWriteMs": 2.701171875,
+            "postWriteTransitMs": 5.853515625,
+            "completionPollMs": 1.48388671875
+          }
+        },
+        {
+          "status": 166.2041250000002,
+          "diff": 23.880208000000493,
+          "history": 49.01991699999962,
+          "terminalOutput": 48.9404169999998,
+          "terminalPhases": {
+            "childStartupMs": 39.444580078125,
+            "childWriteMs": 3.140625,
+            "postWriteTransitMs": 4.89208984375,
+            "completionPollMs": 1.46630859375
+          }
+        },
+        {
+          "status": 161.03862499999923,
+          "diff": 24.768874999999753,
+          "history": 51.22633400000086,
+          "terminalOutput": 51.03412500000013,
+          "terminalPhases": {
+            "childStartupMs": 40.052978515625,
+            "childWriteMs": 3.97216796875,
+            "postWriteTransitMs": 6.906005859375,
+            "completionPollMs": 0.106201171875
+          }
+        }
+      ],
+      "nodeMaxRssKiB": 141840,
+      "peakRssKiB": 208208,
+      "peakProcesses": 7,
+      "remainingProcesses": []
+    },
+    {
+      "name": "lfs",
+      "candidate": false,
+      "loadBefore": [
+        11.349609375,
+        13.72705078125,
+        12.646484375
+      ],
+      "loadAfter": [
+        18.69970703125,
+        15.123046875,
+        13.15625
+      ],
+      "rows": [
+        {
+          "status": 221.40683400000012,
+          "diff": 30.35945800000013,
+          "history": 46.57416699999999,
+          "terminalOutput": 49.88525000000004,
+          "terminalPhases": {
+            "childStartupMs": 34.613525390625,
+            "childWriteMs": 7.7998046875,
+            "postWriteTransitMs": 7.436767578125,
+            "completionPollMs": 0.118896484375
+          }
+        },
+        {
+          "status": 259.486584,
+          "diff": 26.334457999999813,
+          "history": 60.875999999999976,
+          "terminalOutput": 56.587582999999995,
+          "terminalPhases": {
+            "childStartupMs": 42.197021484375,
+            "childWriteMs": 3.82421875,
+            "postWriteTransitMs": 9.017822265625,
+            "completionPollMs": 1.65869140625
+          }
+        },
+        {
+          "status": 236.58849999999984,
+          "diff": 25.605542000000014,
+          "history": 51.60575000000017,
+          "terminalOutput": 45.98512500000015,
+          "terminalPhases": {
+            "childStartupMs": 34.16845703125,
+            "childWriteMs": 5.052001953125,
+            "postWriteTransitMs": 6.540771484375,
+            "completionPollMs": 0.2353515625
+          }
+        },
+        {
+          "status": 190.78808400000025,
+          "diff": 24.525666,
+          "history": 55.53187500000013,
+          "terminalOutput": 49.164582999999766,
+          "terminalPhases": {
+            "childStartupMs": 36.27392578125,
+            "childWriteMs": 4.99609375,
+            "postWriteTransitMs": 6.405517578125,
+            "completionPollMs": 1.501708984375
+          }
+        },
+        {
+          "status": 227.97220800000014,
+          "diff": 28.22366600000032,
+          "history": 57.258332999999766,
+          "terminalOutput": 51.54616699999997,
+          "terminalPhases": {
+            "childStartupMs": 35.6201171875,
+            "childWriteMs": 3.763427734375,
+            "postWriteTransitMs": 10.600830078125,
+            "completionPollMs": 1.573486328125
+          }
+        },
+        {
+          "status": 236.25774999999976,
+          "diff": 23.110791999999947,
+          "history": 47.83183300000019,
+          "terminalOutput": 61.475582999999915,
+          "terminalPhases": {
+            "childStartupMs": 42.90283203125,
+            "childWriteMs": 3.838134765625,
+            "postWriteTransitMs": 14.197265625,
+            "completionPollMs": 0.55224609375
+          }
+        },
+        {
+          "status": 226.94229199999972,
+          "diff": 26.0295000000001,
+          "history": 54.601708000000144,
+          "terminalOutput": 53.062167000000045,
+          "terminalPhases": {
+            "childStartupMs": 38.648681640625,
+            "childWriteMs": 5.4853515625,
+            "postWriteTransitMs": 8.781982421875,
+            "completionPollMs": 0.157470703125
+          }
+        },
+        {
+          "status": 204.70512499999995,
+          "diff": 25.047999999999774,
+          "history": 55.29762500000015,
+          "terminalOutput": 47.06987499999968,
+          "terminalPhases": {
+            "childStartupMs": 34.393798828125,
+            "childWriteMs": 3.878173828125,
+            "postWriteTransitMs": 7.329833984375,
+            "completionPollMs": 1.480712890625
+          }
+        },
+        {
+          "status": 184.04050000000007,
+          "diff": 22.93791699999929,
+          "history": 47.28454200000033,
+          "terminalOutput": 47.18162500000017,
+          "terminalPhases": {
+            "childStartupMs": 35.109619140625,
+            "childWriteMs": 4.3193359375,
+            "postWriteTransitMs": 6.284423828125,
+            "completionPollMs": 1.484130859375
+          }
+        },
+        {
+          "status": 233.1295,
+          "diff": 50.755583999999544,
+          "history": 51.3628749999998,
+          "terminalOutput": 58.26916699999947,
+          "terminalPhases": {
+            "childStartupMs": 38.84814453125,
+            "childWriteMs": 5.654541015625,
+            "postWriteTransitMs": 13.197265625,
+            "completionPollMs": 0.59033203125
+          }
+        },
+        {
+          "status": 243.86716700000034,
+          "diff": 23.037750000000415,
+          "history": 42.628333000000566,
+          "terminalOutput": 47.43566700000065,
+          "terminalPhases": {
+            "childStartupMs": 38.117919921875,
+            "childWriteMs": 2.7509765625,
+            "postWriteTransitMs": 6.105224609375,
+            "completionPollMs": 0.468505859375
+          }
+        },
+        {
+          "status": 216.38079199999993,
+          "diff": 23.925084000000425,
+          "history": 51.1600840000001,
+          "terminalOutput": 51.99045800000022,
+          "terminalPhases": {
+            "childStartupMs": 35.977294921875,
+            "childWriteMs": 5.243896484375,
+            "postWriteTransitMs": 9.291259765625,
+            "completionPollMs": 1.4814453125
+          }
+        },
+        {
+          "status": 204.55004199999985,
+          "diff": 33.86079199999949,
+          "history": 53.172207999999955,
+          "terminalOutput": 51.15612500000043,
+          "terminalPhases": {
+            "childStartupMs": 38.647216796875,
+            "childWriteMs": 3.828857421875,
+            "postWriteTransitMs": 6.611328125,
+            "completionPollMs": 2.075439453125
+          }
+        },
+        {
+          "status": 219.45641699999942,
+          "diff": 24.83720799999992,
+          "history": 48.17970800000057,
+          "terminalOutput": 58.167958,
+          "terminalPhases": {
+            "childStartupMs": 36.58984375,
+            "childWriteMs": 4.189697265625,
+            "postWriteTransitMs": 15.769775390625,
+            "completionPollMs": 1.623046875
+          }
+        },
+        {
+          "status": 188.7444999999998,
+          "diff": 23.549999999999272,
+          "history": 50.71241700000064,
+          "terminalOutput": 45.21937499999967,
+          "terminalPhases": {
+            "childStartupMs": 34.18017578125,
+            "childWriteMs": 3.556640625,
+            "postWriteTransitMs": 5.99853515625,
+            "completionPollMs": 1.48779296875
+          }
+        },
+        {
+          "status": 198.78279100000054,
+          "diff": 25.407000000000153,
+          "history": 57.757290999999896,
+          "terminalOutput": 50.75212499999998,
+          "terminalPhases": {
+            "childStartupMs": 38.266845703125,
+            "childWriteMs": 2.939208984375,
+            "postWriteTransitMs": 8.05029296875,
+            "completionPollMs": 1.498779296875
+          }
+        },
+        {
+          "status": 194.4702499999994,
+          "diff": 23.173375000000306,
+          "history": 46.090917000000445,
+          "terminalOutput": 44.4066670000002,
+          "terminalPhases": {
+            "childStartupMs": 35.123779296875,
+            "childWriteMs": 3.152099609375,
+            "postWriteTransitMs": 6.09912109375,
+            "completionPollMs": 0.0341796875
+          }
+        },
+        {
+          "status": 188.027333,
+          "diff": 23.53954199999953,
+          "history": 46.240875000000415,
+          "terminalOutput": 51.182834000000184,
+          "terminalPhases": {
+            "childStartupMs": 37.293212890625,
+            "childWriteMs": 2.2001953125,
+            "postWriteTransitMs": 10.18994140625,
+            "completionPollMs": 1.502197265625
+          }
+        },
+        {
+          "status": 201.91575000000012,
+          "diff": 25.159583999999995,
+          "history": 51.00945800000045,
+          "terminalOutput": 44.83591699999943,
+          "terminalPhases": {
+            "childStartupMs": 34.6845703125,
+            "childWriteMs": 3.704833984375,
+            "postWriteTransitMs": 6.424560546875,
+            "completionPollMs": 0.02392578125
+          }
+        },
+        {
+          "status": 198.5873329999995,
+          "diff": 23.171834000000672,
+          "history": 47.357332999999926,
+          "terminalOutput": 50.085791999999856,
+          "terminalPhases": {
+            "childStartupMs": 36.1220703125,
+            "childWriteMs": 2.5849609375,
+            "postWriteTransitMs": 8.42626953125,
+            "completionPollMs": 2.957275390625
+          }
+        },
+        {
+          "status": 181.83795800000007,
+          "diff": 22.925167000001238,
+          "history": 50.6606670000001,
+          "terminalOutput": 43.976457999999184,
+          "terminalPhases": {
+            "childStartupMs": 33.73486328125,
+            "childWriteMs": 3.646728515625,
+            "postWriteTransitMs": 5.057373046875,
+            "completionPollMs": 1.542724609375
+          }
+        },
+        {
+          "status": 198.3166250000013,
+          "diff": 25.36945900000137,
+          "history": 45.83720900000117,
+          "terminalOutput": 50.86554099999921,
+          "terminalPhases": {
+            "childStartupMs": 40.302978515625,
+            "childWriteMs": 3.29541015625,
+            "postWriteTransitMs": 5.818603515625,
+            "completionPollMs": 1.45166015625
+          }
+        },
+        {
+          "status": 205.02799999999843,
+          "diff": 23.69037500000013,
+          "history": 47.94408300000032,
+          "terminalOutput": 43.99970899999971,
+          "terminalPhases": {
+            "childStartupMs": 33.4404296875,
+            "childWriteMs": 2.56591796875,
+            "postWriteTransitMs": 6.538330078125,
+            "completionPollMs": 1.458251953125
+          }
+        },
+        {
+          "status": 215.5096250000006,
+          "diff": 24.38145799999984,
+          "history": 47.358916999999565,
+          "terminalOutput": 47.25616699999955,
+          "terminalPhases": {
+            "childStartupMs": 35.72900390625,
+            "childWriteMs": 3.133056640625,
+            "postWriteTransitMs": 6.8369140625,
+            "completionPollMs": 1.56201171875
+          }
+        },
+        {
+          "status": 226.316334000001,
+          "diff": 26.827916000000187,
+          "history": 55.27904200000012,
+          "terminalOutput": 46.29783300000054,
+          "terminalPhases": {
+            "childStartupMs": 34.879150390625,
+            "childWriteMs": 3.794677734375,
+            "postWriteTransitMs": 6.137939453125,
+            "completionPollMs": 1.490966796875
+          }
+        },
+        {
+          "status": 197.8805420000008,
+          "diff": 26.29700000000048,
+          "history": 59.4471250000006,
+          "terminalOutput": 47.453459000000294,
+          "terminalPhases": {
+            "childStartupMs": 36.154052734375,
+            "childWriteMs": 2.813720703125,
+            "postWriteTransitMs": 7.039306640625,
+            "completionPollMs": 1.449462890625
+          }
+        },
+        {
+          "status": 216.72254200000134,
+          "diff": 24.214125000000422,
+          "history": 43.9247919999998,
+          "terminalOutput": 45.73833300000115,
+          "terminalPhases": {
+            "childStartupMs": 35.070068359375,
+            "childWriteMs": 2.89453125,
+            "postWriteTransitMs": 7.49658203125,
+            "completionPollMs": 0.282958984375
+          }
+        },
+        {
+          "status": 246.21879099999933,
+          "diff": 24.554709000000003,
+          "history": 43.772500000000946,
+          "terminalOutput": 47.902333,
+          "terminalPhases": {
+            "childStartupMs": 34.2802734375,
+            "childWriteMs": 3.23486328125,
+            "postWriteTransitMs": 8.927490234375,
+            "completionPollMs": 1.464599609375
+          }
+        },
+        {
+          "status": 180.4754159999993,
+          "diff": 23.505875000000742,
+          "history": 46.42262499999924,
+          "terminalOutput": 44.49770900000112,
+          "terminalPhases": {
+            "childStartupMs": 34.593017578125,
+            "childWriteMs": 1.870361328125,
+            "postWriteTransitMs": 6.614013671875,
+            "completionPollMs": 1.423828125
+          }
+        },
+        {
+          "status": 189.70887500000026,
+          "diff": 22.598957999998674,
+          "history": 57.515041000000565,
+          "terminalOutput": 43.86620799999946,
+          "terminalPhases": {
+            "childStartupMs": 33.976806640625,
+            "childWriteMs": 2.53564453125,
+            "postWriteTransitMs": 5.83837890625,
+            "completionPollMs": 1.522216796875
+          }
+        },
+        {
+          "status": 184.88150000000132,
+          "diff": 24.630457999999635,
+          "history": 50.44454200000109,
+          "terminalOutput": 43.77762499999881,
+          "terminalPhases": {
+            "childStartupMs": 34.443603515625,
+            "childWriteMs": 2.8310546875,
+            "postWriteTransitMs": 5.0224609375,
+            "completionPollMs": 1.485595703125
+          }
+        },
+        {
+          "status": 183.66958300000078,
+          "diff": 22.42358299999978,
+          "history": 51.63720900000044,
+          "terminalOutput": 45.39775000000009,
+          "terminalPhases": {
+            "childStartupMs": 35.119873046875,
+            "childWriteMs": 2.671630859375,
+            "postWriteTransitMs": 6.121337890625,
+            "completionPollMs": 1.488525390625
+          }
+        },
+        {
+          "status": 222.6215830000001,
+          "diff": 28.516083999998955,
+          "history": 57.3013749999991,
+          "terminalOutput": 53.977209000000585,
+          "terminalPhases": {
+            "childStartupMs": 39.3212890625,
+            "childWriteMs": 3.005126953125,
+            "postWriteTransitMs": 10.23974609375,
+            "completionPollMs": 1.413818359375
+          }
+        },
+        {
+          "status": 199.30466699999852,
+          "diff": 33.02491699999882,
+          "history": 53.57033300000148,
+          "terminalOutput": 47.39183400000002,
+          "terminalPhases": {
+            "childStartupMs": 36.771240234375,
+            "childWriteMs": 2.56787109375,
+            "postWriteTransitMs": 6.434814453125,
+            "completionPollMs": 1.625244140625
+          }
+        },
+        {
+          "status": 181.62391600000046,
+          "diff": 23.775166999999783,
+          "history": 43.13045899999997,
+          "terminalOutput": 45.18583299999955,
+          "terminalPhases": {
+            "childStartupMs": 35.64306640625,
+            "childWriteMs": 3.202392578125,
+            "postWriteTransitMs": 4.877685546875,
+            "completionPollMs": 1.466064453125
+          }
+        },
+        {
+          "status": 191.77970800000003,
+          "diff": 23.19745800000055,
+          "history": 54.918125000000146,
+          "terminalOutput": 44.27149999999892,
+          "terminalPhases": {
+            "childStartupMs": 35.232421875,
+            "childWriteMs": 2.083251953125,
+            "postWriteTransitMs": 5.473876953125,
+            "completionPollMs": 1.48681640625
+          }
+        },
+        {
+          "status": 191.1346250000006,
+          "diff": 23.65083400000003,
+          "history": 43.5473750000001,
+          "terminalOutput": 47.36558299999888,
+          "terminalPhases": {
+            "childStartupMs": 36.662353515625,
+            "childWriteMs": 3.058837890625,
+            "postWriteTransitMs": 6.08544921875,
+            "completionPollMs": 1.56396484375
+          }
+        },
+        {
+          "status": 190.51766600000155,
+          "diff": 30.87800000000061,
+          "history": 47.73608299999978,
+          "terminalOutput": 47.44595799999843,
+          "terminalPhases": {
+            "childStartupMs": 39.11669921875,
+            "childWriteMs": 2.76953125,
+            "postWriteTransitMs": 5.358154296875,
+            "completionPollMs": 0.205810546875
+          }
+        },
+        {
+          "status": 237.78741699999955,
+          "diff": 23.44287500000064,
+          "history": 49.80633300000045,
+          "terminalOutput": 46.14679099999921,
+          "terminalPhases": {
+            "childStartupMs": 36.146240234375,
+            "childWriteMs": 2.999267578125,
+            "postWriteTransitMs": 5.32666015625,
+            "completionPollMs": 1.682861328125
+          }
+        },
+        {
+          "status": 186.61791699999958,
+          "diff": 22.501459000000978,
+          "history": 48.05604200000016,
+          "terminalOutput": 49.05512500000077,
+          "terminalPhases": {
+            "childStartupMs": 39.032958984375,
+            "childWriteMs": 3.041015625,
+            "postWriteTransitMs": 5.5283203125,
+            "completionPollMs": 1.456787109375
+          }
+        },
+        {
+          "status": 213.60820799999965,
+          "diff": 24.011459000001196,
+          "history": 58.19179199999962,
+          "terminalOutput": 46.255333000000974,
+          "terminalPhases": {
+            "childStartupMs": 36.279296875,
+            "childWriteMs": 3.092529296875,
+            "postWriteTransitMs": 5.439453125,
+            "completionPollMs": 1.451416015625
+          }
+        }
+      ],
+      "nodeMaxRssKiB": 148944,
+      "peakRssKiB": 185216,
+      "peakProcesses": 5,
+      "remainingProcesses": []
+    },
+    {
+      "name": "lfs",
+      "candidate": true,
+      "loadBefore": [
+        18.69970703125,
+        15.123046875,
+        13.15625
+      ],
+      "loadAfter": [
+        16.91455078125,
+        14.89013671875,
+        13.1064453125
+      ],
+      "rows": [
+        {
+          "status": 177.879208,
+          "diff": 9.36591599999997,
+          "history": 33.20454200000006,
+          "terminalOutput": 42.51320899999996,
+          "terminalPhases": {
+            "childStartupMs": 36.304931640625,
+            "childWriteMs": 4.538818359375,
+            "postWriteTransitMs": 0.26953125,
+            "completionPollMs": 1.479248046875
+          }
+        },
+        {
+          "status": 331.97291699999994,
+          "diff": 16.37779099999989,
+          "history": 35.74566699999991,
+          "terminalOutput": 47.733167000000094,
+          "terminalPhases": {
+            "childStartupMs": 41.60302734375,
+            "childWriteMs": 3.7216796875,
+            "postWriteTransitMs": 1.207275390625,
+            "completionPollMs": 1.2177734375
+          }
+        },
+        {
+          "status": 175.53154100000006,
+          "diff": 7.859042000000045,
+          "history": 32.15337499999987,
+          "terminalOutput": 44.99508300000002,
+          "terminalPhases": {
+            "childStartupMs": 38.474853515625,
+            "childWriteMs": 4.401611328125,
+            "postWriteTransitMs": 0.660888671875,
+            "completionPollMs": 1.47119140625
+          }
+        },
+        {
+          "status": 176.13408299999992,
+          "diff": 9.74587500000007,
+          "history": 35.914374999999836,
+          "terminalOutput": 44.16591600000015,
+          "terminalPhases": {
+            "childStartupMs": 38.375732421875,
+            "childWriteMs": 3.347900390625,
+            "postWriteTransitMs": 0.77978515625,
+            "completionPollMs": 1.682861328125
+          }
+        },
+        {
+          "status": 190.84491700000012,
+          "diff": 10.373166999999967,
+          "history": 26.670624999999973,
+          "terminalOutput": 48.821542000000136,
+          "terminalPhases": {
+            "childStartupMs": 42.583251953125,
+            "childWriteMs": 3.617919921875,
+            "postWriteTransitMs": 1.1728515625,
+            "completionPollMs": 1.460205078125
+          }
+        },
+        {
+          "status": 180.23054200000024,
+          "diff": 7.2433750000000146,
+          "history": 26.73949999999968,
+          "terminalOutput": 51.661749999999756,
+          "terminalPhases": {
+            "childStartupMs": 43.92041015625,
+            "childWriteMs": 5.767333984375,
+            "postWriteTransitMs": 0.4775390625,
+            "completionPollMs": 1.514404296875
+          }
+        },
+        {
+          "status": 197.64312500000005,
+          "diff": 8.8881250000004,
+          "history": 31.59958400000005,
+          "terminalOutput": 44.88945899999999,
+          "terminalPhases": {
+            "childStartupMs": 39.23046875,
+            "childWriteMs": 3.56103515625,
+            "postWriteTransitMs": 0.673828125,
+            "completionPollMs": 1.442138671875
+          }
+        },
+        {
+          "status": 168.0561670000002,
+          "diff": 7.565874999999778,
+          "history": 32.32950000000028,
+          "terminalOutput": 41.5248330000004,
+          "terminalPhases": {
+            "childStartupMs": 37.374267578125,
+            "childWriteMs": 2.717041015625,
+            "postWriteTransitMs": 1.390625,
+            "completionPollMs": 0.051025390625
+          }
+        },
+        {
+          "status": 224.757834,
+          "diff": 7.630083999999897,
+          "history": 25.529790999999932,
+          "terminalOutput": 44.38516699999991,
+          "terminalPhases": {
+            "childStartupMs": 38.412353515625,
+            "childWriteMs": 2.1748046875,
+            "postWriteTransitMs": 2.426513671875,
+            "completionPollMs": 1.38623046875
+          }
+        },
+        {
+          "status": 177.0788749999997,
+          "diff": 8.250417000000198,
+          "history": 35.05383299999994,
+          "terminalOutput": 44.06391600000006,
+          "terminalPhases": {
+            "childStartupMs": 39.659912109375,
+            "childWriteMs": 2.885498046875,
+            "postWriteTransitMs": 1.468505859375,
+            "completionPollMs": 0.0654296875
+          }
+        },
+        {
+          "status": 203.24408399999993,
+          "diff": 8.89620799999966,
+          "history": 31.537624999999935,
+          "terminalOutput": 46.972541999999976,
+          "terminalPhases": {
+            "childStartupMs": 37.80126953125,
+            "childWriteMs": 8.486328125,
+            "postWriteTransitMs": 0.511474609375,
+            "completionPollMs": 0.190185546875
+          }
+        },
+        {
+          "status": 217.443667,
+          "diff": 7.1625840000006065,
+          "history": 30.955667000000176,
+          "terminalOutput": 49.50450000000001,
+          "terminalPhases": {
+            "childStartupMs": 43.337890625,
+            "childWriteMs": 5.3994140625,
+            "postWriteTransitMs": 0.63037109375,
+            "completionPollMs": 0.1435546875
+          }
+        },
+        {
+          "status": 224.8975420000006,
+          "diff": 7.210166999999274,
+          "history": 30.310875000000124,
+          "terminalOutput": 48.58937499999956,
+          "terminalPhases": {
+            "childStartupMs": 42.974609375,
+            "childWriteMs": 2.754150390625,
+            "postWriteTransitMs": 2.156005859375,
+            "completionPollMs": 0.706787109375
+          }
+        },
+        {
+          "status": 389.6145839999999,
+          "diff": 12.879500000000007,
+          "history": 47.78108299999985,
+          "terminalOutput": 45.579916000000594,
+          "terminalPhases": {
+            "childStartupMs": 39.478759765625,
+            "childWriteMs": 3.8271484375,
+            "postWriteTransitMs": 0.786865234375,
+            "completionPollMs": 1.48974609375
+          }
+        },
+        {
+          "status": 217.90420900000026,
+          "diff": 9.313666000000012,
+          "history": 33.66975000000002,
+          "terminalOutput": 60.9746669999995,
+          "terminalPhases": {
+            "childStartupMs": 44.67333984375,
+            "childWriteMs": 13.24462890625,
+            "postWriteTransitMs": 1.517333984375,
+            "completionPollMs": 1.543212890625
+          }
+        },
+        {
+          "status": 290.16412500000024,
+          "diff": 12.366499999999178,
+          "history": 42.32654199999979,
+          "terminalOutput": 89.55541699999958,
+          "terminalPhases": {
+            "childStartupMs": 59.585693359375,
+            "childWriteMs": 28.320068359375,
+            "postWriteTransitMs": 0.5068359375,
+            "completionPollMs": 1.145263671875
+          }
+        },
+        {
+          "status": 372.03958299999977,
+          "diff": 7.665958000000501,
+          "history": 37.10149999999976,
+          "terminalOutput": 45.73358299999927,
+          "terminalPhases": {
+            "childStartupMs": 39.2421875,
+            "childWriteMs": 4.454833984375,
+            "postWriteTransitMs": 0.59521484375,
+            "completionPollMs": 1.444580078125
+          }
+        },
+        {
+          "status": 216.5881249999993,
+          "diff": 8.338209000000461,
+          "history": 41.16437500000029,
+          "terminalOutput": 53.460000000000036,
+          "terminalPhases": {
+            "childStartupMs": 43.796875,
+            "childWriteMs": 8.68017578125,
+            "postWriteTransitMs": 0.83251953125,
+            "completionPollMs": 0.1533203125
+          }
+        },
+        {
+          "status": 194.23991600000045,
+          "diff": 11.328042000000096,
+          "history": 35.76341600000069,
+          "terminalOutput": 49.07666700000027,
+          "terminalPhases": {
+            "childStartupMs": 43.13037109375,
+            "childWriteMs": 4.108642578125,
+            "postWriteTransitMs": 0.453857421875,
+            "completionPollMs": 1.38720703125
+          }
+        },
+        {
+          "status": 190.57079199999953,
+          "diff": 8.603500000000167,
+          "history": 29.536791999999878,
+          "terminalOutput": 43.73500000000058,
+          "terminalPhases": {
+            "childStartupMs": 39.389404296875,
+            "childWriteMs": 2.86669921875,
+            "postWriteTransitMs": 1.415771484375,
+            "completionPollMs": 0.06494140625
+          }
+        },
+        {
+          "status": 226.791792,
+          "diff": 13.880333000000064,
+          "history": 72.46266600000035,
+          "terminalOutput": 61.92450000000008,
+          "terminalPhases": {
+            "childStartupMs": 52.535400390625,
+            "childWriteMs": 6.715576171875,
+            "postWriteTransitMs": 1.20703125,
+            "completionPollMs": 1.47216796875
+          }
+        },
+        {
+          "status": 210.24408399999993,
+          "diff": 7.39745800000037,
+          "history": 28.71912499999962,
+          "terminalOutput": 46.45762500000001,
+          "terminalPhases": {
+            "childStartupMs": 37.5947265625,
+            "childWriteMs": 6.552978515625,
+            "postWriteTransitMs": 0.888916015625,
+            "completionPollMs": 1.426513671875
+          }
+        },
+        {
+          "status": 180.3827080000001,
+          "diff": 7.419291999998677,
+          "history": 25.271500000000742,
+          "terminalOutput": 44.419457999998485,
+          "terminalPhases": {
+            "childStartupMs": 37.971923828125,
+            "childWriteMs": 2.403564453125,
+            "postWriteTransitMs": 2.661376953125,
+            "completionPollMs": 1.38525390625
+          }
+        },
+        {
+          "status": 234.4148750000004,
+          "diff": 7.378624999999374,
+          "history": 33.36858299999949,
+          "terminalOutput": 44.918541999999434,
+          "terminalPhases": {
+            "childStartupMs": 36.936279296875,
+            "childWriteMs": 6.84130859375,
+            "postWriteTransitMs": 1.07275390625,
+            "completionPollMs": 0.07080078125
+          }
+        },
+        {
+          "status": 170.83820800000103,
+          "diff": 9.277165999999852,
+          "history": 33.94495800000004,
+          "terminalOutput": 42.78583299999991,
+          "terminalPhases": {
+            "childStartupMs": 37.553466796875,
+            "childWriteMs": 2.071533203125,
+            "postWriteTransitMs": 2.808349609375,
+            "completionPollMs": 0.35595703125
+          }
+        },
+        {
+          "status": 207.58474999999999,
+          "diff": 8.317915999999968,
+          "history": 36.50933299999997,
+          "terminalOutput": 48.083041000001685,
+          "terminalPhases": {
+            "childStartupMs": 41.77490234375,
+            "childWriteMs": 3.770751953125,
+            "postWriteTransitMs": 1.066650390625,
+            "completionPollMs": 1.474853515625
+          }
+        },
+        {
+          "status": 193.61662499999875,
+          "diff": 7.269540999999663,
+          "history": 29.464708000001337,
+          "terminalOutput": 45.58787499999926,
+          "terminalPhases": {
+            "childStartupMs": 39.308837890625,
+            "childWriteMs": 4.052978515625,
+            "postWriteTransitMs": 0.7119140625,
+            "completionPollMs": 1.51708984375
+          }
+        },
+        {
+          "status": 198.1239999999998,
+          "diff": 12.81841600000007,
+          "history": 30.467082999999548,
+          "terminalOutput": 42.66954100000112,
+          "terminalPhases": {
+            "childStartupMs": 38.049072265625,
+            "childWriteMs": 3.70654296875,
+            "postWriteTransitMs": 0.880615234375,
+            "completionPollMs": 0.035400390625
+          }
+        },
+        {
+          "status": 173.11545800000022,
+          "diff": 9.167166999999608,
+          "history": 25.594457999999577,
+          "terminalOutput": 42.966207999999824,
+          "terminalPhases": {
+            "childStartupMs": 38.34765625,
+            "childWriteMs": 2.5986328125,
+            "postWriteTransitMs": 1.9169921875,
+            "completionPollMs": 0.105224609375
+          }
+        },
+        {
+          "status": 186.10504199999923,
+          "diff": 7.255290999999488,
+          "history": 32.00895900000069,
+          "terminalOutput": 43.78887499999837,
+          "terminalPhases": {
+            "childStartupMs": 37.346435546875,
+            "childWriteMs": 3.949462890625,
+            "postWriteTransitMs": 1.08056640625,
+            "completionPollMs": 1.415283203125
+          }
+        },
+        {
+          "status": 195.4813749999994,
+          "diff": 8.115125000000262,
+          "history": 30.909874999999374,
+          "terminalOutput": 45.520291000000725,
+          "terminalPhases": {
+            "childStartupMs": 39.1162109375,
+            "childWriteMs": 4.26416015625,
+            "postWriteTransitMs": 0.728515625,
+            "completionPollMs": 1.415771484375
+          }
+        },
+        {
+          "status": 176.0044170000001,
+          "diff": 9.054042000001573,
+          "history": 27.7293750000008,
+          "terminalOutput": 44.96008299999994,
+          "terminalPhases": {
+            "childStartupMs": 37.885498046875,
+            "childWriteMs": 3.5673828125,
+            "postWriteTransitMs": 1.230224609375,
+            "completionPollMs": 2.28125
+          }
+        },
+        {
+          "status": 186.6352079999997,
+          "diff": 8.5189160000009,
+          "history": 32.257541000000856,
+          "terminalOutput": 41.955958000000464,
+          "terminalPhases": {
+            "childStartupMs": 36.685546875,
+            "childWriteMs": 2.618896484375,
+            "postWriteTransitMs": 2.1630859375,
+            "completionPollMs": 0.491455078125
+          }
+        },
+        {
+          "status": 177.34799999999996,
+          "diff": 8.047375000000102,
+          "history": 28.57562499999949,
+          "terminalOutput": 42.735083999999915,
+          "terminalPhases": {
+            "childStartupMs": 37.759033203125,
+            "childWriteMs": 2.47802734375,
+            "postWriteTransitMs": 1.897216796875,
+            "completionPollMs": 0.603271484375
+          }
+        },
+        {
+          "status": 176.14458399999967,
+          "diff": 7.377124999999069,
+          "history": 27.935832999999548,
+          "terminalOutput": 50.35358400000041,
+          "terminalPhases": {
+            "childStartupMs": 37.25732421875,
+            "childWriteMs": 10.668701171875,
+            "postWriteTransitMs": 1.06005859375,
+            "completionPollMs": 1.373291015625
+          }
+        },
+        {
+          "status": 203.37137500000063,
+          "diff": 11.38708299999962,
+          "history": 28.916832999999315,
+          "terminalOutput": 44.55866700000115,
+          "terminalPhases": {
+            "childStartupMs": 39.933349609375,
+            "childWriteMs": 3.99658203125,
+            "postWriteTransitMs": 0.52001953125,
+            "completionPollMs": 0.111083984375
+          }
+        },
+        {
+          "status": 212.7453749999986,
+          "diff": 7.426666999999725,
+          "history": 29.56041600000026,
+          "terminalOutput": 44.73058300000048,
+          "terminalPhases": {
+            "childStartupMs": 37.861083984375,
+            "childWriteMs": 4.28076171875,
+            "postWriteTransitMs": 1.165283203125,
+            "completionPollMs": 1.425537109375
+          }
+        },
+        {
+          "status": 172.4018329999999,
+          "diff": 7.3851250000006985,
+          "history": 26.982041000001118,
+          "terminalOutput": 41.92362499999945,
+          "terminalPhases": {
+            "childStartupMs": 37.48095703125,
+            "childWriteMs": 2.7880859375,
+            "postWriteTransitMs": 1.620849609375,
+            "completionPollMs": 0.03564453125
+          }
+        },
+        {
+          "status": 245.84983400000056,
+          "diff": 6.9962500000001455,
+          "history": 28.394333000000188,
+          "terminalOutput": 44.613250000000335,
+          "terminalPhases": {
+            "childStartupMs": 38.195068359375,
+            "childWriteMs": 1.97119140625,
+            "postWriteTransitMs": 3.001220703125,
+            "completionPollMs": 1.44873046875
+          }
+        },
+        {
+          "status": 243.5057909999996,
+          "diff": 7.608625000000757,
+          "history": 25.66766599999937,
+          "terminalOutput": 45.17537500000071,
+          "terminalPhases": {
+            "childStartupMs": 38.854736328125,
+            "childWriteMs": 3.252197265625,
+            "postWriteTransitMs": 1.54833984375,
+            "completionPollMs": 1.5244140625
+          }
+        },
+        {
+          "status": 198.63724999999977,
+          "diff": 7.474040999999488,
+          "history": 36.84612500000003,
+          "terminalOutput": 47.087250000000495,
+          "terminalPhases": {
+            "childStartupMs": 40.66015625,
+            "childWriteMs": 1.709716796875,
+            "postWriteTransitMs": 3.279052734375,
+            "completionPollMs": 1.4423828125
+          }
+        }
+      ],
+      "nodeMaxRssKiB": 65456,
+      "peakRssKiB": 207280,
+      "peakProcesses": 6,
+      "remainingProcesses": []
+    }
+  ]
+}

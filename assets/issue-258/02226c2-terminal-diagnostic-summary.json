@@ -1,0 +1,100 @@
+{
+  "scope": "Diagnostic only, not a release gate: added PTY child timestamps, 41 warm cycles including the first; only large-file/LFS, order reversed for second profile; no full cold or four-profile matrix; 25ms process sampler retained. No Chromium/SSH/OS-cold timing.",
+  "baselineSource": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "measuredAgentPackageSource": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
+  "checkoutSourceAtEnd": "1d04adf04d98fb0f3dac8cf7aeee105169449304",
+  "releaseGatePassClaimed": false,
+  "rows": [
+    {
+      "profile": "large-file",
+      "candidate": true,
+      "cycles": 41,
+      "statusP95Ms": 172.1034579999996,
+      "terminalP95Ms": 52.69950000000017,
+      "childStartupMsP95": 45.915283203125,
+      "childWriteMsP95": 5.9091796875,
+      "postWriteTransitMsP95": 2.4990234375,
+      "completionPollMsP95": 1.542724609375,
+      "loadBefore": [
+        11.25634765625,
+        14.0419921875,
+        12.71044921875
+      ],
+      "loadAfter": [
+        11.13623046875,
+        13.9248046875,
+        12.68408203125
+      ]
+    },
+    {
+      "profile": "large-file",
+      "candidate": false,
+      "cycles": 41,
+      "statusP95Ms": 178.4821660000007,
+      "terminalP95Ms": 55.09787500000016,
+      "childStartupMsP95": 40.14794921875,
+      "childWriteMsP95": 6.360107421875,
+      "postWriteTransitMsP95": 9.132080078125,
+      "completionPollMsP95": 1.58544921875,
+      "loadBefore": [
+        11.13623046875,
+        13.9248046875,
+        12.68408203125
+      ],
+      "loadAfter": [
+        10.7666015625,
+        13.70068359375,
+        12.625
+      ]
+    },
+    {
+      "profile": "lfs",
+      "candidate": false,
+      "cycles": 41,
+      "statusP95Ms": 243.86716700000034,
+      "terminalP95Ms": 58.167958,
+      "childStartupMsP95": 40.302978515625,
+      "childWriteMsP95": 5.4853515625,
+      "postWriteTransitMsP95": 13.197265625,
+      "completionPollMsP95": 1.682861328125,
+      "loadBefore": [
+        11.349609375,
+        13.72705078125,
+        12.646484375
+      ],
+      "loadAfter": [
+        18.69970703125,
+        15.123046875,
+        13.15625
+      ]
+    },
+    {
+      "profile": "lfs",
+      "candidate": true,
+      "cycles": 41,
+      "statusP95Ms": 331.97291699999994,
+      "terminalP95Ms": 60.9746669999995,
+      "childStartupMsP95": 44.67333984375,
+      "childWriteMsP95": 10.668701171875,
+      "postWriteTransitMsP95": 2.808349609375,
+      "completionPollMsP95": 1.543212890625,
+      "loadBefore": [
+        18.69970703125,
+        15.123046875,
+        13.15625
+      ],
+      "loadAfter": [
+        16.91455078125,
+        14.89013671875,
+        13.1064453125
+      ]
+    }
+  ],
+  "driverSha256": "19d6d9c34dd10dbc10b827aa1bba2cbfe824ca2cfcd65b2335b0f28ac92c46a7",
+  "workerSha256": "007e47286e90ee271027c1bd5440d36e5d251f87044e5c3dc7f702b8e5fe0a31",
+  "observations": [
+    "The instrumented terminal p95 is dominated by command startup and child writes, not the post-write Agent transport phase in these samples.",
+    "LFS candidate status p95 remains slower in this diagnostic; changing host load and fixed ordering prevent a root-cause conclusion.",
+    "Warm markers alter the workload; first samples retained, no cold run, no four-profile gate. Prior full performance failure remains unchanged."
+  ]
+}

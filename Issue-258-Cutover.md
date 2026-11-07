@@ -4,7 +4,7 @@
 
 状态：**未放行**。当前保留旧默认入口、apps/server、packages/ssh-client 与 packages/shared。删旧后的第二轮回归尚未执行。本页给出待执行的步骤；历史四平台安装器回退成功，不等同于正式切换完成。
 
-2026-11-07 当前候选为 `1025e6d`；本机 138 个工作区场景及 58 项单测通过，UI 回执关联 539/888，仍缺 349 个。GitHub 手动触发明确返回账号级 Actions 禁用（HTTP 422）；须先由 GitHub 侧解除，仓库代码或 enabled 开关无法替代。[删旧前实际缺口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1025e6d-gate-missing.json)仍包括完整 P0 逐项回执、性能及当前四平台安装/更新证据；此轮门槛输入仅含本轮 UI，旧 HTTP/模型等证据保留其原 SHA。执行顺序已确认，当前保留在证据门槛；不将缺少证据解释为需要再次批准切换。迁移前副本和原版安装器校验记录继续保留，不启用自动过期删除。
+2026-11-07 当前候选为 `02226c2`；本机 150 个工作区场景及 58 项单测通过，UI 回执关联 559/888，仍缺 329 个。GitHub 手动触发明确返回账号级 Actions 禁用（HTTP 422）；须先由 GitHub 侧解除，仓库代码或 enabled 开关无法替代。[删旧前实际缺口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/02226c2-gate-missing.json)仍包括完整 P0 逐项回执、性能及当前四平台安装/更新证据；此轮门槛输入仅含本轮 UI，旧 HTTP/模型等证据保留其原 SHA。执行顺序已确认，当前保留在证据门槛；不将缺少证据解释为需要再次批准切换。迁移前副本和原版安装器校验记录继续保留，不启用自动过期删除。
 
 ## 版本和权限兼容
 

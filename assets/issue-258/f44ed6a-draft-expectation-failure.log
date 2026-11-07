@@ -1,0 +1,30 @@
+Verified workbench scenario: collection list/overview/collect/grid, one real repository
+Verified workbench scenario: metric drill-down separates total and active repositories; 7/30/90-day commit counts match actual UTC Git commit dates
+Verified workbench scenario: dirty working tree and clean local repository appear in the correct metric, source segment and chart drill-downs
+Verified workbench scenario: date drill-down matches its sole contributing repository; source and activity ranking show the correct memberships
+Verified workbench scenario: language and attention filters, then open the chosen registered working tree from the detail table; Git state is unchanged
+Verified workbench scenario: Markdown relative link opens tracked source; Blame round-trip
+Verified workbench scenario: history row matches HEAD; selected commit exposes real changed files
+Verified workbench scenario: create and switch branch with staged edits; registered tag retains the original commit
+Verified workbench scenario: pointer selection of the current branch keeps filter focus and all Git facts; cancelling toolbar branch creation writes no ref
+Verified workbench scenario: toolbar branch dialog resets cancelled drafts, blocks empty/duplicate names, then creates and checks out exactly the requested ref while retaining staged and unstaged bytes
+Verified workbench scenario: native pointer chooses a filtered branch, switches real Git back and returns focus to its toolbar trigger without altering index or working bytes
+Verified workbench scenario: toolbar PR/MR entry carries the exact current source branch into the review route and leaves Git unchanged
+Verified workbench scenario: cancelling local repository opening retains the saved workspace session and does not create the typed nonexistent directory
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ '/var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-smoke-SiZHHi/change-safety-H90zmb/not-registered'
+- ''
+
+    at module.exports (/Users/clean/Desktop/alune-p8-p9/apps/desktop/dist/app/candidate-change-safety.cjs:94:10)
+    at async module.exports (/Users/clean/Desktop/alune-p8-p9/apps/desktop/dist/app/candidate-workbench.cjs:119:3)
+    at async module.exports (/Users/clean/Desktop/alune-p8-p9/apps/desktop/dist/app/candidate-smoke.cjs:82:7)
+    at async start (/Users/clean/Desktop/alune-p8-p9/apps/desktop/dist/app/main.cjs:449:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: '/var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-smoke-SiZHHi/change-safety-H90zmb/not-registered',
+  expected: '',
+  operator: 'strictEqual',
+  diff: 'simple'
+}

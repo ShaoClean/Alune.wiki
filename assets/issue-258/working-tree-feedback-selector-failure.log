@@ -1,0 +1,73 @@
+Verified workbench scenario: collection list/overview/collect/grid, one real repository
+Verified workbench scenario: metric drill-down separates total and active repositories; 7/30/90-day commit counts match actual UTC Git commit dates
+Verified workbench scenario: dirty working tree and clean local repository appear in the correct metric, source segment and chart drill-downs
+Verified workbench scenario: date drill-down matches its sole contributing repository; source and activity ranking show the correct memberships
+Verified workbench scenario: language and attention filters, then open the chosen registered working tree from the detail table; Git state is unchanged
+Verified workbench scenario: Markdown relative link opens tracked source; Blame round-trip
+Verified workbench scenario: history row matches HEAD; selected commit exposes real changed files
+Verified workbench scenario: create and switch branch with staged edits; registered tag retains the original commit
+Verified workbench scenario: pointer selection of the current branch keeps filter focus and all Git facts; cancelling toolbar branch creation writes no ref
+Verified workbench scenario: toolbar branch dialog resets cancelled drafts, blocks empty/duplicate names, then creates and checks out exactly the requested ref while retaining staged and unstaged bytes
+Verified workbench scenario: native pointer chooses a filtered branch, switches real Git back and returns focus to its toolbar trigger without altering index or working bytes
+Verified workbench scenario: toolbar PR/MR entry carries the exact current source branch into the review route and leaves Git unchanged
+Verified workbench scenario: filtered change list still previews both tracked files across the whole repository; cancellation preserves staged, unstaged, untracked, ignored, nested-repository and other-worktree bytes
+[Error: Candidate UI timeout: [...document.querySelectorAll(".a-dlg-shell [role=alert]")].find(e=>e.getClientRects().length && !e.closest('[inert]')) | [["返回",false]] | candidate Git 仓库
+discard-scope
+工作区
+连接
+0
+仓库
+2
+分支总览
+2
+PR/MR 中心
+本机
+2
+candidate Git 仓库
+discard-scope
+改动
+4
+文件
+提交历史
+分支
+储藏
+远程
+PR/MR
+main
+拉取
+推送
+选择文件以查看差异
+
+选择“改动”中的文件或“提交历史”中的提交，以查看差异和元数据。
+
+改动
+未暂存
+4
+放弃所有更改
+全部暂存
+M
+tracked.txt
+已暂存
+2
+全部取消暂存
+M
+tracked.txt
+提交改动
+修改上一次提交
+2 个文件已暂存
+尚未配置 AI
+仅分析已暂存改动 · 由你确认后提交
+提交已暂存内容 · 2
+本机
+discard-scope
+2
+/private/var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-smoke-zcCYpN/change-safety-ZvL49w/discard-scope
+终端 0
+本机执行
+1
+
+discard-scope
+
+未全部完成
+文件内容、暂存区或分支已变化，未执行放弃操作。请重新确认。（操作 87f5c8cf-93a5-48c2-96af-37ea1dd39d32；请刷新仓库核对结果，请勿重复执行。） 请核对刷新后的状态；连接中断时可能已有部分操作完成。
+返回]

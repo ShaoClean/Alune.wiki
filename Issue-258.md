@@ -328,3 +328,29 @@ ebd76e3 的[Linux/Windows 回执](https://raw.githubusercontent.com/wiki/ShaoCle
 [当前分支再次手动触发](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1025e6d-dispatch.log)仍返回 HTTP 422、`Actions has been disabled for this user`，没有当前四平台作业。本轮没有改变性能路径或重取较好样本，继续保留 `42faf90` 的 76/80 失败和原始阈值；既有包/SSH/模型/HTTP 证据保留 `1ca6c59` 的原 SHA，不重标为本轮执行。
 
 [仅本轮 UI 回执运行完整 P0 门槛](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1025e6d-gate-missing.json)实际非零退出：539/2,758 个 ID 关联、2,219 个未关联，平台及其它门槛未齐。这份输入只含本轮 UI 回执，不能与前轮含 HTTP/模型的 832 个合并关联数直接比较。[放行状态](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/release-readiness.json)仍为 not-approved，默认切换、退役和删旧后回归均未执行。
+
+
+## 02226c2：放弃范围、修改提交恢复与仓库导航（2026-11-07）
+
+候选 [`02226c2`](https://github.com/ShaoClean/Alune/commit/02226c275c8cd79270a5f8c5fcd714a62c4afaed) 只改四份桌面验收源码，业务、前端、Agent/SDK/Git/PTY 源码未变。本轮按既定安排继续本机验收，没有继续排查或手动重试 Actions 禁用原因。
+
+[macOS arm64 原生 write/restore 完整日志](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/02226c2-desktop-ui.log)：**150 个工作区场景**、设置/弹窗/外观和进程重启恢复通过；[桌面单测](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/02226c2-desktop-unit.log) **58/58**。本轮新增十二个场景：
+
+- 新建隔离仓库，同时准备不同的 HEAD/暂存/工作版本、未跟踪文件、忽略文件、嵌套仓库和脏的 linked Worktree。文件列表筛选不缩小“放弃所有更改”预览；取消不写入，预览后并发修改使确认拒绝，显式重读重置确认；仅放弃已跟踪项恢复到索引，扩大范围需重新确认且只删除目标未跟踪文件。HEAD、全部 refs、索引条目、忽略文件、嵌套仓库和另一 Worktree 字节均独立核对。单文件丢弃也验证取消后须重新勾选及恢复精确 staged blob。
+- 修改上次提交遇到真实无效 Git 配置时，提交入口不可用且编辑禁用；恢复原配置、明确重读取得原 HEAD，取消修改过的草稿仍保持 HEAD、索引和工作状态。
+- 取消本地仓库打开不创建路径、不改保存的工作区会话；对照冻结版确认取消后保留路径草稿，重开仍不能把未检查路径当成可打开仓库。原生 Enter 只检查，有效结果再明确打开。
+- 原生键盘打开仓库切换器、筛选到空结果、Escape 返回触发器；重开清空搜索，大小写不敏感筛选后 Down/Enter 打开精确仓库；管理连接入口关闭菜单并导航，完整规范路径筛选后返回原仓库，核对两仓库的 Git 状态及状态栏路径。
+
+[161 条本机回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/02226c2-ui-local-receipts.json)关联 **559/888** 个原 UI 回调，329 个未关联。[与 1025e6d 的差异](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/02226c2-ui-association-delta.json)是新增关联 21 个、本次未关联旧记录中的一个操作完成回调，净增 20；未把旧回执拼入本提交。DiscardChangesDialog **5/5**、AmendCommitDialog **4/4**，RepositorySwitcher **9/10**。这些只是回执关联，不是项目完成率或四平台交集。
+
+[原始回调记录及 72 份桌面 CJS 的提交/运行字节校验](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/02226c2-ui-local-raw.json)保留完整源码 SHA，派生回执只补充原始工件链接，不伪造 CI run。早期失败未计通过：反馈使用对话框结果视图而非内联 alert，preload 保存读取需等待 Promise，P0 取消路径草稿本就保留；导航等待原生焦点/实际按键目标与菜单退场，新增登记路径使用 canonical path，夹具提供实际临时 bare 远端以隔离缺少远端的引导。冻结版行为未因此改写。
+
+### 固定终端阶段诊断，未替代性能门槛
+
+对现有 `42faf90` 官方 Node 22.22.0 独立包与已构建冻结 P0，在 large-file、LFS 两种仓库各执行 41 个同进程循环，保留首样本；每轮仍读真实 status/diff/history、建立 PTY 并输出 64 KiB。新增子进程内开始/写出时间标记，采集客户端收到标记时间；第二种规模反转先后顺序，循环后核对 HEAD/index/status 与无残留观察进程。
+
+[完整诊断原始样本](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/02226c2-terminal-diagnostic-report.json)与[汇总和测量边界](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/02226c2-terminal-diagnostic-summary.json)：候选 large-file/LFS 的终端 p95 为 52.70/60.97 ms，子进程写完到客户端收到的 p95 为 **2.50/2.81 ms**。此批较慢样本主要位于命令启动和子进程写出阶段；不能据此归因先前全部慢样本。LFS status p95 冻结版 243.87 ms、候选 331.97 ms，候选测量前主机 loadavg 从约 11.35 上升至 18.70；实现和系统负载的影响仍未分离。
+
+这是带额外标记、仅两种规模/热态的诊断，**不是完整四规模 20 冷/20 热矩阵，也不申报新的性能通过**。`42faf90` 的 76/80 及四项失败、原始阈值继续保留。驱动和 worker 同目录归档：`02226c2-terminal-diagnostic-driver.cjs`、`02226c2-terminal-diagnostic-ui-worker.cjs`；脚本中的 checkout/冻结目录是本次实际绝对路径，复现需按本机位置设置，包的 manifest 保留实际源码 SHA。
+
+[本轮 UI 部分回执运行完整 P0 门槛](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/02226c2-gate-missing.json)实际非零退出：559/2,758 个 ID 关联，2,199 个未关联。输入仅含本轮 UI，原 HTTP/模型/包/SSH 保留它们的实际执行 SHA；不能将此数与旧混合回执总数直接比较。当前四平台证据、完整功能和性能门槛仍未齐，默认切换、退役和删旧后回归均未执行。
