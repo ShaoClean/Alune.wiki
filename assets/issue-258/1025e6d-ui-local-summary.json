@@ -1,0 +1,857 @@
+{
+  "source": "1025e6d544ff28770b9491521a91a99daa84f0d2",
+  "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
+  "scope": "local macOS arm64 only",
+  "scenarioReceipts": 149,
+  "workbenchScenarios": 138,
+  "associated": 539,
+  "total": 888,
+  "unassociated": 349,
+  "fourPlatformIntersection": 0,
+  "notProjectCompletionRate": true,
+  "groups": [
+    {
+      "file": "apps/web/src/appearance.ts",
+      "associated": 0,
+      "total": 2,
+      "missing": [
+        "ui-listener:apps/web/src/appearance.ts:dark.addEventListener:28",
+        "ui-listener:apps/web/src/appearance.ts:reduced.addEventListener:29"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/AlunePopconfirm.tsx",
+      "associated": 2,
+      "total": 2,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/AmendCommitDialog.tsx",
+      "associated": 2,
+      "total": 4,
+      "missing": [
+        "ui-handler:apps/web/src/components/AmendCommitDialog.tsx:AluneModal.onCancel:62",
+        "ui-handler:apps/web/src/components/AmendCommitDialog.tsx:Button.onClick:74"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/BlameView.tsx",
+      "associated": 9,
+      "total": 13,
+      "missing": [
+        "ui-handler:apps/web/src/components/BlameView.tsx:Button.onClick:90",
+        "ui-handler:apps/web/src/components/BlameView.tsx:Button.onClick:110",
+        "ui-handler:apps/web/src/components/BlameView.tsx:FeedbackNotice.onAction:285",
+        "ui-handler:apps/web/src/components/BlameView.tsx:ErrorState.onRetry:292"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/BranchPicker.tsx",
+      "associated": 13,
+      "total": 13,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/BranchesView.tsx",
+      "associated": 18,
+      "total": 18,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/ChangesView.tsx",
+      "associated": 16,
+      "total": 40,
+      "missing": [
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:442",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:454",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:481",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:493",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:CheckCard.onChange:524",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:AlunePopconfirm.onOpenChange:529",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:AlunePopconfirm.onConfirm:536",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:583",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:615",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:AluneModal.onCancel:641",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:651",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:655",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:OrbButton.onClick:663",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:AluneModal.onCancel:701",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:AluneModal.onOk:702",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:727",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Input.onChange:766",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:ErrorState.onRetry:787",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:Button.onClick:802",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:AmendCommitDialog.onClose:826",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:button.onClick:883",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:FeedbackNotice.onAction:896",
+        "ui-handler:apps/web/src/components/ChangesView.tsx:FeedbackNotice.onAction:904",
+        "ui-object-handler:apps/web/src/components/ChangesView.tsx:onOk:314"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/CodeView.tsx",
+      "associated": 1,
+      "total": 1,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/CollectionViewSwitch.tsx",
+      "associated": 3,
+      "total": 3,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/ConflictOperationBar.tsx",
+      "associated": 1,
+      "total": 5,
+      "missing": [
+        "ui-handler:apps/web/src/components/ConflictOperationBar.tsx:Button.onClick:159",
+        "ui-handler:apps/web/src/components/ConflictOperationBar.tsx:Button.onClick:163",
+        "ui-object-handler:apps/web/src/components/ConflictOperationBar.tsx:onOk:96",
+        "ui-object-handler:apps/web/src/components/ConflictOperationBar.tsx:onOk:116"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/ConflictResolver.tsx",
+      "associated": 2,
+      "total": 7,
+      "missing": [
+        "ui-handler:apps/web/src/components/ConflictResolver.tsx:button.onClick:98",
+        "ui-handler:apps/web/src/components/ConflictResolver.tsx:Button.onClick:310",
+        "ui-handler:apps/web/src/components/ConflictResolver.tsx:Button.onClick:319",
+        "ui-handler:apps/web/src/components/ConflictResolver.tsx:AlunePopconfirm.onConfirm:342",
+        "ui-object-handler:apps/web/src/components/ConflictResolver.tsx:onOk:84"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/CreatePullRequestDialog.tsx",
+      "associated": 4,
+      "total": 14,
+      "missing": [
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:AluneModal.onCancel:185",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Input.onChange:200",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Button.onClick:211",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Button.onClick:230",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Button.onClick:237",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Button.onClick:298",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Button.onClick:304",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Button.onClick:324",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Button.onClick:332",
+        "ui-handler:apps/web/src/components/CreatePullRequestDialog.tsx:Select.onChange:363"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/CreateTagDialog.tsx",
+      "associated": 5,
+      "total": 5,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/DeleteNewFileDialog.tsx",
+      "associated": 3,
+      "total": 3,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/DiffViewer.tsx",
+      "associated": 7,
+      "total": 10,
+      "missing": [
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:dialog.onKeyDown:511",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:dialog.onCancel:515",
+        "ui-handler:apps/web/src/components/DiffViewer.tsx:Segmented.onChange:590"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/DiscardChangesDialog.tsx",
+      "associated": 2,
+      "total": 5,
+      "missing": [
+        "ui-handler:apps/web/src/components/DiscardChangesDialog.tsx:AluneModal.onOk:145",
+        "ui-handler:apps/web/src/components/DiscardChangesDialog.tsx:Button.onClick:170",
+        "ui-handler:apps/web/src/components/DiscardChangesDialog.tsx:CheckCard.onChange:220"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/FilesView.tsx",
+      "associated": 12,
+      "total": 24,
+      "missing": [
+        "ui-handler:apps/web/src/components/FilesView.tsx:CommandButton.onClick:445",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FeedbackNotice.onAction:473",
+        "ui-handler:apps/web/src/components/FilesView.tsx:div.onKeyDown:483",
+        "ui-handler:apps/web/src/components/FilesView.tsx:TreeNotice.onRetry:510",
+        "ui-handler:apps/web/src/components/FilesView.tsx:PanelResizeHandle.onChange:526",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FilePreviewPane.onRetry:541",
+        "ui-handler:apps/web/src/components/FilesView.tsx:FeedbackNotice.onAction:674",
+        "ui-handler:apps/web/src/components/FilesView.tsx:button.onClick:706",
+        "ui-handler:apps/web/src/components/FilesView.tsx:CommandButton.onClick:814",
+        "ui-handler:apps/web/src/components/FilesView.tsx:PreviewBody.onRetry:844",
+        "ui-object-handler:apps/web/src/components/FilesView.tsx:onClick:455",
+        "ui-object-handler:apps/web/src/components/FilesView.tsx:onClick:906"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/FindWidget.tsx",
+      "associated": 9,
+      "total": 9,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/GitOperationNotice.tsx",
+      "associated": 0,
+      "total": 1,
+      "missing": [
+        "ui-handler:apps/web/src/components/GitOperationNotice.tsx:FeedbackNotice.onAction:112"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/HistoryFilterBar.tsx",
+      "associated": 11,
+      "total": 11,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/HistoryView.tsx",
+      "associated": 11,
+      "total": 11,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/HistoryWorkspace.tsx",
+      "associated": 16,
+      "total": 20,
+      "missing": [
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:div.onPointerDown:212",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:div.onPointerMove:219",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:div.onPointerUp:228",
+        "ui-handler:apps/web/src/components/HistoryWorkspace.tsx:div.onLostPointerCapture:232"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/ImageDiffView.tsx",
+      "associated": 2,
+      "total": 2,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/InteractiveRebaseDialog.tsx",
+      "associated": 13,
+      "total": 14,
+      "missing": [
+        "ui-handler:apps/web/src/components/InteractiveRebaseDialog.tsx:Button.onClick:171"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/Layout.tsx",
+      "associated": 16,
+      "total": 26,
+      "missing": [
+        "ui-handler:apps/web/src/components/Layout.tsx:DesktopUpdateFeedback.onUpdates:344",
+        "ui-handler:apps/web/src/components/Layout.tsx:RepositoryTabs.onOpenRepository:410",
+        "ui-handler:apps/web/src/components/Layout.tsx:PanelToggle.onClick:425",
+        "ui-handler:apps/web/src/components/Layout.tsx:Button.onClick:464",
+        "ui-handler:apps/web/src/components/Layout.tsx:PanelToggle.onClick:473",
+        "ui-handler:apps/web/src/components/Layout.tsx:button.onClick:510",
+        "ui-handler:apps/web/src/components/Layout.tsx:button.onClick:557",
+        "ui-handler:apps/web/src/components/Layout.tsx:SettingsCenter.onSelect:604",
+        "ui-handler:apps/web/src/components/Layout.tsx:WorkspaceStatusBar.onUpdates:615",
+        "ui-listener:apps/web/src/components/Layout.tsx:sidebar.addEventListener:262"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/LayoutSettings.tsx",
+      "associated": 6,
+      "total": 14,
+      "missing": [
+        "ui-handler:apps/web/src/components/LayoutSettings.tsx:AluneModal.onCancel:22",
+        "ui-handler:apps/web/src/components/LayoutSettings.tsx:Button.onClick:30",
+        "ui-handler:apps/web/src/components/LayoutSettings.tsx:Button.onClick:33",
+        "ui-handler:apps/web/src/components/LayoutSettings.tsx:Switch.onChange:53",
+        "ui-handler:apps/web/src/components/LayoutSettings.tsx:Switch.onChange:66",
+        "ui-handler:apps/web/src/components/LayoutSettings.tsx:input.onChange:85",
+        "ui-handler:apps/web/src/components/LayoutSettings.tsx:input.onChange:98",
+        "ui-handler:apps/web/src/components/LayoutSettings.tsx:Segmented.onChange:113"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/MarkdownPreview.tsx",
+      "associated": 1,
+      "total": 3,
+      "missing": [
+        "ui-handler:apps/web/src/components/MarkdownPreview.tsx:img.onError:69",
+        "ui-handler:apps/web/src/components/MarkdownPreview.tsx:button.onClick:95"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/OpenLocalRepository.tsx",
+      "associated": 3,
+      "total": 6,
+      "missing": [
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:AluneModal.onCancel:105",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:Button.onClick:130",
+        "ui-handler:apps/web/src/components/OpenLocalRepository.tsx:Input.onPressEnter:142"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/PanelResizeHandle.tsx",
+      "associated": 5,
+      "total": 5,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/PullRequestActions.tsx",
+      "associated": 5,
+      "total": 10,
+      "missing": [
+        "ui-handler:apps/web/src/components/PullRequestActions.tsx:AluneModal.onOk:371",
+        "ui-handler:apps/web/src/components/PullRequestActions.tsx:Segmented.onChange:427",
+        "ui-handler:apps/web/src/components/PullRequestActions.tsx:CheckCard.onChange:459",
+        "ui-handler:apps/web/src/components/PullRequestActions.tsx:Button.onClick:505",
+        "ui-handler:apps/web/src/components/PullRequestActions.tsx:Button.onClick:542"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/PullRequestDetails.tsx",
+      "associated": 9,
+      "total": 16,
+      "missing": [
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:98",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:248",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:nav.onKeyDown:704",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Tabs.onChange:764",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:866",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Select.onChange:952",
+        "ui-handler:apps/web/src/components/PullRequestDetails.tsx:Button.onClick:972"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/PullRequestsView.tsx",
+      "associated": 10,
+      "total": 29,
+      "missing": [
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestDetails.onOpen:293",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:PullRequestDetails.onChanged:298",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:CreatePullRequestDialog.onClose:318",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:CreatePullRequestDialog.onExisting:319",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:356",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:413",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:460",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:FeedbackNotice.onAction:486",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:FeedbackNotice.onAction:495",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:FeedbackNotice.onAction:504",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Segmented.onChange:521",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:FeedbackNotice.onAction:549",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:ErrorState.onRetry:563",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:589",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:594",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Select.onChange:673",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:Button.onClick:685",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:FeedbackNotice.onAction:699",
+        "ui-handler:apps/web/src/components/PullRequestsView.tsx:ErrorState.onRetry:706"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/RebaseOperationNotice.tsx",
+      "associated": 13,
+      "total": 19,
+      "missing": [
+        "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:AluneModal.onCancel:87",
+        "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:Button.onClick:104",
+        "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:Button.onClick:117",
+        "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:Button.onClick:133",
+        "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:Button.onClick:170",
+        "ui-handler:apps/web/src/components/RebaseOperationNotice.tsx:Button.onClick:280"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/RemotesView.tsx",
+      "associated": 10,
+      "total": 10,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/RepositoryContextNotice.tsx",
+      "associated": 9,
+      "total": 9,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/RepositoryDetailStrip.tsx",
+      "associated": 2,
+      "total": 2,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/RepositoryExtensions.tsx",
+      "associated": 4,
+      "total": 4,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/RepositoryIdentity.tsx",
+      "associated": 3,
+      "total": 3,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/RepositoryOverview.tsx",
+      "associated": 13,
+      "total": 22,
+      "missing": [
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Button.onClick:134",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Pagination.onChange:153",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Button.onClick:270",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:button.onClick:469",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:RepositoryRows.onRetry:625",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:AluneModal.onCancel:651",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:RepositoryRows.onRetry:655",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:AluneModal.onCancel:673",
+        "ui-handler:apps/web/src/components/RepositoryOverview.tsx:Button.onClick:674"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/RepositorySwitcher.tsx",
+      "associated": 3,
+      "total": 10,
+      "missing": [
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:section.onKeyDown:256",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:Input.onChange:290",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:Input.onKeyDown:291",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:button.onClick:320",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:a.onClick:342",
+        "ui-handler:apps/web/src/components/RepositorySwitcher.tsx:button.onKeyDown:372",
+        "ui-object-handler:apps/web/src/components/RepositorySwitcher.tsx:onClick:209"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/RepositoryTabs.tsx",
+      "associated": 17,
+      "total": 19,
+      "missing": [
+        "ui-handler:apps/web/src/components/RepositoryTabs.tsx:button.onClick:531",
+        "ui-listener:apps/web/src/components/RepositoryTabs.tsx:container.addEventListener:166"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/RepositoryToolbar.tsx",
+      "associated": 14,
+      "total": 19,
+      "missing": [
+        "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:nav.onWheel:221",
+        "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:nav.onScroll:222",
+        "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:BranchPicker.onSwitched:259",
+        "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:ToolbarButton.onClick:290",
+        "ui-handler:apps/web/src/components/RepositoryToolbar.tsx:ToolbarButton.onClick:300"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/SigningSettingsDialog.tsx",
+      "associated": 4,
+      "total": 6,
+      "missing": [
+        "ui-handler:apps/web/src/components/SigningSettingsDialog.tsx:Button.onClick:59",
+        "ui-handler:apps/web/src/components/SigningSettingsDialog.tsx:Switch.onChange:78"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/StashesView.tsx",
+      "associated": 14,
+      "total": 14,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/TagsView.tsx",
+      "associated": 21,
+      "total": 21,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/TerminalWorkspace.tsx",
+      "associated": 17,
+      "total": 25,
+      "missing": [
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:Button.onClick:536",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:button.onClick:573",
+        "ui-handler:apps/web/src/components/TerminalWorkspace.tsx:button.onClick:583",
+        "ui-listener:apps/web/src/components/TerminalWorkspace.tsx:window.addEventListener:117",
+        "ui-object-handler:apps/web/src/components/TerminalWorkspace.tsx:onClick:385",
+        "ui-object-handler:apps/web/src/components/TerminalWorkspace.tsx:onClick:391",
+        "ui-object-handler:apps/web/src/components/TerminalWorkspace.tsx:onClick:400",
+        "ui-object-handler:apps/web/src/components/TerminalWorkspace.tsx:onClick:407"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/UpdatePanel.tsx",
+      "associated": 0,
+      "total": 12,
+      "missing": [
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:FeedbackNotice.onAction:103",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:AluneModal.onCancel:133",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:151",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:156",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:OrbButton.onClick:165",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:OrbButton.onClick:171",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:177",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:187",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:320",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:328",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:334",
+        "ui-handler:apps/web/src/components/UpdatePanel.tsx:Button.onClick:340"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/WorkspaceFileMenu.tsx",
+      "associated": 11,
+      "total": 15,
+      "missing": [
+        "ui-handler:apps/web/src/components/WorkspaceFileMenu.tsx:Input.onFocus:399",
+        "ui-listener:apps/web/src/components/WorkspaceFileMenu.tsx:window.addEventListener:87",
+        "ui-listener:apps/web/src/components/WorkspaceFileMenu.tsx:window.addEventListener:88",
+        "ui-object-handler:apps/web/src/components/WorkspaceFileMenu.tsx:onKeyDown:223"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/WorkspaceRepositoryActions.tsx",
+      "associated": 5,
+      "total": 6,
+      "missing": [
+        "ui-handler:apps/web/src/components/WorkspaceRepositoryActions.tsx:button.onClick:56"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/WorkspaceStatusBar.tsx",
+      "associated": 2,
+      "total": 7,
+      "missing": [
+        "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:RepositorySwitcher.onSelect:65",
+        "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:RepositorySwitcher.onConnections:67",
+        "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:StatusButton.onClick:90",
+        "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:StatusButton.onClick:99",
+        "ui-handler:apps/web/src/components/WorkspaceStatusBar.tsx:FeedbackStatusButton.onUpdates:107"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/WorkspaceTree.tsx",
+      "associated": 15,
+      "total": 16,
+      "missing": [
+        "ui-handler:apps/web/src/components/WorkspaceTree.tsx:FeedbackNotice.onAction:253"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/WorktreesMenu.tsx",
+      "associated": 4,
+      "total": 4,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/WorktreesPanel.tsx",
+      "associated": 13,
+      "total": 14,
+      "missing": [
+        "ui-handler:apps/web/src/components/WorktreesPanel.tsx:FeedbackNotice.onAction:336"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/settings/AccessTokenSettings.tsx",
+      "associated": 14,
+      "total": 20,
+      "missing": [
+        "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:Button.onClick:186",
+        "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:FeedbackNotice.onAction:197",
+        "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:Button.onClick:201",
+        "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:Button.onClick:397",
+        "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:Button.onClick:445",
+        "ui-handler:apps/web/src/components/settings/AccessTokenSettings.tsx:AluneModal.onCancel:466"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/settings/AppearanceSettings.tsx",
+      "associated": 2,
+      "total": 2,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/components/settings/CodeAppearanceSettings.tsx",
+      "associated": 4,
+      "total": 10,
+      "missing": [
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Button.onClick:81",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:FeedbackNotice.onAction:100",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Input.onBlur:150",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Select.onChange:192",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Button.onClick:210",
+        "ui-handler:apps/web/src/components/settings/CodeAppearanceSettings.tsx:Button.onClick:264"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/settings/CommitSettings.tsx",
+      "associated": 7,
+      "total": 9,
+      "missing": [
+        "ui-handler:apps/web/src/components/settings/CommitSettings.tsx:button.onClick:57",
+        "ui-handler:apps/web/src/components/settings/CommitSettings.tsx:FeedbackNotice.onAction:171"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/settings/LoggingSettings.tsx",
+      "associated": 4,
+      "total": 11,
+      "missing": [
+        "ui-handler:apps/web/src/components/settings/LoggingSettings.tsx:Button.onClick:66",
+        "ui-handler:apps/web/src/components/settings/LoggingSettings.tsx:Button.onClick:141",
+        "ui-handler:apps/web/src/components/settings/LoggingSettings.tsx:Button.onClick:145",
+        "ui-handler:apps/web/src/components/settings/LoggingSettings.tsx:Button.onClick:149",
+        "ui-handler:apps/web/src/components/settings/LoggingSettings.tsx:Button.onClick:188",
+        "ui-handler:apps/web/src/components/settings/LoggingSettings.tsx:Button.onClick:195",
+        "ui-handler:apps/web/src/components/settings/LoggingSettings.tsx:Select.onChange:213"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/settings/ProviderSettings.tsx",
+      "associated": 20,
+      "total": 28,
+      "missing": [
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Switch.onChange:319",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Select.onChange:353",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Input.onChange:388",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:button.onClick:395",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:button.onClick:412",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:Select.onChange:432",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:FeedbackNotice.onAction:479",
+        "ui-handler:apps/web/src/components/settings/ProviderSettings.tsx:AluneModal.onCancel:587"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/settings/ProxySettings.tsx",
+      "associated": 10,
+      "total": 29,
+      "missing": [
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:FeedbackNotice.onAction:276",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:FeedbackNotice.onAction:287",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:292",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:form.onSubmit:299",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Switch.onChange:365",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:373",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:381",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Input.onChange:405",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:button.onClick:429",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Input.onChange:441",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Select.onChange:509",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:520",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Select.onChange:533",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:545",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:590",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:Button.onClick:632",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:AluneModal.onCancel:682",
+        "ui-handler:apps/web/src/components/settings/ProxySettings.tsx:AluneModal.onOk:683",
+        "ui-listener:apps/web/src/components/settings/ProxySettings.tsx:window.addEventListener:169"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/settings/SettingsCenter.tsx",
+      "associated": 1,
+      "total": 4,
+      "missing": [
+        "ui-handler:apps/web/src/components/settings/SettingsCenter.tsx:FeedbackNotice.onAction:132",
+        "ui-handler:apps/web/src/components/settings/SettingsCenter.tsx:Button.onClick:140",
+        "ui-handler:apps/web/src/components/settings/SettingsCenter.tsx:CommitSettings.onProviders:149"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/useDiffChangeNavigation.ts",
+      "associated": 0,
+      "total": 1,
+      "missing": [
+        "ui-listener:apps/web/src/components/useDiffChangeNavigation.ts:body.addEventListener:143"
+      ]
+    },
+    {
+      "file": "apps/web/src/components/usePartialDiff.tsx",
+      "associated": 7,
+      "total": 13,
+      "missing": [
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:input.onKeyDown:149",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:163",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:168",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:301",
+        "ui-handler:apps/web/src/components/usePartialDiff.tsx:Button.onClick:335",
+        "ui-object-handler:apps/web/src/components/usePartialDiff.tsx:onClick:280"
+      ]
+    },
+    {
+      "file": "apps/web/src/hooks/useToolbarTier.ts",
+      "associated": 1,
+      "total": 1,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/hooks/useWorkspaceLayout.ts",
+      "associated": 1,
+      "total": 1,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/logging/clientErrors.ts",
+      "associated": 2,
+      "total": 2,
+      "missing": []
+    },
+    {
+      "file": "apps/web/src/pages/ConnectionsPage.tsx",
+      "associated": 8,
+      "total": 11,
+      "missing": [
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:Button.onClick:171",
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:Button.onClick:239",
+        "ui-handler:apps/web/src/pages/ConnectionsPage.tsx:AluneModal.onCancel:356"
+      ]
+    },
+    {
+      "file": "apps/web/src/pages/LogViewerPage.tsx",
+      "associated": 9,
+      "total": 12,
+      "missing": [
+        "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Button.onClick:378",
+        "ui-handler:apps/web/src/pages/LogViewerPage.tsx:Button.onClick:388",
+        "ui-listener:apps/web/src/pages/LogViewerPage.tsx:window.addEventListener:293"
+      ]
+    },
+    {
+      "file": "apps/web/src/pages/PullRequestCenterPage.tsx",
+      "associated": 12,
+      "total": 49,
+      "missing": [
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Select.onChange:120",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Select.onChange:128",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:144",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:149",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Select.onChange:244",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:271",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:272",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:277",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:283",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:284",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Select.onChange:318",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:325",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:331",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:PullRequestDetails.onBack:345",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:PullRequestDetails.onOpen:346",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:PullRequestDetails.onChanged:347",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Select.onChange:462",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Select.onChange:480",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:CenterDetail.onSources:515",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:519",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:528",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:529",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:552",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Segmented.onChange:561",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:582",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:590",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:div.onScroll:596",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:646",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:648",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:650",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:663",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:668",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:690",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:724",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:Button.onClick:732",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:SourceConfiguration.onManage:740",
+        "ui-handler:apps/web/src/pages/PullRequestCenterPage.tsx:SourceConfiguration.onApplied:741"
+      ]
+    },
+    {
+      "file": "apps/web/src/pages/RepositoriesPage.tsx",
+      "associated": 3,
+      "total": 21,
+      "missing": [
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:174",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:185",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:217",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:223",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Select.onChange:237",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Select.onChange:251",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Input.onChange:263",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:ErrorState.onRetry:272",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:290",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:298",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:326",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:331",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:AluneModal.onOk:445",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:AluneModal.onCancel:448",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:462",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Input.onChange:470",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:479",
+        "ui-handler:apps/web/src/pages/RepositoriesPage.tsx:Button.onClick:517"
+      ]
+    },
+    {
+      "file": "apps/web/src/pages/RepositoryBranchesPage.tsx",
+      "associated": 8,
+      "total": 9,
+      "missing": [
+        "ui-handler:apps/web/src/pages/RepositoryBranchesPage.tsx:ErrorState.onRetry:209"
+      ]
+    },
+    {
+      "file": "apps/web/src/pages/RepositoryDetailPage.tsx",
+      "associated": 15,
+      "total": 45,
+      "missing": [
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ErrorState.onRetry:590",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ErrorState.onRetry:599",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ChangesView.onRefresh:609",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ChangesView.onSelectFile:610",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ChangesView.onShowHistory:612",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ChangesView.onFileChanged:613",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:FilesView.onShowHistory:628",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:FilesView.onFileChanged:629",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RemotesView.onRefresh:661",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryToolbar.onBranchSwitched:692",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onRemotes:700",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:RepositoryContextNotice.onRefresh:701",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:Button.onClick:708",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:Button.onClick:717",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:FeedbackNotice.onAction:744",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:Button.onClick:752",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:FeedbackNotice.onAction:772",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:AluneModal.onCancel:794",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:AluneModal.onOk:798",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:Select.onChange:817",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:Input.onChange:828",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:Button.onClick:875",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ConflictResolver.onChanged:888",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ConflictResolver.onFocus:889",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:ConflictResolver.onClose:892",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:DiffViewer.onFullFileChange:901",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:DiffViewer.onFocus:947",
+        "ui-handler:apps/web/src/pages/RepositoryDetailPage.tsx:DiffViewer.onClose:950",
+        "ui-object-handler:apps/web/src/pages/RepositoryDetailPage.tsx:onEnable:917",
+        "ui-object-handler:apps/web/src/pages/RepositoryDetailPage.tsx:onChanged:922"
+      ]
+    },
+    {
+      "file": "apps/web/src/pages/RepositoryStartPage.tsx",
+      "associated": 0,
+      "total": 1,
+      "missing": [
+        "ui-handler:apps/web/src/pages/RepositoryStartPage.tsx:Button.onClick:19"
+      ]
+    },
+    {
+      "file": "apps/web/src/stores/terminalStore.ts",
+      "associated": 0,
+      "total": 6,
+      "missing": [
+        "ui-listener:apps/web/src/stores/terminalStore.ts:terminal.onResize:160",
+        "ui-listener:apps/web/src/stores/terminalStore.ts:terminal.onData:162",
+        "ui-listener:apps/web/src/stores/terminalStore.ts:terminal.onResize:167",
+        "ui-listener:apps/web/src/stores/terminalStore.ts:terminal.attachCustomKeyEventHandler:174",
+        "ui-listener:apps/web/src/stores/terminalStore.ts:element.addEventListener:202",
+        "ui-listener:apps/web/src/stores/terminalStore.ts:element.addEventListener:205"
+      ]
+    }
+  ]
+}

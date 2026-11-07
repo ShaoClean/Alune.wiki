@@ -313,3 +313,18 @@ ebd76e3 的[Linux/Windows 回执](https://raw.githubusercontent.com/wiki/ShaoCle
 [本提交的部分放行回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1ca6c59-before-retirement-partial.json)再次用完整 2,758 个 ID 校验，[实际非零退出](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1ca6c59-gate-missing.json)：**832 个关联断言、1,926 个未关联**，性能未放行，当前四平台原生安装/升级/更新缺失。不得以该数字推算项目完成率。
 
 [最新状态](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/release-readiness.json)继续 not-approved。默认入口、旧实现、兼容层和迁移前副本均保留；账号限制解除后仍须补齐功能/性能及四平台证据，再按既定顺序执行切换、退役和删旧后的完整回归。
+
+
+## 1025e6d：分支选择器真实指针与新建流程（2026-11-07）
+
+候选 [`1025e6d`](https://github.com/ShaoClean/Alune/commit/1025e6d544ff28770b9491521a91a99daa84f0d2) 只新增桌面验收驱动及调用，业务、前端、Agent/SDK/Git/PTY 源码未变。仍为删旧前验收。
+
+- [原生桌面完整 write/restore](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1025e6d-desktop-ui.log)：macOS arm64 的 **138 个工作区场景**通过，设置/外观/弹窗和进程重启恢复通过。[桌面单测](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1025e6d-desktop-unit.log) **58/58**。
+- 新增四场景：真实鼠标选择当前分支保持筛选焦点；取消新建不产生 refs 且重开清空草稿；空名/重名禁止提交，创建并切换精确新分支；筛选后用原生指针切回并恢复触发器焦点；PR/MR 入口带上实际当前 sourceBranch。逐步检查 HEAD、索引条目、refs、暂存及工作区文件字节，不向真实托管项目写入。
+- [149 条本机回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1025e6d-ui-local-receipts.json)关联 **539/888** 个原始 UI 回调，349 个未关联；比前轮多 10 个，其中 BranchPicker 从 4/13 到 **13/13**，另一个是在既有写入场景中关联到的 Git 操作完成回调。该数字不是项目完成率，也没有新的四平台交集。
+- [首轮失败日志](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1025e6d-pointer-first-failure.log)保留：筛选后立即按尚在移动的弹层坐标点击，未切换到 main。驱动现在等待目标连续三帧位置稳定且 elementFromPoint 命中，再发送原生鼠标事件；没有替换成直接调用切换接口。后续完整回放通过。
+- [原始本机回执及源码校验](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1025e6d-ui-local-raw.json)保留原始 null SHA/proof 元数据：回放从含这两份待提交测试改动的工作树启动，随后逐个核对所有 staged 桌面 CJS 与提交源码字节一致。派生回执以该验证关联源码 SHA 和原始工件 URL，不伪造 CI run。
+
+[当前分支再次手动触发](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1025e6d-dispatch.log)仍返回 HTTP 422、`Actions has been disabled for this user`，没有当前四平台作业。本轮没有改变性能路径或重取较好样本，继续保留 `42faf90` 的 76/80 失败和原始阈值；既有包/SSH/模型/HTTP 证据保留 `1ca6c59` 的原 SHA，不重标为本轮执行。
+
+[仅本轮 UI 回执运行完整 P0 门槛](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/1025e6d-gate-missing.json)实际非零退出：539/2,758 个 ID 关联、2,219 个未关联，平台及其它门槛未齐。这份输入只含本轮 UI 回执，不能与前轮含 HTTP/模型的 832 个合并关联数直接比较。[放行状态](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/release-readiness.json)仍为 not-approved，默认切换、退役和删旧后回归均未执行。

@@ -1,5 +1,5 @@
 {
-  "candidate": "1ca6c5978f0816a4db62fdb943397b9f85ed22d3",
+  "candidate": "1025e6d544ff28770b9491521a91a99daa84f0d2",
   "stage": "before-retirement",
   "status": "not-approved",
   "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
@@ -8,18 +8,19 @@
     "total": 127,
     "pairedCases": 162,
     "proof": "1ca6c59-http-receipts.json",
-    "scope": "observable response projections and side effects; explicitly approved directory grants are an intentional authorization strategy change"
+    "scope": "observable response projections and side effects; explicitly approved directory grants are an intentional authorization strategy change",
+    "source": "1ca6c5978f0816a4db62fdb943397b9f85ed22d3"
   },
   "localUi": {
-    "source": "1ca6c5978f0816a4db62fdb943397b9f85ed22d3",
+    "source": "1025e6d544ff28770b9491521a91a99daa84f0d2",
     "platform": "darwin-arm64",
-    "scenarioReceipts": 145,
-    "workbenchScenarios": 134,
-    "associated": 529,
+    "scenarioReceipts": 149,
+    "workbenchScenarios": 138,
+    "associated": 539,
     "total": 888,
-    "unassociated": 359,
+    "unassociated": 349,
     "notProjectCompletionRate": true,
-    "proof": "1ca6c59-ui-local-summary.json"
+    "proof": "1025e6d-ui-local-summary.json"
   },
   "lastCompleteFourPlatformUi": {
     "source": "177949d",
@@ -33,7 +34,7 @@
     "status": "blocked: account-level GitHub Actions disablement",
     "httpStatus": 422,
     "message": "Actions has been disabled for this user.",
-    "proof": "1ca6c59-ci-disabled.json",
+    "proof": "1025e6d-dispatch.log",
     "completeFourPlatformPassed": false
   },
   "performance": {
@@ -102,11 +103,25 @@
     "proof": "1ca6c59-sparse-local.json",
     "notAfterRetirement": true
   },
-  "currentCandidateLedger": {
+  "previousCandidateLedger": {
     "total": 2758,
     "associated": 832,
     "unassociated": 1926,
     "proof": "1ca6c59-gate-missing.json",
+    "notProjectCompletionRate": true,
+    "source": "1ca6c5978f0816a4db62fdb943397b9f85ed22d3"
+  },
+  "currentCandidateLedger": {
+    "source": "1025e6d544ff28770b9491521a91a99daa84f0d2",
+    "total": 2758,
+    "associated": 539,
+    "unassociated": 2219,
+    "proof": "1025e6d-gate-missing.json",
+    "scope": "this pass contains native UI receipts only; older non-UI receipts retain their original SHA; counts are not comparable to the prior combined set",
     "notProjectCompletionRate": true
+  },
+  "currentSourceChange": {
+    "scope": "two desktop acceptance test sources only; production web/Agent/SDK/Git/PTY sources unchanged from 1ca6c59",
+    "proof": "1025e6d-ui-local-raw.json"
   }
 }
