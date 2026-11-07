@@ -392,3 +392,29 @@ ebd76e3 的[Linux/Windows 回执](https://raw.githubusercontent.com/wiki/ShaoCle
 [完整 2,758 ID 的部分门槛](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-gate-missing.json)仍实际非零退出：583 个 ID 关联、2,175 个未关联。当前已纳入本机 protocol/packaged-agent/clean-checkout/performance 证据；全量功能、其余完整链路的同提交对账、四平台实际安装/升级/更新/回退仍未齐。旧 HTTP/模型等保留实际原 SHA，不重标为本轮执行。本轮没有继续排查或手动重试 Actions 禁用原因。
 
 默认入口、旧实现和兼容层保留；只有完整删旧前门槛全部通过才按既定顺序切换、退役，再进行删旧后的第二轮完整回归。没有执行合并、发布或删旧。
+
+
+## b934122：现有 macOS 环境继续功能回归，旧架构保留（2026-11-07）
+
+候选 [`b934122`](https://github.com/ShaoClean/Alune/commit/b934122fd54d104ab902de32dd5a956aca0b4686)。当前缺少可运行其他三平台验收的专用环境，四平台门槛保持开放。本轮只改验收、审计配置和测试资源清理，没有切换默认入口或删除旧实现。
+
+[最终完整桌面日志](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/b934122-desktop-ui.log)：**177 个工作区场景、5 个独立 Web 场景**、进程重启恢复通过。[桌面单测](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/b934122-desktop-unit.log) **58/58**，[前端单测](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/b934122-web-tests.log) **343/343**。新增或强化的断言：
+
+- 目录选择器取消保留草稿、选中实际仓库路径后仍须检查；原生适配器在 Electron 边界受控，应用 IPC 和权限检查仍运行。
+- 在隔离渲染窗口用 CDP 媒体仿真触发真实 matchMedia change 事件，核对系统深浅色与减少动态效果双向更新、不改保存的系统跟随偏好，以及显式深色覆盖系统浅色。没有修改系统设置。
+- Python/JSON 示例渲染、字体失焦规范化；实际原生点击主题导入按钮并由受控浏览器选择器读取临时 JSON 文件，确认只选单文件、保留文件名、不自动启用；非法 JSON 不改偏好，重置保留自定义主题，卸载当前主题回退并在重载后仍删除。对隔离偏好注入缺失主题后，核对恢复提示及“知道了”动作。
+- 将一次已完成的日志只读查询 IPC 回复替换为结构化错误，验证初始加载失败和明确重试恢复，真实 Agent 与后续回复保持原样。日志目录选择取消、未保存草稿不影响 Open Directory 所查询的实际 Agent 目录、日志等级/目录保存、目标为文件时保存失败并保留原设置、默认目录恢复及独立日志窗口复用均有断言。冒烟模式按原规则不启动 OS 文件管理器。
+- 320px 下原生垂直滚轮使溢出的仓库导航横向到达两端，边缘指示与实际 scrollLeft 同步，Git 和保存的布局不变。终端 Ctrl+Shift+F6 将焦点移到新建按钮，Ctrl+Backquote 开关面板、保留输出，两个快捷键不进入实际 PTY 输入回调；真实 PTY 行数和粘贴内容继续核对。
+- Web 使用真实独立 Vite/WS/Agent 服务和单独的临时数据目录，浏览器窗口不含桌面 preload 或 Node API。剪贴板在该窗口内捕获成功/拒绝，不改 OS 剪贴板；实际日志目录复制、日志命名标签页的同一 WindowProxy 复用、帮助链接地址/目标和关闭导航后的焦点、空工作区连接入口导航都已验证。外部目标由测试处理器拒绝，不启动系统浏览器；本地邀请不写入公开日志。
+
+[193 条当前回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/b934122-ui-local-receipts.json)关联 **628/888** 个原始 UI 回调，260 个未关联；[新增 45 个、无丢失](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/b934122-ui-association-delta.json)。这是本机证据关联状态，不是完成率或四平台交集。原场景中有 20 处归属标签过窄，本轮按已有明确断言修正源码并重新完整回放；没有泛化计入无关后台事件。外观监听 **2/2**、代码外观 **10/10**、日志设置 **11/11**、本地打开 **6/6**、切换器 **10/10**、工具栏 **19/19**、终端底层监听 **6/6**。旧 LayoutSettings 弹窗未接线的静态观察不当作执行通过，相关条目保留。
+
+Web 原先因没有 `window.aluneAgent` 而不计数；现在审计插件仅在显式 Agent Web 验收模式且会话标记格式正确时启用。实际连接仍使用原有邀请认证，未向 Web 伪造桌面 bridge。新增测试证明普通模式、缺失/非法标记不计数，注册不等于执行且移除仍有效。常规非审计构建不启用此插件；桌面验收输出的 23 个 Web 资产哈希也与原样本一致。
+
+### 原生测试资源恢复和当前性能依据
+
+保留[初轮单测失败](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/d4b7f59-native-dmg-resource-failure.log)：57 通过、1 项真实 DMG attach 返回“资源暂时不可用”。只读检查发现两个明确属于升级测试、没有挂载卷的遗留连接设备，按精确镜像路径正常断开，未 force detach 或操作无关磁盘。[清理记录](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/b934122-test-image-cleanup.json)。测试 teardown 现先释放自身唯一镜像再删除 backing directory；真实原生测试额外连接一个只读 nomount 测试镜像，验证一次释放、第二次无设备，并确认最终遗留测试镜像为零。最终串行 58/58 无失败；这不是当前 Alune 安装器四平台升级的替代证明，也未据此宣称所有 hdiutil 故障的根因已确定。
+
+[运行与源输入等价校验](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/b934122-runtime-equivalence.json)：Agent/SDK/protocol/domain、生产前端源码、依赖和精确计时代码与 `4c2770f` 一致，当前使用的同一 manifest 下 **1,821 个文件**及普通桌面验收的 **23 个 Web 资产**逐字节匹配。继续保留 `4c2770f` 的两轮 80/80 原始测量，**本轮没有重测，也没有把原性能、运行包或稀疏检出回执重标为新源码执行**。
+
+[当前 UI 回执运行完整 P0 门槛](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/b934122-gate-missing.json)仍非零退出：628/2,758 个 ID 关联，2,130 个未关联。该输入只含本轮 UI，不能与前轮含运行门槛的输入直接比较；原 runtime/protocol/sparse/performance 证据保留 `4c2770f` 的实际源码。全量功能、完整同提交对账和当前四平台安装/升级/更新/回退仍未齐。默认入口、旧工作区、兼容层、备份均保留；总门槛满足后才按已授权的顺序切换/退役，再进行删旧后的第二轮完整回归。

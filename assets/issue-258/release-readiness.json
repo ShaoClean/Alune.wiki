@@ -1,5 +1,5 @@
 {
-  "candidate": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
+  "candidate": "b934122fd54d104ab902de32dd5a956aca0b4686",
   "stage": "before-retirement",
   "status": "not-approved",
   "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
@@ -12,16 +12,18 @@
     "source": "1ca6c5978f0816a4db62fdb943397b9f85ed22d3"
   },
   "localUi": {
-    "source": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
+    "source": "b934122fd54d104ab902de32dd5a956aca0b4686",
     "platform": "darwin-arm64",
-    "scenarioReceipts": 174,
-    "workbenchScenarios": 163,
-    "associated": 583,
+    "scenarioReceipts": 193,
+    "workbenchScenarios": 177,
+    "webScenarios": 5,
+    "associated": 628,
     "total": 888,
-    "unassociated": 305,
+    "unassociated": 260,
+    "fourPlatformIntersection": 0,
     "notProjectCompletionRate": true,
-    "proof": "4c2770f-ui-local-summary.json",
-    "associationReview": "4c2770f-scope-review.json"
+    "proof": "b934122-ui-local-summary.json",
+    "scope": "fresh replay, all entries filtered by actual trace and source annotation; no manual additions"
   },
   "lastCompleteFourPlatformUi": {
     "source": "177949d",
@@ -41,7 +43,7 @@
   },
   "performance": {
     "source": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
-    "status": "passed current macOS arm64 two-round gate; previous failures preserved",
+    "status": "original 4c2770f two-round measured runtime passed; all 1821 runtime files and timing inputs unchanged; source SHA not relabeled",
     "rounds": [
       {
         "passed": 80,
@@ -68,17 +70,19 @@
       "twoRoundGatePassed": false,
       "proof": "5aed84c-performance-two-rounds.json"
     },
-    "currentCandidatePassClaimed": true
+    "currentCandidatePassClaimed": false,
+    "runtimeEquivalenceProof": "b934122-runtime-equivalence.json",
+    "validForUnchangedRuntime": true,
+    "noNewMeasurementClaimed": true
   },
   "realProviderWriteDecision": "reuse P6 original GitHub/self-hosted GitLab evidence with current isolated regression",
   "defaultEntrySwitched": false,
   "legacyImplementationRetired": false,
   "afterRetirementFullRegressionExecuted": false,
   "blockers": [
-    "complete P0 assertions remain unassociated; 305 native UI callbacks have no current association",
-    "current four-platform install/upgrade/update/rollback evidence is incomplete",
-    "remaining complete parity/reconnect/migration gates need full same-source reconciliation; individual native package and SSH checks do not replace them",
-    "previously observed GitHub Actions unavailability; no new four-platform run available"
+    "complete P0 evidence reconciliation remains incomplete; 260 UI callbacks have no current association",
+    "current four-platform install/upgrade/update/rollback evidence remains incomplete; no other dedicated platform environment is available",
+    "same-source final release gate still incomplete; original runtime evidence stays under its actual measured source SHA"
   ],
   "cleanSparseCheckout": {
     "source": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
@@ -96,17 +100,17 @@
     "source": "1ca6c5978f0816a4db62fdb943397b9f85ed22d3"
   },
   "currentCandidateLedger": {
-    "source": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
+    "source": "b934122fd54d104ab902de32dd5a956aca0b4686",
     "total": 2758,
-    "associated": 583,
-    "unassociated": 2175,
-    "proof": "4c2770f-gate-missing.json",
-    "scope": "current native UI plus explicitly scoped protocol, packaged-agent, clean-checkout and two-round performance gates; older non-UI ID receipts retain original SHA",
+    "associated": 628,
+    "unassociated": 2130,
+    "proof": "b934122-gate-missing.json",
+    "scope": "only current UI execution receipts in this export; runtime/protocol/package/sparse/performance retain original 4c2770f source SHA",
     "notProjectCompletionRate": true
   },
   "currentSourceChange": {
-    "scope": "native metadata directory resolution fast path, Git fallback for gitfiles/symlinks, and conflict/review acceptance; no default switch or retirement",
-    "proof": "4c2770f-ui-local-raw.json"
+    "scope": "test cases, trace annotations, invited Agent Web audit configuration and native fixture cleanup only; Agent/SDK/protocol/domain/frontend production sources and timing inputs unchanged",
+    "proof": "b934122-runtime-equivalence.json"
   },
   "previousPerformance": {
     "source": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
@@ -170,5 +174,18 @@
     "protocol": "1.0-1.7 local stdio; 270 hidden-method rejections",
     "proof": "4c2770f-packaged.log",
     "isolatedSshProof": "4c2770f-ssh-isolated.log"
+  },
+  "nativeFixtureResources": {
+    "initialUnitSource": "d4b7f59",
+    "initialPassed": 57,
+    "initialFailed": 1,
+    "failure": "hdiutil attach resource temporarily unavailable; two owned unmounted test-image devices remained connected",
+    "failureProof": "d4b7f59-native-dmg-resource-failure.log",
+    "finalPassed": 58,
+    "finalFailed": 0,
+    "finalProof": "b934122-desktop-unit.log",
+    "cleanupProof": "b934122-test-image-cleanup.json",
+    "remainingOwnedTestImages": 0,
+    "notARealCandidateInstallerCycle": true
   }
 }

@@ -1,0 +1,51 @@
+{
+  "source": "b934122fd54d104ab902de32dd5a956aca0b4686",
+  "measuredSource": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
+  "scope": "no new performance sample; production Agent/SDK/protocol/domain/frontend sources, dependencies and timing harness unchanged; test-only Agent Web audit mode is separately covered by tests",
+  "sourceObjects": [
+    {
+      "path": "packages/agent",
+      "gitObject": "eff903386469b55e8113fd5429743daea13dd0f2"
+    },
+    {
+      "path": "packages/agent-client",
+      "gitObject": "dfa2c91d1eab83cfa3dbbcbc8f6a77ff71015617"
+    },
+    {
+      "path": "packages/protocol",
+      "gitObject": "9bc2a4f7bbe788d5a16e71be03733da25e2151b9"
+    },
+    {
+      "path": "packages/domain",
+      "gitObject": "482f091302b80c26cc28b78991c0430468ad20b6"
+    },
+    {
+      "path": "package.json",
+      "gitObject": "c3bb6626416f82ea56f029f9a76956613fa81302"
+    },
+    {
+      "path": "package-lock.json",
+      "gitObject": "e112b43f04faf8d10ff02680d70e85b9d2521b1f"
+    },
+    {
+      "path": "scripts/agent-baseline.cjs",
+      "gitObject": "bc1d9d4fb9efc922680fab476dbeb70a9d331716"
+    },
+    {
+      "path": "scripts/agent/ui-benchmark-worker.cjs",
+      "gitObject": "e1ed151ab447f7d02e530f3d89da97cb6d9c8545"
+    },
+    {
+      "path": "apps/web/src",
+      "gitObject": "29894f0d59a9c58c3ef5f5d395bcdbbf8ca33427"
+    },
+    {
+      "path": "apps/web/index.html",
+      "gitObject": "01ab5b14a6c9c8ab23bb7e2eeaea56f7e421c6e1"
+    }
+  ],
+  "runtimeFilesVerified": 1821,
+  "sameManifest": true,
+  "ordinaryAcceptanceWebAssetsIdentical": 23,
+  "auditChange": "Vite audit configuration and instrumentation changed only for explicitly invited Agent Web acceptance; production frontend sources and emitted ordinary acceptance assets remain identical"
+}

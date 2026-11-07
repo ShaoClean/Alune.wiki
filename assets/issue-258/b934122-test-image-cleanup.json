@@ -1,0 +1,19 @@
+{
+  "scope": "only two explicitly identified unmounted native-upgrade test images; no force detach or unrelated device touched",
+  "results": [
+    {
+      "image": "/var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-native-upgrade-5Rrt2d/update.dmg",
+      "device": "/dev/disk4",
+      "wasMounted": false,
+      "exitCode": 0,
+      "output": "\"disk4\" ejected.\n"
+    },
+    {
+      "image": "/var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-native-upgrade-6KFqzI/update.dmg",
+      "device": "/dev/disk6",
+      "wasMounted": false,
+      "exitCode": 0,
+      "output": "\"disk6\" ejected.\n"
+    }
+  ]
+}
