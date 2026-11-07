@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: repository RPC reads real Git and native files, preserves index and returns bounded snapshots
+ok 1 - repository RPC reads real Git and native files, preserves index and returns bounded snapshots
+  ---
+  duration_ms: 1150.58825
+  type: 'test'
+  ...
+# Subtest: coalesced status cancellation has separate owners; invalidation rejects stale work
+ok 2 - coalesced status cancellation has separate owners; invalidation rejects stale work
+  ---
+  duration_ms: 4.431541
+  type: 'test'
+  ...
+# Subtest: completed native reads invalidated before delivery identify the exact resource
+ok 3 - completed native reads invalidated before delivery identify the exact resource
+  ---
+  duration_ms: 260.354542
+  type: 'test'
+  ...
+# Subtest: frozen pre-P3 implementation matches Agent query results on an isolated repository
+ok 4 - frozen pre-P3 implementation matches Agent query results on an isolated repository
+  ---
+  duration_ms: 1707.907459
+  type: 'test'
+  ...
+# Subtest: offline repository reads do not unlock or repair missing unrelated credentials
+ok 5 - offline repository reads do not unlock or repair missing unrelated credentials
+  ---
+  duration_ms: 465.642875
+  type: 'test'
+  ...
+# Subtest: metadata stays offline in promisor repositories while object reads retain proxy failure boundaries
+ok 6 - metadata stays offline in promisor repositories while object reads retain proxy failure boundaries
+  ---
+  duration_ms: 215.25575
+  type: 'test'
+  ...
+# Subtest: analytics retains cached failure markers and invalidation cannot resurrect old data
+ok 7 - analytics retains cached failure markers and invalidation cannot resurrect old data
+  ---
+  duration_ms: 0.97125
+  type: 'test'
+  ...
+# Subtest: disabled proxy hint is read per command and never retained after configuration changes
+ok 8 - disabled proxy hint is read per command and never retained after configuration changes
+  ---
+  duration_ms: 222.655833
+  type: 'test'
+  ...
+# Subtest: diff revisions cannot turn a read into Git output-file writes
+ok 9 - diff revisions cannot turn a read into Git output-file writes
+  ---
+  duration_ms: 433.410625
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4556.141833

@@ -1,0 +1,79 @@
+{
+  "source": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
+  "scope": "case-specific manual association review; each callback was present in the original execution trace and its behavior was asserted; no raw record, source SHA, or test outcome changed",
+  "reviews": [
+    {
+      "source": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
+      "scenario": "expand omitted unchanged conflict context and verify the original first context line while the unmerged index, refs and marker bytes stay unchanged",
+      "scenarioSha256": "8e16e26d5781f6d1dddca37e17c034535a5624405f033803c47a57b262019616",
+      "entry": "ui-handler:apps/web/src/components/ConflictResolver.tsx:button.onClick:98",
+      "originalUi": [
+        "UI-010",
+        "UI-007"
+      ],
+      "reviewedUi": "UI-011",
+      "assertionReview": "The assertion expands actual omitted context, checks before 0 and preserves all Git facts."
+    },
+    {
+      "source": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
+      "scenario": "cancel staging unresolved markers without changes, then explicitly confirm staging those exact marker bytes; the merge stays unfinished and no commit is created",
+      "scenarioSha256": "f0e98e458a2b95d515feb1ad6f008d42d0651220b668c1227a0286dfb75b1305",
+      "entry": "ui-object-handler:apps/web/src/components/ConflictResolver.tsx:onOk:84",
+      "originalUi": [
+        "UI-010",
+        "UI-007"
+      ],
+      "reviewedUi": "UI-011",
+      "assertionReview": "The assertion confirms the marker warning and checks the exact staged marker blob without a commit."
+    },
+    {
+      "source": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
+      "scenario": "focus and close the conflict view without changing Git; restore both panel preferences through settings and reopen the same conflicted file",
+      "scenarioSha256": "005959a0d038eb08e4d4dede6393ddb8a881acd31e028948b7e35039a6be2849",
+      "entry": "ui-handler:apps/web/src/components/ConflictResolver.tsx:Button.onClick:310",
+      "originalUi": [
+        "UI-010",
+        "UI-007",
+        "UI-072"
+      ],
+      "reviewedUi": "UI-011",
+      "assertionReview": "The assertion checks both persisted collapsed panels and unchanged Git facts after focus."
+    },
+    {
+      "source": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
+      "scenario": "focus and close the conflict view without changing Git; restore both panel preferences through settings and reopen the same conflicted file",
+      "scenarioSha256": "005959a0d038eb08e4d4dede6393ddb8a881acd31e028948b7e35039a6be2849",
+      "entry": "ui-handler:apps/web/src/components/ConflictResolver.tsx:Button.onClick:319",
+      "originalUi": [
+        "UI-010",
+        "UI-007",
+        "UI-072"
+      ],
+      "reviewedUi": "UI-011",
+      "assertionReview": "The assertion closes the conflict view, verifies it disappears and checks unchanged Git facts."
+    },
+    {
+      "source": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
+      "scenario": "cancel whole-file incoming choice without changes; confirm it stages the exact incoming blob, then continue merge and verify both parents and clean working bytes",
+      "scenarioSha256": "2c1fff62e05655b42f0215dcaae2c96c1e0bbe2a0713117ef0b6933680909378",
+      "entry": "ui-handler:apps/web/src/components/ConflictResolver.tsx:AlunePopconfirm.onConfirm:342",
+      "originalUi": [
+        "UI-010",
+        "UI-007"
+      ],
+      "reviewedUi": "UI-011",
+      "assertionReview": "The assertion confirms whole-file choice and checks the incoming staged blob and both merge parents."
+    },
+    {
+      "source": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
+      "scenario": "review tab keyboard events select overview, discussions and files in order while retaining the same request title and file",
+      "scenarioSha256": "a27874e8bfb5fc320076d68a6954539f98e07b260dda9d30e896c3ef0e31ad4e",
+      "entry": "ui-handler:apps/web/src/components/PullRequestDetails.tsx:nav.onKeyDown:704",
+      "originalUi": [
+        "UI-030"
+      ],
+      "reviewedUi": "UI-031",
+      "assertionReview": "The assertion sends End/Left/Home and checks selected overview/discussions/files tabs."
+    }
+  ]
+}

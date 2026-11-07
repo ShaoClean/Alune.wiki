@@ -1,0 +1,44 @@
+{
+  "source": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
+  "scope": "clean sparse checkout, macOS arm64 only; no old server/shared/ssh-client workspaces or dist; skipped conditions are not platform passes",
+  "node": "v22.22.0",
+  "sourceClean": true,
+  "suites": {
+    "agent": {
+      "tests": 122,
+      "pass": 119,
+      "fail": 0,
+      "skipped": 3
+    },
+    "protocol": {
+      "tests": 13,
+      "pass": 13,
+      "fail": 0,
+      "skipped": 0
+    },
+    "sdk": {
+      "tests": 11,
+      "pass": 11,
+      "fail": 0,
+      "skipped": 0
+    },
+    "web": {
+      "tests": 342,
+      "pass": 342,
+      "fail": 0,
+      "skipped": 0
+    },
+    "gateway": {
+      "tests": 2,
+      "pass": 2,
+      "fail": 0,
+      "skipped": 0
+    },
+    "download": {
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "skipped": 0
+    }
+  }
+}

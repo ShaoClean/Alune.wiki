@@ -1,5 +1,5 @@
 {
-  "candidate": "02226c275c8cd79270a5f8c5fcd714a62c4afaed",
+  "candidate": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
   "stage": "before-retirement",
   "status": "not-approved",
   "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
@@ -12,15 +12,16 @@
     "source": "1ca6c5978f0816a4db62fdb943397b9f85ed22d3"
   },
   "localUi": {
-    "source": "02226c275c8cd79270a5f8c5fcd714a62c4afaed",
+    "source": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
     "platform": "darwin-arm64",
-    "scenarioReceipts": 161,
-    "workbenchScenarios": 150,
-    "associated": 559,
+    "scenarioReceipts": 174,
+    "workbenchScenarios": 163,
+    "associated": 583,
     "total": 888,
-    "unassociated": 329,
+    "unassociated": 305,
     "notProjectCompletionRate": true,
-    "proof": "02226c2-ui-local-summary.json"
+    "proof": "4c2770f-ui-local-summary.json",
+    "associationReview": "4c2770f-scope-review.json"
   },
   "lastCompleteFourPlatformUi": {
     "source": "177949d",
@@ -39,6 +40,75 @@
     "lastObservedSource": "1025e6d"
   },
   "performance": {
+    "source": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
+    "status": "passed current macOS arm64 two-round gate; previous failures preserved",
+    "rounds": [
+      {
+        "passed": 80,
+        "total": 80,
+        "proof": "4c2770f-performance-1-comparison.json"
+      },
+      {
+        "passed": 80,
+        "total": 80,
+        "proof": "4c2770f-performance-2-comparison.json"
+      }
+    ],
+    "passed": 160,
+    "total": 160,
+    "twoRoundGatePassed": true,
+    "proof": "4c2770f-performance-two-rounds.json",
+    "scope": "four profiles, 20 cold/20 warm each, production HTTP/Socket.IO versus UI-host IPC/Git/PTY; no Chromium/SSH/OS-cold timing",
+    "previousCandidateTwoRounds": {
+      "source": "5aed84c7f36ab2641cd3a6b5a7775d6982d0552b",
+      "passed": [
+        79,
+        80
+      ],
+      "twoRoundGatePassed": false,
+      "proof": "5aed84c-performance-two-rounds.json"
+    },
+    "currentCandidatePassClaimed": true
+  },
+  "realProviderWriteDecision": "reuse P6 original GitHub/self-hosted GitLab evidence with current isolated regression",
+  "defaultEntrySwitched": false,
+  "legacyImplementationRetired": false,
+  "afterRetirementFullRegressionExecuted": false,
+  "blockers": [
+    "complete P0 assertions remain unassociated; 305 native UI callbacks have no current association",
+    "current four-platform install/upgrade/update/rollback evidence is incomplete",
+    "remaining complete parity/reconnect/migration gates need full same-source reconciliation; individual native package and SSH checks do not replace them",
+    "previously observed GitHub Actions unavailability; no new four-platform run available"
+  ],
+  "cleanSparseCheckout": {
+    "source": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
+    "platform": "darwin-arm64",
+    "passed": true,
+    "proof": "4c2770f-sparse-local.json",
+    "notAfterRetirement": true
+  },
+  "previousCandidateLedger": {
+    "total": 2758,
+    "associated": 832,
+    "unassociated": 1926,
+    "proof": "1ca6c59-gate-missing.json",
+    "notProjectCompletionRate": true,
+    "source": "1ca6c5978f0816a4db62fdb943397b9f85ed22d3"
+  },
+  "currentCandidateLedger": {
+    "source": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
+    "total": 2758,
+    "associated": 583,
+    "unassociated": 2175,
+    "proof": "4c2770f-gate-missing.json",
+    "scope": "current native UI plus explicitly scoped protocol, packaged-agent, clean-checkout and two-round performance gates; older non-UI ID receipts retain original SHA",
+    "notProjectCompletionRate": true
+  },
+  "currentSourceChange": {
+    "scope": "native metadata directory resolution fast path, Git fallback for gitfiles/symlinks, and conflict/review acceptance; no default switch or retirement",
+    "proof": "4c2770f-ui-local-raw.json"
+  },
+  "previousPerformance": {
     "source": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
     "passed": 76,
     "total": 80,
@@ -93,42 +163,12 @@
       "releaseGatePassClaimed": false
     }
   },
-  "realProviderWriteDecision": "reuse P6 original GitHub/self-hosted GitLab evidence with current isolated regression",
-  "defaultEntrySwitched": false,
-  "legacyImplementationRetired": false,
-  "afterRetirementFullRegressionExecuted": false,
-  "blockers": [
-    "complete P0 assertions remain unassociated",
-    "unchanged measured Agent runtime previously failed four warm status/PTY performance cells; no new pass claimed",
-    "GitHub API explicitly rejects dispatch with account Actions disabled; four-platform CI cannot run",
-    "public stable update feed still returned HTTP 404; relationship to Actions disablement unconfirmed"
-  ],
-  "cleanSparseCheckout": {
-    "source": "1ca6c5978f0816a4db62fdb943397b9f85ed22d3",
+  "packagedAgent": {
+    "source": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
     "platform": "darwin-arm64",
-    "passed": true,
-    "proof": "1ca6c59-sparse-local.json",
-    "notAfterRetirement": true
-  },
-  "previousCandidateLedger": {
-    "total": 2758,
-    "associated": 832,
-    "unassociated": 1926,
-    "proof": "1ca6c59-gate-missing.json",
-    "notProjectCompletionRate": true,
-    "source": "1ca6c5978f0816a4db62fdb943397b9f85ed22d3"
-  },
-  "currentCandidateLedger": {
-    "source": "02226c275c8cd79270a5f8c5fcd714a62c4afaed",
-    "total": 2758,
-    "associated": 559,
-    "unassociated": 2199,
-    "proof": "02226c2-gate-missing.json",
-    "scope": "this pass contains native UI receipts only; older non-UI receipts retain their original SHA; counts are not comparable to the prior combined set",
-    "notProjectCompletionRate": true
-  },
-  "currentSourceChange": {
-    "scope": "four desktop acceptance test sources only; business/frontend/Agent/SDK/Git/PTY sources unchanged from 1025e6d",
-    "proof": "02226c2-ui-local-raw.json"
+    "files": 1821,
+    "protocol": "1.0-1.7 local stdio; 270 hidden-method rejections",
+    "proof": "4c2770f-packaged.log",
+    "isolatedSshProof": "4c2770f-ssh-isolated.log"
   }
 }

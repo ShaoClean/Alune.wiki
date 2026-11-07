@@ -354,3 +354,41 @@ ebd76e3 的[Linux/Windows 回执](https://raw.githubusercontent.com/wiki/ShaoCle
 这是带额外标记、仅两种规模/热态的诊断，**不是完整四规模 20 冷/20 热矩阵，也不申报新的性能通过**。`42faf90` 的 76/80 及四项失败、原始阈值继续保留。驱动和 worker 同目录归档：`02226c2-terminal-diagnostic-driver.cjs`、`02226c2-terminal-diagnostic-ui-worker.cjs`；脚本中的 checkout/冻结目录是本次实际绝对路径，复现需按本机位置设置，包的 manifest 保留实际源码 SHA。
 
 [本轮 UI 部分回执运行完整 P0 门槛](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/02226c2-gate-missing.json)实际非零退出：559/2,758 个 ID 关联，2,199 个未关联。输入仅含本轮 UI，原 HTTP/模型/包/SSH 保留它们的实际执行 SHA；不能将此数与旧混合回执总数直接比较。当前四平台证据、完整功能和性能门槛仍未齐，默认切换、退役和删旧后回归均未执行。
+
+
+## 4c2770f：冲突/协作回归与普通 Git 目录定位优化（2026-11-07）
+
+候选 [`4c2770f`](https://github.com/ShaoClean/Alune/commit/4c2770f64a088291fc172499ff3ef5ec6b5ccea3) 在普通 `.git` 目录上通过原生 lstat/realpath 获取 Git 元数据目录，避免 status 额外创建 rev-parse 子进程；每次读取重新检查，无路径缓存。linked Worktree、子模块 gitfile、符号链接和读取异常继续由 Git 解析；取消仍传播，只读索引策略不变。
+
+[三个新增真实 Git 等价测试及 Agent 全套](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-agent-tests.log)为 119 通过、3 条件跳过、无失败；[单独提供冻结版目录的读取对照](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-frozen-reads.log) 9/9 通过，执行了全套中因未提供目录而跳过的对照。测试核对普通 Unicode/空格/POSIX 换行路径、合并状态和未变的索引字节，并检查 linked/symlink 回退及关闭后的取消。跳过不算其他平台通过。
+
+### 新增功能验收
+
+[当前包接入后的完整 macOS arm64 桌面 write/restore](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-desktop-ui.log)含 **163 个工作区场景**，重启恢复通过；[桌面单测](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-desktop-unit.log) 58/58。本轮增加 7 个冲突场景和 6 个 PR/MR 场景，并强化既有协作场景：
+
+- 取消/确认中止合并，展开被折叠的真实冲突上下文，取消/确认暂存带冲突标记的原字节；普通 Git 变基的取消/确认跳过、中止；专注/关闭冲突视图后恢复面板，取消/确认整文件采用传入版本并完成合并。均由独立 Git 检查 HEAD、refs、stage 1/2/3、最终 blob、两个父提交和工作区字节。
+- 仓库 MR 状态筛选、审阅页受控键盘事件、评论选区取消/改为普通评论时保留正文；创建预览未完成时取消、迟到预览不覆盖输入、同源目标分支禁止创建、已有请求复用。合并方式选择和关闭确认勾选后取消不发写请求；隔离 HTTPS 对端仍只接收一条行范围评论、一条普通评论和一个草稿，逐一核对指派人/审阅者 ID、标签、分支和正文。
+- `node apps/desktop/scripts/smoke.mjs --focus conflicts|reviews` 仅用于定位指定组，明确记录未执行完整 write/restore；最终上述结果来自不带 focus 的完整运行。
+
+[174 条本机回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-ui-local-receipts.json)关联 **583/888** 个原 UI 回调，305 个未关联；不是项目完成率或新四平台交集。初始自动分类为 577；[逐条人工范围复核](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-scope-review.json)发现六个实际触发且有对应断言的回调被粗粒度 UI 标签漏关联，明确列出场景哈希、原标签、原始 trace ID 与对应断言后补录。未修改原始源码 SHA、原始回执或测试结果，未泛化计入后台事件。ConflictOperationBar **5/5**、ConflictResolver **7/7**；原始字节与同包校验见[原始回执](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-ui-local-raw.json)。
+
+### 两轮完整性能门槛通过，旧失败保留
+
+先在干净 `5aed84c` 上预先固定两轮完整矩阵：[79/80 与 80/80](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/5aed84c-performance-two-rounds.json)，要求两轮均通过，因此未放行。首轮 LFS 热 status p95 为 223.94 ms，上限 216.34 ms。另以相同 Git 命令对只读/可写索引各做 41 个交替样本，[原始诊断](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-status-flags.json)未显示可解释先前明显超限的稳定影响，未放开只读索引写入。
+
+随后实现上述普通目录快速定位，使用同一个干净 `4c2770f` 包接入完整界面后，停止本任务其他测试，再固定执行两轮原始四规模、各 20 冷/20 热样本。仍按原冻结规则计算每个配对旧版阈值，没有改变规则、丢弃样本或挑最好一轮。
+
+| 当前完整测量 | 通过单元 | 原始数据 | 判定 |
+| --- | --- | --- | --- |
+| 第 1 轮 | **80/80** | [原始](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-performance-1.json) | [阈值逐项](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-performance-1-comparison.json) |
+| 第 2 轮 | **80/80** | [原始](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-performance-2.json) | [阈值逐项](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-performance-2-comparison.json) |
+
+[两轮汇总、实际时间和系统负载](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-performance-two-rounds.json)。范围是 macOS arm64、官方 Node 22.22.0 的 HTTP/Socket.IO 对照 UI-host IPC/Git/PTY，不含 Chromium、SSH 或 OS 冷缓存。测量期间系统后台负载仍变化，不能把所有差异归因于一次代码改动；本机结果不推广到其他 CPU。历史 `42faf90` 的 76/80 和本轮优化前的 79/80 均保留。
+
+### 干净检出、独立包和当前缺口
+
+[全新稀疏检出](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-sparse-local.json)从未检出旧 server/shared/ssh-client 或旧 dist，源码保持干净；Agent 119 通过/3 条件跳过、协议 13、SDK 11、Web 342、网关 2、下载校验 4 均无失败。原生目录回退和冻结读取在主工作树另有上述实测。独立包[1,821 文件、SQLite/PTY、临时 Keychain、加密恢复](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-packaged.log)、[1.0–1.7 协商及 270 次隐藏方法拒绝](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-protocol.json)、[当前包真实隔离 SSH/代理/取消/重连/中断写入](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-ssh-isolated.log)通过；桌面使用的 manifest 与计时包完全相同。
+
+[完整 2,758 ID 的部分门槛](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/4c2770f-gate-missing.json)仍实际非零退出：583 个 ID 关联、2,175 个未关联。当前已纳入本机 protocol/packaged-agent/clean-checkout/performance 证据；全量功能、其余完整链路的同提交对账、四平台实际安装/升级/更新/回退仍未齐。旧 HTTP/模型等保留实际原 SHA，不重标为本轮执行。本轮没有继续排查或手动重试 Actions 禁用原因。
+
+默认入口、旧实现和兼容层保留；只有完整删旧前门槛全部通过才按既定顺序切换、退役，再进行删旧后的第二轮完整回归。没有执行合并、发布或删旧。
