@@ -83,3 +83,7 @@
 - [放行缺口](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/post-retirement-c81cbdf/gate-missing.json) · [本轮放行输入](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-258/post-retirement-c81cbdf/ui-receipts/after-retirement.json)
 
 公开日志仅将本机 home/session 路径替换为占位符；公开回执哈希按公开文件重新计算并重新校验。原始日志与最终包保留本地。没有上传用户数据库、密钥、真实凭据或备份。
+
+### 发布通道核对
+
+推送后重新 fetch，已核实远端 Wiki Git 修订 `8b4d64adb6fe1ade3fc4741055be1ea9d1badda0` 中的证据与本地一致。但本轮随后匿名 HTTP 请求本页和 raw `result.json` 均返回 404；原因未确定，不能宣称公开网页/附件已可访问。PR 已记录该限制，本地交付保留完整报告、安装器与 93 份已校验原始证据。
