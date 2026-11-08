@@ -2,6 +2,8 @@
 
 [Issue #258](https://github.com/ShaoClean/Alune/issues/258) · [P8 #257](https://github.com/ShaoClean/Alune/issues/257) · [总计划 #248](https://github.com/ShaoClean/Alune/issues/248) · [PR #269](https://github.com/ShaoClean/Alune/pull/269) · [P9 主记录](Issue-258)
 
+> **后续验收范围再次确认**：仅要求用户当前本地 macOS arm64 通过。GitHub Actions 不可正常运行，不再等待其恢复，也不要求 CI 成功记录；Windows x64、Linux x64、macOS x64 不在本次验收范围内，不补测、不阻塞、不冒充通过。下文“延期”及历史四平台要求不再作为本次放行条件。剩余 Mac 功能、安装升级、凭据迁移恢复、更新回退和性能证据仍需在本地隔离环境完成，不能因范围调整自动判通过；hosted-only 脚本不得伪造标志绕过日常账户保护。
+
 ## 结论与来源
 
 **默认入口切换和旧实现退役已在源码完成；删旧后的干净 Mac 构建及现有完整原生回归通过，但整体验收仍未放行。PR 保持草稿，三个阶段 Issue 保持开放，未合并、未发布。**
