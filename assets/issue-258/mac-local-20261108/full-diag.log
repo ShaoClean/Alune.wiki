@@ -1,0 +1,67 @@
+Verified workbench scenario: collection list/overview/collect/grid, one real repository
+Verified workbench scenario: metric drill-down separates total and active repositories; 7/30/90-day commit counts match actual UTC Git commit dates
+Verified workbench scenario: dirty working tree and clean local repository appear in the correct metric, source segment and chart drill-downs
+Verified workbench scenario: date drill-down matches its sole contributing repository; source and activity ranking show the correct memberships
+Verified workbench scenario: language and attention filters, then open the chosen registered working tree from the detail table; Git state is unchanged
+Verified workbench scenario: Markdown relative link opens tracked source; Blame round-trip
+Verified workbench scenario: history row matches HEAD; selected commit exposes real changed files
+Verified workbench scenario: create and switch branch with staged edits; registered tag retains the original commit
+Verified workbench scenario: pointer selection of the current branch keeps filter focus and all Git facts; cancelling toolbar branch creation writes no ref
+Verified workbench scenario: toolbar branch dialog resets cancelled drafts, blocks empty/duplicate names, then creates and checks out exactly the requested ref while retaining staged and unstaged bytes
+Verified workbench scenario: native pointer chooses a filtered branch, switches real Git back and returns focus to its toolbar trigger without altering index or working bytes
+Verified workbench scenario: toolbar PR/MR entry carries the exact current source branch into the review route and leaves Git unchanged
+[Error: Candidate UI timeout: !([...document.querySelectorAll("#local-repo-path")].find(e=>e.getClientRects().length && !e.closest('[inert]'))) | [["取消",false],["打开工作区",true]] | candidate Git 仓库
+工作区
+连接
+0
+仓库
+1
+分支总览
+1
+PR/MR 中心
+本机
+1
+candidate Git 仓库
+仓库
+
+打开本机仓库，或连接 SSH 远程工作区。
+
+卡片
+列表
+数据总览
+刷新
+打开本地仓库
+扫描并添加
+全部来源
+按名称
+1 个
+candidate Git 仓库
+本机
+状态未更新
+/var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-smoke-Thm84e/candidate Git 仓库
+分支未知
+打开工作区
+刷新状态
+Alune
+1
+终端 0
+远程连接
+
+仓库
+本机
+
+打开本地仓库
+
+选择已有 Git 仓库，或粘贴本机的完整目录路径。Git 操作在运行 Alune 的电脑上执行。
+
+仓库目录
+浏览
+检查仓库
+
+↵
+检查 · 打开
+Esc
+取消
+
+取消
+打开工作区]

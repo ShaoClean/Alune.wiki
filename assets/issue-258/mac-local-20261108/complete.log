@@ -1,0 +1,76 @@
+Verified workbench scenario: collection list/overview/collect/grid, one real repository
+Verified workbench scenario: metric drill-down separates total and active repositories; 7/30/90-day commit counts match actual UTC Git commit dates
+Verified workbench scenario: dirty working tree and clean local repository appear in the correct metric, source segment and chart drill-downs
+Verified workbench scenario: date drill-down matches its sole contributing repository; source and activity ranking show the correct memberships
+Verified workbench scenario: language and attention filters, then open the chosen registered working tree from the detail table; Git state is unchanged
+Verified workbench scenario: Markdown relative link opens tracked source; Blame round-trip
+Verified workbench scenario: history row matches HEAD; selected commit exposes real changed files
+Verified workbench scenario: create and switch branch with staged edits; registered tag retains the original commit
+[Error: Candidate UI timeout: document.activeElement===([...document.querySelectorAll("[aria-label=\"筛选分支\"]")].find(e=>e.getClientRects().length && !e.closest('[inert]'))) | [] | candidate Git 仓库
+工作区
+连接
+0
+仓库
+1
+分支总览
+1
+PR/MR 中心
+本机
+1
+candidate Git 仓库
+改动
+2
+文件
+提交历史
+分支
+储藏
+远程
+PR/MR
+main
+拉取
+推送
+分支与标签
+此仓库的本地和远程引用
+刷新
+新建分支
+本地 · 2
+main
+当前
+↔ origin/main
+创建 PR/MR
+重命名
+p8-native-branch
+合并
+创建 PR/MR
+重命名
+切换
+远程 · 1
+remotes/origin/main
+合并
+切换
+标签
+1
+刷新标签
+创建标签
+origin
+推送全部标签
+ui-baseline
+轻量
+b199467d20ef
+提交
+远程已存在
+检 出
+推 送
+本机
+candidate Git 仓库
+1
+/var/folders/04/5tbfvcls5tjfgwsg7hvxmz940000gn/T/alune-smoke-gLpsE1/candidate Git 仓库
+终端 0
+本机执行
+本地
+main
+p8-native-branch
+远程
+remotes/origin/main
+创建 PR/MR…
+新建分支…]

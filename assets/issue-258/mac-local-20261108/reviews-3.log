@@ -1,0 +1,17 @@
+Verified workbench scenario: repository MR state filter includes the controlled closed request under all states and removes it when returning to open requests
+Verified workbench scenario: select the self-hosted GitLab platform, apply a one-session token, open the selected MR and load its real file Diff
+Verified workbench scenario: review tab keyboard events select overview, discussions and files in order while retaining the same request title and file
+Verified workbench scenario: select a renamed file, inspect details, choose squash then cancel merge, toggle close acknowledgement on and off then cancel without any platform write
+Verified workbench scenario: cancel an inline range and convert another code draft to an ordinary comment while preserving each body; clearing either draft disables posting and issues no write
+Verified workbench scenario: post one code discussion on adjacent added lines and see the resulting thread on the selected file
+Verified workbench scenario: post a comment through the discussion composer and see the same text in the resulting thread
+Verified workbench scenario: cancel creation while the controlled branch comparison is pending; the dialog closes without creating a request
+Verified workbench scenario: late branch previews retain typed title and body; selecting the source as target blocks creation, and explicit refresh to main preserves both fields
+Verified workbench scenario: create one draft MR with the selected assignee, reviewer and label for the previewed source branch and open the returned request; the controlled peer verifies exact IDs, fields and one POST
+Verified workbench scenario: an existing request for the same branch disables duplicate creation; opening it selects the original returned request without another POST
+Verified workbench scenario: center source configuration opens for the exact repository and remote, closes without changing credentials, and rediscovery completes
+Verified workbench scenario: cross-repository center discovers saved source, composes platform and search filters, opens the exact new MR and returns to its filtered list
+Verified workbench scenario: clear search and select closed in one renderer turn: the state patch merges with the reset query, rather than restoring the previous title search
+Verified workbench scenario: narrow center drawer edits and clears filters, isolates the closed MR, restores filter after detail navigation and dismisses with cancel
+Candidate focused reviews: 15 scenarios passed
+Candidate focused acceptance passed; full write/restore was not executed.

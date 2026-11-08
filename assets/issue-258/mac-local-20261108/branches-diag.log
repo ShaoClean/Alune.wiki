@@ -1,0 +1,6 @@
+Verified workbench scenario: pointer selection of the current branch keeps filter focus and all Git facts; cancelling toolbar branch creation writes no ref
+Verified workbench scenario: toolbar branch dialog resets cancelled drafts, blocks empty/duplicate names, then creates and checks out exactly the requested ref while retaining staged and unstaged bytes
+Verified workbench scenario: native pointer chooses a filtered branch, switches real Git back and returns focus to its toolbar trigger without altering index or working bytes
+Verified workbench scenario: toolbar PR/MR entry carries the exact current source branch into the review route and leaves Git unchanged
+Candidate focused branches: 4 scenarios passed
+Candidate focused acceptance passed; full write/restore was not executed.

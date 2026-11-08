@@ -1,0 +1,347 @@
+Verified workbench scenario: collection list/overview/collect/grid, one real repository
+Verified workbench scenario: metric drill-down separates total and active repositories; 7/30/90-day commit counts match actual UTC Git commit dates
+Verified workbench scenario: dirty working tree and clean local repository appear in the correct metric, source segment and chart drill-downs
+Verified workbench scenario: date drill-down matches its sole contributing repository; source and activity ranking show the correct memberships
+Verified workbench scenario: language and attention filters, then open the chosen registered working tree from the detail table; Git state is unchanged
+Verified workbench scenario: Markdown relative link opens tracked source; Blame round-trip
+Verified workbench scenario: history row matches HEAD; selected commit exposes real changed files
+Verified workbench scenario: create and switch branch with staged edits; registered tag retains the original commit
+Verified workbench scenario: pointer selection of the current branch keeps filter focus and all Git facts; cancelling toolbar branch creation writes no ref
+Verified workbench scenario: toolbar branch dialog resets cancelled drafts, blocks empty/duplicate names, then creates and checks out exactly the requested ref while retaining staged and unstaged bytes
+Verified workbench scenario: native pointer chooses a filtered branch, switches real Git back and returns focus to its toolbar trigger without altering index or working bytes
+Verified workbench scenario: toolbar PR/MR entry carries the exact current source branch into the review route and leaves Git unchanged
+Verified workbench scenario: cancelling local repository opening retains the saved workspace session and does not create the typed nonexistent directory
+Verified workbench scenario: reopen retains the cancelled path draft as in P0 but cannot open it; native Enter inspects a valid repository without registering it, and explicit Open selects that checked path without changing Git state
+Verified workbench scenario: filtered change list still previews both tracked files across the whole repository; cancellation preserves staged, unstaged, untracked, ignored, nested-repository and other-worktree bytes
+Verified workbench scenario: a concurrent byte edit invalidates the repository-wide discard preview; the failed confirmation changes neither index nor any target and cannot be resubmitted with its old acknowledgement
+Verified workbench scenario: explicit reread resets acknowledgement; tracked-only discard restores both files to their staged blobs and preserves untracked, ignored, nested-repository and other-worktree content
+Verified workbench scenario: expanding discard to untracked files clears prior consent; fresh confirmation deletes only the loose file, restores working bytes and retains staged-new blobs, ignored files, the nested repository and dirty linked worktree
+Verified workbench scenario: single-file discard requires new consent after cancellation, restores the exact staged blob and preserves HEAD, all index entries and the other repository scopes
+Verified workbench scenario: native keyboard opens repository navigation, searches to an empty result and Escape closes back to its trigger without changing the active repository or either Git state
+Verified workbench scenario: repository search is case-insensitive and resets on reopen; native Down/Enter selects the sole exact repository and updates the status path without changing either Git state
+Verified workbench scenario: repository navigation opens connection management and closes its menu while retaining both registered repositories and Git states
+Verified workbench scenario: filtering open repositories by the full canonical path and selecting its menu item returns from connections to the exact original workspace with both Git states unchanged
+Verified workbench scenario: cancel merge abort with the unmerged index and marker bytes intact; acknowledged abort restores the exact pre-merge HEAD, refs, staged entries and working bytes
+Verified workbench scenario: expand omitted unchanged conflict context and verify the original first context line while the unmerged index, refs and marker bytes stay unchanged
+Verified workbench scenario: cancel staging unresolved markers without changes, then explicitly confirm staging those exact marker bytes; the merge stays unfinished and no commit is created
+Verified workbench scenario: ordinary Git rebase skip can be cancelled without changing the paused index; explicit skip drops the sole conflicting patch and returns its branch to the exact upstream commit
+Verified workbench scenario: ordinary Git rebase abort requires acknowledgement and restores the original branch commit, refs, staged entries and working bytes
+Verified workbench scenario: focus and close the conflict view without changing Git; restore both panel preferences through settings and reopen the same conflicted file
+Verified workbench scenario: cancel whole-file incoming choice without changes; confirm it stages the exact incoming blob, then continue merge and verify both parents and clean working bytes
+Verified workbench scenario: selected staged file opens real diff, toggles full-file view and closes
+Verified workbench scenario: register a separate repository by absolute path, inspect then open its workspace
+Verified workbench scenario: stash create, preview and pop restore original bytes without an extra stash entry
+Verified workbench scenario: open creation from the empty state, select untracked files and cancel without changes; create the stash and verify its real tracked and untracked blobs
+Verified workbench scenario: Escape closes the read-only stash preview; applying restores tracked and untracked content while retaining the exact stash object and original HEAD/index
+Verified workbench scenario: cancel dropping a stash then confirm: the stash ref disappears, but the applied files, index and HEAD are preserved
+Verified workbench scenario: a missing stash object fails the initial list without breaking repository status; remove only that test ref and explicitly retry to recover the empty stash list with HEAD, index and working bytes intact
+Verified workbench scenario: a malformed Git configuration disables amend submission and editing; restoring the exact config and explicitly retrying reloads HEAD, then cancelling a draft preserves HEAD, index and working state
+Verified workbench scenario: commit through workbench then amend HEAD without an extra commit
+Verified workbench scenario: create a tag at HEAD, push only to a disposable bare repository and filter tags
+Verified workbench scenario: reject duplicate and invalid tag names, cancel without changing refs, create a real annotated tag and filter by its annotation and commit hash
+Verified native Git tag read failure: fatal: missing object 1111111111111111111111111111111111111111 for refs/tags/ui-missing-object
+重试
+Verified workbench scenario: a malformed local ref makes tag reading fail visibly; after repairing only that temporary ref, explicit retry restores the original list without changing HEAD or valid tag objects
+Verified workbench scenario: cancel then confirm pushing all tags to the selected isolated remote; compare tag objects and prove the original remote is unchanged
+Verified workbench scenario: the selected remote becomes unavailable: local tag remains visible with unknown remote state; explicit retry after recovery reads the same remote object
+Verified workbench scenario: cancel tag checkout, create a branch at the tag, explicitly enter detached HEAD and switch back without changing the original branch or worktree
+Verified workbench scenario: cancel tag deletion, then remove only the local tag; the remote annotation object and commit stay intact
+Verified workbench scenario: a remote tag changed after confirmation opened: the lease rejects deletion, both refs remain intact and refreshing reports the conflicting object
+Verified workbench scenario: open deletion while its real Git remote read is pending behind a controlled local transport; after it completes explicitly select the loaded object and delete both refs, preserving HEAD and the other remote
+Verified workbench scenario: reject duplicate branch names and cancel without refs; create and switch, cancel renaming, then rename the active branch while preserving its commit, upstream and worktree
+Verified workbench scenario: cancel branch deletion, then confirm deleting an unmerged branch: Git rejects it and both branch refs retain their original commits
+Verified workbench scenario: cancel merge then merge the real source commit and file into the selected branch; delete the merged source ref while preserving its commit and the untouched main branch
+Verified workbench scenario: the branch row opens PR/MR creation with its exact source branch without changing Git refs
+Verified workbench scenario: malformed packed refs fail the initial branch list; restore the exact original bytes and explicitly retry, preserving main, the renamed branch and working content
+Verified workbench scenario: cancel author settings without writing either key, then save both local keys and reopen; global Git configuration, HEAD, index and working bytes remain unchanged
+Verified workbench scenario: a malformed local Git config reports an actual context read error; restore its exact bytes and explicitly retry to recover the saved author without touching HEAD, index or working files
+Verified workbench scenario: a real shallow fetch fails while its isolated upstream is unavailable; inspect unchanged Git state, restore the upstream and explicitly retry to acquire full history without altering HEAD or user edits
+Verified workbench scenario: the missing-remote notice opens remote management; add the isolated upstream through its form and preserve the original Git content
+Verified workbench scenario: add a named local remote and verify its address in the actual Git config
+Verified workbench scenario: change remote URL prefixes while retaining its repository path and input focus; cancel the form and verify no remote configuration or Git ref changed
+Verified workbench scenario: reject a duplicate remote without overwriting origin; save a trimmed name and local URL, then refresh an independently changed push URL
+Verified workbench scenario: copy fetch and push callbacks emit the independently configured values to a controlled renderer sink; the local OS clipboard is untouched
+Verified workbench scenario: refresh after externally removing only the test remote; its card disappears and all original remotes and Git content are preserved
+Verified workbench scenario: invalid local Git configuration fails the initial remote list; restore its exact bytes and explicitly retry to recover both original endpoints without altering Git content
+Verified workbench scenario: resolve an actual Git merge hunk, stage the chosen side, continue and verify both parents and committed bytes
+Verified workbench scenario: mouse file menu: invalid name cannot submit; stale rename preserves both versions; reread then rename moves only working bytes
+Verified workbench scenario: Shift+F10 file menu: cancel preserves the file; acknowledging deletes the working file and preserves the original staged blob
+Verified workbench scenario: clear a line selection, stage only one of two adjacent additions, cancel then confirm discarding the other; verify HEAD, index and working bytes
+Verified workbench scenario: unstaging a partially staged file restores its original index blob; restoring the test worktree and explicitly refreshing exposes that same clean Git state
+Verified workbench scenario: keyboard branch picker: Escape preserves HEAD, then filtered Enter switches both ways and Git confirms each branch
+[Error: Candidate UI timeout: document.querySelector('.files-code')?.textContent.includes('Needle needle needlework')&&document.querySelector('.files-code').scrollTop===200 | [] | candidate Git 仓库
+actions
+工作区
+连接
+0
+仓库
+2
+分支总览
+2
+PR/MR 中心
+本机
+2
+candidate Git 仓库
+actions
+改动
+0
+文件
+提交历史
+分支
+储藏
+远程
+PR/MR
+ui-inspection
+拉取
+推送
+工作区文件
+文件操作
+inspect.txt
+scratch.txt
+inspect.txt
+纯文本
+UTF-8
+180 行
+2.0 KB
+逐行追溯
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
+87
+88
+89
+90
+91
+92
+93
+94
+95
+96
+97
+98
+99
+100
+101
+102
+103
+104
+105
+106
+107
+108
+109
+110
+111
+112
+113
+114
+115
+116
+117
+118
+119
+120
+121
+122
+123
+124
+125
+126
+127
+128
+129
+130
+131
+132
+133
+134
+135
+136
+137
+138
+139
+140
+141
+142
+143
+144
+145
+146
+147
+148
+149
+150
+151
+152
+153
+154
+155
+156
+157
+158
+159
+160
+161
+162
+163
+164
+165
+166
+167
+168
+169
+170
+171
+172
+173
+174
+175
+176
+177
+178
+179
+180
+context 1
+Needle needle needlework
+context 3
+context 4
+context 5
+context 6
+context 7
+context 8
+context 9
+context 10
+context 11
+context 12
+context 13
+context 14
+context 15
+context 16
+context 17
+context 18
+context 19
+context 20
+context 21
+context 22
+context 23
+context 24
+changed at end
+context 26
+context 27
+context 28
+context 29
+context 30
+context 31
+context 32
+context 33
+context 34
+context 35
+context 36
+context 37
+context 38
+context 39
+context 40
+context 41
+context 42
+context 43
+context 44
+context 45
+context 46
+context 47
+context 48
+context 49
+context 50
+context 51
+context 52
+context 53
+context 54
+context 55
+context 56
+context 57
+context 58
+context 59
+context 60
+context 61]

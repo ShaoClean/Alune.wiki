@@ -1,5 +1,5 @@
 {
-  "candidate": "b934122fd54d104ab902de32dd5a956aca0b4686",
+  "candidate": "8d3441768ac1acfb4f08a03c0c27e3345c9d8bf2",
   "stage": "before-retirement",
   "status": "not-approved",
   "baseline": "3c05f640fcc1a04c864e47bfc2880483ad48c984",
@@ -80,9 +80,9 @@
   "legacyImplementationRetired": false,
   "afterRetirementFullRegressionExecuted": false,
   "blockers": [
-    "complete P0 evidence reconciliation remains incomplete; 260 UI callbacks have no current association",
-    "current four-platform install/upgrade/update/rollback evidence remains incomplete; no other dedicated platform environment is available",
-    "same-source final release gate still incomplete; original runtime evidence stays under its actual measured source SHA"
+    "complete P0 evidence reconciliation remains incomplete; current candidate native replay in progress",
+    "current macOS arm64 real install/upgrade/native-update/rollback cycle remains incomplete",
+    "same-source final pre-retirement gate still incomplete; earlier source records retain their actual SHA"
   ],
   "cleanSparseCheckout": {
     "source": "4c2770f64a088291fc172499ff3ef5ec6b5ccea3",
@@ -109,8 +109,10 @@
     "notProjectCompletionRate": true
   },
   "currentSourceChange": {
-    "scope": "test cases, trace annotations, invited Agent Web audit configuration and native fixture cleanup only; Agent/SDK/protocol/domain/frontend production sources and timing inputs unchanged",
-    "proof": "b934122-runtime-equivalence.json"
+    "scope": "Mac local policy, completion markers and hashed receipts, native focus/hidden timer prerequisites, PR source configuration acceptance; production BranchPicker focus and CodeView reading-position fixes",
+    "productionFrontendChanged": true,
+    "previousFullRuntimeEquivalenceAppliesToCurrentCandidate": false,
+    "note": "Earlier byte-equivalence proof belongs to b934122. New frontend assets must be validated under their actual source; do not relabel earlier performance samples."
   },
   "previousPerformance": {
     "source": "42faf9034d008d3c93b159e6191dc677a0c40aa5",
@@ -187,5 +189,41 @@
     "cleanupProof": "b934122-test-image-cleanup.json",
     "remainingOwnedTestImages": 0,
     "notARealCandidateInstallerCycle": true
+  },
+  "acceptancePolicy": {
+    "id": "mac-arm64-local-2026-11-08",
+    "decisionDate": "2026-11-08",
+    "requiredTargets": [
+      "darwin-arm64"
+    ],
+    "deferredTargets": [
+      "darwin-x64",
+      "linux-x64",
+      "win32-x64"
+    ],
+    "githubActionsBlocking": false,
+    "scope": "User authorized current Mac only; retain other platform implementations; never claim deferred targets passed"
+  },
+  "planProgress": {
+    "scopeAdjustment": "implemented; policy tests and original 2758-ID gate integration passed",
+    "functionalReconciliation": "incomplete: focused branches 4/4 and PR/MR 15/15 passed; native file reading-position assertion passed; full native replay at 8d3441768ac1acfb4f08a03c0c27e3345c9d8bf2 failed while cancelling the local-repository dialog. No complete current write/restore evidence.",
+    "installerCycle": "pending functional gate",
+    "defaultCutoverAndRetirement": "pending pre-retirement gate",
+    "postRetirementRegression": "pending retirement"
+  },
+  "currentLocalCheckpoint": {
+    "source": "8d3441768ac1acfb4f08a03c0c27e3345c9d8bf2",
+    "completeNativeRegressionPassed": false,
+    "failure": "local repository opening cancellation did not close its dialog before timeout",
+    "proof": "mac-local-20261108/full-diag.log",
+    "desktopUnit": {
+      "passed": 58,
+      "proof": "mac-local-20261108/desktop-tests-final.log"
+    },
+    "frontendUnit": {
+      "passed": 343,
+      "proof": "mac-local-20261108/web-tests-final.log"
+    },
+    "note": "Individual reports retain their actual tested source; no current all-gates pass claimed"
   }
 }

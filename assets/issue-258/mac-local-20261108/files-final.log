@@ -1,0 +1,51 @@
+Verified workbench scenario: register a separate repository by absolute path, inspect then open its workspace
+Verified workbench scenario: stash create, preview and pop restore original bytes without an extra stash entry
+Verified workbench scenario: open creation from the empty state, select untracked files and cancel without changes; create the stash and verify its real tracked and untracked blobs
+Verified workbench scenario: Escape closes the read-only stash preview; applying restores tracked and untracked content while retaining the exact stash object and original HEAD/index
+Verified workbench scenario: cancel dropping a stash then confirm: the stash ref disappears, but the applied files, index and HEAD are preserved
+Verified workbench scenario: a missing stash object fails the initial list without breaking repository status; remove only that test ref and explicitly retry to recover the empty stash list with HEAD, index and working bytes intact
+Verified workbench scenario: a malformed Git configuration disables amend submission and editing; restoring the exact config and explicitly retrying reloads HEAD, then cancelling a draft preserves HEAD, index and working state
+Verified workbench scenario: commit through workbench then amend HEAD without an extra commit
+Verified workbench scenario: create a tag at HEAD, push only to a disposable bare repository and filter tags
+Verified workbench scenario: reject duplicate and invalid tag names, cancel without changing refs, create a real annotated tag and filter by its annotation and commit hash
+Verified native Git tag read failure: fatal: missing object 1111111111111111111111111111111111111111 for refs/tags/ui-missing-object
+重试
+Verified workbench scenario: a malformed local ref makes tag reading fail visibly; after repairing only that temporary ref, explicit retry restores the original list without changing HEAD or valid tag objects
+Verified workbench scenario: cancel then confirm pushing all tags to the selected isolated remote; compare tag objects and prove the original remote is unchanged
+Verified workbench scenario: the selected remote becomes unavailable: local tag remains visible with unknown remote state; explicit retry after recovery reads the same remote object
+Verified workbench scenario: cancel tag checkout, create a branch at the tag, explicitly enter detached HEAD and switch back without changing the original branch or worktree
+Verified workbench scenario: cancel tag deletion, then remove only the local tag; the remote annotation object and commit stay intact
+Verified workbench scenario: a remote tag changed after confirmation opened: the lease rejects deletion, both refs remain intact and refreshing reports the conflicting object
+Verified workbench scenario: open deletion while its real Git remote read is pending behind a controlled local transport; after it completes explicitly select the loaded object and delete both refs, preserving HEAD and the other remote
+Verified workbench scenario: reject duplicate branch names and cancel without refs; create and switch, cancel renaming, then rename the active branch while preserving its commit, upstream and worktree
+Verified workbench scenario: cancel branch deletion, then confirm deleting an unmerged branch: Git rejects it and both branch refs retain their original commits
+Verified workbench scenario: cancel merge then merge the real source commit and file into the selected branch; delete the merged source ref while preserving its commit and the untouched main branch
+Verified workbench scenario: the branch row opens PR/MR creation with its exact source branch without changing Git refs
+Verified workbench scenario: malformed packed refs fail the initial branch list; restore the exact original bytes and explicitly retry, preserving main, the renamed branch and working content
+Verified workbench scenario: cancel author settings without writing either key, then save both local keys and reopen; global Git configuration, HEAD, index and working bytes remain unchanged
+Verified workbench scenario: a malformed local Git config reports an actual context read error; restore its exact bytes and explicitly retry to recover the saved author without touching HEAD, index or working files
+Verified workbench scenario: a real shallow fetch fails while its isolated upstream is unavailable; inspect unchanged Git state, restore the upstream and explicitly retry to acquire full history without altering HEAD or user edits
+Verified workbench scenario: the missing-remote notice opens remote management; add the isolated upstream through its form and preserve the original Git content
+Verified workbench scenario: add a named local remote and verify its address in the actual Git config
+Verified workbench scenario: change remote URL prefixes while retaining its repository path and input focus; cancel the form and verify no remote configuration or Git ref changed
+Verified workbench scenario: reject a duplicate remote without overwriting origin; save a trimmed name and local URL, then refresh an independently changed push URL
+Verified workbench scenario: copy fetch and push callbacks emit the independently configured values to a controlled renderer sink; the local OS clipboard is untouched
+Verified workbench scenario: refresh after externally removing only the test remote; its card disappears and all original remotes and Git content are preserved
+Verified workbench scenario: invalid local Git configuration fails the initial remote list; restore its exact bytes and explicitly retry to recover both original endpoints without altering Git content
+Verified workbench scenario: resolve an actual Git merge hunk, stage the chosen side, continue and verify both parents and committed bytes
+Verified workbench scenario: mouse file menu: invalid name cannot submit; stale rename preserves both versions; reread then rename moves only working bytes
+Verified workbench scenario: Shift+F10 file menu: cancel preserves the file; acknowledging deletes the working file and preserves the original staged blob
+Verified workbench scenario: clear a line selection, stage only one of two adjacent additions, cancel then confirm discarding the other; verify HEAD, index and working bytes
+Verified workbench scenario: unstaging a partially staged file restores its original index blob; restoring the test worktree and explicitly refreshing exposes that same clean Git state
+Verified workbench scenario: keyboard branch picker: Escape preserves HEAD, then filtered Enter switches both ways and Git confirms each branch
+Verified workbench scenario: file reading position survives switching to a different real tracked file and back; restored content matches Git
+Verified workbench scenario: file search: matches correspond to actual source ranges, whole-word and case filters compose, previous/next wrap, invalid regex preserves ranges, closing clears highlights
+Verified workbench scenario: Blame whitespace and actual ignore-file options retain the pinned parent revision; return to the worktree resolves the original HEAD
+Verified workbench scenario: Blame focus popover resolves the actual commit hash and dismisses without changing the selected file version
+Verified workbench scenario: Blame follows a changed line to its actual parent commit, returns and opens its exact historical file; leaving the scoped history preserves that commit and Diff
+Verified workbench scenario: fullscreen history Diff navigates between the two real changed blocks then returns to the same detail
+Verified workbench scenario: filter the Git graph by actual commit hash, clear filters and restore the parent commit row
+Verified workbench scenario: advance a real branch between history pages: stale paging stops at its original 50 rows; explicit refresh loads every Git commit without duplicates across virtualized pages
+Verified workbench scenario: filter real commits by author; clearing the filter restores the selected commit and its exact file Diff
+Verified workbench scenario: toggle the selected historical file between full-file and changes-only Diff, enter focused reading and return to the same commit and file
+Verified workbench scenario: cancel then create a tag from historical commit details; the ref points to the selected old commit rather than HEAD, and the working branch stays unchanged
