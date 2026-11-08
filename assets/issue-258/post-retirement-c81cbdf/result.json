@@ -1,0 +1,60 @@
+{
+  "sourceSha": "c81cbdf84cfebf49b33e60deefe2236c265712e1",
+  "baseSha": "8d3441768ac1acfb4f08a03c0c27e3345c9d8bf2",
+  "source": "Frozen pre-existing local cutover changes; pushed normally to PR 269; both validation checkouts clean, original worktree/index unchanged",
+  "date": "2026-11-08",
+  "target": "darwin-arm64",
+  "os": "macOS 15.5 (24F74)",
+  "buildNode": "22.23.3",
+  "runtimeNode": "22.22.0",
+  "electron": "44.2.0",
+  "production": {
+    "version": "0.11.0",
+    "dmgSha256": "7ea5de57d3d1f86d315a4bc622db9f3a686b8ae171eba65301245dde04a3b1c8",
+    "zipSha256": "70d8c482e8a52f1b226f0fcfbd14101d16af02c7a6ce317b347ad1f90f639141",
+    "signed": false,
+    "notarized": false,
+    "acceptanceTracing": false,
+    "cleanSource": true,
+    "cachedTasks": 0,
+    "builtTasks": 7
+  },
+  "checks": {
+    "agent": {
+      "passed": 386,
+      "failed": 0,
+      "skipped": 12
+    },
+    "web": 355,
+    "desktop": 64,
+    "domain": 1,
+    "protocol": 13,
+    "sdk": 11,
+    "agentTools": 22,
+    "webIntegration": 1,
+    "ui": 26,
+    "website": 6,
+    "productionNative": {
+      "workbenchScenarios": 184,
+      "write": "passed",
+      "restore": "passed",
+      "focus": null
+    },
+    "packaged": {
+      "filesVerified": 1817,
+      "temporaryKeychain": true,
+      "encryptedRecovery": true
+    },
+    "isolatedSsh": "passed",
+    "actualDmgReplacementAndFailureRollback": "passed"
+  },
+  "releaseEligible": false,
+  "incomplete": [
+    "P0 audit traces associate 646 of 2758 entries; 2112 unassociated in current input, not a completion percentage",
+    "Disposable-account old-version credential upgrade and complete installed-upgrade-rollback not executed",
+    "Live public updater download/restart into a higher version not executed; both packages are 0.11.0",
+    "Current-source full performance thresholds not established; historical numbers not relabeled",
+    "12 conditional skips including missing GPG/git-lfs/ncat/connect/socat and frozen pre-P3 baseline; other architectures deferred"
+  ],
+  "provenance": "Published text logs normalize local home/session paths; receipt proof hashes recomputed over published bytes. Original logs retained in local delivery. Audit build was rejected as a delivery build by trace guard, then production was rebuilt in a second empty checkout and all 184 native scenarios rerun."
+}

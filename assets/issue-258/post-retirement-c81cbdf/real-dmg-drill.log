@@ -1,0 +1,17 @@
+{
+  "source": "c81cbdf84cfebf49b33e60deefe2236c265712e1",
+  "target": "darwin-arm64",
+  "oldDmg": "c12e18d92c1b901645f274ef7e73dd052249a0f1f64f26faf5f59cf98761a554",
+  "newDmg": "7ea5de57d3d1f86d315a4bc622db9f3a686b8ae171eba65301245dde04a3b1c8",
+  "version": "0.11.0",
+  "scope": "actual DMG replacement and helper failure rollback in scratch; same version, not production update discovery or old-version credential migration",
+  "checks": [
+    "real new DMG wrong version rejected; old app bytes/modes/symlinks untouched",
+    "real DMG prepared; active parent timeout cancels replacement and preserves every old app file",
+    "actual new bundle replaced old bundle, injected launcher failure restored all old app bytes/modes/symlinks; error consumed once; old app not launched",
+    "actual new DMG installed through production helper; controlled launcher booted exact new binary with disposable smoke profile and passed update UI assertions; no normal open/online updater claimed"
+  ],
+  "oldFileCount": 523,
+  "newFileCount": 2089,
+  "result": "passed"
+}

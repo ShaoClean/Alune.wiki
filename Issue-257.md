@@ -2,7 +2,7 @@
 
 [Issue #257](https://github.com/ShaoClean/Alune/issues/257) · [PR #269](https://github.com/ShaoClean/Alune/pull/269) · [总计划](Issue-248) · [P7 前置验收](Issue-256) · [P9 放行](Issue-258)
 
-状态：候选入口已实施，默认入口仍为旧版。阶段完成须依据 [P0 台账](Issue-249) 的实际交互记录、安装与恢复验收，不能把编译或截图等同逐项通过。
+状态（2026-11-08，`c81cbdf`）：桌面/Web 默认入口已切换到独立 Agent，旧执行工作区已退役并推送 PR #269；干净 Mac 构建和最终 DMG 的 184 场景/write–restore 通过。**P8/P9 整体验收仍未放行**，保持草稿和 Issue 开放；完整 P0、系统凭据升级/回退、线上更新及当前性能证据尚缺。详见[删旧后 Mac 回归](Issue-258-Post-Retirement-Mac)。下方旧记录保留原源码、日期和范围。
 
 ## 执行与数据边界
 

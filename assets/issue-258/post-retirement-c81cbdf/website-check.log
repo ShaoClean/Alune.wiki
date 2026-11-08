@@ -1,0 +1,211 @@
+
+> alune@0.11.0 website:check
+> npm run check -w website && npm run build -w website && npm test -w website
+
+
+> website@0.0.0 check
+> node scripts/ui-api.mjs --check && node scripts/ui-coverage.mjs && tsc --noEmit -p tsconfig.examples.json && astro check
+
+UI coverage: 155 exports, 53 documents, 34 real TSX examples.
+15:41:15 [types] Generated 131ms
+15:41:15 [check] Getting diagnostics for Astro files in $SESSION/production-source/apps/website...
+Result (68 files): 
+- 0 errors
+- 0 warnings
+- 0 hints
+
+
+> website@0.0.0 build
+> astro build
+
+15:41:19 [types] Generated 24ms
+15:41:19 [build] output: "static"
+15:41:19 [build] mode: "static"
+15:41:19 [build] directory: $SESSION/production-source/apps/website/dist/
+15:41:19 [build] Collecting build info...
+15:41:19 [build] ✓ Completed in 45ms.
+15:41:19 [build] Building static entrypoints...
+15:41:20 [vite] ✓ built in 1.17s
+15:41:23 [vite] ✓ built in 2.12s
+15:41:23 [build] Rearranging server assets...
+
+ generating static routes 
+15:41:23   ├─ /ui/preview/compact-table/index.html (+6ms) 
+15:41:23   ├─ /ui/preview/button/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/confirm/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/dialog-fields/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/dialog-parts/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/dropdown/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/empty/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/feedback-store/index.html (+2ms) 
+15:41:23   ├─ /ui/preview/feedback/index.html (+3ms) 
+15:41:23   ├─ /ui/preview/form/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/icons/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/input-number/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/input/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/modal/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/pagination/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/panels/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/popconfirm/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/popover/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/progress/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/provider/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/radio/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/result/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/segmented/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/select/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/space/index.html (+0ms) 
+15:41:23   ├─ /ui/preview/moon-loader/index.html (+0ms) 
+15:41:23   ├─ /ui/preview/spin/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/states/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/switch/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/tabs/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/tag/index.html (+0ms) 
+15:41:23   ├─ /ui/preview/toolbar/index.html (+1ms) 
+15:41:23   ├─ /ui/preview/tooltip/index.html (+0ms) 
+15:41:23   ├─ /ui/preview/typography/index.html (+1ms) 
+15:41:23   ├─ /ui/compact-table/index.html (+216ms) 
+15:41:23   ├─ /ui/provider/index.html (+8ms) 
+15:41:23   ├─ /ui/toolbar-button/index.html (+37ms) 
+15:41:23   ├─ /ui/status-button/index.html (+10ms) 
+15:41:23   ├─ /ui/command-button/index.html (+8ms) 
+15:41:23   ├─ /ui/panel-header/index.html (+4ms) 
+15:41:23   ├─ /ui/panel-toggle/index.html (+4ms) 
+15:41:23   ├─ /ui/status-badge/index.html (+8ms) 
+15:41:23   ├─ /ui/ref-badge/index.html (+5ms) 
+15:41:23   ├─ /ui/empty-state/index.html (+8ms) 
+15:41:23   ├─ /ui/loading-state/index.html (+5ms) 
+15:41:23   ├─ /ui/moon-loader/index.html (+5ms) 
+15:41:23   ├─ /ui/error-state/index.html (+5ms) 
+15:41:23   ├─ /ui/file-icon/index.html (+5ms) 
+15:41:23   ├─ /ui/folder-icon/index.html (+6ms) 
+15:41:23   ├─ /ui/dialog-icon/index.html (+16ms) 
+15:41:23   ├─ /ui/alune-modal/index.html (+56ms) 
+15:41:23   ├─ /ui/alune-popconfirm/index.html (+8ms) 
+15:41:23   ├─ /ui/confirm/index.html (+9ms) 
+15:41:23   ├─ /ui/dialog-field/index.html (+21ms) 
+15:41:23   ├─ /ui/dialog-badge/index.html (+20ms) 
+15:41:23   ├─ /ui/dialog-list/index.html (+21ms) 
+15:41:23   ├─ /ui/orb-button/index.html (+23ms) 
+15:41:23   ├─ /ui/count-badge/index.html (+6ms) 
+15:41:23   ├─ /ui/dialog-parts/index.html (+10ms) 
+15:41:23   ├─ /ui/feedback/index.html (+11ms) 
+15:41:23   ├─ /ui/feedback-store/index.html (+6ms) 
+15:41:23   ├─ /ui/button/index.html (+15ms) 
+15:41:23   ├─ /ui/input/index.html (+3ms) 
+15:41:23   ├─ /ui/input-number/index.html (+3ms) 
+15:41:23   ├─ /ui/select/index.html (+6ms) 
+15:41:23   ├─ /ui/switch/index.html (+3ms) 
+15:41:23   ├─ /ui/radio/index.html (+3ms) 
+15:41:23   ├─ /ui/form/index.html (+6ms) 
+15:41:23   ├─ /ui/tag/index.html (+2ms) 
+15:41:23   ├─ /ui/tooltip/index.html (+2ms) 
+15:41:23   ├─ /ui/popover/index.html (+2ms) 
+15:41:23   ├─ /ui/dropdown/index.html (+5ms) 
+15:41:23   ├─ /ui/segmented/index.html (+4ms) 
+15:41:23   ├─ /ui/tabs/index.html (+3ms) 
+15:41:23   ├─ /ui/pagination/index.html (+3ms) 
+15:41:23   ├─ /ui/progress/index.html (+7ms) 
+15:41:23   ├─ /ui/spin/index.html (+3ms) 
+15:41:23   ├─ /ui/empty/index.html (+4ms) 
+15:41:23   ├─ /ui/result/index.html (+4ms) 
+15:41:23   ├─ /ui/space/index.html (+4ms) 
+15:41:23   ├─ /ui/typography/index.html (+2ms) 
+15:41:23   ├─ /ui/getting-started/index.html (+3ms) 
+15:41:23   ├─ /ui/design/index.html (+3ms) 
+15:41:23   ├─ /ui/interaction/index.html (+2ms) 
+15:41:23   ├─ /ui/compositions/index.html (+20ms) 
+15:41:23   ├─ /ui/contributing/index.html (+2ms) 
+15:41:23   ├─ /ui/migration/index.html (+2ms) 
+15:41:23   ├─ /ui/index.html (+2ms) 
+15:41:23   ├─ /index.html (+8ms) 
+15:41:23 ✓ Completed in 728ms.
+
+ generating optimized images 
+15:41:24   ▶ /_astro/pull-requests.C-NH5FiX_Z1PFVop.webp (before: 97kB, after: 35kB) (+552ms) (1/32)
+15:41:24   ▶ /_astro/repositories.OO6cmv2S_TPFXk.webp (before: 114kB, after: 41kB) (+552ms) (2/32)
+15:41:24   ▶ /_astro/files.BDtdG2iG_J5nhj.webp (before: 142kB, after: 59kB) (+552ms) (3/32)
+15:41:24   ▶ /_astro/history.CESbcUQ-_ELKSL.webp (before: 168kB, after: 65kB) (+552ms) (4/32)
+15:41:24   ▶ /_astro/workspace-dark.IC843PMj_YVb7Y.webp (before: 181kB, after: 23kB) (+552ms) (5/32)
+15:41:24   ▶ /_astro/pull-request-center.DO7yiyyc_Z1WGeaa.webp (before: 135kB, after: 53kB) (+598ms) (6/32)
+15:41:24   ▶ /_astro/terminal.ftnT8B-s_Z1pMCQv.webp (before: 211kB, after: 86kB) (+598ms) (7/32)
+15:41:24   ▶ /_astro/workspace-light.C3P_UbGN_Z1rnV00.webp (before: 176kB, after: 75kB) (+599ms) (8/32)
+15:41:24   ▶ /_astro/pull-requests.C-NH5FiX_Z1dNijR.webp (before: 97kB, after: 10kB) (+47ms) (9/32)
+15:41:24   ▶ /_astro/repositories.OO6cmv2S_1NxF0c.webp (before: 114kB, after: 12kB) (+47ms) (10/32)
+15:41:24   ▶ /_astro/files.BDtdG2iG_1TMC0l.webp (before: 142kB, after: 19kB) (+110ms) (11/32)
+15:41:24   ▶ /_astro/history.CESbcUQ-_Z1FUuV9.webp (before: 168kB, after: 21kB) (+110ms) (12/32)
+15:41:24   ▶ /_astro/pull-request-center.DO7yiyyc_aXhzS.webp (before: 135kB, after: 15kB) (+64ms) (13/32)
+15:41:24   ▶ /_astro/workspace-dark.IC843PMj_Z1DLTXd.webp (before: 181kB, after: 43kB) (+110ms) (14/32)
+15:41:24   ▶ /_astro/terminal.ftnT8B-s_1UC0zL.webp (before: 211kB, after: 27kB) (+64ms) (15/32)
+15:41:24   ▶ /_astro/workspace-light.C3P_UbGN_Z2bHHpY.webp (before: 176kB, after: 22kB) (+63ms) (16/32)
+15:41:24   ▶ /_astro/pull-requests.C-NH5FiX_Z1N4iV5.webp (before: 97kB, after: 19kB) (+160ms) (17/32)
+15:41:24   ▶ /_astro/repositories.OO6cmv2S_Z1DJxpG.webp (before: 114kB, after: 22kB) (+161ms) (18/32)
+15:41:24   ▶ /_astro/history.CESbcUQ-_Z28WRgq.webp (before: 168kB, after: 38kB) (+98ms) (19/32)
+15:41:24   ▶ /_astro/files.BDtdG2iG_Z14FLF.webp (before: 142kB, after: 34kB) (+98ms) (20/32)
+15:41:24   ▶ /_astro/pull-request-center.DO7yiyyc_rm60D.webp (before: 135kB, after: 28kB) (+98ms) (21/32)
+15:41:24   ▶ /_astro/workspace-dark.IC843PMj_Apmhe.webp (before: 181kB, after: 65kB) (+198ms) (22/32)
+15:41:24   ▶ /_astro/workspace-light.C3P_UbGN_254pGp.webp (before: 176kB, after: 41kB) (+198ms) (23/32)
+15:41:24   ▶ /_astro/terminal.ftnT8B-s_Z28mgIo.webp (before: 211kB, after: 50kB) (+198ms) (24/32)
+15:41:24   ▶ /_astro/pull-requests.C-NH5FiX_ZRwKdq.webp (before: 97kB, after: 31kB) (+101ms) (25/32)
+15:41:24   ▶ /_astro/repositories.OO6cmv2S_PKOoO.webp (before: 114kB, after: 34kB) (+101ms) (26/32)
+15:41:24   ▶ /_astro/history.CESbcUQ-_2l42FJ.webp (before: 168kB, after: 59kB) (+149ms) (27/32)
+15:41:24   ▶ /_astro/files.BDtdG2iG_2lU6qv.webp (before: 142kB, after: 52kB) (+149ms) (28/32)
+15:41:24   ▶ /_astro/pull-request-center.DO7yiyyc_Z1oEoqP.webp (before: 135kB, after: 45kB) (+149ms) (29/32)
+15:41:24   ▶ /_astro/workspace-dark.IC843PMj_Z1YFl6o.webp (before: 181kB, after: 73kB) (+73ms) (30/32)
+15:41:24   ▶ /_astro/workspace-light.C3P_UbGN_yVGC6.webp (before: 176kB, after: 64kB) (+89ms) (31/32)
+15:41:24   ▶ /_astro/terminal.ftnT8B-s_Z2kzML4.webp (before: 211kB, after: 78kB) (+99ms) (32/32)
+15:41:24 ✓ Completed in 960ms.
+
+15:41:24 [build] ✓ Completed in 5.02s.
+15:41:24 [build] 89 page(s) built in 5.07s
+15:41:24 [build] Complete!
+
+> website@0.0.0 test
+> node --test scripts/*.test.mjs
+
+TAP version 13
+# Subtest: GitHub project Pages resolves every local asset and internal link
+ok 1 - GitHub project Pages resolves every local asset and internal link
+  ---
+  duration_ms: 6.185
+  type: 'test'
+  ...
+# Subtest: sharing metadata and platform downloads use permanent public URLs
+ok 2 - sharing metadata and platform downloads use permanent public URLs
+  ---
+  duration_ms: 0.226166
+  type: 'test'
+  ...
+# Subtest: all static documents and previews preserve base, resources, anchors, ids, controls and canonical
+ok 3 - all static documents and previews preserve base, resources, anchors, ids, controls and canonical
+  ---
+  duration_ms: 119.628625
+  type: 'test'
+  ...
+# Subtest: documents remain readable without JavaScript and product home excludes demo runtime
+ok 4 - documents remain readable without JavaScript and product home excludes demo runtime
+  ---
+  duration_ms: 1.952292
+  type: 'test'
+  ...
+# Subtest: a component-specific guide keeps its generated public API tables
+ok 5 - a component-specific guide keeps its generated public API tables
+  ---
+  duration_ms: 0.089417
+  type: 'test'
+  ...
+# Subtest: every rendered demo exposes the exact executable TSX source for copying
+ok 6 - every rendered demo exposes the exact executable TSX source for copying
+  ---
+  duration_ms: 10.273708
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 243.164542

@@ -1,0 +1,24 @@
+
+> @alune/domain@0.0.1 test
+> npm run build && node --test tests/*.test.cjs
+
+
+> @alune/domain@0.0.1 build
+> tsc -b
+
+TAP version 13
+# Subtest: LFS model recognizes complete pointers without accepting fragments or unsafe sizes
+ok 1 - LFS model recognizes complete pointers without accepting fragments or unsafe sizes
+  ---
+  duration_ms: 2.010958
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 105.86525

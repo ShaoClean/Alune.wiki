@@ -1,0 +1,14 @@
+  • electron-builder  version=26.15.3 os=24.5.0
+  • loaded configuration  file=$SESSION/production-source/apps/desktop/electron-builder.cjs
+  • detected workspace root for project using packageManager field  pm=npm config=npm@10.0.0 resolved=$SESSION/production-source projectDir=$SESSION/production-source/apps/desktop/dist/app
+  • skipped dependencies rebuild  reason=npmRebuild is set to false
+  • packaging       platform=darwin arch=arm64 electron=44.2.0 appOutDir=release/mac-arm64
+  • downloaded      label=electron progress=100%
+  • downloaded electron zip extracted successfully  output=$SESSION/production-source/apps/desktop/release/mac-arm64
+  • searching for node modules  pm=npm searchDir=$SESSION/production-source/apps/desktop/dist/app
+  • duplicate dependency references  dependencies=["@alune/protocol@0.0.1","builder-util-runtime@9.7.0"]
+  • skipped macOS code signing  reason=identity explicitly is set to null
+  • building        target=macOS zip arch=arm64 file=release/Alune-0.11.0-mac-arm64.zip
+  • building        target=DMG arch=arm64 file=release/Alune-0.11.0-mac-arm64.dmg
+  • building block map  blockMapFile=release/Alune-0.11.0-mac-arm64.dmg.blockmap
+  • building block map  blockMapFile=release/Alune-0.11.0-mac-arm64.zip.blockmap

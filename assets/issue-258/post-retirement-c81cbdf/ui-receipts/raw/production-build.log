@@ -1,0 +1,109 @@
+
+> alune@0.11.0 desktop:build
+> npm run icons:check && turbo build --filter=desktop
+
+
+> alune@0.11.0 icons:check
+> node scripts/generate-icons.mjs --check
+
+Desktop and web icons match the Alune PNG source.
+• turbo 2.9.12
+
+   • Packages in scope: desktop
+   • Running build in 1 packages
+   • Remote caching disabled
+
+@alune/domain:build: cache bypass, force executing bb937252cd827332
+@alune/ui:build: cache bypass, force executing 1bb0c058ce5faca2
+@alune/domain:build: 
+@alune/domain:build: > @alune/domain@0.0.1 build
+@alune/domain:build: > tsc -b
+@alune/domain:build: 
+@alune/ui:build: 
+@alune/ui:build: > @alune/ui@0.0.0 build
+@alune/ui:build: > npm run check
+@alune/ui:build: 
+@alune/ui:build: 
+@alune/ui:build: > @alune/ui@0.0.0 check
+@alune/ui:build: > tsc --noEmit
+@alune/ui:build: 
+@alune/protocol:build: cache bypass, force executing 07a595d37681d7ba
+@alune/protocol:build: 
+@alune/protocol:build: > @alune/protocol@0.0.1 build
+@alune/protocol:build: > tsc -b
+@alune/protocol:build: 
+@alune/agent-client:build: cache bypass, force executing afe6e71fc9d76f80
+@alune/agent-client:build: 
+@alune/agent-client:build: > @alune/agent-client@0.0.1 build
+@alune/agent-client:build: > tsc -b
+@alune/agent-client:build: 
+@alune/agent:build: cache bypass, force executing 3d76f11242c66971
+@alune/agent:build: 
+@alune/agent:build: > @alune/agent@0.0.1 build
+@alune/agent:build: > tsc -b && node scripts/version.cjs && node scripts/native-secrets.mjs
+@alune/agent:build: 
+web:build: cache bypass, force executing ad2b845b02fe923d
+web:build: 
+web:build: > web@0.0.0 build
+web:build: > tsc -b && vite build
+web:build: 
+web:build: vite v8.0.11 building client environment for production...
+web:build: [2Kweb:build: transforming...✓ 3666 modules transformed.
+web:build: [lightningcss minify] 'highlight' is not recognized as a valid pseudo-element. Did you mean ':highlight' (pseudo-class) or is this a typo?
+web:build: 11803 |  
+web:build: 11804 |  /* Amber stands apart from the indigo selection color in light and dark code themes. */
+web:build: 11805 |  ::highlight(alune-find-match) {
+web:build:       |              ^
+web:build: 11806 |    background-color: rgb(234 179 8 / 38%);
+web:build: 11807 |  }
+web:build: [lightningcss minify] 'highlight' is not recognized as a valid pseudo-element. Did you mean ':highlight' (pseudo-class) or is this a typo?
+web:build: 11806 |    background-color: rgb(234 179 8 / 38%);
+web:build: 11807 |  }
+web:build: 11808 |  ::highlight(alune-find-current) {
+web:build:       |              ^
+web:build: 11809 |    background-color: rgb(249 115 22 / 72%);
+web:build: 11810 |    color: #1b1300;
+web:build: rendering chunks...
+web:build: computing gzip size...
+web:build: dist/index.html                                                     0.57 kB │ gzip:   0.37 kB
+web:build: dist/assets/geist-mono-symbols2-wght-normal-CO5SzqOn.woff2          5.81 kB
+web:build: dist/assets/geist-mono-cyrillic-ext-wght-normal-X_5orZeX.woff2      6.17 kB
+web:build: dist/assets/geist-cyrillic-ext-wght-normal-DjL33-gN.woff2           7.42 kB
+web:build: dist/assets/geist-mono-vietnamese-wght-normal-DadHysG0.woff2        7.69 kB
+web:build: dist/assets/geist-vietnamese-wght-normal-6IgcOCM7.woff2             8.00 kB
+web:build: dist/assets/favicon-UdDP4JfB.png                                   12.53 kB
+web:build: dist/assets/geist-mono-cyrillic-wght-normal-DiZS0aHC.woff2         12.94 kB
+web:build: dist/assets/geist-mono-latin-ext-wght-normal-Bwz-egvJ.woff2        14.69 kB
+web:build: dist/assets/geist-cyrillic-wght-normal-BEAKL7Jp.woff2              15.08 kB
+web:build: dist/assets/geist-latin-ext-wght-normal-DC-KSUi6.woff2             16.51 kB
+web:build: dist/assets/geist-mono-latin-wght-normal-XN7g48iV.woff2            23.12 kB
+web:build: dist/assets/geist-latin-wght-normal-BgDaEnEv.woff2                 29.40 kB
+web:build: dist/assets/index-DxTgTXit.css                                    268.36 kB │ gzip:  46.23 kB
+web:build: dist/assets/workerBundle-BbKNoVQh.js                               67.61 kB │ gzip:  23.27 kB
+web:build: dist/assets/syntax-highlight-Cgs0jDsR.js                           77.33 kB │ gzip:  26.85 kB
+web:build: dist/assets/index-C-PFf9hx.js                                   2,375.39 kB │ gzip: 723.00 kB
+web:build: 
+web:build: [plugin builtin:vite-reporter] 
+web:build: (!) Some chunks are larger than 500 kB after minification. Consider:
+web:build: - Using dynamic import() to code-split the application
+web:build: - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+web:build: - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+web:build: ✓ built in 934ms
+desktop:build: cache bypass, force executing 62541b2c818f1f37
+desktop:build: 
+desktop:build: > desktop@0.1.1 build
+desktop:build: > node scripts/stage.mjs && npm run agent:stage
+desktop:build: 
+desktop:build: npm warn deprecated lodash.isequal@4.5.0: This package is deprecated. Use require('node:util').isDeepStrictEqual instead.
+desktop:build: 
+desktop:build: added 21 packages in 3s
+desktop:build: 
+desktop:build: > desktop@0.1.1 agent:stage
+desktop:build: > node scripts/stage-agent.mjs
+desktop:build: 
+desktop:build: {"output":"/tmp/alune-desktop-node-H6jfzB/bundle","target":"darwin-arm64","runtimeInput":"verified official archive","diagnostic":{"ok":true,"platform":"darwin","arch":"arm64","node":"v22.22.0","abi":"127","git":"git version 2.43.1","native":{"sqlite":true,"pty":true}},"packageCount":20}
+
+ Tasks:    7 successful, 7 total
+Cached:    0 cached, 7 total
+  Time:    49.851s 
+

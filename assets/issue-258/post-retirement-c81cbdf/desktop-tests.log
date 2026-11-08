@@ -1,0 +1,398 @@
+
+> desktop@0.1.1 test:unit
+> node --test test/*.test.cjs tests/*.test.cjs
+
+TAP version 13
+# Subtest: same-frame navigation invalidates a pending open before the replacement document opens
+ok 1 - same-frame navigation invalidates a pending open before the replacement document opens
+  ---
+  duration_ms: 3.247125
+  type: 'test'
+  ...
+# Subtest: pending opens reject duplicates without allocating another channel; SPA and subframe navigation preserve ownership
+ok 2 - pending opens reject duplicates without allocating another channel; SPA and subframe navigation preserve ownership
+  ---
+  duration_ms: 0.22425
+  type: 'test'
+  ...
+# Subtest: late frames/end from a retired channel never reach or close the replacement document
+ok 3 - late frames/end from a retired channel never reach or close the replacement document
+  ---
+  duration_ms: 0.28225
+  type: 'test'
+  ...
+# Subtest: renderer loss during acquisition retires the pending channel and releases listeners
+ok 4 - renderer loss during acquisition retires the pending channel and releases listeners
+  ---
+  duration_ms: 0.29175
+  type: 'test'
+  ...
+# Subtest: frame replacement during acquisition rejects the stale owner even without a navigation callback
+ok 5 - frame replacement during acquisition rejects the stale owner even without a navigation callback
+  ---
+  duration_ms: 0.1905
+  type: 'test'
+  ...
+# Subtest: failed acquisition clears its lease so the same document can try again
+ok 6 - failed acquisition clears its lease so the same document can try again
+  ---
+  duration_ms: 0.184083
+  type: 'test'
+  ...
+# Subtest: current Electron first-argument navigation details fence document changes
+ok 7 - current Electron first-argument navigation details fence document changes
+  ---
+  duration_ms: 0.11025
+  type: 'test'
+  ...
+# Subtest: current Electron navigation also retires an uncompleted acquisition
+ok 8 - current Electron navigation also retires an uncompleted acquisition
+  ---
+  duration_ms: 0.162792
+  type: 'test'
+  ...
+# Subtest: desktop secrets use the main-process OS storage adapter
+ok 9 - desktop secrets use the main-process OS storage adapter
+  ---
+  duration_ms: 1.075375
+  type: 'test'
+  ...
+# Subtest: refuses unavailable or unprotected OS storage (false, undefined)
+ok 10 - refuses unavailable or unprotected OS storage (false, undefined)
+  ---
+  duration_ms: 0.09
+  type: 'test'
+  ...
+# Subtest: refuses unavailable or unprotected OS storage (true, basic_text)
+ok 11 - refuses unavailable or unprotected OS storage (true, basic_text)
+  ---
+  duration_ms: 0.060167
+  type: 'test'
+  ...
+# Subtest: native first frame follows explicit appearance or system fallback
+ok 12 - native first frame follows explicit appearance or system fallback
+  ---
+  duration_ms: 0.875459
+  type: 'test'
+  ...
+# Subtest: only the trusted app renderer can write clipboard text
+ok 13 - only the trusted app renderer can write clipboard text
+  ---
+  duration_ms: 0.97675
+  type: 'test'
+  ...
+# Subtest: clipboard reading and unrelated permissions remain denied
+ok 14 - clipboard reading and unrelated permissions remain denied
+  ---
+  duration_ms: 0.078209
+  type: 'test'
+  ...
+# Subtest: ordinary main uses only Agent (executor=undefined) and fails closed
+ok 15 - ordinary main uses only Agent (executor=undefined) and fails closed
+  ---
+  duration_ms: 18.226584
+  type: 'test'
+  ...
+# Subtest: ordinary main uses only Agent (executor=agent) and fails closed
+ok 16 - ordinary main uses only Agent (executor=agent) and fails closed
+  ---
+  duration_ms: 3.659875
+  type: 'test'
+  ...
+# Subtest: ordinary main uses only Agent (executor=legacy) and fails closed
+ok 17 - ordinary main uses only Agent (executor=legacy) and fails closed
+  ---
+  duration_ms: 2.256917
+  type: 'test'
+  ...
+# Subtest: ordinary main uses only Agent (executor=unknown) and fails closed
+ok 18 - ordinary main uses only Agent (executor=unknown) and fails closed
+  ---
+  duration_ms: 3.98225
+  type: 'test'
+  ...
+# Subtest: ordinary and candidate staging remove all retired artifacts without old source workspaces
+ok 19 - ordinary and candidate staging remove all retired artifacts without old source workspaces
+  ---
+  duration_ms: 520.247291
+  type: 'test'
+  ...
+# Subtest: build/pack/dist and compatibility commands cannot select the retired executor
+ok 20 - build/pack/dist and compatibility commands cannot select the retired executor
+  ---
+  duration_ms: 2.0515
+  type: 'test'
+  ...
+# Subtest: web links open in the system browser without creating an Electron window
+ok 21 - web links open in the system browser without creating an Electron window
+  ---
+  duration_ms: 3.16925
+  type: 'test'
+  ...
+# Subtest: scripts, files, custom protocols and relative URLs never reach the OS
+ok 22 - scripts, files, custom protocols and relative URLs never reach the OS
+  ---
+  duration_ms: 0.435209
+  type: 'test'
+  ...
+# Subtest: a browser launch failure is handled without allowing an Electron popup
+ok 23 - a browser launch failure is handled without allowing an Electron popup
+  ---
+  duration_ms: 2.550958
+  type: 'test'
+  ...
+# Subtest: legacy decrypt bridge accepts each exact allowed ciphertext once and disposes with its child
+ok 24 - legacy decrypt bridge accepts each exact allowed ciphertext once and disposes with its child
+  ---
+  duration_ms: 2.889958
+  type: 'test'
+  ...
+# Subtest: locked storage and native errors never disclose values or source errors to the import child
+ok 25 - locked storage and native errors never disclose values or source errors to the import child
+  ---
+  duration_ms: 0.255708
+  type: 'test'
+  ...
+# Subtest: locates only an installed macOS application bundle
+ok 26 - locates only an installed macOS application bundle
+  ---
+  duration_ms: 1.328084
+  type: 'test'
+  ...
+# Subtest: macOS prepares on the same filesystem, validates copied bundle and detaches the DMG
+ok 27 - macOS prepares on the same filesystem, validates copied bundle and detaches the DMG
+  ---
+  duration_ms: 53.913125
+  type: 'test'
+  ...
+# Subtest: macOS rejects wrong bundle identity, version, binary architecture and failed copy without altering the app
+ok 28 - macOS rejects wrong bundle identity, version, binary architecture and failed copy without altering the app
+  ---
+  duration_ms: 61.2345
+  type: 'test'
+  ...
+# Subtest: non-writable application directory is rejected before mounting or stopping the app
+ok 29 - non-writable application directory is rejected before mounting or stopping the app
+  ---
+  duration_ms: 7.238
+  type: 'test'
+  ...
+# Subtest: helper waits for the old process, replaces the bundle and relaunches with literal paths
+ok 30 - helper waits for the old process, replaces the bundle and relaunches with literal paths
+  ---
+  duration_ms: 1514.343042
+  type: 'test'
+  ...
+# Subtest: helper restores and relaunches the old app when replacement or launch fails
+ok 31 - helper restores and relaunches the old app when replacement or launch fails
+  ---
+  duration_ms: 2534.075875
+  type: 'test'
+  ...
+# Subtest: quit timeout preserves the running app and cleans the staged update
+ok 32 - quit timeout preserves the running app and cleans the staged update
+  ---
+  duration_ms: 18.83025
+  type: 'test'
+  ...
+# Subtest: failed rollback retains the original backup and reports its recovery location
+ok 33 - failed rollback retains the original backup and reports its recovery location
+  ---
+  duration_ms: 1300.2775
+  type: 'test'
+  ...
+# Subtest: failed helper startup leaves the app intact and the staged update can be disposed
+ok 34 - failed helper startup leaves the app intact and the staged update can be disposed
+  ---
+  duration_ms: 12.253709
+  type: 'test'
+  ...
+# Subtest: macOS native DMG staging, replacement and open launch upgrade an isolated app from 1.0.0 to 1.1.0
+ok 35 - macOS native DMG staging, replacement and open launch upgrade an isolated app from 1.0.0 to 1.1.0
+  ---
+  duration_ms: 13147.355625
+  type: 'test'
+  ...
+# Subtest: release tags must match the root stable version
+ok 36 - release tags must match the root stable version
+  ---
+  duration_ms: 11.6445
+  type: 'test'
+  ...
+# Subtest: complete releases accept electron-builder AppImage names and both macOS architectures
+ok 37 - complete releases accept electron-builder AppImage names and both macOS architectures
+  ---
+  duration_ms: 26.987459
+  type: 'test'
+  ...
+# Subtest: release publication rejects missing platform artifacts and corrupt metadata
+ok 38 - release publication rejects missing platform artifacts and corrupt metadata
+  ---
+  duration_ms: 42.059625
+  type: 'test'
+  ...
+# Subtest: stable SemVer comparison rejects prereleases, invalid tags, equal versions and downgrades
+ok 39 - stable SemVer comparison rejects prereleases, invalid tags, equal versions and downgrades
+  ---
+  duration_ms: 1.724
+  type: 'test'
+  ...
+# Subtest: concurrent checks/downloads share work; snapshots survive UI subscriptions
+ok 40 - concurrent checks/downloads share work; snapshots survive UI subscriptions
+  ---
+  duration_ms: 0.258167
+  type: 'test'
+  ...
+# Subtest: cancellation is recoverable and a failed download can be retried
+ok 41 - cancellation is recoverable and a failed download can be retried
+  ---
+  duration_ms: 4.765459
+  type: 'test'
+  ...
+# Subtest: unsupported development mode never contacts the update source
+ok 42 - unsupported development mode never contacts the update source
+  ---
+  duration_ms: 0.161583
+  type: 'test'
+  ...
+# Subtest: install only runs after an explicit request and successful backend cleanup
+ok 43 - install only runs after an explicit request and successful backend cleanup
+  ---
+  duration_ms: 1.772625
+  type: 'test'
+  ...
+# Subtest: time spent deciding whether to close terminals never starts shutdown or expires the installer
+ok 44 - time spent deciding whether to close terminals never starts shutdown or expires the installer
+  ---
+  duration_ms: 20.845042
+  type: 'test'
+  ...
+# Subtest: failed or timed-out cleanup never installs, including late cleanup completion
+ok 45 - failed or timed-out cleanup never installs, including late cleanup completion
+  ---
+  duration_ms: 16.669833
+  type: 'test'
+  ...
+# Subtest: macOS stages the verified download before cleanup and installs only on explicit request
+ok 46 - macOS stages the verified download before cleanup and installs only on explicit request
+  ---
+  duration_ms: 0.644959
+  type: 'test'
+  ...
+# Subtest: failed install preparation leaves backend running and permits retry
+ok 47 - failed install preparation leaves backend running and permits retry
+  ---
+  duration_ms: 0.466791
+  type: 'test'
+  ...
+# Subtest: staged application is disposed after failed or timed-out backend cleanup and failed handoff
+ok 48 - staged application is disposed after failed or timed-out backend cleanup and failed handoff
+  ---
+  duration_ms: 10.977833
+  type: 'test'
+  ...
+# Subtest: a manually deleted DMG can be downloaded again
+ok 49 - a manually deleted DMG can be downloaded again
+  ---
+  duration_ms: 0.4455
+  type: 'test'
+  ...
+# Subtest: IPC rejects other windows, child frames, external origins and all renderer arguments
+ok 50 - IPC rejects other windows, child frames, external origins and all renderer arguments
+  ---
+  duration_ms: 0.53275
+  type: 'test'
+  ...
+# Subtest: macOS selects the correct architecture, verifies SHA-256 and atomically completes the DMG
+ok 51 - macOS selects the correct architecture, verifies SHA-256 and atomically completes the DMG
+  ---
+  duration_ms: 60.02375
+  type: 'test'
+  ...
+# Subtest: rate-limited macOS discovery resolves the public stable tag and still verifies the real asset
+ok 52 - rate-limited macOS discovery resolves the public stable tag and still verifies the real asset
+  ---
+  duration_ms: 12.319583
+  type: 'test'
+  ...
+# Subtest: macOS revalidates the DMG before preparation and quits only after the helper is ready
+ok 53 - macOS revalidates the DMG before preparation and quits only after the helper is ready
+  ---
+  duration_ms: 11.986083
+  type: 'test'
+  ...
+# Subtest: deleted or modified macOS downloads can be downloaded again without closing the backend
+ok 54 - deleted or modified macOS downloads can be downloaded again without closing the backend
+  ---
+  duration_ms: 33.524
+  type: 'test'
+  ...
+# Subtest: macOS rejects incomplete, corrupt or oversized downloads and removes partial files
+ok 55 - macOS rejects incomplete, corrupt or oversized downloads and removes partial files
+  ---
+  duration_ms: 4.716375
+  type: 'test'
+  ...
+# Subtest: macOS removes partial downloads on cancellation and stalled response timeout
+ok 56 - macOS removes partial downloads on cancellation and stalled response timeout
+  ---
+  duration_ms: 18.441709
+  type: 'test'
+  ...
+# Subtest: macOS checks handle prereleases, missing assets, unsupported architectures and network failure
+ok 57 - macOS checks handle prereleases, missing assets, unsupported architectures and network failure
+  ---
+  duration_ms: 4.713958
+  type: 'test'
+  ...
+# Subtest: macOS retries a transient release gateway before reading bytes and stops on cancellation
+ok 58 - macOS retries a transient release gateway before reading bytes and stops on cancellation
+  ---
+  duration_ms: 252.529125
+  type: 'test'
+  ...
+# Subtest: GitHub errors and redirects are bounded and do not follow untrusted hosts
+ok 59 - GitHub errors and redirects are bounded and do not follow untrusted hosts
+  ---
+  duration_ms: 0.406375
+  type: 'test'
+  ...
+# Subtest: Electron adapter disables automatic installation, handles retry cancellation and relays native install errors
+ok 60 - Electron adapter disables automatic installation, handles retry cancellation and relays native install errors
+  ---
+  duration_ms: 0.641375
+  type: 'test'
+  ...
+# Subtest: Electron adapter reports check and stalled-download timeouts
+ok 61 - Electron adapter reports check and stalled-download timeouts
+  ---
+  duration_ms: 22.109208
+  type: 'test'
+  ...
+# Subtest: workspace preferences survive a new reader; invalid writes preserve the last complete file
+ok 62 - workspace preferences survive a new reader; invalid writes preserve the last complete file
+  ---
+  duration_ms: 4.439916
+  type: 'test'
+  ...
+# Subtest: synchronous saves are readable before reply and reject untrusted senders without changing disk
+ok 63 - synchronous saves are readable before reply and reject untrusted senders without changing disk
+  ---
+  duration_ms: 1.601667
+  type: 'test'
+  ...
+# Subtest: workspace IPC accepts only the application window main frame at the current origin
+ok 64 - workspace IPC accepts only the application window main frame at the current origin
+  ---
+  duration_ms: 0.651583
+  type: 'test'
+  ...
+1..64
+# tests 64
+# suites 0
+# pass 64
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 18909.000708

@@ -1,0 +1,363 @@
+ M .github/workflows/desktop-smoke.yml
+ M .github/workflows/terminal-tests.yml
+ M .github/workflows/unit-tests.yml
+ M apps/desktop/electron-builder.cjs
+ M apps/desktop/package.json
+ M apps/desktop/scripts/agent-migration-smoke.mjs
+ M apps/desktop/scripts/check-candidate.mjs
+ D apps/desktop/scripts/code-files-smoke.cjs
+ D apps/desktop/scripts/diff-theme-smoke.cjs
+ M apps/desktop/scripts/installer-cycle.mjs
+ D apps/desktop/scripts/notifications-smoke.cjs
+ D apps/desktop/scripts/repository-session-smoke.cjs
+ M apps/desktop/scripts/smoke.mjs
+ M apps/desktop/scripts/stage.mjs
+ M apps/desktop/scripts/test-code-appearance.mjs
+ M apps/desktop/scripts/test-diff-theme.mjs
+ M apps/desktop/scripts/test-notifications.mjs
+ M apps/desktop/scripts/test-repository-session.mjs
+ M apps/desktop/scripts/test-terminals.mjs
+ M apps/desktop/scripts/test-worktrees.mjs
+ D apps/desktop/scripts/worktrees-smoke.cjs
+ D apps/desktop/src/access-tokens-smoke.cjs
+ D apps/desktop/src/ai-smoke.cjs
+ M apps/desktop/src/candidate-branch-picker.cjs
+ M apps/desktop/src/candidate-change-safety.cjs
+ M apps/desktop/src/candidate-main.cjs
+ M apps/desktop/src/candidate-overview-actions.cjs
+ M apps/desktop/src/candidate-smoke.cjs
+ M apps/desktop/src/candidate-terminal-actions.cjs
+ M apps/desktop/src/candidate-ui-driver.cjs
+ M apps/desktop/src/candidate-workbench.cjs
+ D apps/desktop/src/diff-fullscreen-smoke.cjs
+ D apps/desktop/src/diff-smoke.cjs
+ D apps/desktop/src/history-smoke.cjs
+ D apps/desktop/src/legacy-backend.cjs
+ D apps/desktop/src/local-git-smoke.cjs
+ M apps/desktop/src/log-window.cjs
+ D apps/desktop/src/logs-smoke.cjs
+ M apps/desktop/src/main.cjs
+ D apps/desktop/src/repository-loading-smoke.cjs
+ D apps/desktop/src/sidebar-smoke.cjs
+ D apps/desktop/src/smoke.cjs
+ D apps/desktop/src/terminal-smoke.cjs
+ D apps/server/.prettierrc
+ D apps/server/README.md
+ D apps/server/nest-cli.json
+ D apps/server/package.json
+ D apps/server/src/access-tokens/access-token-migration.ts
+ D apps/server/src/access-tokens/access-tokens.controller.ts
+ D apps/server/src/access-tokens/access-tokens.module.ts
+ D apps/server/src/access-tokens/access-tokens.service.spec.ts
+ D apps/server/src/access-tokens/access-tokens.service.ts
+ D apps/server/src/ai/ai-provider.ts
+ D apps/server/src/ai/ai-settings.spec.ts
+ D apps/server/src/ai/ai-settings.ts
+ D apps/server/src/ai/ai.controller.ts
+ D apps/server/src/ai/ai.module.ts
+ D apps/server/src/ai/ai.service.spec.ts
+ D apps/server/src/ai/ai.service.ts
+ D apps/server/src/ai/pull-request-prompt.spec.ts
+ D apps/server/src/ai/pull-request-prompt.ts
+ D apps/server/src/ai/secret-storage.spec.ts
+ D apps/server/src/ai/secret-storage.ts
+ D apps/server/src/app.controller.spec.ts
+ D apps/server/src/app.controller.ts
+ D apps/server/src/app.module.ts
+ D apps/server/src/app.service.ts
+ D apps/server/src/bootstrap.ts
+ D apps/server/src/connection/connection.controller.spec.ts
+ D apps/server/src/connection/connection.controller.ts
+ D apps/server/src/connection/connection.module.ts
+ D apps/server/src/connection/connection.service.spec.ts
+ D apps/server/src/connection/connection.service.ts
+ D apps/server/src/database/database.module.ts
+ D apps/server/src/database/database.service.ts
+ D apps/server/src/events/events.gateway.ts
+ D apps/server/src/events/events.module.ts
+ D apps/server/src/file/file.controller.spec.ts
+ D apps/server/src/file/file.controller.ts
+ D apps/server/src/file/file.module.ts
+ D apps/server/src/file/file.service.spec.ts
+ D apps/server/src/file/file.service.ts
+ D apps/server/src/git/branch-switch.spec.ts
+ D apps/server/src/git/discard-changes.spec.ts
+ D apps/server/src/git/git.controller.spec.ts
+ D apps/server/src/git/git.controller.ts
+ D apps/server/src/git/git.module.ts
+ D apps/server/src/git/git.service.spec.ts
+ D apps/server/src/git/git.service.ts
+ D apps/server/src/git/interactive-rebase.spec.ts
+ D apps/server/src/git/local-git.spec.ts
+ D apps/server/src/git/new-file-deletion.spec.ts
+ D apps/server/src/git/partial-diff.spec.ts
+ D apps/server/src/git/workspace-file.spec.ts
+ D apps/server/src/logging/log-store.spec.ts
+ D apps/server/src/logging/log-store.ts
+ D apps/server/src/logging/logger.ts
+ D apps/server/src/logging/logging.controller.ts
+ D apps/server/src/logging/logging.module.ts
+ D apps/server/src/logging/nest-logger.ts
+ D apps/server/src/logging/redact.ts
+ D apps/server/src/main.ts
+ D apps/server/src/proxy/proxy-settings.spec.ts
+ D apps/server/src/proxy/proxy-settings.ts
+ D apps/server/src/proxy/proxy.controller.ts
+ D apps/server/src/proxy/proxy.module.ts
+ D apps/server/src/proxy/proxy.service.ts
+ D apps/server/src/repository/legacy-collaboration-reads.spec.ts
+ D apps/server/src/repository/legacy-collaboration-reads.ts
+ D apps/server/src/repository/lfs-status.spec.ts
+ D apps/server/src/repository/pull-request-actions.spec.ts
+ D apps/server/src/repository/pull-request-actions.ts
+ D apps/server/src/repository/pull-request-center.controller.ts
+ D apps/server/src/repository/pull-request-center.service.ts
+ D apps/server/src/repository/pull-request-center.spec.ts
+ D apps/server/src/repository/pull-request-content.ts
+ D apps/server/src/repository/pull-request-creation.service.ts
+ D apps/server/src/repository/pull-request-creation.spec.ts
+ D apps/server/src/repository/pull-request-details.spec.ts
+ D apps/server/src/repository/pull-request-remote.ts
+ D apps/server/src/repository/pull-requests.controller.ts
+ D apps/server/src/repository/pull-requests.service.spec.ts
+ D apps/server/src/repository/pull-requests.service.ts
+ D apps/server/src/repository/repository-analytics.controller.ts
+ D apps/server/src/repository/repository-analytics.service.spec.ts
+ D apps/server/src/repository/repository-analytics.service.ts
+ D apps/server/src/repository/repository.controller.spec.ts
+ D apps/server/src/repository/repository.controller.ts
+ D apps/server/src/repository/repository.module.ts
+ D apps/server/src/repository/repository.service.spec.ts
+ D apps/server/src/repository/repository.service.ts
+ D apps/server/src/repository/ssh-file-preview.spec.ts
+ D apps/server/src/repository/ssh-refresh.spec.ts
+ D apps/server/src/secrets/secret-storage.ts
+ D apps/server/src/secrets/secrets.module.ts
+ D apps/server/src/terminal/terminal-registry.ts
+ D apps/server/src/terminal/terminal-transport.ts
+ D apps/server/src/terminal/terminal.gateway.ts
+ D apps/server/src/terminal/terminal.module.ts
+ D apps/server/src/terminal/terminal.service.spec.ts
+ D apps/server/src/terminal/terminal.service.ts
+ D apps/server/test/ai-ui-fixture.cjs
+ D apps/server/test/app.e2e-spec.ts
+ D apps/server/test/jest-e2e.json
+ D apps/server/test/local-ui-fixture.cjs
+ D apps/server/test/proxy-fixture.cjs
+ D apps/server/test/proxy-scenario.cjs
+ D apps/server/test/proxy.integration.cjs
+ D apps/server/test/repository-overview-benchmark.cjs
+ D apps/server/test/terminal-fixture.cjs
+ D apps/server/test/terminal.integration.cjs
+ D apps/server/tsconfig.build.json
+ D apps/server/tsconfig.json
+ M apps/web/package.json
+ M apps/web/src/api/agent-repositories.ts
+ M apps/web/src/api/agent-workspace.ts
+ M apps/web/src/api/ai.ts
+ M apps/web/src/api/index.ts
+ M apps/web/src/api/logging.ts
+ M apps/web/src/api/proxy.ts
+ M apps/web/src/api/ui-agent.ts
+ M apps/web/src/components/BranchPicker.tsx
+ M apps/web/src/hooks/useSocket.ts
+ M apps/web/src/pages/LogViewerPage.tsx
+ M apps/web/src/stores/terminalStore.ts
+ M apps/web/tests/agent-dev.integration.mjs
+ M apps/web/tests/agent-repositories.test.mjs
+ D apps/web/tests/blame-fixture.cjs
+ D apps/web/tests/blame.integration.cjs
+ D apps/web/tests/change-entries-fixture.cjs
+ D apps/web/tests/collection-views-fixture.mjs
+ D apps/web/tests/diff-theme-server.cjs
+ D apps/web/tests/discard-changes-fixture.cjs
+ D apps/web/tests/files-status-fixture.cjs
+ D apps/web/tests/history-filter-fixture.cjs
+ D apps/web/tests/history-filter.integration.cjs
+ D apps/web/tests/markdown-preview-fixture.cjs
+ D apps/web/tests/new-file-deletion-fixture.cjs
+ D apps/web/tests/partial-diff-fixture.cjs
+ D apps/web/tests/pull-request-center.integration.cjs
+ D apps/web/tests/pull-request-creation-fixture.cjs
+ D apps/web/tests/pull-request-creation.integration.cjs
+ D apps/web/tests/pull-requests-fixture.cjs
+ D apps/web/tests/pull-requests.integration.cjs
+ D apps/web/tests/repository-loading-fixture.cjs
+ D apps/web/tests/signing-fixture.cjs
+ D apps/web/tests/signing.integration.cjs
+ D apps/web/tests/worktrees-fixture.cjs
+ M apps/web/vite.config.ts
+ M docs/agent-mac-acceptance.md
+ M docs/ai-settings.md
+ M docs/desktop.md
+ M docs/development.md
+ M docs/network-proxy.md
+ M docs/submodules-lfs.md
+ M package-lock.json
+ M package.json
+ M packages/agent/README.md
+ M packages/agent/src/bootstrap/collaboration.ts
+ M packages/agent/src/bootstrap/hosts.ts
+ M packages/agent/src/bootstrap/state-kernel.ts
+ M packages/agent/src/cli/main.ts
+ M packages/agent/src/index.ts
+ D packages/agent/src/ports/legacy-repository-reads.ts
+ M packages/agent/tests/helpers/ssh-server.cjs
+ M packages/agent/tests/hosts.test.cjs
+ M packages/protocol/README.md
+ M packages/protocol/src/index.ts
+ D packages/protocol/src/legacy-events.ts
+ D packages/shared/package.json
+ D packages/shared/src/change-actions.ts
+ D packages/shared/src/index.ts
+ D packages/shared/src/lfs.ts
+ D packages/shared/src/merge-conflicts.ts
+ D packages/shared/src/partial-diff.ts
+ D packages/shared/src/pull-request-lines.ts
+ D packages/shared/src/types/access-tokens.ts
+ D packages/shared/src/types/ai.ts
+ D packages/shared/src/types/blame.ts
+ D packages/shared/src/types/connection.ts
+ D packages/shared/src/types/events.ts
+ D packages/shared/src/types/index.ts
+ D packages/shared/src/types/logging.ts
+ D packages/shared/src/types/proxy.ts
+ D packages/shared/src/types/pull-request-center.ts
+ D packages/shared/src/types/pull-requests.ts
+ D packages/shared/src/types/rebase.ts
+ D packages/shared/src/types/repository-analytics.ts
+ D packages/shared/src/types/repository.ts
+ D packages/shared/src/types/tags.ts
+ D packages/shared/src/types/terminal.ts
+ D packages/shared/tsconfig.json
+ D packages/ssh-client/package.json
+ D packages/ssh-client/src/change-entries.ts
+ D packages/ssh-client/src/channel-queue.ts
+ D packages/ssh-client/src/conflict-resolution.ts
+ D packages/ssh-client/src/connection-manager.ts
+ D packages/ssh-client/src/diff-images.ts
+ D packages/ssh-client/src/discard-changes.ts
+ D packages/ssh-client/src/git-blame.ts
+ D packages/ssh-client/src/git-commands.ts
+ D packages/ssh-client/src/git-log.ts
+ D packages/ssh-client/src/git-shell.ts
+ D packages/ssh-client/src/git-signing.ts
+ D packages/ssh-client/src/git-status.ts
+ D packages/ssh-client/src/git-tags.ts
+ D packages/ssh-client/src/index.ts
+ D packages/ssh-client/src/interactive-rebase.ts
+ D packages/ssh-client/src/lfs.ts
+ D packages/ssh-client/src/local-connection.ts
+ D packages/ssh-client/src/local-git-proxy.ts
+ D packages/ssh-client/src/new-file-deletion.ts
+ D packages/ssh-client/src/partial-changes.ts
+ D packages/ssh-client/src/proxy-git.ts
+ D packages/ssh-client/src/proxy-transport.ts
+ D packages/ssh-client/src/repository-analytics.ts
+ D packages/ssh-client/src/repository-files.ts
+ D packages/ssh-client/src/repository-path.ts
+ D packages/ssh-client/src/repository-transport.ts
+ D packages/ssh-client/src/sftp-file.ts
+ D packages/ssh-client/src/staged-changes.ts
+ D packages/ssh-client/src/submodules.ts
+ D packages/ssh-client/src/terminal-shell.ts
+ D packages/ssh-client/src/workspace-file-actions.ts
+ D packages/ssh-client/src/worktrees.ts
+ D packages/ssh-client/tests/blame.test.cjs
+ D packages/ssh-client/tests/change-entries.test.cjs
+ D packages/ssh-client/tests/channel-limit.test.cjs
+ D packages/ssh-client/tests/channel-queue.test.cjs
+ D packages/ssh-client/tests/conflict-resolution.test.cjs
+ D packages/ssh-client/tests/diff-images.test.cjs
+ D packages/ssh-client/tests/diff-windows.test.cjs
+ D packages/ssh-client/tests/diff.test.cjs
+ D packages/ssh-client/tests/discard-changes.test.cjs
+ D packages/ssh-client/tests/git-shell-windows.test.cjs
+ D packages/ssh-client/tests/git-shell.test.cjs
+ D packages/ssh-client/tests/helpers/history-repository.cjs
+ D packages/ssh-client/tests/helpers/local-repository.cjs
+ D packages/ssh-client/tests/helpers/proxy-fixture.cjs
+ D packages/ssh-client/tests/helpers/ssh-server.cjs
+ D packages/ssh-client/tests/helpers/worktree-repository.cjs
+ D packages/ssh-client/tests/interactive-rebase.test.cjs
+ D packages/ssh-client/tests/keepalive.test.cjs
+ D packages/ssh-client/tests/lfs-status.test.cjs
+ D packages/ssh-client/tests/local-connection.test.cjs
+ D packages/ssh-client/tests/local-git-partial-proxy.test.cjs
+ D packages/ssh-client/tests/local-git-proxy.test.cjs
+ D packages/ssh-client/tests/log-filters.test.cjs
+ D packages/ssh-client/tests/log.test.cjs
+ D packages/ssh-client/tests/new-file-deletion-ssh.test.cjs
+ D packages/ssh-client/tests/new-file-deletion.test.cjs
+ D packages/ssh-client/tests/partial-changes.test.cjs
+ D packages/ssh-client/tests/proxy-transport.test.cjs
+ D packages/ssh-client/tests/remote-git-proxy.test.cjs
+ D packages/ssh-client/tests/remotes.test.cjs
+ D packages/ssh-client/tests/repository-analytics.test.cjs
+ D packages/ssh-client/tests/repository-files-lifecycle.test.cjs
+ D packages/ssh-client/tests/repository-files.test.cjs
+ D packages/ssh-client/tests/signing.test.cjs
+ D packages/ssh-client/tests/staged-changes.test.cjs
+ D packages/ssh-client/tests/status.test.cjs
+ D packages/ssh-client/tests/submodules-lfs.test.cjs
+ D packages/ssh-client/tests/tags.test.cjs
+ D packages/ssh-client/tests/terminal.test.cjs
+ D packages/ssh-client/tests/workspace-file-actions.test.cjs
+ D packages/ssh-client/tests/worktrees.test.cjs
+ D packages/ssh-client/tsconfig.json
+ M scripts/agent-baseline.cjs
+ M scripts/agent-inventory.mjs
+ D scripts/agent/browser-reads-fixture.mjs
+ M scripts/agent/check-boundaries.mjs
+?? apps/desktop/src/candidate-file-retries.cjs
+?? apps/desktop/src/candidate-repository-filters.cjs
+?? apps/desktop/src/candidate-update-actions.cjs
+?? apps/desktop/test/default-agent.test.cjs
+?? apps/web/src/components/branch-picker-focus.ts
+?? apps/web/src/pages/log-history.ts
+?? apps/web/tests/agent-default.test.mjs
+?? apps/web/tests/branch-picker-focus.test.mjs
+?? apps/web/tests/log-history.test.mjs
+?? docs/agent-default-cutover.md
+?? docs/agent-retirement-final-check.md
+?? docs/branch-picker-focus-regression.md
+?? packages/agent/src/ports/host-repository-reads.ts
+?? packages/agent/tests/git-blame.test.cjs
+?? packages/agent/tests/git-change-entries.test.cjs
+?? packages/agent/tests/git-channel-limit.test.cjs
+?? packages/agent/tests/git-channel-queue.test.cjs
+?? packages/agent/tests/git-conflict-resolution.test.cjs
+?? packages/agent/tests/git-diff-images.test.cjs
+?? packages/agent/tests/git-diff-windows.test.cjs
+?? packages/agent/tests/git-diff.test.cjs
+?? packages/agent/tests/git-discard-changes.test.cjs
+?? packages/agent/tests/git-git-shell-windows.test.cjs
+?? packages/agent/tests/git-git-shell.test.cjs
+?? packages/agent/tests/git-interactive-rebase.test.cjs
+?? packages/agent/tests/git-keepalive.test.cjs
+?? packages/agent/tests/git-lfs-status.test.cjs
+?? packages/agent/tests/git-local-connection.test.cjs
+?? packages/agent/tests/git-local-git-partial-proxy.test.cjs
+?? packages/agent/tests/git-local-git-proxy.test.cjs
+?? packages/agent/tests/git-log-filters.test.cjs
+?? packages/agent/tests/git-log.test.cjs
+?? packages/agent/tests/git-new-file-deletion-ssh.test.cjs
+?? packages/agent/tests/git-new-file-deletion.test.cjs
+?? packages/agent/tests/git-partial-changes.test.cjs
+?? packages/agent/tests/git-proxy-transport.test.cjs
+?? packages/agent/tests/git-remote-git-proxy.test.cjs
+?? packages/agent/tests/git-remotes.test.cjs
+?? packages/agent/tests/git-repository-analytics.test.cjs
+?? packages/agent/tests/git-repository-files-lifecycle.test.cjs
+?? packages/agent/tests/git-repository-files.test.cjs
+?? packages/agent/tests/git-signing.test.cjs
+?? packages/agent/tests/git-staged-changes.test.cjs
+?? packages/agent/tests/git-status.test.cjs
+?? packages/agent/tests/git-submodules-lfs.test.cjs
+?? packages/agent/tests/git-tags.test.cjs
+?? packages/agent/tests/git-terminal.test.cjs
+?? packages/agent/tests/git-workspace-file-actions.test.cjs
+?? packages/agent/tests/git-worktrees.test.cjs
+?? scripts/agent/reconcile-ui-evidence.mjs
+?? scripts/agent/reconcile-ui-evidence.test.mjs
+?? scripts/agent/retirement.test.mjs

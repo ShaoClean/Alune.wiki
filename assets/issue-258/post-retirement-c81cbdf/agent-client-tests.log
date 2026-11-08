@@ -1,0 +1,84 @@
+
+> @alune/agent-client@0.0.1 test
+> npm run build && node --test tests/*.test.cjs
+
+
+> @alune/agent-client@0.0.1 build
+> tsc -b
+
+TAP version 13
+# Subtest: correlates reverse-order replies and ignores only known duplicate responses
+ok 1 - correlates reverse-order replies and ignores only known duplicate responses
+  ---
+  duration_ms: 4.363666
+  type: 'test'
+  ...
+# Subtest: pre-cancel never sends; timeout cancels once and never replays the request
+ok 2 - pre-cancel never sends; timeout cancels once and never replays the request
+  ---
+  duration_ms: 12.266542
+  type: 'test'
+  ...
+# Subtest: event ACK follows async consumption, duplicates are not redelivered, gaps close the connection
+ok 3 - event ACK follows async consumption, duplicates are not redelivered, gaps close the connection
+  ---
+  duration_ms: 4.391292
+  type: 'test'
+  ...
+# Subtest: malicious fast events cannot grow the client queue without bound
+ok 4 - malicious fast events cannot grow the client queue without bound
+  ---
+  duration_ms: 1.361083
+  type: 'test'
+  ...
+# Subtest: typed health response rejects a different Agent identity
+ok 5 - typed health response rejects a different Agent identity
+  ---
+  duration_ms: 0.408792
+  type: 'test'
+  ...
+# Subtest: incompatible server handshake closes once and never silently downgrades or retries
+ok 6 - incompatible server handshake closes once and never silently downgrades or retries
+  ---
+  duration_ms: 0.130417
+  type: 'test'
+  ...
+# Subtest: framing handles byte-at-a-time Unicode and several messages in one chunk
+ok 7 - framing handles byte-at-a-time Unicode and several messages in one chunk
+  ---
+  duration_ms: 3.647083
+  type: 'test'
+  ...
+# Subtest: framing rejects malformed UTF-8, incomplete EOF and oversize unterminated frames
+ok 8 - framing rejects malformed UTF-8, incomplete EOF and oversize unterminated frames
+  ---
+  duration_ms: 32.367541
+  type: 'test'
+  ...
+# Subtest: stdio outbox is bounded and rejects pending deliveries as unknown when interrupted
+ok 9 - stdio outbox is bounded and rejects pending deliveries as unknown when interrupted
+  ---
+  duration_ms: 1.040625
+  type: 'test'
+  ...
+# Subtest: closed peer pipes are disconnects while other stream failures stay errors
+ok 10 - closed peer pipes are disconnects while other stream failures stay errors
+  ---
+  duration_ms: 4.591583
+  type: 'test'
+  ...
+# Subtest: closing an owned Agent sends EOF while draining its last pending output
+ok 11 - closing an owned Agent sends EOF while draining its last pending output
+  ---
+  duration_ms: 71.417542
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 229.428417

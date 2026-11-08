@@ -1,10 +1,10 @@
 # Issue #248：统一 Agent 核心与本地/远程架构重构
 
 - 类型：架构优化
-- 状态：P0～P7 已完成阶段验收；P8/P9 在 PR #269 验收独立候选包，尚未切换常规构建默认入口或退役原执行器。
+- 状态：P0～P7 已完成阶段验收；P8/P9 的默认切换与旧实现退役已在 PR #269（`c81cbdf`）推送，删旧后 Mac 干净构建与现有完整原生回归通过。[整体验收仍未放行](Issue-258-Post-Retirement-Mac)，总计划保持开放，未合并、未发布。
 - Issue：https://github.com/ShaoClean/Alune/issues/248
 - PR：分阶段交付；当前候选 [#269](https://github.com/ShaoClean/Alune/pull/269)，基于 [P7 #268](https://github.com/ShaoClean/Alune/pull/268)。
-- 最近更新：2026-11-05（北京时间）
+- 最近更新：2026-11-08（北京时间）
 - 代码基线：development / 3c05f640fcc1a04c864e47bfc2880483ad48c984
 
 本页是总设计与功能保留矩阵；[逐阶段迁移与验收](Issue-248-Plan)、[完整模块/目录划分](Issue-248-Modules)。

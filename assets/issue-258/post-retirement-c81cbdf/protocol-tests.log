@@ -1,0 +1,96 @@
+
+> @alune/protocol@0.0.1 test
+> npm run build && node --test tests/*.test.cjs
+
+
+> @alune/protocol@0.0.1 build
+> tsc -b
+
+TAP version 13
+# Subtest: diagnostics schema bounds immutable chunks and validates public settings and log records
+ok 1 - diagnostics schema bounds immutable chunks and validates public settings and log records
+  ---
+  duration_ms: 2.864625
+  type: 'test'
+  ...
+# Subtest: request IDs carry a safe monotonic sequence while result IDs remain opaque
+ok 2 - request IDs carry a safe monotonic sequence while result IDs remain opaque
+  ---
+  duration_ms: 3.709917
+  type: 'test'
+  ...
+# Subtest: request, notification, result and structured errors round-trip as one NDJSON frame
+ok 3 - request, notification, result and structured errors round-trip as one NDJSON frame
+  ---
+  duration_ms: 1.106083
+  type: 'test'
+  ...
+# Subtest: rejects ambiguous envelopes, invalid IDs and non-JSON numbers before dispatch
+ok 4 - rejects ambiguous envelopes, invalid IDs and non-JSON numbers before dispatch
+  ---
+  duration_ms: 0.401
+  type: 'test'
+  ...
+# Subtest: frame limit counts UTF-8 bytes and recursive payloads have a depth bound
+ok 5 - frame limit counts UTF-8 bytes and recursive payloads have a depth bound
+  ---
+  duration_ms: 22.006208
+  type: 'test'
+  ...
+# Subtest: handshake rejects incompatible major, malformed minor, and invalid server identity
+ok 6 - handshake rejects incompatible major, malformed minor, and invalid server identity
+  ---
+  duration_ms: 0.491166
+  type: 'test'
+  ...
+# Subtest: events require host/session sequence and cannot attach another host resource
+ok 7 - events require host/session sequence and cannot attach another host resource
+  ---
+  duration_ms: 0.631833
+  type: 'test'
+  ...
+# Subtest: core result schemas reject structurally valid JSON with incorrect protocol meanings
+ok 8 - core result schemas reject structurally valid JSON with incorrect protocol meanings
+  ---
+  duration_ms: 1.929708
+  type: 'test'
+  ...
+# Subtest: task queries are unambiguous and task results preserve explicit unknown outcomes
+ok 9 - task queries are unambiguous and task results preserve explicit unknown outcomes
+  ---
+  duration_ms: 0.843917
+  type: 'test'
+  ...
+# Subtest: repository RPC rejects wrong target shapes, write verbs and extra command parameters
+ok 10 - repository RPC rejects wrong target shapes, write verbs and extra command parameters
+  ---
+  duration_ms: 1.228959
+  type: 'test'
+  ...
+# Subtest: malformed typed results and oversized snapshot allocations fail before reaching the UI
+ok 11 - malformed typed results and oversized snapshot allocations fail before reaching the UI
+  ---
+  duration_ms: 0.510667
+  type: 'test'
+  ...
+# Subtest: settings response schemas reject secret-bearing extra fields and malformed public values
+ok 12 - settings response schemas reject secret-bearing extra fields and malformed public values
+  ---
+  duration_ms: 1.225125
+  type: 'test'
+  ...
+# Subtest: token list schemas reject credential fields at every returned nesting level
+ok 13 - token list schemas reject credential fields at every returned nesting level
+  ---
+  duration_ms: 0.207416
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 169.221375
