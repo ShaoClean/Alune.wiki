@@ -62,6 +62,8 @@
 
 普通线形 Progress 与 DialogProgress 共用薰衣草到蜜桃的渐变。内嵌百分比使用深色文字，完成与失败分别用绿色与红色。共享包、官网检查和 Web 构建通过。[官网 Button](https://shaoclean.github.io/Alune/ui/button/#examples) · [官网 Progress](https://shaoclean.github.io/Alune/ui/progress/#examples)
 
+[修订 5590136](https://github.com/ShaoClean/Alune/commit/55901367b8ef810814e1b6cfa0f984696d6d4793) 将浅深主题的进度填充统一为原深色模式的实测值。线形与弹窗进度使用 `#b99be3` 至 `#efb38e`，环形进度使用 `#d0a5f4`，完成为 `#81b89f`，失败为 `#cf8e9e`。已在真实官网示例逐项比对两套主题的渲染颜色。
+
 ![浅色进度条](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-246/progress-light.png)
 
 ![深色进度条](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-246/progress-dark.png)
