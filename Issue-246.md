@@ -55,3 +55,13 @@
 ![深色按钮、危险、加载、禁用与长文案](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-246/buttons-dark.png)
 
 本轮实测环境为 macOS。真实远程 Git／SSH 工作流与各平台完整工作区接入由 [#247](Issue-247) 跟踪。
+
+### 按钮与进度条视觉复验
+
+[修订 fe18f10](https://github.com/ShaoClean/Alune/commit/fe18f1043ca2939c2ed2d909c9cb9855b8c649e7) 修正了按钮图标偏高和填充顶部的白线。后台 Electron 实测浅深主题下，保存图标和加载图标与文字的中心偏差均小于 0.01 CSS px。上方两张按钮截图已更新，同坐标的三个渐变取样色与前次一致。
+
+普通线形 Progress 与 DialogProgress 共用薰衣草到蜜桃的渐变。内嵌百分比使用深色文字，完成与失败分别用绿色与红色。共享包、官网检查和 Web 构建通过。[官网 Button](https://shaoclean.github.io/Alune/ui/button/#examples) · [官网 Progress](https://shaoclean.github.io/Alune/ui/progress/#examples)
+
+![浅色进度条](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-246/progress-light.png)
+
+![深色进度条](https://raw.githubusercontent.com/wiki/ShaoClean/Alune/assets/issue-246/progress-dark.png)
