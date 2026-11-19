@@ -6,7 +6,7 @@
 - 总方案：[Issue #245](Issue-245)
 - 后续应用接入：[Issue #247](Issue-247)
 - 实现提交：[8fb7ecd](https://github.com/ShaoClean/Alune/commit/8fb7ecdd5aba60a82064cc9d8269740ba0b7a529)
-- 官网入口：[组件抽象与验收](https://shaoclean.github.io/Alune/ui/acceptance/)
+- 官网入口：[Alune 组件库](https://shaoclean.github.io/Alune/ui/)
 - 最近更新：2026-11-19
 - 代码参考基线：`3c05f640fcc1a04c864e47bfc2880483ad48c984`
 
@@ -31,7 +31,7 @@
 
 ### 2026-11-19 实现与验证
 
-官网清单将 16 个 Agent 场景映射到组件、运行示例和验收动作。`ViewSwitch` 提取自仓库和连接界面，也用于统计周期与关注仓库筛选。两套主题共用现有 Provider。普通控件为 14px，紧凑操作 8px，文件行 6px，标签 7px，弹窗内外层分别为 16px 和 22px。主渐变文字使用 `#492851`，危险操作使用独立红色。最终视觉接受情况及规范定稿待维护者验收。
+`ViewSwitch` 提取自仓库和连接界面，也用于统计周期与关注仓库筛选。两套主题共用现有 Provider。普通控件为 14px，紧凑操作 8px，文件行 6px，标签 7px，弹窗内外层分别为 16px 和 22px。主渐变文字使用 `#492851`，危险操作使用独立红色。最终视觉接受情况及规范定稿待维护者验收。
 
 | 已执行检查 | 结果 |
 | --- | --- |
